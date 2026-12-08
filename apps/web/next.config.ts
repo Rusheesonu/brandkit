@@ -11,7 +11,7 @@ const config: NextConfig = {
   ...(pages ? { output: "export" as const, basePath, trailingSlash: true, pageExtensions: ["tsx"] } : {}),
   env: { NEXT_PUBLIC_STATIC: pages ? "1" : "", NEXT_PUBLIC_BASE_PATH: basePath },
   // brandkit drives a browser on the server; keep it (and Playwright) out of the bundle.
-  serverExternalPackages: ["brandkit", "playwright", "playwright-core", "@mendable/firecrawl-js"],
+  serverExternalPackages: ["@rushi98/brandkit", "playwright", "playwright-core", "@mendable/firecrawl-js"],
   outputFileTracingIncludes: { "/**": ["./data/**"] },
   agentRules: false,
   experimental: { agentUpgrade: false },

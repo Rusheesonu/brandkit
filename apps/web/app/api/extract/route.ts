@@ -21,13 +21,13 @@ export async function POST(req: Request) {
   const ip = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "local";
   if (limited(ip)) return NextResponse.json({ error: "Too many extractions. Try again in a few minutes." }, { status: 429 });
 
-  const brandkit = await import("brandkit");
-  let fetcher: import("brandkit").Fetcher;
+  const brandkit = await import("@rushi98/brandkit");
+  let fetcher: import("@rushi98/brandkit").Fetcher;
   if (process.env.FIRECRAWL_API_KEY) fetcher = new brandkit.FirecrawlFetcher();
   else if (!process.env.VERCEL) fetcher = new brandkit.PlaywrightFetcher();
   else {
     return NextResponse.json(
-      { error: "Live extraction on this deployment needs FIRECRAWL_API_KEY. Browse the gallery, or run brandkit locally: npx brandkit <url>" },
+      { error: "Live extraction on this deployment needs FIRECRAWL_API_KEY. Browse the gallery, or run brandkit locally: npx @rushi98/brandkit <url>" },
       { status: 501 },
     );
   }

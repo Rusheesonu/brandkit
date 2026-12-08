@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { brandPrompt, contrastRatio, type BrandKit, type Color, type Evidence } from "brandkit/browser";
+import { brandPrompt, contrastRatio, type BrandKit, type Color, type Evidence } from "@rushi98/brandkit/browser";
 import { brandFontCss, displayFamily, fontStack, ink, isDark, LogoArt, logoGround, Mark, needsKnockout, REPO } from "@/lib/ui";
 
 type Tab = "overview" | "json" | "prompt" | "mcp";
@@ -733,8 +733,8 @@ function PromptTab({ kit }: { kit: BrandKit }) {
 }
 
 function McpTab({ kit }: { kit: BrandKit }) {
-  const desktop = JSON.stringify({ mcpServers: { brandkit: { command: "npx", args: ["-y", "brandkit", "mcp"], env: { ANTHROPIC_API_KEY: "sk-ant-..." } } } }, null, 2);
-  const cursor = JSON.stringify({ mcpServers: { brandkit: { command: "npx", args: ["-y", "brandkit", "mcp"] } } }, null, 2);
+  const desktop = JSON.stringify({ mcpServers: { brandkit: { command: "npx", args: ["-y", "@rushi98/brandkit", "mcp"], env: { ANTHROPIC_API_KEY: "sk-ant-..." } } } }, null, 2);
+  const cursor = JSON.stringify({ mcpServers: { brandkit: { command: "npx", args: ["-y", "@rushi98/brandkit", "mcp"] } } }, null, 2);
   const tools = [
     ["extract_brand", `{ "url": "${kit.domain}" }`, "The full kit. 10-40s the first time, cached after."],
     ["get_brand", `{ "domain": "${kit.domain}" }`, "The cached kit, no fetching."],

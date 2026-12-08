@@ -215,10 +215,10 @@ export default async function BenchPage() {
         </div>
       </div>
       <pre className="code run">
-        <span className="c">$</span> npm run bench -w brandkit{"            "}
+        <span className="c">$</span> npm run bench -w packages/brandkit{"            "}
         <span className="c"># live: 24 brands × 3 × 3, about $23</span>
         {"\n"}
-        <span className="c">$</span> npm run bench -w brandkit -- --dry{"   "}
+        <span className="c">$</span> npm run bench -w packages/brandkit -- --dry{"   "}
         <span className="c"># the whole pipeline with scripted models, free</span>
       </pre>
 

@@ -1,7 +1,7 @@
 import "server-only";
 import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
-import type { BrandKit } from "brandkit/browser";
+import type { BrandKit } from "@rushi98/brandkit/browser";
 
 const DIR = path.join(process.cwd(), "data", "kits");
 
@@ -24,7 +24,7 @@ export async function findKit(domain: string): Promise<BrandKit | null> {
   if (local) return JSON.parse(local) as BrandKit;
   // Kits extracted on this server (local dev, or a warm serverless instance).
   try {
-    const { getCachedBrand } = await import("brandkit");
+    const { getCachedBrand } = await import("@rushi98/brandkit");
     return await getCachedBrand(clean);
   } catch {
     return null;

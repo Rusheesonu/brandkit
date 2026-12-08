@@ -20,7 +20,7 @@ Two things it does that a snapshot can't:
 ## Quickstart (60 seconds)
 
 ```bash
-npx brandkit stripe.com
+npx @rushi98/brandkit stripe.com
 ```
 
 ```
@@ -50,7 +50,7 @@ npx brandkit stripe.com
 The first run downloads Chromium through Playwright (`npx playwright install chromium`). Without an API key you still get colors, fonts, logo and measured voice and visual statistics, because all of that is deterministic. Add a key and two small model calls fill in voice traits, do and don't rules, an on-brand rewrite, and a vision read of the imagery:
 
 ```bash
-ANTHROPIC_API_KEY=sk-ant-... npx brandkit stripe.com
+ANTHROPIC_API_KEY=sk-ant-... npx @rushi98/brandkit stripe.com
 ```
 
 `brand-card.png` is a shareable one-page summary:
@@ -60,10 +60,10 @@ ANTHROPIC_API_KEY=sk-ant-... npx brandkit stripe.com
 Other commands:
 
 ```bash
-npx brandkit prompt stripe.com --for writing   # a compact block for any agent's context
-npx brandkit check stripe.com -t "Leverage our synergies!" -c "#ff00aa"
-npx brandkit schema > brandkit-1.0.json        # the published JSON Schema
-npx brandkit mcp [--http --port 3333]          # MCP server, stdio or Streamable HTTP
+npx @rushi98/brandkit prompt stripe.com --for writing   # a compact block for any agent's context
+npx @rushi98/brandkit check stripe.com -t "Leverage our synergies!" -c "#ff00aa"
+npx @rushi98/brandkit schema > brandkit-1.0.json        # the published JSON Schema
+npx @rushi98/brandkit mcp [--http --port 3333]          # MCP server, stdio or Streamable HTTP
 ```
 
 ## Use it from Claude, Cursor or any MCP client
@@ -75,7 +75,7 @@ npx brandkit mcp [--http --port 3333]          # MCP server, stdio or Streamable
   "mcpServers": {
     "brandkit": {
       "command": "npx",
-      "args": ["-y", "brandkit", "mcp"],
+      "args": ["-y", "@rushi98/brandkit", "mcp"],
       "env": { "ANTHROPIC_API_KEY": "sk-ant-..." }
     }
   }
@@ -87,12 +87,12 @@ npx brandkit mcp [--http --port 3333]          # MCP server, stdio or Streamable
 ```json
 {
   "mcpServers": {
-    "brandkit": { "command": "npx", "args": ["-y", "brandkit", "mcp"] }
+    "brandkit": { "command": "npx", "args": ["-y", "@rushi98/brandkit", "mcp"] }
   }
 }
 ```
 
-> Use `npx -y brandkit mcp`, not `npx brandkit-mcp`. The npm name `brandkit-mcp` belongs to an unrelated project.
+> The package is `@rushi98/brandkit`; the command it installs is `brandkit`. The unscoped npm names `brandkit` and `brandkit-mcp` aren't this project.
 
 To run it from a clone, use `"command": "node"` with `"args": ["/path/to/brandkit/packages/brandkit/dist/mcp/bin.js"]`. The repo includes a test that drives these exact commands through the MCP SDK's stdio client.
 
@@ -111,7 +111,7 @@ Every cached kit is also exposed as a `brand://{domain}` resource, and the `on_b
 A brand lives in more than one place, and the places drift. `brandkit conflicts` reads a brand's token files from GitHub and lines them up with what the live site renders:
 
 ```
-$ npx brandkit conflicts supabase.com -r "supabase/supabase@master:apps/www/styles/globals.css,packages/ui/build/css/source/global.css"
+$ npx @rushi98/brandkit conflicts supabase.com -r "supabase/supabase@master:apps/www/styles/globals.css,packages/ui/build/css/source/global.css"
 
   supabase.com vs supabase/supabase @ f88693deb5b1
 
@@ -133,7 +133,7 @@ $ npx brandkit conflicts supabase.com -r "supabase/supabase@master:apps/www/styl
 - **Citations are permalinks pinned to a commit**, resolved with `git ls-remote` (no API token, no rate limit).
 - **It flags; it doesn't decide.** Site values come from brandkit's own extraction, so an extraction miss shows up as a conflict too.
 
-Reports for 8 brands are on the [site](https://rusheesonu.github.io/brandkit/conflicts/), from the sources in [`evals/conflict-sources.ts`](packages/brandkit/evals/conflict-sources.ts) (`npm run conflicts -w brandkit`).
+Reports for 8 brands are on the [site](https://rusheesonu.github.io/brandkit/conflicts/), from the sources in [`evals/conflict-sources.ts`](packages/brandkit/evals/conflict-sources.ts) (`npm run conflicts -w packages/brandkit`).
 
 ## How it works
 
@@ -249,9 +249,9 @@ Each page is rendered in Chromium with the network closed except Google Fonts, t
 Brands are split by whether the model already knew the color or typeface when asked cold, since context should matter most for brands it doesn't know. Intervals are 95% bootstrap over brands.
 
 ```bash
-npm run bench -w brandkit                  # live: 24 brands × 3 conditions × 3 runs, about $23 on Opus 5.5
-npm run bench -w brandkit -- --dry         # the whole pipeline with scripted models, free (the tests use this)
-npm run bench -w brandkit -- --score-only  # re-render and re-score saved pages, no model calls
+npm run bench -w packages/brandkit                  # live: 24 brands × 3 conditions × 3 runs, about $23 on Opus 5.5
+npm run bench -w packages/brandkit -- --dry         # the whole pipeline with scripted models, free (the tests use this)
+npm run bench -w packages/brandkit -- --score-only  # re-render and re-score saved pages, no model calls
 ```
 
 Every page, verdict and cost is written to disk as it's produced, so a run that hits `--max-usd` resumes where it stopped.
@@ -343,7 +343,7 @@ It deploys to Vercel as is. Serverless functions can't run Chromium, so live ext
 ## Library
 
 ```ts
-import { extractBrand, brandPrompt, checkOnBrand } from "brandkit";
+import { extractBrand, brandPrompt, checkOnBrand } from "@rushi98/brandkit";
 
 const kit = await extractBrand("linear.app", { maxUsd: 0.1, timeoutMs: 45_000 });
 kit.colors.roles.primary;        // "#5e6ad2"
@@ -360,7 +360,7 @@ npm install
 npx playwright install chromium
 npm run build && npm test && npm run lint && npm run typecheck
 npm run eval -- --check
-npm run bench -w brandkit -- --dry
+npm run bench -w packages/brandkit -- --dry
 ```
 
 The repo is laid out as `packages/brandkit` (core, CLI, MCP server, evals) and `apps/web` (Next.js). Configuration is in [.env.example](.env.example).

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import type { BrandKit } from "brandkit/browser";
+import type { BrandKit } from "@rushi98/brandkit/browser";
 import { BrandView } from "./BrandView";
 
 export function SessionKit({ domain }: { domain: string }) {
@@ -17,7 +17,7 @@ export function SessionKit({ domain }: { domain: string }) {
     <div className="wrap" style={{ padding: "120px 28px" }}>
       <h1 style={{ fontSize: 40, letterSpacing: "-0.03em", margin: 0 }}>No kit for {domain} yet</h1>
       <p style={{ color: "var(--ink-2)", fontSize: 17 }}>Extract it from the home page, or run it locally:</p>
-      <pre className="code" style={{ maxWidth: 420 }}>npx brandkit {domain}</pre>
+      <pre className="code" style={{ maxWidth: 420 }}>npx @rushi98/brandkit {domain}</pre>
       <p>
         <Link href="/">← Back to brandkit</Link>
       </p>

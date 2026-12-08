@@ -67,7 +67,7 @@ export function ExtractForm({ examples }: { examples: string[] }) {
         {error ??
           (local ? (
             <>
-              This page is static. Run it on your machine: <code>npx brandkit {local}</code>
+              This page is static. Run it on your machine: <code>npx @rushi98/brandkit {local}</code>
             </>
           ) : busy ? (
             `${STEPS[step]}…`

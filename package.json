@@ -7,11 +7,11 @@
     "apps/*"
   ],
   "scripts": {
-    "build": "npm run build -w brandkit",
-    "test": "npm run test -w brandkit",
+    "build": "npm run build -w packages/brandkit",
+    "test": "npm run test -w packages/brandkit",
     "typecheck": "npm run typecheck --workspaces --if-present",
     "lint": "eslint .",
-    "eval": "npm run eval -w brandkit",
+    "eval": "npm run eval -w packages/brandkit",
     "dev:web": "npm run dev -w @brandkit/web"
   },
   "engines": {

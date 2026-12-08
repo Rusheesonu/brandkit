@@ -21,7 +21,7 @@ describe("published JSON Schema", () => {
   });
 });
 
-// The README's Claude Desktop and Cursor snippets run `npx -y brandkit mcp`, which executes
+// The README's Claude Desktop and Cursor snippets run `npx -y @rushi98/brandkit mcp`, which executes
 // dist/cli.js with the `mcp` subcommand. Drive exactly that over real stdio.
 describe.skipIf(!existsSync(cli))("MCP over stdio, as the client snippets launch it", () => {
   let dir: string;

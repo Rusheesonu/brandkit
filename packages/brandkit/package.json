@@ -1,5 +1,5 @@
 {
-  "name": "brandkit",
+  "name": "@rushi98/brandkit",
   "version": "0.1.0",
   "mcpName": "io.github.Rusheesonu/brandkit",
   "description": "Turn any brand's website into a structured brand kit (colors, fonts, logo, voice) for agents. CLI + MCP server.",

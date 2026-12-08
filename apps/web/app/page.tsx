@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
-import type { BrandKit } from "brandkit/browser";
+import type { BrandKit } from "@rushi98/brandkit/browser";
 import { ExtractForm } from "@/components/ExtractForm";
 import { SiteNav } from "@/components/SiteNav";
 import { galleryKits } from "@/lib/kits";
@@ -144,7 +144,7 @@ export default async function Home() {
             <h3>CLI</h3>
             <p>Writes brand.json and a brand card image.</p>
             <pre className="code">
-              <span className="c">$</span> npx brandkit stripe.com{"\n"}
+              <span className="c">$</span> npx @rushi98/brandkit stripe.com{"\n"}
               <span className="c">  primary   </span>
               <span className="n">#533afd</span>
               {"\n"}

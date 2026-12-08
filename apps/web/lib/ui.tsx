@@ -1,4 +1,4 @@
-import { contrastRatio, lightness, REPO_SLUG, type BrandKit, type LogoAsset } from "brandkit/browser";
+import { contrastRatio, lightness, REPO_SLUG, type BrandKit, type LogoAsset } from "@rushi98/brandkit/browser";
 
 /** CI sets the URL of the repo it builds; locally it falls back to the project's home. */
 export const REPO = process.env.NEXT_PUBLIC_REPO_URL || `https://github.com/${REPO_SLUG}`;

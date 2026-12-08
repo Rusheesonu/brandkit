@@ -63,7 +63,7 @@ export default async function ConflictsIndex() {
         ))}
       </div>
       <pre className="code run">
-        <span className="c">$</span> npx brandkit conflicts supabase.com --repo supabase/supabase@master:apps/www/styles/globals.css
+        <span className="c">$</span> npx @rushi98/brandkit conflicts supabase.com --repo supabase/supabase@master:apps/www/styles/globals.css
       </pre>
       <footer className="foot">
         <span>Token files read: CSS variables, SCSS and Less, YAML, W3C and Style Dictionary JSON, Tailwind and JS theme objects.</span>

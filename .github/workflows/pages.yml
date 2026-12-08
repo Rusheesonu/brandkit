@@ -27,7 +27,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: npm run build -w brandkit
+      - run: npm run build -w packages/brandkit
       - name: Build the static site
         run: npx next build
         working-directory: apps/web
