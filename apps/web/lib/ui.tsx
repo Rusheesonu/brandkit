@@ -1,6 +1,7 @@
-import { contrastRatio, lightness, type BrandKit, type LogoAsset } from "brandkit/browser";
+import { contrastRatio, lightness, REPO_SLUG, type BrandKit, type LogoAsset } from "brandkit/browser";
 
-export const REPO = "https://github.com/Rusheesonu/brandkit";
+/** CI sets the URL of the repo it builds; locally it falls back to the project's home. */
+export const REPO = process.env.NEXT_PUBLIC_REPO_URL || `https://github.com/${REPO_SLUG}`;
 
 /** Black or white, whichever reads better on bg. */
 export function ink(bg: string): string {
@@ -52,7 +53,16 @@ export function logoGround(kit: BrandKit, asset: LogoAsset | null): string {
   return kit.colors.roles.background ?? "#ffffff";
 }
 
+export const STATIC = process.env.NEXT_PUBLIC_STATIC === "1";
+export const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
+/**
+ * Brand fonts load through our proxy (sites often check the referer). The static site has no
+ * server, so it asks the brand's CDN directly; fonts whose CDN refuses that fall back to
+ * system fonts. Font files are never copied into this site: most brand fonts are licensed.
+ */
 export function fontProxy(url: string, site: string) {
+  if (STATIC) return url;
   return `/api/font?url=${encodeURIComponent(url)}&site=${encodeURIComponent(site)}`;
 }
 

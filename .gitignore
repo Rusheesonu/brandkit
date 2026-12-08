@@ -15,3 +15,4 @@ next-env.d.ts
 **/evals/review/
 *.tsbuildinfo
 **/bench/outputs-dry/
+apps/web/out/

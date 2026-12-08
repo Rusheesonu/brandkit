@@ -9,7 +9,7 @@ import type { Fetcher, SiteSnapshot } from "./fetchers/types.js";
 import { defaultProvider } from "./llm/anthropic.js";
 import type { LlmProvider } from "./llm/provider.js";
 import { ModelRunner } from "./llm/run.js";
-import { BrandKit, SCHEMA_VERSION, type Section } from "./schema.js";
+import { BrandKit, SCHEMA_URL, SCHEMA_VERSION, type Section } from "./schema.js";
 import { domainOf, normalizeUrl } from "./url.js";
 
 export const GENERATOR = "brandkit@0.1.0";
@@ -95,7 +95,7 @@ export async function extractBrand(input: string, opts: ExtractOptions = {}): Pr
 
   const home = site.pages[0]!;
   const kit: BrandKit = {
-    $schema: `https://raw.githubusercontent.com/Rusheesonu/brandkit/main/packages/brandkit/schema/brandkit-${SCHEMA_VERSION}.json`,
+    $schema: SCHEMA_URL,
     schemaVersion: SCHEMA_VERSION,
     domain: site.domain,
     name: brandName(site),

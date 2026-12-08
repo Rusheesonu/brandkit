@@ -42,7 +42,8 @@
     "eval:record": "tsx evals/record.ts",
     "gallery": "tsx scripts/build-gallery.ts",
     "bench": "tsx bench/run.ts",
-    "bench:reference": "tsx bench/capture-reference.ts"
+    "bench:reference": "tsx bench/capture-reference.ts",
+    "bench:publish": "tsx scripts/publish-bench.ts"
   },
   "engines": {
     "node": ">=20"

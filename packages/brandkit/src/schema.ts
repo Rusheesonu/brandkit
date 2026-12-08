@@ -6,6 +6,9 @@ import { z } from "zod";
  * breaking change and document it in docs/schema.md.
  */
 export const SCHEMA_VERSION = "1.0" as const;
+/** Where the project lives on GitHub. The schema URL and the web app's links derive from it. */
+export const REPO_SLUG = "Rusheesonu/brandkit";
+export const SCHEMA_URL = `https://raw.githubusercontent.com/${REPO_SLUG}/main/packages/brandkit/schema/brandkit-${SCHEMA_VERSION}.json`;
 
 const Hex = z
   .string()
@@ -216,7 +219,7 @@ export type BrandKit = z.infer<typeof BrandKit>;
 /** JSON Schema (draft 2020-12) for non-TypeScript consumers. */
 export function brandKitJsonSchema(): Record<string, unknown> {
   return {
-    $id: `https://raw.githubusercontent.com/Rusheesonu/brandkit/main/packages/brandkit/schema/brandkit-${SCHEMA_VERSION}.json`,
+    $id: SCHEMA_URL,
     title: "BrandKit",
     ...(z.toJSONSchema(BrandKit) as Record<string, unknown>),
   };

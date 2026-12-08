@@ -3,8 +3,10 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import type { BrandKit } from "brandkit/browser";
 import { ExtractForm } from "@/components/ExtractForm";
+import { SiteNav } from "@/components/SiteNav";
 import { galleryKits } from "@/lib/kits";
-import { displayFamily, ink, LogoArt, logoGround, Mark, needsKnockout, REPO } from "@/lib/ui";
+import { loadBench, loadConflicts, pct as pc } from "@/lib/data";
+import { displayFamily, ink, LogoArt, logoGround, needsKnockout, REPO } from "@/lib/ui";
 
 async function evalSummary(): Promise<{ dev?: { overall: number; brands: number; fields: Record<string, number> }; holdout?: { overall: number; brands: number } }> {
   try {
@@ -40,20 +42,15 @@ function Tile({ kit }: { kit: BrandKit }) {
 export default async function Home() {
   const kits = await galleryKits();
   const ev = await evalSummary();
+  const bench = await loadBench();
+  const live = bench && bench.model !== "fake" ? bench.summary.all : null;
+  const conflicts = await loadConflicts();
+  const drifts = conflicts.reduce((n, r) => n + r.summary.drift + r.summary.siteOnly + r.summary.repoOnly, 0);
   const pct = (x?: number) => (x === undefined ? "–" : `${Math.round(x * 100)}%`);
   return (
     <>
       <div className="wrap">
-        <nav className="nav">
-          <Link href="/" className="mark">
-            <Mark /> brandkit
-          </Link>
-          <div className="nav-links">
-            <a href="#agents">MCP</a>
-            <a href={`${REPO}#evals`}>Evals</a>
-            <a href={REPO}>GitHub</a>
-          </div>
-        </nav>
+        <SiteNav />
 
         <section className="hero">
           <div className="eyebrow">
@@ -96,6 +93,38 @@ export default async function Home() {
           </div>
         </div>
 
+        <div className="feature-pair">
+          <Link href="/bench/" className="feature">
+            <span className="feature-k">BrandBench</span>
+            <h3>Does brand context make agents on-brand?</h3>
+            {live ? (
+              <div className="feature-nums">
+                <span>
+                  <b>{pc(live.none.fieldAccuracy)}</b> no context
+                </span>
+                <span>
+                  <b>{pc(live["design-md"].fieldAccuracy)}</b> design.md
+                </span>
+                <span className="win">
+                  <b>{pc(live["brandkit-mcp"].fieldAccuracy)}</b> brandkit
+                </span>
+              </div>
+            ) : (
+              <p>The same model and brief for 24 brands, with no context, a design.md, or brandkit over MCP. Rendered, then scored against independent labels.</p>
+            )}
+            <span className="feature-go">See every page →</span>
+          </Link>
+          <Link href="/conflicts/" className="feature">
+            <span className="feature-k">Conflicts</span>
+            <h3>When the website and the design tokens disagree</h3>
+            <p>
+              {conflicts.length} brands checked against their public token repos: {drifts} disagreements, each citing the page element and the token&rsquo;s line
+              at a pinned commit.
+            </p>
+            <span className="feature-go">See the reports →</span>
+          </Link>
+        </div>
+
         <div className="section-head">
           <h2>Gallery</h2>
           <p>Extracted from the live sites. Click one to see the full kit, its evidence and the JSON.</p>
@@ -125,7 +154,7 @@ export default async function Home() {
           </div>
           <div className="how-card">
             <h3>MCP</h3>
-            <p>Four tools and a brand:// resource for Claude, Cursor, any MCP client.</p>
+            <p>Five tools and a brand:// resource for Claude, Cursor, any MCP client.</p>
             <pre className="code">
               {"{ "}
               <span className="k">&quot;mcpServers&quot;</span>

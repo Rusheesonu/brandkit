@@ -11,6 +11,7 @@ export function ExtractForm({ examples }: { examples: string[] }) {
   const [busy, setBusy] = useState(false);
   const [step, setStep] = useState(0);
   const [error, setError] = useState<string | null>(null);
+  const [local, setLocal] = useState<string | null>(null);
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();
@@ -19,6 +20,12 @@ export function ExtractForm({ examples }: { examples: string[] }) {
     const domain = value.replace(/^https?:\/\//, "").replace(/^www\./, "").split("/")[0]!.toLowerCase();
     if (examples.includes(domain)) {
       router.push(`/brand/${domain}`);
+      return;
+    }
+    if (process.env.NEXT_PUBLIC_STATIC === "1") {
+      // The static site can't drive a browser; the CLI does the same extraction locally.
+      setError(null);
+      setLocal(domain);
       return;
     }
     setBusy(true);
@@ -57,7 +64,16 @@ export function ExtractForm({ examples }: { examples: string[] }) {
         </button>
       </form>
       <div className={`status${error ? " err" : ""}`} role="status" aria-live="polite">
-        {error ?? (busy ? `${STEPS[step]}…` : "")}
+        {error ??
+          (local ? (
+            <>
+              This page is static. Run it on your machine: <code>npx brandkit {local}</code>
+            </>
+          ) : busy ? (
+            `${STEPS[step]}…`
+          ) : (
+            ""
+          ))}
       </div>
     </>
   );
