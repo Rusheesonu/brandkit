@@ -4,6 +4,13 @@
 
 brandkit renders a brand's site in a real browser and turns it into structured JSON: colors with roles and WCAG contrast, fonts with weights, scale and where they're served from, the logo as clean SVG with light and dark variants, and a tone of voice grounded in quotes from the site's own copy. Every value carries the evidence it came from and a confidence score. You can use it as a CLI, a library, an MCP server, or a web app.
 
+Two things it does that a snapshot can't:
+
+- **[BrandBench](#brandbench-does-brand-context-make-agents-on-brand)** measures whether brand context actually makes an agent's work on-brand: the same model and brief, with no context, a design.md, or brandkit over MCP, rendered and scored against independent labels.
+- **[Conflict reports](#conflicts-when-the-site-and-the-repo-disagree)** line up what a site renders with the design tokens its public repos declare, and cite both sides.
+
+**Site:** [rusheesonu.github.io/brandkit](https://rusheesonu.github.io/brandkit/)
+
 ![The brandkit gallery](docs/home.png)
 
 | Stripe, as a brand kit | Linear, themed from its own kit |
@@ -95,8 +102,38 @@ To run it from a clone, use `"command": "node"` with `"args": ["/path/to/brandki
 | `get_brand { domain }` | A cached kit, with no fetching. |
 | `brand_prompt { domain, for }` | A few hundred tokens of colors, type and voice rules, written for a model to follow. |
 | `check_on_brand { domain, text?, colors? }` | A 0-100 score with specific fixes, for example *"leverage" sounds off-brand* or *#ff00aa is not in the palette; use the primary #5e6ad2*. |
+| `compare_sources { domain, repos }` | The site against the design tokens in public GitHub repos: each color role and font as agrees, drift, site-only or repo-only, with both citations. |
 
 Every cached kit is also exposed as a `brand://{domain}` resource, and the `on_brand` prompt wraps a task in the brand's rules.
+
+## Conflicts: when the site and the repo disagree
+
+A brand lives in more than one place, and the places drift. `brandkit conflicts` reads a brand's token files from GitHub and lines them up with what the live site renders:
+
+```
+$ npx brandkit conflicts supabase.com -r "supabase/supabase@master:apps/www/styles/globals.css,packages/ui/build/css/source/global.css"
+
+  supabase.com vs supabase/supabase @ f88693deb5b1
+
+  = primary       The site's primary is declared as variables-colors-brand-primary.
+  = background    The site's background is declared as colors-gray-light-100.
+  ~ text          Close but not equal: the site renders #030303, the nearest token is colors-slate-light-alpha-1200 #00080c.
+      site  #030303  div.section-container > … > h1.text-foreground.text-4xl (color of h1)
+      repo  #00080c  https://github.com/supabase/supabase/blob/f88693de…/packages/ui/build/css/source/global.css#L99
+  = heading font  Manrope is declared as font-heading.
+  = body font     Inter is declared as font-sans.
+  = mono font     Source Code Pro is declared as font-mono.
+
+  5 agree · 1 drift · 0 only on the site · 0 only in the repo
+```
+
+- **Formats:** CSS custom properties, SCSS and Less, YAML aliases, W3C and Style Dictionary JSON (and JSON5), Tailwind configs and JS/TS theme objects or exported constants.
+- **References resolve across every file and repo you pass.** mozilla/protocol's SCSS reads its font stacks from protocol-tokens' YAML; `var(--font-manrope)` set by next/font at runtime is read as the family Manrope.
+- **Colors convert without a browser**, including `oklch()` (matches Chromium within ΔE 0.002) and the bare `222 47% 11%` channel lists design systems keep in variables. Translucent tokens are overlays and are skipped.
+- **Citations are permalinks pinned to a commit**, resolved with `git ls-remote` (no API token, no rate limit).
+- **It flags; it doesn't decide.** Site values come from brandkit's own extraction, so an extraction miss shows up as a conflict too.
+
+Reports for 8 brands are on the [site](https://rusheesonu.github.io/brandkit/conflicts/), from the sources in [`evals/conflict-sources.ts`](packages/brandkit/evals/conflict-sources.ts) (`npm run conflicts -w brandkit`).
 
 ## How it works
 
@@ -193,6 +230,34 @@ npm run eval -- --live -v    # re-fetch the live sites and list every miss
 npm run eval:record          # refresh the snapshots
 ```
 
+## BrandBench: does brand context make agents on-brand?
+
+The question every brand tool for agents has to answer. For each of 24 brands (the 20 dev-set brands, plus Rainbrand and three of its customers), the same model gets the same brief, *design the hero announcing an AI assistant for this brand*, under three conditions:
+
+| Condition | What the agent gets |
+|---|---|
+| No brand context | The brief. |
+| design.md | The brief plus a design.md written **by the same model** from what any agent could see: a homepage screenshot and the page's text. A fair best effort, not a strawman. |
+| brandkit over MCP | The brief plus `get_brand` and `brand_prompt` over a real MCP client connection. The agent decides what to call. |
+
+Each page is rendered in Chromium with the network closed except Google Fonts, then scored three ways:
+
+1. **What it renders**, measured by code: the first call-to-action's fill, the background, the heading color, and the declared fonts, against gold labels made from the live sites by labellers who never saw brandkit's output. Same ΔE tolerance as the extraction eval; font families matched strictly ("Mona Sans Mono" is not "Mona Sans").
+2. **Does it look like the brand?** A vision judge compares it with the real homepage, blind to the condition.
+3. **Does it sound like the brand?** A pairwise judge picks which of two pages sounds more like real lines from the site, **in both orders**. If it flips with the order, the pair counts as a tie, and the consistency rate is reported.
+
+Brands are split by whether the model already knew the color or typeface when asked cold, since context should matter most for brands it doesn't know. Intervals are 95% bootstrap over brands.
+
+```bash
+npm run bench -w brandkit                  # live: 24 brands × 3 conditions × 2 runs, estimated ~$20 on Opus 5.5
+npm run bench -w brandkit -- --dry         # the whole pipeline with scripted models, free (the tests use this)
+npm run bench -w brandkit -- --score-only  # re-render and re-score saved pages, no model calls
+```
+
+Every page, verdict and cost is written to disk as it's produced, so a run that hits `--max-usd` resumes where it stopped.
+
+**Results:** the live run is pending; they will be published here and at [rusheesonu.github.io/brandkit/bench](https://rusheesonu.github.io/brandkit/bench/) with every generated page beside the real homepage.
+
 ## Cost
 
 The deterministic passes cost nothing. With a model, each extraction makes **two calls**, and the budget is checked *before* each one with a worst-case estimate.
@@ -224,6 +289,8 @@ The input sizes are measured across the 20 recorded brands (median 3,345 tokens 
 - **App shells.** If the homepage is a web app rather than a marketing site (spotify.com opens the web player), you get the app's palette.
 - **Font files** often can't be embedded elsewhere because of CORS or licensing. The web app proxies them for previews only; using them in your product is up to the font's license.
 - **Single-page sites with no about or pricing pages** give the voice pass less to read, and the confidence scores reflect that.
+- **BrandBench is one brief per brand** (a hero section), so it measures first impressions, not a whole site. Fonts are scored as declared, because most brand fonts are licensed and can't be loaded into a test page. The judges are Claude too; the order-swap check measures their consistency, not their taste.
+- **Conflict reports need you to name the token files.** There's no repo discovery yet, and the closest-token rule can pair a site color with a token that was never meant for it.
 
 ## The web app
 
@@ -232,6 +299,8 @@ The input sizes are measured across the 20 recorded brands (median 3,345 tokens 
 ```bash
 npm install && npm run build && npm run dev:web    # http://localhost:3000
 ```
+
+It also builds as a static site for GitHub Pages (`PAGES=1 npx next build`, deployed by [`.github/workflows/pages.yml`](.github/workflows/pages.yml)) with the gallery, the benchmark and the conflict reports. Pages can't run a browser, so the static extract form points to the CLI.
 
 It deploys to Vercel as is. Serverless functions can't run Chromium, so live extraction there needs `FIRECRAWL_API_KEY`; without it the gallery still works. Extraction is rate-limited per IP and capped at `BRANDKIT_MAX_USD` (default $0.25 there).
 
@@ -255,6 +324,7 @@ npm install
 npx playwright install chromium
 npm run build && npm test && npm run lint && npm run typecheck
 npm run eval -- --check
+npm run bench -w brandkit -- --dry
 ```
 
 The repo is laid out as `packages/brandkit` (core, CLI, MCP server, evals) and `apps/web` (Next.js). Configuration is in [.env.example](.env.example).
