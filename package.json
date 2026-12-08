@@ -2,7 +2,10 @@
   "name": "brandkit-monorepo",
   "private": true,
   "type": "module",
-  "workspaces": ["packages/*", "apps/*"],
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
   "scripts": {
     "build": "npm run build -w brandkit",
     "test": "npm run test -w brandkit",
@@ -11,5 +14,13 @@
     "eval": "npm run eval -w brandkit",
     "dev:web": "npm run dev -w @brandkit/web"
   },
-  "engines": { "node": ">=20" }
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
+    "typescript-eslint": "^8.75.0"
+  }
 }

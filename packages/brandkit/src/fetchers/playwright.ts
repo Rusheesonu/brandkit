@@ -155,7 +155,7 @@ export class PlaywrightFetcher implements Fetcher {
       if (kind === "home") await enrichFromStylesheets(context, page, data);
       return { url, finalUrl: page.url(), kind, manifest, screenshot, screenshotPalette, ...data };
     } catch (err) {
-      if (kind === "home") throw new Error(`Could not load ${url}: ${errMsg(err)}`);
+      if (kind === "home") throw new Error(`Could not load ${url}: ${errMsg(err)}`, { cause: err });
       warnings.push(`${url}: ${errMsg(err)}`);
       throw err;
     } finally {

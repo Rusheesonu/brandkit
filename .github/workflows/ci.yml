@@ -1,0 +1,67 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build
+      - run: npm run typecheck
+      - name: Install Chromium for the card renderer and MCP tests
+        run: npx playwright install --with-deps chromium
+      - run: npm test
+
+  eval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # Recorded snapshots make this offline and deterministic: no browser, no model, no network.
+      - name: Compare against main's baseline
+        run: |
+          if git cat-file -e origin/main:packages/brandkit/evals/baseline.json 2>/dev/null; then
+            git show origin/main:packages/brandkit/evals/baseline.json > "$RUNNER_TEMP/main-baseline.json"
+            npm run eval -- --check --baseline "$RUNNER_TEMP/main-baseline.json" --markdown >> "$GITHUB_STEP_SUMMARY"
+          else
+            npm run eval -- --check --markdown >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Held-out set (reported, never tuned on)
+        run: npm run eval -- --holdout --markdown >> "$GITHUB_STEP_SUMMARY"
+
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npm run build -w @brandkit/web

@@ -340,7 +340,6 @@ function assignRoles(clusters: Cluster[], home: PageSnapshot): Colors["roles"] {
   const chromaticClusters = clusters.filter((c) => chroma(c.hex) >= 0.045);
   const soleBrand = [6, 4].map((tier) => chromaticClusters.filter((c) => namedAt(c, tier))).find((xs) => xs.length > 0);
   const unambiguous = soleBrand?.length === 1 ? soleBrand[0]! : null;
-  const unambiguousBrandVar = !!unambiguous;
   // A brand color must be *used* somewhere visible, not only declared in CSS.
   const seenInUse = (c: Cluster) => sig(c, "button-bg", "link", "button-border", "button-text", "heading", "badge", "logo", "theme-color", "header-bg", "section-bg", "card-bg") > 0.5;
   const chromatic = clusters

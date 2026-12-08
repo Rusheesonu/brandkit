@@ -5,6 +5,7 @@
  *   npm run eval -- --live           re-fetch every site first (slow, sites drift)
  *   npm run eval -- --check          exit 1 if any field scores below evals/baseline.json
  *   npm run eval -- --holdout        score the held-out brands (never used for tuning)
+ *   npm run eval -- --check --baseline main.json   compare against another baseline (CI uses main's)
  *   npm run eval -- --update-baseline
  *   npm run eval -- --markdown       print the README table
  *
@@ -115,9 +116,9 @@ export async function runEval(live = false, split: "dev" | "holdout" = "dev"): P
   const missing: string[] = [];
   const fetcher = live ? new PlaywrightFetcher() : null;
   for (const [domain, g] of Object.entries(gold.brands)) {
-    let site: SiteSnapshot | null = null;
-    if (fetcher) site = await fetcher.fetch(domain, { maxPages: 4, screenshots: false }).catch(() => null);
-    else site = await loadSnapshot(domain);
+    const site: SiteSnapshot | null = fetcher
+      ? await fetcher.fetch(domain, { maxPages: 4, screenshots: false }).catch(() => null)
+      : await loadSnapshot(domain);
     if (!site) {
       missing.push(domain);
       continue;
@@ -149,14 +150,14 @@ function label(f: Field) {
 async function main() {
   const split = args.has("--holdout") ? "holdout" : "dev";
   const r = await runEval(args.has("--live"), split);
-  if (args.has("--markdown")) {
-    console.log(markdown(r));
-    return;
-  }
-  if (args.has("--json")) {
-    console.log(JSON.stringify(r, null, 2));
-    return;
-  }
+  // Output format and the regression gate are independent: CI wants markdown AND a failing exit code.
+  if (args.has("--markdown")) console.log(markdown(r));
+  else if (args.has("--json")) console.log(JSON.stringify(r, null, 2));
+  else printTable(r, split);
+  await gate(r, split);
+}
+
+function printTable(r: EvalResult, split: string) {
   const tty = process.stdout.isTTY;
   const ok = (b: boolean) => (tty ? (b ? "\x1b[32m✓\x1b[0m" : "\x1b[31m✗\x1b[0m") : b ? "✓" : "✗");
   console.log(`\nbrandkit eval · ${split} set · ${r.brands} brands · ${r.mode}\n`);
@@ -170,8 +171,14 @@ async function main() {
     for (const [d, v] of Object.entries(r.perBrand))
       for (const f of FIELDS) if (!v[f].pass) console.log(`  ${d.padEnd(18)} ${f.padEnd(12)} got ${v[f].got}  want ${v[f].want}`);
   }
+}
 
-  const baselinePath = path.join(here, split === "holdout" ? "baseline.holdout.json" : "baseline.json");
+async function gate(r: EvalResult, split: string) {
+
+  // --baseline <file> lets CI compare a pull request against main's baseline, not its own copy.
+  const argv = process.argv.slice(2);
+  const explicit = argv.includes("--baseline") ? argv[argv.indexOf("--baseline") + 1] : undefined;
+  const baselinePath = explicit ? path.resolve(explicit) : path.join(here, split === "holdout" ? "baseline.holdout.json" : "baseline.json");
   if (args.has("--update-baseline")) {
     await writeFile(baselinePath, JSON.stringify({ date: r.date, brands: r.brands, fields: r.fields, overall: r.overall }, null, 2) + "\n");
     console.log(`\nBaseline updated: ${baselinePath}`);
@@ -183,7 +190,7 @@ async function main() {
       console.error(`\nEval regression vs baseline: ${drops.map((f) => `${f} ${pct(base.fields[f])} -> ${pct(r.fields[f])}`).join(", ") || `overall ${pct(base.overall)} -> ${pct(r.overall)}`}`);
       process.exit(1);
     }
-    console.log(`\nNo regression vs baseline (overall ${pct(base.overall)} -> ${pct(r.overall)}).`);
+    console[args.has("--json") ? "error" : "log"](`\nNo regression vs baseline (overall ${pct(base.overall)} -> ${pct(r.overall)}).`);
   }
 }
 
