@@ -33,7 +33,9 @@ const MEASURE = `(() => {
   }
   const background = Object.entries(votes).sort((a, b) => b[1] - a[1])[0]?.[0] ?? null;
 
-  const ctas = [...document.querySelectorAll("a, button, [role=button], input[type=submit]")].filter(vis);
+  // Models without script often style a <span> or <div> as the button, so class names count too.
+  const ctas = [...document.querySelectorAll("a, button, [role=button], input[type=submit], [class*=btn], [class*=button], [class*=cta]")]
+    .filter(vis);
   const filled = ctas
     .map((el) => ({ el, bg: getComputedStyle(el).backgroundColor, r: el.getBoundingClientRect() }))
     .filter((c) => !clear(c.bg) && c.r.width * c.r.height > 900 && hex(c.bg) !== background)

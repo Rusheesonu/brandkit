@@ -35,6 +35,13 @@ describe("rendering and measuring", () => {
     expect(screenshot.subarray(0, 2)).toEqual(Buffer.from([0xff, 0xd8])); // JPEG
   });
 
+  it("counts a styled span as the call to action, since pages have no script", async () => {
+    const html = `<html><head><style>body{margin:0;background:#f4efe6} .btn{display:inline-block;padding:17px 26px;background:#b3261e;color:#fff}</style></head>
+      <body><h1>Letters</h1><div class="ctas"><span class="btn">Start writing</span></div></body></html>`;
+    const { measured } = await renderPage(browser, html);
+    expect(measured).toMatchObject({ primary: "#b3261e", primarySource: "cta-fill", background: "#f4efe6" });
+  });
+
   it("blocks network requests other than Google Fonts", async () => {
     const { measured } = await renderPage(browser, `<html><body style="background:url(https://example.com/x.png) #fff"><h1>Hi</h1><link rel=stylesheet href="https://evil.example/x.css"></body></html>`);
     expect(measured.background).toBe("#ffffff");

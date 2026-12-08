@@ -33,9 +33,15 @@ const dry = !!a.dry;
 const outDir = path.resolve(a.out ?? path.join(here, dry ? "outputs-dry" : "outputs"));
 const only = a.brands?.split(",").map((s) => s.trim());
 const brands = only ? BENCH_BRANDS.filter((b) => only.includes(b.domain)) : BENCH_BRANDS;
-if (!dry && !a["score-only"] && !process.env.ANTHROPIC_API_KEY && !process.env.ANTHROPIC_AUTH_TOKEN) {
-  console.error("No ANTHROPIC_API_KEY. Use --dry to run the pipeline without a model, or --score-only to re-score saved pages.");
-  process.exit(1);
+// Credentials: ANTHROPIC_API_KEY, or a CLI sign-in (`ant auth login`), which the SDK reads itself.
+if (!dry && !a["score-only"]) {
+  try {
+    await new ClaudeModel(a.model!).turn({ system: "Reply with ok.", messages: [{ role: "user", content: "ok" }], maxTokens: 16 });
+  } catch (e) {
+    console.error(`Can't reach the Claude API: ${e instanceof Error ? e.message : e}`);
+    console.error("Sign in with `ant auth login` or set ANTHROPIC_API_KEY. --dry runs the pipeline with no model; --score-only re-scores saved pages.");
+    process.exit(1);
+  }
 }
 
 const t0 = Date.now();
