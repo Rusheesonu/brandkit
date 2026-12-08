@@ -5,7 +5,7 @@
   "name": "Vercel",
   "url": "https://vercel.com/",
   "description": "The autonomous stack for every app and agent.",
-  "extractedAt": "2026-12-08T16:46:01.042Z",
+  "extractedAt": "2026-12-08T16:47:12.259Z",
   "contentHash": "89be9c58b856a7337dd0ee637ed2b127",
   "pages": [
     {
@@ -1225,7 +1225,7 @@
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 13,
+    "durationMs": 14,
     "partial": false,
     "skipped": [
       {

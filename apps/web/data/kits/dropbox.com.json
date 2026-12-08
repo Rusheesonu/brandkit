@@ -5,7 +5,7 @@
   "name": "Dropbox",
   "url": "https://www.dropbox.com/",
   "description": "Easily store, sync, sign, and share your files from any device. Join over 700 million users who trust Dropbox and start a free trial today.",
-  "extractedAt": "2026-12-08T16:46:01.195Z",
+  "extractedAt": "2026-12-08T16:47:12.417Z",
   "contentHash": "e427b8d023c550ab6b9124261dc5b4a6",
   "pages": [
     {
@@ -665,41 +665,41 @@
   "typography": {
     "fonts": [
       {
-        "family": "Atlas Grotesk Web",
+        "family": "Sharp Grotesk",
         "role": "heading",
         "weights": [
           400,
           500
         ],
         "fallbacks": [
-          "-apple-system",
-          "system-ui",
-          "Segoe UI",
-          "Helvetica Neue"
+          "Sharp Grotesk KR",
+          "Sharp Grotesk Thai",
+          "Atlas Grotesk Web",
+          "Atlas Grotesk"
         ],
         "source": {
           "kind": "self-hosted",
-          "url": "https://cfl.dropboxstatic.com/static/metaserver/static/fonts/dig-fonts/atlas_grotesk/AtlasGrotesk-Regular-Web-vflk7bxjs.woff2"
+          "url": "https://cfl.dropboxstatic.com/static/metaserver/static/fonts/dig-fonts/sharp_grotesk/SharpGroteskDBCyrBook20-vfl6-4ZSp.woff2"
         },
-        "confidence": 0.81,
+        "confidence": 0.8,
         "evidence": [
           {
             "source": "https://www.dropbox.com/",
             "method": "computed-style",
-            "selector": "div.dwg-flex-grid__cell.dwg-box > div.dwg-box.dwg-pb--4 > div.dwg-box > h2.dwg-text.dwg-font-family--atlas-grotesk",
-            "detail": "font-family: \"Atlas Grotesk Web\", \"Atlas Grotesk\", AtlasGrotesk, -apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Helvetica,"
+            "selector": "div.dwg-box.dwg-display--flex > div.dwg-box.dwg-display--flex > div.dwg-stack.dwg-stack--v2 > h1.dwg-text.dwg-font-size--32",
+            "detail": "font-family: \"Sharp Grotesk\", SharpGrotesk, \"Sharp Grotesk KR\", \"Sharp Grotesk Thai\", \"Atlas Grotesk Web\", \"Atlas Grotesk\", AtlasGrot"
           },
           {
             "source": "https://www.dropbox.com/",
             "method": "computed-style",
-            "selector": "div.dwg-stack.dwg-stack--v2 > div.dwg-box.dwg-display--flex > div.dwg-box.dwg-flex-grow > h3.dwg-text.dwg-font-family--atlas-grotesk",
-            "detail": "font-family: \"Atlas Grotesk Web\", \"Atlas Grotesk\", AtlasGrotesk, -apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Helvetica,"
+            "selector": "div.dwg-flex-grid__cell.dwg-box > div.dwg-stack.dwg-box > div.dwg-stack__item.dwg-box > h2.dwg-text.dwg-font-size--24",
+            "detail": "font-family: \"Sharp Grotesk\", SharpGrotesk, \"Sharp Grotesk KR\", \"Sharp Grotesk Thai\", \"Atlas Grotesk Web\", \"Atlas Grotesk\", AtlasGrot"
           },
           {
             "source": "https://www.dropbox.com/",
             "method": "computed-style",
-            "selector": "div.dwg-flex-grid.dwg-flex-row-gap--3 > div.dwg-flex-grid__cell.dwg-box > div.dwg-box.dwg-pr--3 > h3.dwg-text.dwg-font-family--atlas-grotesk",
-            "detail": "font-family: \"Atlas Grotesk Web\", \"Atlas Grotesk\", AtlasGrotesk, -apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Helvetica,"
+            "selector": "div._plankContentWrapper_aez5p_175.dwg-box > div.dwg-stack.dwg-stack--v2 > div.dwg-stack.dwg-stack--v2 > h2.dwg-text.dwg-font-weight--medium",
+            "detail": "font-family: \"Sharp Grotesk\", SharpGrotesk, \"Sharp Grotesk KR\", \"Sharp Grotesk Thai\", \"Atlas Grotesk Web\", \"Atlas Grotesk\", AtlasGrot"
           }
         ]
       },
@@ -740,33 +740,6 @@
             "method": "computed-style",
             "selector": "button#nav-item-horizontal-1-controller > div.dwg-box.dwg-display--flex > span.dwg-text.dwg-font-family--atlas-grotesk",
             "detail": "font-family: \"Atlas Grotesk Web\", \"Atlas Grotesk\", AtlasGrotesk, -apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Helvetica,"
-          }
-        ]
-      },
-      {
-        "family": "Sharp Grotesk",
-        "role": "display",
-        "weights": [
-          400,
-          500
-        ],
-        "fallbacks": [
-          "Sharp Grotesk KR",
-          "Sharp Grotesk Thai",
-          "Atlas Grotesk Web",
-          "Atlas Grotesk"
-        ],
-        "source": {
-          "kind": "self-hosted",
-          "url": "https://cfl.dropboxstatic.com/static/metaserver/static/fonts/dig-fonts/sharp_grotesk/SharpGroteskDBCyrBook20-vfl6-4ZSp.woff2"
-        },
-        "confidence": 0.95,
-        "evidence": [
-          {
-            "source": "https://www.dropbox.com/",
-            "method": "computed-style",
-            "selector": "div.dwg-box.dwg-display--flex > div.dwg-box.dwg-display--flex > div.dwg-stack.dwg-stack--v2 > h1.dwg-text.dwg-font-size--32",
-            "detail": "font-family: \"Sharp Grotesk\", SharpGrotesk, \"Sharp Grotesk KR\", \"Sharp Grotesk Thai\", \"Atlas Grotesk Web\", \"Atlas Grotesk\", AtlasGrot"
           }
         ]
       }
@@ -950,7 +923,7 @@
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 11,
+    "durationMs": 12,
     "partial": false,
     "skipped": [
       {

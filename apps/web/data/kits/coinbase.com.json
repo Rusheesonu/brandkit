@@ -5,7 +5,7 @@
   "name": "Coinbase",
   "url": "https://www.coinbase.com/en-in",
   "description": "Coinbase India is a secure online platform for buying, selling, transferring, and storing cryptocurrency.",
-  "extractedAt": "2026-12-08T16:46:01.223Z",
+  "extractedAt": "2026-12-08T16:47:12.447Z",
   "contentHash": "c3824c0b587e6e00808470594f2461be",
   "pages": [
     {
@@ -413,10 +413,10 @@
   "typography": {
     "fonts": [
       {
-        "family": "CoinbaseSans",
+        "family": "CoinbaseDisplay",
         "role": "heading",
         "weights": [
-          600
+          400
         ],
         "fallbacks": [
           "-apple-system",
@@ -426,27 +426,27 @@
         ],
         "source": {
           "kind": "self-hosted",
-          "url": "https://www.coinbase.com/assets/sw-cache/a_BybxolpF.woff2"
+          "url": "https://www.coinbase.com/assets/sw-cache/a_BDyAm2xz.woff2"
         },
-        "confidence": 0.86,
+        "confidence": 0.81,
         "evidence": [
           {
             "source": "https://www.coinbase.com/en-in",
             "method": "computed-style",
-            "selector": "div.flex-ff5rfy6._10-_1pqyx3q > div.flex-ff5rfy6._1-_4wf66 > div.inline-i1d5xt2g.fg-f1sorag4 > h3.cNzzFV.iZEFUm",
-            "detail": "font-family: CoinbaseSans, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe "
+            "selector": "div.flex-ff5rfy6._3-_1d2qff5 > div.flex-ff5rfy6._3-_1d2qff5 > div.inline-i1d5xt2g.fg-f1sorag4 > h1.cNzzFV.vRtMS",
+            "detail": "font-family: CoinbaseDisplay, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Seg"
           },
           {
-            "source": "https://www.coinbase.com/en-in/about",
+            "source": "https://www.coinbase.com/en-in",
             "method": "computed-style",
-            "selector": "div.flex-ff5rfy6._3-_1d2qff5 > div.flex-ff5rfy6._1-_4wf66 > div.inline-i1d5xt2g.fg-f1sorag4 > h3.cNzzFV.iZEFUm",
-            "detail": "font-family: CoinbaseSans, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe "
+            "selector": "div.flex-ff5rfy6._3-_1d2qff5 > div.flex-ff5rfy6._3-_1d2qff5 > div.inline-i1d5xt2g.fg-f1sorag4 > h2.cNzzFV.dzvjyM",
+            "detail": "font-family: CoinbaseDisplay, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Seg"
           },
           {
-            "source": "https://www.coinbase.com/en-in/about",
+            "source": "https://www.coinbase.com/en-in",
             "method": "computed-style",
-            "selector": "div#\\32 mI3TmhctetB8i68y2EcM1 > div.flex-ff5rfy6._3-_1d2qff5 > div.inline-i1d5xt2g.fg-f1sorag4 > h3.cNzzFV.iZEFUm",
-            "detail": "font-family: CoinbaseSans, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe "
+            "selector": "div.flex-ff5rfy6.width-ws51euf > div.flex-ff5rfy6._3-_1d2qff5 > div.inline-i1d5xt2g.fg-f1sorag4 > h2.cNzzFV.dzvjyM",
+            "detail": "font-family: CoinbaseDisplay, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Seg"
           }
         ]
       },
@@ -485,44 +485,6 @@
             "method": "computed-style",
             "selector": "div.flex-ff5rfy6._2-_s3s3vx > div.flex-ff5rfy6.flex-end-ftqfdtf > div.flex-ff5rfy6._1-_4wf66 > span.inline-i1d5xt2g.fgPositive-fbpyopb",
             "detail": "font-family: CoinbaseText, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe "
-          }
-        ]
-      },
-      {
-        "family": "CoinbaseDisplay",
-        "role": "display",
-        "weights": [
-          400
-        ],
-        "fallbacks": [
-          "-apple-system",
-          "system-ui",
-          "Segoe UI",
-          "Roboto"
-        ],
-        "source": {
-          "kind": "self-hosted",
-          "url": "https://www.coinbase.com/assets/sw-cache/a_BDyAm2xz.woff2"
-        },
-        "confidence": 0.95,
-        "evidence": [
-          {
-            "source": "https://www.coinbase.com/en-in",
-            "method": "computed-style",
-            "selector": "div.flex-ff5rfy6._3-_1d2qff5 > div.flex-ff5rfy6._3-_1d2qff5 > div.inline-i1d5xt2g.fg-f1sorag4 > h1.cNzzFV.vRtMS",
-            "detail": "font-family: CoinbaseDisplay, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Seg"
-          },
-          {
-            "source": "https://www.coinbase.com/en-in",
-            "method": "computed-style",
-            "selector": "div.flex-ff5rfy6._3-_1d2qff5 > div.flex-ff5rfy6._3-_1d2qff5 > div.inline-i1d5xt2g.fg-f1sorag4 > h2.cNzzFV.dzvjyM",
-            "detail": "font-family: CoinbaseDisplay, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Seg"
-          },
-          {
-            "source": "https://www.coinbase.com/en-in",
-            "method": "computed-style",
-            "selector": "div.flex-ff5rfy6.width-ws51euf > div.flex-ff5rfy6._3-_1d2qff5 > div.inline-i1d5xt2g.fg-f1sorag4 > h2.cNzzFV.dzvjyM",
-            "detail": "font-family: CoinbaseDisplay, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Seg"
           }
         ]
       },

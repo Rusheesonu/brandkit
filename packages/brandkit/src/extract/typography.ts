@@ -64,8 +64,8 @@ export function extractTypography(site: SiteSnapshot): Typography {
   const resources = site.pages.flatMap((p) => p.resources);
 
   const byRole = { heading: new Map<string, Tally>(), display: new Map<string, Tally>(), body: new Map<string, Tally>(), mono: new Map<string, Tally>() };
-  const allElements: { el: ElementSample; page: string }[] = site.pages.flatMap((p) =>
-    p.elements.map((el) => ({ el, page: p.finalUrl })),
+  const allElements: { el: ElementSample; page: string; home: boolean }[] = site.pages.flatMap((p) =>
+    p.elements.map((el) => ({ el, page: p.finalUrl, home: p.kind === "home" })),
   );
 
   const tally = (role: keyof typeof byRole, el: ElementSample, page: string, w: number) => {
@@ -83,12 +83,15 @@ export function extractTypography(site: SiteSnapshot): Typography {
     byRole[role].set(key, t);
   };
 
-  for (const { el, page } of allElements) {
+  for (const { el, page, home } of allElements) {
     const isMono = parseStack(el.fontFamily)[0]?.match(MONO) || /^(code|pre|kbd|samp)$/.test(el.tag);
     if (isMono) tally("mono", el, page, 1);
     if (el.kind === "heading") {
       if (el.level === 1 || el.fontSize >= 44) tally("display", el, page, el.aboveFold ? 3 : 1.5);
-      tally("heading", el, page, el.level && el.level <= 3 ? 2 : 1);
+      // The heading face is what h1 and h2 are set in. Dozens of small h3 card titles
+      // (often in the body face) shouldn't outvote it. The homepage sets the tone.
+      const lvl = el.level === 1 ? 4 : el.level === 2 ? 2.5 : el.level === 3 ? 0.6 : 0.3;
+      tally("heading", el, page, lvl * (home ? 1 : 0.5));
     } else if (isMono) {
       // Code samples are the mono font's job, not evidence about the body font.
     } else if (el.kind === "text") {

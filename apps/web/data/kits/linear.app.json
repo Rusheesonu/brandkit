@@ -5,7 +5,7 @@
   "name": "Linear",
   "url": "https://linear.app/",
   "description": "Purpose-built for planning and building products with AI agents.",
-  "extractedAt": "2026-12-08T16:46:01.028Z",
+  "extractedAt": "2026-12-08T16:47:12.244Z",
   "contentHash": "9d30758a3da966f3bf98e82b6e1998b7",
   "pages": [
     {
@@ -1296,7 +1296,7 @@
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 13,
+    "durationMs": 15,
     "partial": false,
     "skipped": [
       {

@@ -5,7 +5,7 @@
   "name": "The Verge",
   "url": "https://www.theverge.com/",
   "description": "The Verge is about technology and how it makes us feel. Founded in 2011, we offer our audience everything from breaking news to reviews to award-winning features and investigations, on our site, in video, and in podcasts.",
-  "extractedAt": "2026-12-08T16:46:01.206Z",
+  "extractedAt": "2026-12-08T16:47:12.427Z",
   "contentHash": "c83f1871f095cd73a38f0bc5040b0ba8",
   "pages": [
     {
@@ -527,7 +527,7 @@
           "kind": "self-hosted",
           "url": "https://www.theverge.com/_next/static/media/PolySans_Slim-s.p.2dp7r4etvx_w1.woff2"
         },
-        "confidence": 0.92,
+        "confidence": 0.93,
         "evidence": [
           {
             "source": "https://www.theverge.com/",

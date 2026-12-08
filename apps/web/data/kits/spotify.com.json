@@ -5,7 +5,7 @@
   "name": "Spotify",
   "url": "https://open.spotify.com/",
   "description": null,
-  "extractedAt": "2026-12-08T16:46:01.083Z",
+  "extractedAt": "2026-12-08T16:47:12.297Z",
   "contentHash": "ac703b3ceb450609143b5185805af775",
   "pages": [
     {
@@ -445,7 +445,7 @@
           "kind": "self-hosted",
           "url": "https://encore.scdn.co/fonts/SpotifyMixUITitle-Extrabold-0c5c3edc175e50c855f03b34606885ef.woff2"
         },
-        "confidence": 0.8,
+        "confidence": 0.83,
         "evidence": [
           {
             "source": "https://open.spotify.com/",

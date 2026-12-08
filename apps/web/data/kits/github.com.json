@@ -5,7 +5,7 @@
   "name": "GitHub",
   "url": "https://github.com/",
   "description": "Join the world's most widely adopted, AI-powered developer platform where millions of developers, businesses, and the largest open source community build software that advances humanity.",
-  "extractedAt": "2026-12-08T16:46:01.098Z",
+  "extractedAt": "2026-12-08T16:47:12.315Z",
   "contentHash": "bf2eb793e28281b7aa03ca20cf844e84",
   "pages": [
     {
@@ -1075,7 +1075,7 @@
           "kind": "self-hosted",
           "url": "https://github.githubassets.com/assets/MonaSansVF-wdth-wght-opsz-7a868ff47c93bd97.woff2"
         },
-        "confidence": 0.87,
+        "confidence": 0.9,
         "evidence": [
           {
             "source": "https://github.com/",
@@ -1357,7 +1357,7 @@
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 15,
+    "durationMs": 17,
     "partial": false,
     "skipped": [
       {

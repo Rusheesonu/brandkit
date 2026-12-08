@@ -5,7 +5,7 @@
   "name": "Firecrawl",
   "url": "https://www.firecrawl.dev/",
   "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-  "extractedAt": "2026-12-08T16:46:01.218Z",
+  "extractedAt": "2026-12-08T16:47:12.442Z",
   "contentHash": "6209760b9d062d32cb9c5ec16e4115ad",
   "pages": [
     {
@@ -916,7 +916,7 @@
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 9,
+    "durationMs": 10,
     "partial": false,
     "skipped": [
       {

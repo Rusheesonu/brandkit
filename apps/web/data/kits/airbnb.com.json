@@ -5,7 +5,7 @@
   "name": "Airbnb",
   "url": "https://www.airbnb.co.in/?locale=en",
   "description": "Get an Airbnb for every kind of trip → 7 million holiday rentals → 2 million Guest Favourites → 220+ countries and regions worldwide",
-  "extractedAt": "2026-12-08T16:46:01.078Z",
+  "extractedAt": "2026-12-08T16:47:12.291Z",
   "contentHash": "67b717c19eb046fdf8d2ba9b3b17db62",
   "pages": [
     {
@@ -1187,7 +1187,7 @@
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 6,
+    "durationMs": 10,
     "partial": false,
     "skipped": [
       {

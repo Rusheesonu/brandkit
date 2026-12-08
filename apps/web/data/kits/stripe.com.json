@@ -5,7 +5,7 @@
   "name": "Stripe",
   "url": "https://stripe.com/in",
   "description": "Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models and manage money movement.",
-  "extractedAt": "2026-12-08T16:46:01.010Z",
+  "extractedAt": "2026-12-08T16:47:12.224Z",
   "contentHash": "0a0a26a857cd51f818156159d0782d00",
   "pages": [
     {
@@ -1405,7 +1405,7 @@
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 27,
+    "durationMs": 30,
     "partial": false,
     "skipped": [
       {

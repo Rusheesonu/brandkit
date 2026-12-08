@@ -5,7 +5,7 @@
   "name": "Figma",
   "url": "https://www.figma.com/",
   "description": "Figma is the canvas where design, code, and AI come together. From first idea to shipped product — go from concept to production with your whole team, in one place.",
-  "extractedAt": "2026-12-08T16:46:01.106Z",
+  "extractedAt": "2026-12-08T16:47:12.324Z",
   "contentHash": "d782e56be71549304f8fcb7985d8e486",
   "pages": [
     {
@@ -423,7 +423,7 @@
           "kind": "self-hosted",
           "url": "https://www.figma.com/_netlify/_next/static/media/7c42ed55a7834032-s.p.woff2"
         },
-        "confidence": 0.87,
+        "confidence": 0.82,
         "evidence": [
           {
             "source": "https://www.figma.com/",
@@ -705,7 +705,7 @@
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 7,
+    "durationMs": 8,
     "partial": false,
     "skipped": [
       {

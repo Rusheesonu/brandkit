@@ -5,7 +5,7 @@
   "name": "Duolingo",
   "url": "https://www.duolingo.com/",
   "description": "Free, fun, and effective courses in languages and more. Learn with quick, science-based lessons personalized to you.",
-  "extractedAt": "2026-12-08T16:46:01.178Z",
+  "extractedAt": "2026-12-08T16:47:12.399Z",
   "contentHash": "a8710371b2f71c510de1081131ee246d",
   "pages": [
     {
@@ -373,7 +373,7 @@
         "source": {
           "kind": "unknown"
         },
-        "confidence": 0.8,
+        "confidence": 0.78,
         "evidence": [
           {
             "source": "https://www.duolingo.com/",
@@ -596,7 +596,7 @@
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 1,
+    "durationMs": 2,
     "partial": false,
     "skipped": [
       {

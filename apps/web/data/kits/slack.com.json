@@ -5,7 +5,7 @@
   "name": "Slack",
   "url": "https://slack.com/intl/en-in/",
   "description": "Boost productivity and save time with Slack‌ – ‌the AI work platform for managing projects, automating workflows and connecting teams securely. Start working smarter today.",
-  "extractedAt": "2026-12-08T16:46:01.117Z",
+  "extractedAt": "2026-12-08T16:47:12.335Z",
   "contentHash": "d683a6f8c4f02005c49d4f19e5908815",
   "pages": [
     {
@@ -764,7 +764,7 @@
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 11,
+    "durationMs": 10,
     "partial": false,
     "skipped": [
       {

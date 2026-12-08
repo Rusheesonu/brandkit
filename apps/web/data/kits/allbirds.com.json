@@ -5,7 +5,7 @@
   "name": "Allbirds",
   "url": "https://www.allbirds.com/",
   "description": "The world’s most comfortable shoes, made with natural materials like merino wool, eucalyptus tree fiber, and sugar cane, Allbirds has created the comfiest shoes on the planet.",
-  "extractedAt": "2026-12-08T16:46:01.209Z",
+  "extractedAt": "2026-12-08T16:47:12.431Z",
   "contentHash": "a59f045f4239c7d00580774d06b41057",
   "pages": [
     {
@@ -678,7 +678,7 @@
           "kind": "self-hosted",
           "url": "https://www.allbirds.com/cdn/shop/t/4159/assets/geograph-light.woff2"
         },
-        "confidence": 0.81,
+        "confidence": 0.8,
         "evidence": [
           {
             "source": "https://www.allbirds.com/",

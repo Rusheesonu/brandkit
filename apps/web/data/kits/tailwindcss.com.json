@@ -5,7 +5,7 @@
   "name": "Tailwind CSS",
   "url": "https://tailwindcss.com/",
   "description": "Tailwind CSS is a utility-first CSS framework for rapidly building modern websites without ever leaving your HTML.",
-  "extractedAt": "2026-12-08T16:46:01.176Z",
+  "extractedAt": "2026-12-08T16:47:12.397Z",
   "contentHash": "8423b6821fc3591984946d900b440b0f",
   "pages": [
     {
@@ -1264,7 +1264,7 @@
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 17,
+    "durationMs": 18,
     "partial": false,
     "skipped": [
       {

@@ -5,7 +5,7 @@
   "name": "Mailchimp",
   "url": "https://mailchimp.com/",
   "description": "Utilize real-time user behavior data and artificial intelligence to convert more customers. Easy to use, get started for free!",
-  "extractedAt": "2026-12-08T16:46:01.183Z",
+  "extractedAt": "2026-12-08T16:47:12.404Z",
   "contentHash": "49cdf319dff35ad40f997cb395e6b3de",
   "pages": [
     {
@@ -528,42 +528,40 @@
   "typography": {
     "fonts": [
       {
-        "family": "Tally",
+        "family": "Means Web",
         "role": "heading",
         "weights": [
-          400,
-          500,
-          700
+          400
         ],
         "fallbacks": [
-          "Graphik Web",
-          "Helvetica Neue",
-          "Helvetica",
-          "Arial"
+          "Georgia",
+          "Times",
+          "Times New Roman",
+          "serif"
         ],
         "source": {
           "kind": "self-hosted",
-          "url": "https://mailchimp.com/cdn/product/fonts/mailchimp/tally/1.0.2/Tally-Regular.woff2"
+          "url": "https://mailchimp.com/cdn/product/fonts/mailchimp/means/Means-Light-Web.woff2"
         },
-        "confidence": 0.83,
+        "confidence": 0.8,
         "evidence": [
           {
             "source": "https://mailchimp.com/",
             "method": "computed-style",
-            "selector": "div > div > div.spotlightCard__body > h3",
-            "detail": "font-family: Tally, \"Graphik Web\", \"Helvetica Neue\", Helvetica, Arial, Verdana, sans-serif"
+            "selector": "section#\\31 VSXvahLYDDCJCRT1Hm2JF > div > div > h1",
+            "detail": "font-family: \"Means Web\", Georgia, Times, \"Times New Roman\", serif"
           },
           {
             "source": "https://mailchimp.com/",
             "method": "computed-style",
-            "selector": "div.related_links.layout > ul.related_links__list.flex > li > h3.copy",
-            "detail": "font-family: Tally, \"Graphik Web\", \"Helvetica Neue\", Helvetica, Arial, Verdana, sans-serif"
+            "selector": "section#\\36 eQufkjBGpuzG8PZjM1bx4 > div.module--content > div.margin--bottom-6 > h2",
+            "detail": "font-family: \"Means Web\", Georgia, Times, \"Times New Roman\", serif"
           },
           {
             "source": "https://mailchimp.com/",
             "method": "computed-style",
-            "selector": "div.layout.content > div.contentBox--top > div.footerItemColumn > h3.copy.margin--bottom-c6",
-            "detail": "font-family: Tally, \"Graphik Web\", \"Helvetica Neue\", Helvetica, Arial, Verdana, sans-serif"
+            "selector": "h2#surveyModal__title",
+            "detail": "font-family: \"Means Web\", Georgia, Times, \"Times New Roman\", serif"
           }
         ]
       },
@@ -605,44 +603,6 @@
             "method": "computed-style",
             "selector": "aside.freeTrial--banner.discount__banner--global > span > p > a",
             "detail": "font-family: Tally, \"Graphik Web\", \"Helvetica Neue\", Helvetica, Arial, Verdana, sans-serif"
-          }
-        ]
-      },
-      {
-        "family": "Means Web",
-        "role": "display",
-        "weights": [
-          400
-        ],
-        "fallbacks": [
-          "Georgia",
-          "Times",
-          "Times New Roman",
-          "serif"
-        ],
-        "source": {
-          "kind": "self-hosted",
-          "url": "https://mailchimp.com/cdn/product/fonts/mailchimp/means/Means-Light-Web.woff2"
-        },
-        "confidence": 0.95,
-        "evidence": [
-          {
-            "source": "https://mailchimp.com/",
-            "method": "computed-style",
-            "selector": "section#\\31 VSXvahLYDDCJCRT1Hm2JF > div > div > h1",
-            "detail": "font-family: \"Means Web\", Georgia, Times, \"Times New Roman\", serif"
-          },
-          {
-            "source": "https://mailchimp.com/",
-            "method": "computed-style",
-            "selector": "h2#surveyModal__title",
-            "detail": "font-family: \"Means Web\", Georgia, Times, \"Times New Roman\", serif"
-          },
-          {
-            "source": "https://mailchimp.com/",
-            "method": "computed-style",
-            "selector": "section#\\39 SbDOATJ6zpaaD9zVgvgh > div.singlePlan__flex.module--content > div.flex > h2.margin--bottom-4",
-            "detail": "font-family: \"Means Web\", Georgia, Times, \"Times New Roman\", serif"
           }
         ]
       }

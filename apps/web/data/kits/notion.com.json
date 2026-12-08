@@ -5,7 +5,7 @@
   "name": "Notion",
   "url": "https://www.notion.com/",
   "description": "Notion is where your company’s knowledge and context lives so your team and agents can get more done, faster.",
-  "extractedAt": "2026-12-08T16:46:01.071Z",
+  "extractedAt": "2026-12-08T16:47:12.280Z",
   "contentHash": "de8f305a4440be42628d6648038154e9",
   "pages": [
     {
@@ -1011,7 +1011,7 @@
           "kind": "self-hosted",
           "url": "https://www.notion.com/front-static/fonts/DieGrotesk-Var.woff2"
         },
-        "confidence": 0.9,
+        "confidence": 0.88,
         "evidence": [
           {
             "source": "https://www.notion.com/",
@@ -1271,7 +1271,7 @@
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 28,
+    "durationMs": 20,
     "partial": false,
     "skipped": [
       {

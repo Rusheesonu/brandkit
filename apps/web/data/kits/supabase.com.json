@@ -5,7 +5,7 @@
   "name": "Supabase",
   "url": "https://supabase.com/",
   "description": "Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings. Start for free.",
-  "extractedAt": "2026-12-08T16:46:01.158Z",
+  "extractedAt": "2026-12-08T16:47:12.379Z",
   "contentHash": "e8fcb432285400f4a2afa76f40ff9f60",
   "pages": [
     {
@@ -1008,7 +1008,7 @@
           "kind": "self-hosted",
           "url": "https://supabase.com/_next/static/media/a1f87af3f44fadbb-s.woff2?dpl=dpl_2Bbzaqbj3hog1xH1X2KQg8xmC27d"
         },
-        "confidence": 0.93,
+        "confidence": 0.94,
         "evidence": [
           {
             "source": "https://supabase.com/",
@@ -1291,7 +1291,7 @@
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 28,
+    "durationMs": 29,
     "partial": false,
     "skipped": [
       {
