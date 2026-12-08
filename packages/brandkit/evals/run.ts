@@ -26,7 +26,7 @@ import type { SiteSnapshot } from "../src/fetchers/types.js";
 const here = path.dirname(fileURLToPath(import.meta.url));
 const args = new Set(process.argv.slice(2));
 
-interface GoldBrand {
+export interface GoldBrand {
   type: string;
   primary: string[];
   background: string[];

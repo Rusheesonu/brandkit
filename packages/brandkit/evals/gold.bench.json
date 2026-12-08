@@ -1,0 +1,120 @@
+{
+  "$comment": "Gold labels for the brand bench's extra brands (Rainbrand and three of its customers). Labelled on 2026-12-08 from the live sites, independently of the extractor. Never used for tuning.",
+  "labelledOn": "2026-12-08",
+  "brands": {
+    "rainbrand.com": {
+      "type": "B2B SaaS (brand infrastructure)",
+      "primary": [
+        "#0a0a0a",
+        "#000000"
+      ],
+      "background": [
+        "#d9d9d9",
+        "#ffffff"
+      ],
+      "text": [
+        "#0a0a0a"
+      ],
+      "headingFont": [
+        "rainbrandFont",
+        "Host Grotesk"
+      ],
+      "bodyFont": [
+        "rainbrandFont",
+        "Host Grotesk"
+      ],
+      "logo": {
+        "kind": "background",
+        "urlIncludes": "wordmark",
+        "selectorHint": "Rainbrand home"
+      },
+      "confidence": "high",
+      "notes": "Monochrome: 'Sign in' and 'Apply' buttons are #0a0a0a fill with white text, --primary is #0a0a0a; the page wrapper (bg-rb-grey) renders #d9d9d9 over a #ffffff body and the form card is white. rainbrandFont's @font-face loads host_grotesk woff2; the wordmark is a CSS mask-image (wordmark.*.svg) on a bg-current span role=img aria-label='Rainbrand' inside a link aria-label='Rainbrand home'."
+    },
+    "letter.dev": {
+      "type": "B2B SaaS (agent-ready websites)",
+      "primary": [
+        "#201e1f",
+        "#ee724a"
+      ],
+      "background": [
+        "#ffffff"
+      ],
+      "text": [
+        "#201e1f"
+      ],
+      "headingFont": [
+        "Ibarra Real Nova"
+      ],
+      "bodyFont": [
+        "DM Sans"
+      ],
+      "logo": {
+        "kind": "img",
+        "urlIncludes": "letter-logo",
+        "selectorHint": "launch_mark"
+      },
+      "confidence": "medium",
+      "notes": "CTAs ('Book a demo', 'Sign in') are #201e1f fill with white text and all text is #201e1f (muted copy at 58% alpha); --accent is #ee724a, used in the multicolour pixel-shape art and logo mark, so a near-monochrome brand with an orange accent. Body computes #ffffff but a paper texture renders ~#fafafa; logo is <img src=/letter-logo.svg alt=Letter> in a.launch_mark___OXgA. #fafafa (sampled from the screenshot, not a computed style) was removed so every gold value is measured."
+    },
+    "useautumn.com": {
+      "type": "Developer tool (usage billing)",
+      "primary": [
+        "#8838ff",
+        "#8f3cf8",
+        "#7c3aed"
+      ],
+      "background": [
+        "#ffffff"
+      ],
+      "text": [
+        "#101010",
+        "#171717"
+      ],
+      "headingFont": [
+        "Host Grotesk"
+      ],
+      "bodyFont": [
+        "Inter",
+        "inter",
+        "Geist"
+      ],
+      "logo": {
+        "kind": "svg",
+        "urlIncludes": null,
+        "selectorHint": "Autumn"
+      },
+      "confidence": "high",
+      "notes": "Both 'Start for free' CTAs compute rgb(136,56,255) = #8838ff (bg-[var(--m-live)]); :root also declares --color-purple-base #8f3cf8 and --color-surface-primary #7c3aed. Headings #101010 in Host Grotesk, hero/feature paragraphs are inter (#5c5c5c muted) while body element is Geist; logo is an inline svg (viewBox 0 0 114 28) in a href='/' with sr-only text 'Autumn', no aria-label."
+    },
+    "gtmcofounder.com": {
+      "type": "Open-source GTM playbook (Windows 98 themed)",
+      "primary": [
+        "#000080",
+        "#1084d0"
+      ],
+      "background": [
+        "#c0c0c0",
+        "#008080"
+      ],
+      "text": [
+        "#000000"
+      ],
+      "headingFont": [
+        "MS Sans Serif",
+        "Tahoma"
+      ],
+      "bodyFont": [
+        "MS Sans Serif",
+        "Tahoma"
+      ],
+      "logo": {
+        "kind": "background",
+        "urlIncludes": "favicon.svg",
+        "selectorHint": "w98-title-icon"
+      },
+      "confidence": "medium",
+      "notes": "Win98 desktop parody: window title bars are a linear-gradient #000080 -> #1084d0, links are #000080, buttons and windows are #c0c0c0 with black text; the desktop is #008080 under a sky/hills image (renders ~#aad1f4), body #ffffff is never visible. No header logo as such: the brand mark is favicon.svg as a CSS background on span.w98-title-icon in the main window's title bar; the 'MS Sans Serif' webfont is what loads (Tahoma is the declared fallback)."
+    }
+  }
+}

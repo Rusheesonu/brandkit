@@ -40,7 +40,9 @@
     "eval": "tsx evals/run.ts",
     "schema": "tsx scripts/emit-schema.ts",
     "eval:record": "tsx evals/record.ts",
-    "gallery": "tsx scripts/build-gallery.ts"
+    "gallery": "tsx scripts/build-gallery.ts",
+    "bench": "tsx bench/run.ts",
+    "bench:reference": "tsx bench/capture-reference.ts"
   },
   "engines": {
     "node": ">=20"

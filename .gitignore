@@ -14,3 +14,4 @@ next-env.d.ts
 .scratch/
 **/evals/review/
 *.tsbuildinfo
+**/bench/outputs-dry/

@@ -37,3 +37,15 @@ export const HOLDOUT: { domain: string; type: string }[] = [
   { domain: "mozilla.org", type: "non-profit" },
   { domain: "bbc.com", type: "news publisher" },
 ];
+
+/**
+ * Extra brands for the brand bench only: Rainbrand's own site and three of its customers.
+ * Lesser-known brands are where brand context should matter most. Labelled independently
+ * in gold.bench.json; never used for tuning the extractor.
+ */
+export const BENCH_EXTRA: { domain: string; type: string }[] = [
+  { domain: "rainbrand.com", type: "brand infrastructure startup" },
+  { domain: "letter.dev", type: "AI growth agent startup" },
+  { domain: "useautumn.com", type: "billing infrastructure startup" },
+  { domain: "gtmcofounder.com", type: "open-source GTM agent skills" },
+];
