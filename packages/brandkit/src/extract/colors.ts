@@ -246,7 +246,9 @@ function cluster(votes: Vote[]): Cluster[] {
     // Screenshot pixels are anti-aliased and compressed: let them merge more loosely.
     const onlyScreenshot = vs.every((v) => v.signal === "screenshot");
     const tol = onlyScreenshot ? MERGE_DISTANCE * 1.6 : MERGE_DISTANCE;
-    const target = out.find((c) => deltaE(c.hex, hex) < tol);
+    // Neutrals are where surfaces live (#ffffff vs #f6f9fc): merge them only when nearly identical.
+    const near = (c: Cluster) => (isNeutral(c.hex) && isNeutral(hex) && !onlyScreenshot ? 0.012 : tol);
+    const target = out.find((c) => deltaE(c.hex, hex) < near(c));
     if (target) {
       target.votes.push(...vs);
     } else {

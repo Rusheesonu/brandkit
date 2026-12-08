@@ -15,6 +15,7 @@ export class ModelRunner {
   outputTokens = 0;
   calls = 0;
   cacheHits = 0;
+  private reserved = 0;
 
   constructor(
     readonly provider: LlmProvider,
@@ -34,12 +35,15 @@ export class ModelRunner {
       }
     }
     const estimate = this.provider.estimateUsd(req);
-    if (this.usd + estimate > this.maxUsd) {
-      return { skipped: `budget: needs up to $${estimate.toFixed(3)}, $${(this.maxUsd - this.usd).toFixed(3)} left of the $${this.maxUsd} cap` };
+    const left = this.maxUsd - this.usd - this.reserved;
+    if (estimate > left) {
+      return { skipped: `budget: needs up to $${estimate.toFixed(3)}, $${Math.max(0, left).toFixed(3)} left of the $${this.maxUsd} cap` };
     }
     const remaining = this.deadline - Date.now();
     if (remaining < 3_000) return { skipped: "timeout: no time left for a model call" };
 
+    // Reserve the worst case now so parallel calls can't jointly overshoot the cap.
+    this.reserved += estimate;
     const ac = new AbortController();
     const timer = setTimeout(() => ac.abort(), remaining);
     try {
@@ -55,6 +59,7 @@ export class ModelRunner {
       return { skipped: `model error: ${err instanceof Error ? err.message.split("\n")[0]!.slice(0, 160) : String(err)}` };
     } finally {
       clearTimeout(timer);
+      this.reserved -= estimate;
     }
   }
 }

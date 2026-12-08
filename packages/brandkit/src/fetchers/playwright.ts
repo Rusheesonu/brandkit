@@ -78,7 +78,16 @@ export class PlaywrightFetcher implements Fetcher {
     });
     context.setDefaultTimeout(timeoutMs);
     try {
-      const home = await this.snapshotPage(context, url, "home", opts, warnings);
+      let home: PageSnapshot;
+      try {
+        home = await this.snapshotPage(context, url, "home", opts, warnings);
+      } catch (err) {
+        // Some apex domains don't serve TLS or redirect; www. usually does.
+        const u = new URL(url);
+        if (u.hostname.startsWith("www.") || !/ERR_|HTTP 4|HTTP 5|Timeout/i.test(errMsg(err))) throw err;
+        u.hostname = `www.${u.hostname}`;
+        home = await this.snapshotPage(context, u.href, "home", opts, warnings);
+      }
       const pages: PageSnapshot[] = [home];
       const extra = pickPages(home.internalLinks, home.finalUrl, maxPages - 1);
       const results = await Promise.allSettled(

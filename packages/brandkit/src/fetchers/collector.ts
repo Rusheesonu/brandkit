@@ -95,7 +95,16 @@ export const COLLECTOR_SOURCE = String.raw`
     for (const n of el.childNodes) if (n.nodeType === 3) t += n.textContent;
     return t.replace(/\s+/g, ' ').trim();
   }
-  function textOf(el) { return (el.innerText || el.textContent || '').replace(/\s+/g, ' ').trim(); }
+  function undouble(t) {
+    // Animated headlines often render the same text twice (visible + measuring copy).
+    const h = Math.floor(t.length / 2);
+    for (const cut of [h, h + 1, h - 1]) {
+      const a = t.slice(0, cut).trim(), b = t.slice(cut).trim();
+      if (a.length > 8 && a === b) return a;
+    }
+    return t;
+  }
+  function textOf(el) { return undouble((el.innerText || el.textContent || '').replace(/\s+/g, ' ').trim()); }
 
   function classify(el, cs, r) {
     const tag = el.tagName.toLowerCase();

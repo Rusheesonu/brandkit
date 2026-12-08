@@ -60,7 +60,8 @@ export function syllables(word: string): number {
 
 export function measure(corpus: Corpus): Voice["sentenceStyle"] {
   const prose = corpus.blocks.filter((b) => b.tag === "p" || b.tag === "li" || b.tag === "blockquote" || b.tag === "dd").map((b) => b.text);
-  const sents = sentences(prose.join(" "));
+  // Each block ends a sentence even without punctuation (cards, list items).
+  const sents = prose.flatMap((p) => sentences(/[.!?]$/.test(p.trim()) ? p : `${p.trim()}.`));
   const words = sents.flatMap((s) => s.split(/\s+/));
   const avgWords = sents.length ? words.length / sents.length : 0;
   const syl = words.reduce((s, w) => s + syllables(w), 0);

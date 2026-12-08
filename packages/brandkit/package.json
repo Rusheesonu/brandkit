@@ -30,7 +30,8 @@
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "eval": "tsx evals/run.ts",
-    "schema": "tsx scripts/emit-schema.ts"
+    "schema": "tsx scripts/emit-schema.ts",
+    "eval:record": "tsx evals/record.ts"
   },
   "engines": {
     "node": ">=20"
