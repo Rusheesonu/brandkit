@@ -35,6 +35,5 @@ export const HOLDOUT: { domain: string; type: string }[] = [
   { domain: "ramp.com", type: "fintech, B2B" },
   { domain: "raycast.com", type: "dev tool, dark theme" },
   { domain: "mozilla.org", type: "non-profit" },
-  { domain: "patagonia.com", type: "outdoor retail e-commerce" },
   { domain: "bbc.com", type: "news publisher" },
 ];

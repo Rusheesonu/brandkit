@@ -1,0 +1,269 @@
+{
+  "$comment": "Held-out gold labels for the brandkit eval. Never used for tuning. Labelled on 2026-12-08 from the live sites and 1440x900 screenshots, independently of the extractor. patagonia.com was dropped: it served a maintenance page on the labelling day.",
+  "labelledOn": "2026-12-08",
+  "brands": {
+    "apple.com": {
+      "type": "consumer electronics marketing / storefront",
+      "primary": [
+        "#0071e3",
+        "#0066cc",
+        "#2997ff"
+      ],
+      "background": [
+        "#ffffff",
+        "#f5f5f7"
+      ],
+      "text": [
+        "#1d1d1f",
+        "#000000"
+      ],
+      "headingFont": [
+        "SF Pro Display",
+        "SF Pro",
+        "San Francisco"
+      ],
+      "bodyFont": [
+        "SF Pro Text",
+        "SF Pro Display",
+        "SF Pro",
+        "San Francisco"
+      ],
+      "logo": {
+        "kind": "svg",
+        "urlIncludes": null,
+        "selectorHint": "globalnav-link-apple"
+      },
+      "confidence": "high",
+      "notes": "All 'Shop gifts'/'Learn more' pill CTAs compute bg #0071e3; inline links #0066cc, dark-tile links #2997ff. h1 is visually hidden ('Apple'); visible tile headings/paragraphs use SF Pro Display, body element SF Pro Text. Logo is the inline SVG Apple mark in a.globalnav-link-apple (aria-label 'Apple')."
+    },
+    "asana.com": {
+      "type": "B2B SaaS work-management marketing site",
+      "primary": [
+        "#ff584a",
+        "#f06a6a",
+        "#0d0d0d"
+      ],
+      "background": [
+        "#ffffff"
+      ],
+      "text": [
+        "#0d0e10",
+        "#0d0d0d",
+        "#3d3d3d"
+      ],
+      "headingFont": [
+        "TWK Lausanne",
+        "Lausanne"
+      ],
+      "bodyFont": [
+        "TWK Lausanne",
+        "Lausanne"
+      ],
+      "logo": {
+        "kind": "svg",
+        "urlIncludes": null,
+        "selectorHint": "logo-link"
+      },
+      "confidence": "medium",
+      "notes": "Brand coral is the logo dots: SVG fill attribute #F06A6A but computed fill #ff584a (CSS override). All CTAs ('Get started', 'Continue') are black #0d0d0d fills, so a monochrome answer is defensible. Body background is transparent over default white."
+    },
+    "canva.com": {
+      "type": "online design tool marketing site",
+      "primary": [
+        "#8b3dff",
+        "#7d2ae8"
+      ],
+      "background": [
+        "#ffffff"
+      ],
+      "text": [
+        "#0f1015",
+        "#000000"
+      ],
+      "headingFont": [
+        "Canva Sans"
+      ],
+      "bodyFont": [
+        "Canva Sans"
+      ],
+      "logo": {
+        "kind": "img",
+        "urlIncludes": "static.canva.com/web/images/",
+        "selectorHint": null
+      },
+      "confidence": "high",
+      "notes": "Purple CTA 'Start designing for free' and purple links compute #8b3dff; the hero is a purple-to-teal gradient with white-glass buttons, below it the page is white. Header logo is an <img> SVG from static.canva.com/web/images/856bac30504ecac8dbd38dbee61de1f1.svg."
+    },
+    "zapier.com": {
+      "type": "B2B automation SaaS marketing site",
+      "primary": [
+        "#ff4f00"
+      ],
+      "background": [
+        "#fffefb",
+        "#f8f4f0"
+      ],
+      "text": [
+        "#201515",
+        "#36342e"
+      ],
+      "headingFont": [
+        "Degular Display",
+        "DegularDisplay"
+      ],
+      "bodyFont": [
+        "Inter"
+      ],
+      "logo": {
+        "kind": "svg",
+        "urlIncludes": null,
+        "selectorHint": "Zapier"
+      },
+      "confidence": "high",
+      "notes": "'Sign up' and 'Start free with email' compute bg #ff4f00, which is also the orange h1 line; body bg #fffefb, ink #201515. Logo is inline SVG in a link with aria-label 'Zapier' (class zapier-marketing-ui-logo-*); wordmark paths fill #201515 with the orange underscore."
+    },
+    "posthog.com": {
+      "type": "developer product-analytics SaaS (desktop-OS styled site)",
+      "primary": [
+        "#eb9d2a",
+        "#cd8407",
+        "#f54e00"
+      ],
+      "background": [
+        "#eeefe9",
+        "#e5e7e0"
+      ],
+      "text": [
+        "#111827",
+        "#23251d",
+        "#374151"
+      ],
+      "headingFont": [
+        "RoundHog"
+      ],
+      "bodyFont": [
+        "RoundHog"
+      ],
+      "logo": {
+        "kind": "svg",
+        "urlIncludes": null,
+        "selectorHint": "a[href=\"/\"]"
+      },
+      "confidence": "medium",
+      "notes": "'Get started' buttons: inner span bg #eb9d2a over a #cd8407 shadow/edge layer. Body bg #eeefe9 (theme-color #E5E7E0) but the screenshot is dominated by a green grass wallpaper with a #d3dac6-ish hero window, so background is ambiguous. Header logo is an inline SVG hedgehog mark (fill #23251d) in the top-left home link; the colourful PostHog lockup also appears in the hero."
+    },
+    "ramp.com": {
+      "type": "fintech / corporate card SaaS marketing site",
+      "primary": [
+        "#e4f222"
+      ],
+      "background": [
+        "#ffffff",
+        "#f4f2f0"
+      ],
+      "text": [
+        "#0c0a08"
+      ],
+      "headingFont": [
+        "Lausanne",
+        "TWK Lausanne"
+      ],
+      "bodyFont": [
+        "Lausanne",
+        "TWK Lausanne"
+      ],
+      "logo": {
+        "kind": "svg",
+        "urlIncludes": null,
+        "selectorHint": "Go to homepage"
+      },
+      "confidence": "high",
+      "notes": "'See a demo' and 'Get started for free' compute bg #e4f222 (lime); secondary CTA is #1a1919. Logo is inline SVG (aria-label 'Go to homepage', fill #0c0a08) in a[href='/']."
+    },
+    "raycast.com": {
+      "type": "developer productivity app marketing site (dark)",
+      "primary": [
+        "#ff6363"
+      ],
+      "background": [
+        "#07080a"
+      ],
+      "text": [
+        "#ffffff",
+        "#9c9c9d"
+      ],
+      "headingFont": [
+        "Inter"
+      ],
+      "bodyFont": [
+        "Inter"
+      ],
+      "logo": {
+        "kind": "svg",
+        "urlIncludes": null,
+        "selectorHint": "logoFull"
+      },
+      "confidence": "high",
+      "notes": "Dark site, body bg #07080a, white text; the brand red #ff6363 is the logo mark fill and an accent link. Download CTAs are light grey #e6e6e6 with #2f3031 text, so CTA color is not the brand color. Logo is inline svg.pSp8Ga_logoFull inside a logoContainer div."
+    },
+    "mozilla.org": {
+      "type": "non-profit / foundation corporate site",
+      "primary": [
+        "#00d230",
+        "#161616",
+        "#000000"
+      ],
+      "background": [
+        "#ffffff",
+        "#161616"
+      ],
+      "text": [
+        "#000000",
+        "#ffffff"
+      ],
+      "headingFont": [
+        "Mozilla Headline"
+      ],
+      "bodyFont": [
+        "Mozilla Text"
+      ],
+      "logo": {
+        "kind": "img",
+        "urlIncludes": "lockup-black",
+        "selectorHint": "m24-c-navigation-logo"
+      },
+      "confidence": "medium",
+      "notes": "2024 rebrand: logo and buttons are black/#161616 (monochrome), and the signature green #00d230 fills the big flag mark in the dark hero. Body bg #ffffff but the hero band is #161616 with white h1. Header logo is <img> /media/img/logos/m24/lockup-black.*.svg."
+    },
+    "bbc.com": {
+      "type": "news publisher",
+      "primary": [
+        "#000000",
+        "#202224"
+      ],
+      "background": [
+        "#ffffff"
+      ],
+      "text": [
+        "#202224",
+        "#000000"
+      ],
+      "headingFont": [
+        "BBC Reith Serif",
+        "Reith Serif"
+      ],
+      "bodyFont": [
+        "BBC Reith Serif",
+        "BBC Reith Sans",
+        "Reith"
+      ],
+      "logo": {
+        "kind": "svg",
+        "urlIncludes": null,
+        "selectorHint": "HeaderLogo"
+      },
+      "confidence": "high",
+      "notes": "Monochrome: 'Register' CTA bg #000000, links #000000/#202224; body bg transparent over white. No h1 on the page; h2 card headlines and summaries are BBC Reith Serif, nav/metadata BBC Reith Sans. Logo is the inline SVG BBC blocks inside div.Header-styles__HeaderLogo* > a[href='/']."
+    }
+  }
+}
