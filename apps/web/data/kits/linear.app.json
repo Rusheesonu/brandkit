@@ -1,0 +1,1333 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Rusheesonu/brandkit/main/packages/brandkit/schema/brandkit-1.0.json",
+  "schemaVersion": "1.0",
+  "domain": "linear.app",
+  "name": "Linear",
+  "url": "https://linear.app/",
+  "description": "Purpose-built for planning and building products with AI agents.",
+  "extractedAt": "2026-12-08T14:59:06.425Z",
+  "contentHash": "9d30758a3da966f3bf98e82b6e1998b7",
+  "pages": [
+    {
+      "url": "https://linear.app/",
+      "title": "Linear – The system for product development",
+      "kind": "home"
+    },
+    {
+      "url": "https://linear.app/about",
+      "title": "About – Linear",
+      "kind": "about"
+    },
+    {
+      "url": "https://linear.app/pricing",
+      "title": "Pricing – Linear",
+      "kind": "pricing"
+    }
+  ],
+  "colors": {
+    "roles": {
+      "primary": "#5e6ad2",
+      "secondary": null,
+      "accent": null,
+      "background": "#08090a",
+      "surface": "#0f1011",
+      "text": "#f7f8f8",
+      "muted": "#d0d6e0"
+    },
+    "palette": [
+      {
+        "hex": "#5e6ad2",
+        "role": "primary",
+        "name": "--color-brand-bg",
+        "score": 13.8,
+        "usage": [
+          "brand CSS variable"
+        ],
+        "confidence": 0.62,
+        "evidence": [
+          {
+            "source": "https://linear.app/",
+            "method": "css-variable",
+            "detail": "--color-brand-bg: #5e6ad2"
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "css-variable",
+            "detail": "--color-indigo: #5e6ad2"
+          }
+        ]
+      },
+      {
+        "hex": "#08090a",
+        "role": "background",
+        "name": "--color-bg-primary",
+        "score": 190.99,
+        "usage": [
+          "section background",
+          "screenshot",
+          "button text",
+          "theme-color meta"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "body",
+            "detail": "page background"
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "screenshot",
+            "detail": "55.9% of first viewport"
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "li.TZTsQG_rightSideWrapper > ul.TZTsQG_buttons > li.TZTsQG_buttonItem.TZTsQG_item > a.I_mUeq_root",
+            "detail": "color of button \"Sign up\""
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "meta-tag",
+            "detail": "theme-color #08090a"
+          }
+        ]
+      },
+      {
+        "hex": "#0f1011",
+        "role": "surface",
+        "name": "--color-bg-panel",
+        "score": 66.38,
+        "usage": [
+          "section background",
+          "card background",
+          "screenshot"
+        ],
+        "confidence": 0.81,
+        "evidence": [
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "div > div > div > div",
+            "detail": "section background"
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "screenshot",
+            "detail": "9.6% of first viewport"
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "div.aFfDra_stage.hide-mobile > div.aFfDra_track > div.aFfDra_frame > div.GkoSzG_panel",
+            "detail": "card background"
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "css-variable",
+            "detail": "--color-bg-panel: #0f1011"
+          }
+        ]
+      },
+      {
+        "hex": "#f7f8f8",
+        "role": "text",
+        "name": "--color-text-primary",
+        "score": 329.85,
+        "usage": [
+          "body text",
+          "heading text",
+          "link text",
+          "badge"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "div._7bwwmq_root._7bwwmq_wide > div > div.Fzcv4W_inset > h1.gzhKHg.Fzcv4W_insetLarge",
+            "detail": "color of h1"
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "div > div.Fzcv4W_inset > div.ImRUSq_root.ImRUSq_justify-space-between > a.hide-tablet.I_mUeq_root",
+            "detail": "color of link \"New Documents →\""
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "div.MwJdiW_panel._8fVXdW_listPanel > div.bVIB3G_panel > div.bVIB3G_list > button.bVIB3G_row.bVIB3G_rowButton",
+            "detail": "color of button \"ENG-2498 Replace isFullySynced with a sy\""
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "nav.TZTsQG_menuRoot > div.TZTsQG_innerWrapper > ul.TZTsQG_list > li.TZTsQG_rightSideWrapper",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#d0d6e0",
+        "role": "muted",
+        "name": "--color-text-secondary",
+        "score": 179.77,
+        "usage": [
+          "body text",
+          "button text",
+          "heading text",
+          "badge"
+        ],
+        "confidence": 0.93,
+        "evidence": [
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "nav > div > div > button",
+            "detail": "color of button \"Pulse\""
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "div.KFZpfa_viewBody > div.KFZpfa_body.KFZpfa_contentColumn > div.KFZpfa_title > h3.ksQkSV.KFZpfa_titleText",
+            "detail": "color of h3"
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "div.GkoSzG_content > div > div > p",
+            "detail": "text color"
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "div > div > p > span.JeFGYG_chip",
+            "detail": "badge text"
+          }
+        ]
+      },
+      {
+        "hex": "#8a8f98",
+        "role": "other",
+        "name": "--color-text-tertiary",
+        "score": 345.52,
+        "usage": [
+          "link text",
+          "body text",
+          "button text",
+          "badge"
+        ],
+        "confidence": 0.93,
+        "evidence": [
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "li.TZTsQG_rightSideWrapper > ul.TZTsQG_navItems > li.hide-tablet.TZTsQG_item > button.TZTsQG_anchor.TZTsQG_trigger",
+            "detail": "color of button \"Product\""
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "li.TZTsQG_rightSideWrapper > ul.TZTsQG_navItems > li.hide-tablet.TZTsQG_item > a.TZTsQG_anchor.I_mUeq_root",
+            "detail": "color of link \"Customers\""
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "div._5l06ia_container.MwJdiW_root > main._5l06ia_content > div._7bwwmq_root._7bwwmq_wide > h2.iiUtru.Fzcv4W_inset",
+            "detail": "color of h2"
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "div.KFZpfa_panel > div._1uFtza_viewBar > div.ImRUSq_root.ImRUSq_align-center > div._1uFtza_pillButton.KFZpfa_splitButton",
+            "detail": "badge text"
+          }
+        ]
+      },
+      {
+        "hex": "#62666d",
+        "role": "other",
+        "name": "--color-text-quaternary",
+        "score": 118.77,
+        "usage": [
+          "body text",
+          "button text",
+          "link text"
+        ],
+        "confidence": 0.81,
+        "evidence": [
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "nav > div.ImRUSq_root.ImRUSq_align-center > div.ImRUSq_root > button",
+            "detail": "color of button \"\""
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "div > div.hide-laptop > div.Fzcv4W_inset > a.I_mUeq_root",
+            "detail": "color of link \"Privacy\""
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "div.KFZpfa_activityList > div.KFZpfa_activityListRow > div.KFZpfa_activityText > span",
+            "detail": "text color"
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "css-variable",
+            "detail": "--color-text-quaternary: #62666d"
+          }
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "role": "other",
+        "name": "--color-brand-text",
+        "score": 113.9,
+        "usage": [
+          "button text",
+          "brand CSS variable",
+          "card background"
+        ],
+        "confidence": 0.74,
+        "evidence": [
+          {
+            "source": "https://linear.app/",
+            "method": "css-variable",
+            "detail": "--color-brand-text: #fff"
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "button#base-ui-_r_u_",
+            "detail": "color of button \"Linear\""
+          },
+          {
+            "source": "https://linear.app/pricing",
+            "method": "computed-style",
+            "selector": "div.sItxrG_billing > div.ImRUSq_root.ImRUSq_align-center > label.WWyNGG_container.WWyNGG_active > div.WWyNGG_thumb.WWyNGG_active",
+            "detail": "card background"
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "css-variable",
+            "detail": "--color-white: #fff"
+          }
+        ]
+      },
+      {
+        "hex": "#e5e5e6",
+        "role": "other",
+        "name": "--color-button-invert-bg",
+        "score": 29.96,
+        "usage": [
+          "button outline",
+          "button text",
+          "body text"
+        ],
+        "confidence": 0.81,
+        "evidence": [
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "li.TZTsQG_rightSideWrapper > ul.TZTsQG_buttons > li.TZTsQG_buttonItem.TZTsQG_item > a.I_mUeq_root",
+            "detail": "border-color of outline button"
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "nav > div.ImRUSq_root.ImRUSq_align-center > div.ImRUSq_root > button",
+            "detail": "color of button \"\""
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "pre > code > span.line.diff-old > span.ngusfW_text",
+            "detail": "text color"
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "css-variable",
+            "detail": "--color-button-invert-bg: #e5e5e6"
+          }
+        ]
+      },
+      {
+        "hex": "#f79ce0",
+        "role": "other",
+        "score": 16.19,
+        "usage": [
+          "body text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "pre > code > span.line > span.ngusfW_keyword",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#f7bf8b",
+        "role": "other",
+        "score": 12.34,
+        "usage": [
+          "body text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "pre > code > span.line > span.ngusfW_variable",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#24282c",
+        "role": "other",
+        "name": "--editor-bg-shade-hover",
+        "score": 9.81,
+        "usage": [
+          "button outline"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "nav > div.ImRUSq_root.ImRUSq_align-center > div.ImRUSq_root > button",
+            "detail": "border-color of outline button"
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "screenshot",
+            "detail": "0.5% of first viewport"
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "css-variable",
+            "detail": "--editor-bg-shade-hover: #24262a"
+          }
+        ]
+      },
+      {
+        "hex": "#828fff",
+        "role": "other",
+        "name": "--color-link-primary",
+        "score": 8.6,
+        "usage": [
+          "brand CSS variable"
+        ],
+        "confidence": 0.62,
+        "evidence": [
+          {
+            "source": "https://linear.app/",
+            "method": "css-variable",
+            "detail": "--color-link-primary: #828fff"
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "css-variable",
+            "detail": "--color-accent-hover: #828fff"
+          }
+        ]
+      },
+      {
+        "hex": "#2e2e32",
+        "role": "other",
+        "name": "--sx-1uv3w6h",
+        "score": 8.01,
+        "usage": [
+          "button outline",
+          "screenshot"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "div.KFZpfa_propertiesColumn > div.KFZpfa_category > div.ImRUSq_root > button._1uFtza_labelButton",
+            "detail": "border-color of outline button"
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "screenshot",
+            "detail": "2.0% of first viewport"
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "css-variable",
+            "detail": "--sx-1uv3w6h: #2c2d32"
+          }
+        ]
+      }
+    ],
+    "contrast": [
+      {
+        "foreground": "#f7f8f8",
+        "background": "#08090a",
+        "ratio": 18.73,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#d0d6e0",
+        "background": "#08090a",
+        "ratio": 13.64,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#5e6ad2",
+        "background": "#08090a",
+        "ratio": 4.24,
+        "aa": false,
+        "aaLarge": true,
+        "aaa": false
+      },
+      {
+        "foreground": "#08090a",
+        "background": "#5e6ad2",
+        "ratio": 4.24,
+        "aa": false,
+        "aaLarge": true,
+        "aaa": false
+      },
+      {
+        "foreground": "#f7f8f8",
+        "background": "#0f1011",
+        "ratio": 17.9,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#ffffff",
+        "background": "#5e6ad2",
+        "ratio": 4.7,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": false
+      }
+    ],
+    "cssVariables": [
+      {
+        "name": "--mask-visible",
+        "value": "#000000"
+      },
+      {
+        "name": "--mask-on",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-white",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--color-black",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-blue",
+        "value": "#4ea7fc"
+      },
+      {
+        "name": "--color-red",
+        "value": "#eb5757"
+      },
+      {
+        "name": "--color-green",
+        "value": "#27a644"
+      },
+      {
+        "name": "--color-orange",
+        "value": "#fc7840"
+      },
+      {
+        "name": "--color-yellow",
+        "value": "#f0bf00"
+      },
+      {
+        "name": "--color-indigo",
+        "value": "#5e6ad2"
+      },
+      {
+        "name": "--color-teal",
+        "value": "#00b8cc"
+      },
+      {
+        "name": "--color-linear-plan",
+        "value": "#68cc58"
+      },
+      {
+        "name": "--color-linear-build",
+        "value": "#d4b144"
+      },
+      {
+        "name": "--color-linear-security",
+        "value": "#7a7fad"
+      },
+      {
+        "name": "--focus-ring-color",
+        "value": "#5e69d1"
+      },
+      {
+        "name": "--header-bg",
+        "value": "#0b0b0b"
+      },
+      {
+        "name": "--color-bg-primary",
+        "value": "#08090a"
+      },
+      {
+        "name": "--color-bg-secondary",
+        "value": "#1c1c1f"
+      },
+      {
+        "name": "--color-bg-tertiary",
+        "value": "#232326"
+      },
+      {
+        "name": "--color-bg-quaternary",
+        "value": "#28282c"
+      },
+      {
+        "name": "--color-bg-marketing",
+        "value": "#010102"
+      },
+      {
+        "name": "--color-bg-quinary",
+        "value": "#282828"
+      },
+      {
+        "name": "--color-bg-panel",
+        "value": "#0f1011"
+      },
+      {
+        "name": "--color-border-primary",
+        "value": "#23252a"
+      },
+      {
+        "name": "--color-border-secondary",
+        "value": "#34343a"
+      },
+      {
+        "name": "--color-border-tertiary",
+        "value": "#3e3e44"
+      },
+      {
+        "name": "--color-text-primary",
+        "value": "#f7f8f8"
+      },
+      {
+        "name": "--color-text-secondary",
+        "value": "#d0d6e0"
+      },
+      {
+        "name": "--color-text-tertiary",
+        "value": "#8a8f98"
+      },
+      {
+        "name": "--color-text-quaternary",
+        "value": "#62666d"
+      },
+      {
+        "name": "--color-link-primary",
+        "value": "#828fff"
+      },
+      {
+        "name": "--color-link-hover",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--color-brand-bg",
+        "value": "#5e6ad2"
+      },
+      {
+        "name": "--color-brand-text",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--color-button-invert-bg",
+        "value": "#e5e5e6"
+      },
+      {
+        "name": "--color-button-invert-bg-hover",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--color-selection-text",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--color-overlay-primary",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-bg-level-0",
+        "value": "#08090a"
+      },
+      {
+        "name": "--color-bg-level-1",
+        "value": "#0f1011"
+      },
+      {
+        "name": "--color-bg-level-2",
+        "value": "#141516"
+      },
+      {
+        "name": "--color-bg-level-3",
+        "value": "#191a1b"
+      },
+      {
+        "name": "--color-bg-tint",
+        "value": "#141516"
+      },
+      {
+        "name": "--color-line-primary",
+        "value": "#37393a"
+      },
+      {
+        "name": "--color-line-secondary",
+        "value": "#202122"
+      },
+      {
+        "name": "--color-line-tertiary",
+        "value": "#18191a"
+      },
+      {
+        "name": "--color-line-quaternary",
+        "value": "#141515"
+      },
+      {
+        "name": "--color-line-tint",
+        "value": "#141516"
+      },
+      {
+        "name": "--color-fg-primary",
+        "value": "#f7f8f8"
+      },
+      {
+        "name": "--color-fg-secondary",
+        "value": "#d0d6e0"
+      },
+      {
+        "name": "--color-fg-tertiary",
+        "value": "#8a8f98"
+      },
+      {
+        "name": "--color-fg-quaternary",
+        "value": "#62666d"
+      },
+      {
+        "name": "--color-accent",
+        "value": "#7170ff"
+      },
+      {
+        "name": "--color-accent-hover",
+        "value": "#828fff"
+      },
+      {
+        "name": "--color-accent-tint",
+        "value": "#18182f"
+      },
+      {
+        "name": "--editor-bg-border-thin",
+        "value": "#323439"
+      },
+      {
+        "name": "--editor-border-solid",
+        "value": "#37393e"
+      },
+      {
+        "name": "--editor-border-solid-hover",
+        "value": "#424449"
+      },
+      {
+        "name": "--editor-bg-shade",
+        "value": "#222427"
+      },
+      {
+        "name": "--editor-bg-shade-hover",
+        "value": "#24262a"
+      },
+      {
+        "name": "--editor-text-color",
+        "value": "#e4e5e9"
+      },
+      {
+        "name": "--editor-surface-background",
+        "value": "#1e2022"
+      },
+      {
+        "name": "--inline-chip-border-color",
+        "value": "#37393e"
+      },
+      {
+        "name": "--sx-1mc3c6y",
+        "value": "#1e2022"
+      },
+      {
+        "name": "--sx-1m4y240",
+        "value": "#18191c"
+      },
+      {
+        "name": "--sx-g52i5g",
+        "value": "#1b1e25"
+      },
+      {
+        "name": "--sx-1ubxoo9",
+        "value": "#1e2022"
+      },
+      {
+        "name": "--sx-1gxylln",
+        "value": "#27282c"
+      },
+      {
+        "name": "--sx-1gm0lru",
+        "value": "#222427"
+      },
+      {
+        "name": "--sx-1gcjx5j",
+        "value": "#24262a"
+      },
+      {
+        "name": "--sx-1gakdvt",
+        "value": "#25283f"
+      },
+      {
+        "name": "--sx-1rsaf4u",
+        "value": "#2a2d48"
+      },
+      {
+        "name": "--sx-7jk47a",
+        "value": "#313336"
+      },
+      {
+        "name": "--sx-142jeir",
+        "value": "#323439"
+      },
+      {
+        "name": "--sx-k68kma",
+        "value": "#37393e"
+      },
+      {
+        "name": "--sx-1o1lnwn",
+        "value": "#323439"
+      },
+      {
+        "name": "--sx-d29rh7",
+        "value": "#28292e"
+      },
+      {
+        "name": "--sx-1uv3w6h",
+        "value": "#2c2d32"
+      },
+      {
+        "name": "--sx-15wwovl",
+        "value": "#28292e"
+      },
+      {
+        "name": "--sx-cx2ark",
+        "value": "#37393e"
+      },
+      {
+        "name": "--sx-138kmyo",
+        "value": "#424449"
+      },
+      {
+        "name": "--sx-w1p5jj",
+        "value": "#37393e"
+      },
+      {
+        "name": "--sx-1d2fpwc",
+        "value": "#8f9197"
+      },
+      {
+        "name": "--sx-13epfux",
+        "value": "#a8aab0"
+      },
+      {
+        "name": "--sx-9pdekr",
+        "value": "#8f9197"
+      },
+      {
+        "name": "--sx-18yrgu8",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--sx-1ub7w50",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--sx-9jlh1t",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--sx-pqiwo2",
+        "value": "#373a56"
+      },
+      {
+        "name": "--sx-35jz1e",
+        "value": "#3c3f5c"
+      },
+      {
+        "name": "--sx-ys2i3t",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--sx-16143rj",
+        "value": "#d9d9d9"
+      },
+      {
+        "name": "--sx-3zwjav",
+        "value": "#e4e5e9"
+      },
+      {
+        "name": "--sx-1awr4hy",
+        "value": "#c3c4c8"
+      },
+      {
+        "name": "--sx-1dd5bcf",
+        "value": "#9c9da1"
+      },
+      {
+        "name": "--sx-f6abet",
+        "value": "#b1b2b6"
+      },
+      {
+        "name": "--sx-1eapsa9",
+        "value": "#626366"
+      },
+      {
+        "name": "--sx-1xaoi8i",
+        "value": "#7a88ff"
+      },
+      {
+        "name": "--sx-n8xqcl",
+        "value": "#5e69d1"
+      },
+      {
+        "name": "--sx-ickszr",
+        "value": "#fefeff"
+      },
+      {
+        "name": "--sx-1jffjrl",
+        "value": "#6a76e3"
+      },
+      {
+        "name": "--sx-hfmm6c",
+        "value": "#292a2e"
+      },
+      {
+        "name": "--sx-10o0rs5",
+        "value": "#e4e5e9"
+      },
+      {
+        "name": "--sx-13kjjc4",
+        "value": "#34353a"
+      },
+      {
+        "name": "--sx-1ccqs4f",
+        "value": "#3d3f43"
+      },
+      {
+        "name": "--sx-1fphd1n",
+        "value": "#292a2e"
+      },
+      {
+        "name": "--sx-j1ai0m",
+        "value": "#e4e5e9"
+      },
+      {
+        "name": "--sx-629164",
+        "value": "#323337"
+      },
+      {
+        "name": "--sx-ljw4h1",
+        "value": "#393a3e"
+      },
+      {
+        "name": "--sx-1qlh175",
+        "value": "#00889c"
+      },
+      {
+        "name": "--sx-1uoekal",
+        "value": "#00b8cb"
+      },
+      {
+        "name": "--sx-9o00jb",
+        "value": "#00c6d9"
+      },
+      {
+        "name": "--sx-ot17o6",
+        "value": "#00cee2"
+      },
+      {
+        "name": "--sx-1cxqmhc",
+        "value": "#00e8ff"
+      },
+      {
+        "name": "--sx-10845vo",
+        "value": "#c9ffff"
+      },
+      {
+        "name": "--sx-1ps2i54",
+        "value": "#1c2f34"
+      },
+      {
+        "name": "--sx-18uyzu6",
+        "value": "#008a2a"
+      },
+      {
+        "name": "--sx-wsz0k3",
+        "value": "#26a544"
+      },
+      {
+        "name": "--sx-jw5zf4",
+        "value": "#39b350"
+      },
+      {
+        "name": "--sx-8gevfv",
+        "value": "#43bc58"
+      }
+    ]
+  },
+  "typography": {
+    "fonts": [
+      {
+        "family": "Inter Variable",
+        "role": "heading",
+        "weights": [
+          510,
+          590
+        ],
+        "fallbacks": [
+          "SF Pro Display",
+          "-apple-system",
+          "system-ui",
+          "Segoe UI"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://static.linear.app/fonts/InterVariable.woff2?v=4.1"
+        },
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "div._7bwwmq_root._7bwwmq_wide > div > div.Fzcv4W_inset > h1.gzhKHg.Fzcv4W_insetLarge",
+            "detail": "font-family: \"Inter Variable\", \"SF Pro Display\", -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open San"
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "div.KFZpfa_viewBody > div.KFZpfa_body.KFZpfa_contentColumn > div.KFZpfa_title > h3.ksQkSV.KFZpfa_titleText",
+            "detail": "font-family: \"Inter Variable\", \"SF Pro Display\", -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open San"
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "div.KFZpfa_panel > div.KFZpfa_viewBody > div.KFZpfa_body.KFZpfa_contentColumn > h4.jPmBIe",
+            "detail": "font-family: \"Inter Variable\", \"SF Pro Display\", -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open San"
+          }
+        ]
+      },
+      {
+        "family": "Inter Variable",
+        "role": "body",
+        "weights": [
+          300,
+          400,
+          500,
+          510,
+          590
+        ],
+        "fallbacks": [
+          "SF Pro Display",
+          "-apple-system",
+          "system-ui",
+          "Segoe UI"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://static.linear.app/fonts/InterVariable.woff2?v=4.1"
+        },
+        "confidence": 0.91,
+        "evidence": [
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "nav.TZTsQG_menuRoot > div.TZTsQG_innerWrapper > ul.TZTsQG_list > li.TZTsQG_rightSideWrapper",
+            "detail": "font-family: \"Inter Variable\", \"SF Pro Display\", -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open San"
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "ul.TZTsQG_list > li.TZTsQG_rightSideWrapper > ul.TZTsQG_navItems > li.hide-tablet.TZTsQG_item",
+            "detail": "font-family: \"Inter Variable\", \"SF Pro Display\", -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open San"
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "li.TZTsQG_rightSideWrapper > ul.TZTsQG_navItems > li.hide-tablet.TZTsQG_item > button.TZTsQG_anchor.TZTsQG_trigger",
+            "detail": "font-family: \"Inter Variable\", \"SF Pro Display\", -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open San"
+          }
+        ]
+      },
+      {
+        "family": "Berkeley Mono",
+        "role": "mono",
+        "weights": [
+          400
+        ],
+        "fallbacks": [
+          "ui-monospace",
+          "SF Mono",
+          "Menlo",
+          "monospace"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://static.linear.app/fonts/Berkeley-Mono-Variable.woff2?v=3.2"
+        },
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "div.uPPvIq_card.wMQZWG_card > div.wMQZWG_content > div.wMQZWG_branchLine.Fzcv4W_mono > span.wMQZWG_branchName",
+            "detail": "font-family: \"Berkeley Mono\", ui-monospace, \"SF Mono\", Menlo, monospace"
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "div._5l06ia_container.MwJdiW_root > main._5l06ia_content > div._7bwwmq_root._7bwwmq_wide > p.dlnMHr.Fzcv4W_mono",
+            "detail": "font-family: \"Berkeley Mono\", ui-monospace, \"SF Mono\", Menlo, monospace"
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "div._7bwwmq_root._7bwwmq_wide > div.hide-laptop._9PBFba_root > div._9PBFba_a > span.geykGp.Fzcv4W_mono",
+            "detail": "font-family: \"Berkeley Mono\", ui-monospace, \"SF Mono\", Menlo, monospace"
+          }
+        ]
+      }
+    ],
+    "scale": [
+      {
+        "px": 64,
+        "role": "h1",
+        "sample": "The product development system for teams and agents"
+      },
+      {
+        "px": 48,
+        "role": "h2",
+        "sample": "A new species of product tool. Purpose-built for modern team"
+      },
+      {
+        "px": 16,
+        "role": "h4",
+        "sample": "Activity"
+      },
+      {
+        "px": 15,
+        "role": "body",
+        "sample": "Purpose-built for planning and building products. Designed f"
+      },
+      {
+        "px": 13,
+        "role": "h3",
+        "sample": "Product"
+      }
+    ],
+    "lineHeight": 1.6,
+    "letterSpacing": {
+      "heading": "-1.056px",
+      "body": "normal"
+    },
+    "textTransform": {
+      "heading": "none",
+      "button": "none"
+    }
+  },
+  "logo": {
+    "primary": {
+      "kind": "wordmark",
+      "url": null,
+      "format": "svg",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" height=\"22\" viewBox=\"0 0 400 100\" fill=\"#f7f8f8\" size=\"22\" color=\"#f7f8f8\" aria-label=\"Linear\"><path d=\"M12.927 16.371a1.47 1.47 0 0 0 .061 2.027l68.595 68.594c.555.555 1.446.59 2.026.062 10.058-9.152 16.372-22.348 16.372-37.018C99.98 22.402 77.579 0 49.945 0c-14.67 0-27.866 6.313-37.018 16.371M4.353 29.39a1.47 1.47 0 0 0 .309 1.648L68.943 95.32c.434.434 1.09.562 1.648.308a50 50 0 0 0 4.335-2.227c.834-.482.962-1.62.28-2.3L8.882 24.773c-.68-.68-1.818-.553-2.3.281a50 50 0 0 0-2.228 4.334m-3.9 18.407a1.48 1.48 0 0 1-.432-1.14q.2-2.986.74-5.866c.215-1.15 1.62-1.55 2.448-.722l56.703 56.704c.828.827.429 2.233-.722 2.448a50 50 0 0 1-5.865.74 1.48 1.48 0 0 1-1.14-.433zm3.48 13.963c-1.033-1.033-2.7-.143-2.322 1.268C6.221 80.22 19.761 93.76 36.954 98.37c1.41.379 2.3-1.289 1.268-2.322z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M201.602 27.536c3.587 0 6.494-2.918 6.494-6.518s-2.907-6.517-6.494-6.517-6.493 2.918-6.493 6.518 2.907 6.517 6.493 6.517m-55.621 56.84v-69.87h11.54v59.648h31.115v10.223zm82.136-28.511v28.51h-11.166V34.857h11.026v8.487l.14-.094q1.682-3.986 5.42-6.659 3.737-2.72 9.531-2.72 5.139 0 9.344 2.299 4.204 2.25 6.727 6.611 2.523 4.362 2.523 10.692v30.903h-11.166V55.02q0-5.628-2.99-8.535-2.943-2.954-7.896-2.954-3.177 0-5.793 1.313t-4.158 4.032-1.542 6.988M329.222 83.53q3.831 1.642 8.783 1.642 4.065 0 6.961-1.032 2.898-1.078 4.766-2.86 1.915-1.782 3.037-3.893h.187v6.988h10.699V50.283q0-3.61-1.402-6.612-1.401-3-4.065-5.205-2.616-2.205-6.354-3.376-3.737-1.22-8.409-1.22-6.4 0-11.073 2.205-4.625 2.157-7.242 5.814t-2.85 8.254h10.793a7.15 7.15 0 0 1 1.495-3.846q1.308-1.687 3.551-2.626 2.242-.984 5.186-.984t4.999.984q2.102.986 3.223 2.673 1.122 1.689 1.122 3.94v.375q0 1.687-1.168 2.485-1.122.797-3.831 1.172-2.664.375-7.289.891a59 59 0 0 0-7.288 1.266q-3.504.844-6.261 2.486a12.25 12.25 0 0 0-4.298 4.36q-1.588 2.72-1.588 6.988 0 4.923 2.242 8.253 2.243 3.282 6.074 4.97m18.081-8.3q-2.71 1.454-6.681 1.454-4.019 0-6.401-1.688-2.383-1.736-2.383-4.736 0-2.345 1.308-3.799 1.356-1.454 3.551-2.297t4.765-1.173q1.869-.281 3.645-.562 1.775-.329 3.317-.61 1.542-.329 2.616-.657 1.122-.328 1.635-.703v5.533q0 2.908-1.355 5.346-1.308 2.392-4.017 3.892m26.094 9.145v-49.52h10.745v8.16h.141q1.354-4.22 4.251-6.425 2.943-2.25 7.709-2.25 1.169 0 2.102.093.982.048 1.636.094V44.61a41 41 0 0 0-2.149-.234 36 36 0 0 0-3.271-.14q-2.756 0-5.046 1.265-2.29 1.267-3.644 3.892-1.308 2.58-1.308 6.518v28.465zm-177.401 0v-49.52h11.166v49.52zm84.238-2.204q5.373 3.33 12.755 3.329 5.7 0 10.372-2.063 4.719-2.11 7.849-5.768 3.13-3.705 4.065-8.535h-10.512a10.1 10.1 0 0 1-2.29 3.892q-1.541 1.642-3.877 2.58-2.337.937-5.42.937-4.158 0-7.148-1.875-2.943-1.876-4.485-5.205-1.4-3.065-1.529-6.94h35.915V59.52q0-5.721-1.682-10.41-1.682-4.735-4.766-8.16-3.082-3.47-7.428-5.345-4.298-1.875-9.578-1.876-6.867 0-12.147 3.33t-8.27 9.19-2.99 13.412q0 7.503 2.897 13.364 2.897 5.815 8.269 9.145m23.501-32.779q-1.542-3.189-4.392-4.923-2.85-1.736-6.728-1.736-3.831 0-6.681 1.736-2.802 1.734-4.391 4.923-1.134 2.31-1.434 5.252h25.059q-.3-2.942-1.433-5.252\"></path></svg>",
+      "width": 88,
+      "height": 22,
+      "variant": "dark",
+      "confidence": 0.96,
+      "evidence": [
+        {
+          "source": "https://linear.app/",
+          "method": "html",
+          "selector": "li.TZTsQG_logoItem.TZTsQG_item > div > a.TZTsQG_logoLink.I_mUeq_root > svg",
+          "detail": "Chosen because it sits in the header, is named logo, is 25px from the top"
+        }
+      ]
+    },
+    "variants": [],
+    "favicon": {
+      "kind": "favicon",
+      "url": "https://linear.app/static/favicon.svg?v=2",
+      "format": "svg",
+      "width": null,
+      "height": null,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://linear.app/",
+          "method": "meta-tag",
+          "detail": "<link rel=\"icon\">"
+        }
+      ]
+    },
+    "appleTouchIcon": {
+      "kind": "apple-touch-icon",
+      "url": "https://linear.app/static/apple-touch-icon.png?v=2",
+      "format": "png",
+      "width": 180,
+      "height": 180,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://linear.app/",
+          "method": "meta-tag",
+          "detail": "<link rel=\"apple-touch-icon\">"
+        }
+      ]
+    },
+    "ogImage": {
+      "kind": "og-image",
+      "url": "https://linear.app/api/og/main?title=Linear&v=4",
+      "format": "unknown",
+      "width": null,
+      "height": null,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://linear.app/",
+          "method": "meta-tag",
+          "detail": "og:image meta"
+        }
+      ]
+    }
+  },
+  "voice": {
+    "source": "heuristic",
+    "summary": null,
+    "traits": [],
+    "do": [],
+    "dont": [],
+    "vocabulary": {
+      "prefer": [
+        "product",
+        "teams",
+        "product development",
+        "building",
+        "development",
+        "agents",
+        "planning",
+        "products",
+        "product tool",
+        "team"
+      ],
+      "avoid": []
+    },
+    "sentenceStyle": {
+      "avgWords": 7.3,
+      "person": "mixed",
+      "readingGrade": 7.4,
+      "headlineCase": "sentence",
+      "notes": null
+    },
+    "examples": [
+      {
+        "quote": "The product development system for teams and agents",
+        "source": "https://linear.app/"
+      },
+      {
+        "quote": "A new species of product tool. Purpose-built for modern teams with AI workflows at its core, Linear sets a new standard for planning and building products.",
+        "source": "https://linear.app/"
+      },
+      {
+        "quote": "Purpose-built for planning and building products. Designed for the AI era.",
+        "source": "https://linear.app/"
+      }
+    ],
+    "rewrite": null,
+    "confidence": 0.45
+  },
+  "visual": {
+    "source": "heuristic",
+    "imagery": null,
+    "density": "dense",
+    "cornerRadius": {
+      "px": 8,
+      "style": "soft"
+    },
+    "shadows": "subtle",
+    "gradients": true,
+    "iconography": null,
+    "motifs": [],
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "source": "https://linear.app/",
+        "method": "computed-style",
+        "selector": "button#base-ui-_r_u_",
+        "detail": "border-radius: 8px"
+      },
+      {
+        "source": "https://linear.app/",
+        "method": "computed-style",
+        "selector": "li.TZTsQG_rightSideWrapper > ul.TZTsQG_buttons > li.TZTsQG_buttonItem.TZTsQG_item > a.I_mUeq_root",
+        "detail": "box-shadow: rgba(0, 0, 0, 0) 0px 8px 2px 0px, rgba(0, 0, 0, 0.01) 0px 5px 2px 0px, rgba(0, 0"
+      }
+    ]
+  },
+  "meta": {
+    "generator": "brandkit@0.1.0",
+    "fetcher": "playwright",
+    "durationMs": 13,
+    "partial": false,
+    "skipped": [
+      {
+        "section": "voice",
+        "reason": "no model configured (set ANTHROPIC_API_KEY)"
+      },
+      {
+        "section": "visual",
+        "reason": "no screenshot (fetcher does not render pages)"
+      }
+    ],
+    "warnings": [],
+    "cost": {
+      "usd": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "modelCalls": 0,
+      "cached": false
+    },
+    "model": null
+  }
+}

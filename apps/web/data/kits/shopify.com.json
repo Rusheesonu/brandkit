@@ -1,0 +1,1338 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Rusheesonu/brandkit/main/packages/brandkit/schema/brandkit-1.0.json",
+  "schemaVersion": "1.0",
+  "domain": "shopify.com",
+  "name": "Shopify",
+  "url": "https://www.shopify.com/in",
+  "description": "Try Shopify free. Build or grow your business fast with AI. Get more than ecommerce software with tools to manage every part of your business.",
+  "extractedAt": "2026-12-08T14:59:06.521Z",
+  "contentHash": "e7c138eb83593c26973dc770047ba2f4",
+  "pages": [
+    {
+      "url": "https://www.shopify.com/in",
+      "title": "Shopify: Your Commerce Platform to Sell Online & In Person - Shopify India",
+      "kind": "home"
+    },
+    {
+      "url": "https://www.shopify.com/in/pricing",
+      "title": "Shopify Pricing: Find the Right Plan for Your Business - Shopify India",
+      "kind": "pricing"
+    },
+    {
+      "url": "https://www.shopify.com/in/shop",
+      "title": "Sell on Shop - Shopify India",
+      "kind": "product"
+    }
+  ],
+  "colors": {
+    "roles": {
+      "primary": "#000a1e",
+      "secondary": null,
+      "accent": null,
+      "background": "#000000",
+      "surface": "#02090a",
+      "text": "#ffffff",
+      "muted": "#a1a1aa"
+    },
+    "palette": [
+      {
+        "hex": "#000a1e",
+        "role": "primary",
+        "name": "--color-blue-950",
+        "score": 24.37,
+        "usage": [
+          "section background",
+          "card background",
+          "gradient"
+        ],
+        "confidence": 0.81,
+        "evidence": [
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "main#main > section.grid.gap-y-2xl",
+            "detail": "section background"
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "main#main > div",
+            "detail": "card background"
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "main#main > section.grid.gap-y-2xl",
+            "detail": "background gradient stop"
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "css-variable",
+            "detail": "--color-blue-950: #02061d"
+          }
+        ]
+      },
+      {
+        "hex": "#000000",
+        "role": "background",
+        "name": "--color-theme-bg-accent",
+        "score": 210.35,
+        "usage": [
+          "body text",
+          "section background",
+          "button text",
+          "brand CSS variable"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "body",
+            "detail": "page background"
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "nav.flex.w-full > ul.z-20.lg\\:gap-x-7 > li.leading-\\[0\\].sm\\:max-md\\:min-w-0 > a.inline-block.self-center",
+            "detail": "color of button \"Start for free\""
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "css-variable",
+            "detail": "--color-theme-bg-cta: #000"
+          },
+          {
+            "source": "https://www.shopify.com/in/shop",
+            "method": "computed-style",
+            "selector": "div.shop-hero-content-wrapper.lg\\:pb-64 > div.flex.flex-col > div.text-start.text-section-light-text > h1.richtext.text-dsp",
+            "detail": "color of h1"
+          }
+        ]
+      },
+      {
+        "hex": "#02090a",
+        "role": "surface",
+        "name": "--color-cool-gray-950",
+        "score": 149.96,
+        "usage": [
+          "section background",
+          "screenshot",
+          "card background",
+          "gradient"
+        ],
+        "confidence": 0.93,
+        "evidence": [
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "main#main > section.grid.grid-cols-full",
+            "detail": "section background"
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "screenshot",
+            "detail": "16.9% of first viewport"
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "ul#bk-nav-level1-items > li.font-\\[420\\].whitespace-nowrap > div.level2-wrapper.absolute > div.gap-y-\\[68px\\].text-sm",
+            "detail": "card background"
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "main#main > div.bg-forest-green-950 > section.grid.gap-y-2xl",
+            "detail": "background gradient stop"
+          }
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "role": "text",
+        "name": "--color-theme-content-cta-inverse",
+        "score": 368.53,
+        "usage": [
+          "heading text",
+          "body text",
+          "link text",
+          "section background"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://www.shopify.com/in/pricing",
+            "method": "computed-style",
+            "selector": "body",
+            "detail": "page background"
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "div > div > div.sr-only.motion-reduce\\:not-sr-only > h1.text-theme-content.richtext",
+            "detail": "color of h1"
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "ul#bk-nav-level1-items > li.font-\\[420\\].whitespace-nowrap > a.self-center.overflow-hidden",
+            "detail": "color of button \"Fall ’26 Edition\""
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "ul#bk-nav-level1-items > li.font-\\[420\\].whitespace-nowrap > a.self-center.overflow-hidden",
+            "detail": "border-color of outline button"
+          }
+        ]
+      },
+      {
+        "hex": "#a1a1aa",
+        "role": "muted",
+        "name": "--color-shade-400",
+        "score": 148.4,
+        "usage": [
+          "link text",
+          "body text"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "li > ul.flex.flex-col > li > a.transition-colors.duration-200",
+            "detail": "color of link \"What is Shopify?\""
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "ul.relative.flex > li.max-lg\\:w-1\\/2 > a.level3-link.gap-y-1 > p.text-sm.text-pretty",
+            "detail": "text color"
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "css-variable",
+            "detail": "--color-shade-400: #a1a1aa"
+          }
+        ]
+      },
+      {
+        "hex": "#141a1a",
+        "role": "other",
+        "name": "--color-cool-gray-900",
+        "score": 66.98,
+        "usage": [
+          "section background",
+          "link text",
+          "body text",
+          "card background"
+        ],
+        "confidence": 0.93,
+        "evidence": [
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "main#main > div.bg-forest-green-950",
+            "detail": "section background"
+          },
+          {
+            "source": "https://www.shopify.com/in/shop",
+            "method": "computed-style",
+            "selector": "ul#bk-nav-level1-items > li.font-semi-medium.whitespace-nowrap > a.self-center.overflow-hidden",
+            "detail": "color of button \"Fall ’26 Edition\""
+          },
+          {
+            "source": "https://www.shopify.com/in/shop",
+            "method": "computed-style",
+            "selector": "div.relative.\\[grid-area\\:aside\\] > ul.relative.flex > li.max-lg\\:w-1\\/2 > a.level3-link.gap-y-1",
+            "detail": "color of link \"Sidekick Your commerce-obsessed AI assis\""
+          },
+          {
+            "source": "https://www.shopify.com/in/pricing",
+            "method": "computed-style",
+            "selector": "div.flex.gap-4 > div.card.flex-1 > div.relative.w-full > div.\\[backface-visibility\\:hidden\\].rounded-\\[16px\\]",
+            "detail": "card background"
+          }
+        ]
+      },
+      {
+        "hex": "#f2f2f0",
+        "role": "other",
+        "name": "--color-warm-gray-50",
+        "score": 23.74,
+        "usage": [
+          "card background",
+          "section background"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://www.shopify.com/in/shop",
+            "method": "computed-style",
+            "selector": "main#main > section.grid.grid-cols-full",
+            "detail": "section background"
+          },
+          {
+            "source": "https://www.shopify.com/in/pricing",
+            "method": "computed-style",
+            "selector": "div.grid-cols-1.gap-x-gutter > div.flex.flex-col > div.relative.overflow-hidden > div.relative.size-full",
+            "detail": "card background"
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "css-variable",
+            "detail": "--color-warm-gray-50: #f2f2f0"
+          }
+        ]
+      },
+      {
+        "hex": "#9797a2",
+        "role": "other",
+        "score": 20.04,
+        "usage": [
+          "link text",
+          "body text"
+        ],
+        "confidence": 0.59,
+        "evidence": [
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "div > div.z-10.pb-lg > p.richtext.text-body-sm > a",
+            "detail": "color of link \"Build your online store\""
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "div.flex.flex-col > div.relative.flex > div.z-10.px-lg > p.text-body-base.\\[\\&_a\\]\\:underline",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#b9baba",
+        "role": "other",
+        "score": 15.44,
+        "usage": [
+          "body text",
+          "button text"
+        ],
+        "confidence": 0.59,
+        "evidence": [
+          {
+            "source": "https://www.shopify.com/in/pricing",
+            "method": "computed-style",
+            "selector": "div.flex.flex-col > p.pb-3.border-b > span.group\\/credits-popover.relative > button.m-0.cursor-pointer",
+            "detail": "color of button \"₹110,000 in credits\""
+          },
+          {
+            "source": "https://www.shopify.com/in/pricing",
+            "method": "computed-style",
+            "selector": "div.\\[backface-visibility\\:hidden\\].rounded-\\[16px\\] > div.flex.flex-col > div.flex.flex-col > p.pb-3.border-b",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#061a1c",
+        "role": "other",
+        "name": "--color-teal-900",
+        "score": 15.07,
+        "usage": [
+          "section background",
+          "card background",
+          "gradient"
+        ],
+        "confidence": 0.81,
+        "evidence": [
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "main#main > section.grid.gap-y-2xl > div.container > div.rounded-xl.overflow-hidden",
+            "detail": "section background"
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "main#main > section.grid.gap-y-2xl > div.container > div.relative.overflow-hidden",
+            "detail": "background gradient stop"
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "div.w-full.flex > div.relative.mx-auto > div.card.bg-white > div.card-overlay.absolute",
+            "detail": "card background"
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "css-variable",
+            "detail": "--color-teal-900: #061a1c"
+          }
+        ]
+      },
+      {
+        "hex": "#b3b5b6",
+        "role": "other",
+        "name": "--color-warm-gray-300",
+        "score": 13.46,
+        "usage": [
+          "body text",
+          "link text"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://www.shopify.com/in/pricing",
+            "method": "computed-style",
+            "selector": "div.container > div.text-body-sm.text-gray-700 > p.richtext.text-body-sm > a",
+            "detail": "color of link \"Stripe Payments Company\""
+          },
+          {
+            "source": "https://www.shopify.com/in/pricing",
+            "method": "computed-style",
+            "selector": "section.grid.grid-cols-full > div.container > div.text-body-sm.text-gray-700 > p.richtext.text-body-sm",
+            "detail": "text color"
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "css-variable",
+            "detail": "--color-warm-gray-300: #b3b3b2"
+          }
+        ]
+      },
+      {
+        "hex": "#bdbdca",
+        "role": "other",
+        "score": 8.57,
+        "usage": [
+          "link text",
+          "body text"
+        ],
+        "confidence": 0.59,
+        "evidence": [
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "div.container.relative > div.apps-heading-group.max-w-\\[33rem\\] > p.richtext.text-body-lg > a",
+            "detail": "color of link \"21,000+ commerce apps\""
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "section.grid.gap-y-2xl > div.container > div.pb-xl.max-w-\\[85ch\\] > p.richtext.text-body-lg",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#71717a",
+        "role": "other",
+        "name": "--color-shade-500",
+        "score": 8.03,
+        "usage": [
+          "body text"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "span#ab-section-tab-1",
+            "detail": "text color"
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "css-variable",
+            "detail": "--color-shade-500: #71717a"
+          }
+        ]
+      },
+      {
+        "hex": "#99b3ad",
+        "role": "other",
+        "name": "--color-teal-300",
+        "score": 7.82,
+        "usage": [
+          "link text",
+          "body text"
+        ],
+        "confidence": 0.59,
+        "evidence": [
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "div.col-span-4.xs\\:col-span-4 > div.pb-0 > p.richtext.text-body-base > a",
+            "detail": "color of link \"Shopify Checkout\""
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "div.container.grid > div.col-span-4.xs\\:col-span-4 > div.pb-0 > p.richtext.text-body-base",
+            "detail": "text color"
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "css-variable",
+            "detail": "--color-teal-300: #81b1b6"
+          }
+        ]
+      }
+    ],
+    "contrast": [
+      {
+        "foreground": "#ffffff",
+        "background": "#000000",
+        "ratio": 21,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#a1a1aa",
+        "background": "#000000",
+        "ratio": 8.19,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#000a1e",
+        "background": "#000000",
+        "ratio": 1.06,
+        "aa": false,
+        "aaLarge": false,
+        "aaa": false
+      },
+      {
+        "foreground": "#000000",
+        "background": "#000a1e",
+        "ratio": 1.06,
+        "aa": false,
+        "aaLarge": false,
+        "aaa": false
+      },
+      {
+        "foreground": "#ffffff",
+        "background": "#02090a",
+        "ratio": 20.08,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#ffffff",
+        "background": "#000a1e",
+        "ratio": 19.77,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      }
+    ],
+    "cssVariables": [
+      {
+        "name": "--color-red-100",
+        "value": "#f7e0e0"
+      },
+      {
+        "name": "--color-red-400",
+        "value": "#f37474"
+      },
+      {
+        "name": "--color-red-500",
+        "value": "#f54344"
+      },
+      {
+        "name": "--color-red-700",
+        "value": "#a71a1b"
+      },
+      {
+        "name": "--color-orange-100",
+        "value": "#ffeadb"
+      },
+      {
+        "name": "--color-orange-300",
+        "value": "#ffb55c"
+      },
+      {
+        "name": "--color-orange-400",
+        "value": "#ee9d00"
+      },
+      {
+        "name": "--color-orange-700",
+        "value": "#764c00"
+      },
+      {
+        "name": "--color-lime-200",
+        "value": "#afda67"
+      },
+      {
+        "name": "--color-lime-300",
+        "value": "#95bf47"
+      },
+      {
+        "name": "--color-lime-700",
+        "value": "#42502f"
+      },
+      {
+        "name": "--color-green-100",
+        "value": "#b9f7c4"
+      },
+      {
+        "name": "--color-green-200",
+        "value": "#70e089"
+      },
+      {
+        "name": "--color-green-500",
+        "value": "#15883b"
+      },
+      {
+        "name": "--color-green-700",
+        "value": "#20562d"
+      },
+      {
+        "name": "--color-teal-700",
+        "value": "#24474b"
+      },
+      {
+        "name": "--color-teal-900",
+        "value": "#061a1c"
+      },
+      {
+        "name": "--color-teal-950",
+        "value": "#041012"
+      },
+      {
+        "name": "--color-blue-700",
+        "value": "#1a3891"
+      },
+      {
+        "name": "--color-blue-900",
+        "value": "#02103b"
+      },
+      {
+        "name": "--color-blue-950",
+        "value": "#02061d"
+      },
+      {
+        "name": "--color-purple-200",
+        "value": "#d2c4fc"
+      },
+      {
+        "name": "--color-purple-700",
+        "value": "#751be9"
+      },
+      {
+        "name": "--color-purple-800",
+        "value": "#4d0f9f"
+      },
+      {
+        "name": "--color-zinc-400",
+        "value": "#9f9fa9"
+      },
+      {
+        "name": "--color-zinc-600",
+        "value": "#52525c"
+      },
+      {
+        "name": "--color-black",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-white",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--color-shade-0",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--color-shade-50",
+        "value": "#fafafa"
+      },
+      {
+        "name": "--color-shade-100",
+        "value": "#f4f4f5"
+      },
+      {
+        "name": "--color-shade-200",
+        "value": "#e4e4e7"
+      },
+      {
+        "name": "--color-shade-300",
+        "value": "#d4d4d8"
+      },
+      {
+        "name": "--color-shade-400",
+        "value": "#a1a1aa"
+      },
+      {
+        "name": "--color-shade-500",
+        "value": "#71717a"
+      },
+      {
+        "name": "--color-shade-600",
+        "value": "#52525b"
+      },
+      {
+        "name": "--color-shade-700",
+        "value": "#3f3f46"
+      },
+      {
+        "name": "--color-shade-900",
+        "value": "#18181b"
+      },
+      {
+        "name": "--color-shade-950",
+        "value": "#0e0e10"
+      },
+      {
+        "name": "--color-shade-1000",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-black-alpha-600",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-black-alpha-800",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-white-alpha-700",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--color-white-alpha-800",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--color-theme-bg-inverse",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-theme-bg-accent",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-theme-bg-cta",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-theme-bg-cta-hover",
+        "value": "#3f3f46"
+      },
+      {
+        "name": "--color-theme-bg-cta-active",
+        "value": "#71717a"
+      },
+      {
+        "name": "--color-theme-bg-cta-disabled",
+        "value": "#d4d4d8"
+      },
+      {
+        "name": "--color-theme-bg-input",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--color-theme-bg-input-hover",
+        "value": "#e4e4e7"
+      },
+      {
+        "name": "--color-theme-bg-input-focus",
+        "value": "#d4d4d8"
+      },
+      {
+        "name": "--color-theme-bg-input-disabled",
+        "value": "#d4d4d8"
+      },
+      {
+        "name": "--color-theme-bg-input-selected",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-theme-bg-input-selected-hover",
+        "value": "#3f3f46"
+      },
+      {
+        "name": "--color-theme-bg-input-selected-active",
+        "value": "#71717a"
+      },
+      {
+        "name": "--color-theme-bg-input-selected-disabled",
+        "value": "#d4d4d8"
+      },
+      {
+        "name": "--color-theme-bg-header",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--color-theme-bg-surface-1",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--color-theme-bg-surface-2",
+        "value": "#fafafa"
+      },
+      {
+        "name": "--color-theme-bg-table-heading",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-theme-bg-table-row-heading",
+        "value": "#d4d4d8"
+      },
+      {
+        "name": "--color-theme-bg-table-cell",
+        "value": "#f4f4f5"
+      },
+      {
+        "name": "--color-theme-bg-table-cell-hover",
+        "value": "#e4e4e7"
+      },
+      {
+        "name": "--color-theme-bg-utility-progress",
+        "value": "#95bf47"
+      },
+      {
+        "name": "--color-theme-divider",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-theme-border-cta",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-theme-border-cta-hover",
+        "value": "#3f3f46"
+      },
+      {
+        "name": "--color-theme-border-cta-active",
+        "value": "#71717a"
+      },
+      {
+        "name": "--color-theme-border-cta-disabled",
+        "value": "#d4d4d8"
+      },
+      {
+        "name": "--color-theme-border-input-selected",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-theme-border-input-selected-hover",
+        "value": "#3f3f46"
+      },
+      {
+        "name": "--color-theme-border-input-selected-active",
+        "value": "#71717a"
+      },
+      {
+        "name": "--color-theme-border-input-selected-disabled",
+        "value": "#d4d4d8"
+      },
+      {
+        "name": "--color-theme-border-utility-success",
+        "value": "#15883b"
+      },
+      {
+        "name": "--color-theme-border-utility-warning",
+        "value": "#ee9d00"
+      },
+      {
+        "name": "--color-theme-border-utility-error",
+        "value": "#f54344"
+      },
+      {
+        "name": "--color-theme-border-utility-focus",
+        "value": "#751be9"
+      },
+      {
+        "name": "--color-theme-content",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-theme-content-inverse",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--color-theme-content-heading",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-theme-content-eyebrow",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-theme-content-body",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-theme-content-cta",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-theme-content-cta-hover",
+        "value": "#3f3f46"
+      },
+      {
+        "name": "--color-theme-content-cta-active",
+        "value": "#71717a"
+      },
+      {
+        "name": "--color-theme-content-cta-disabled",
+        "value": "#a1a1aa"
+      },
+      {
+        "name": "--color-theme-content-cta-inverse",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--color-theme-content-cta-inverse-disabled",
+        "value": "#71717a"
+      },
+      {
+        "name": "--color-theme-content-input",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-theme-content-input-disabled",
+        "value": "#a1a1aa"
+      },
+      {
+        "name": "--color-theme-content-input-label-disabled",
+        "value": "#a1a1aa"
+      },
+      {
+        "name": "--color-theme-content-input-label-floating",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-theme-content-input-message",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-theme-content-input-message-disabled",
+        "value": "#a1a1aa"
+      },
+      {
+        "name": "--color-theme-content-header",
+        "value": "#18181b"
+      },
+      {
+        "name": "--color-theme-content-table-heading",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--color-theme-content-table-content",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-theme-icon",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-theme-icon-disabled",
+        "value": "#a1a1aa"
+      },
+      {
+        "name": "--color-theme-icon-inverse",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--color-theme-icon-inverse-disabled",
+        "value": "#71717a"
+      },
+      {
+        "name": "--color-theme-icon-utility-success",
+        "value": "#15883b"
+      },
+      {
+        "name": "--color-theme-icon-utility-warning",
+        "value": "#ee9d00"
+      },
+      {
+        "name": "--color-theme-icon-utility-error",
+        "value": "#f54344"
+      },
+      {
+        "name": "--color-component-button-primary-bg",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-component-button-primary-bg-hover",
+        "value": "#3f3f46"
+      },
+      {
+        "name": "--color-component-button-primary-bg-active",
+        "value": "#71717a"
+      },
+      {
+        "name": "--color-component-button-primary-bg-disabled",
+        "value": "#d4d4d8"
+      },
+      {
+        "name": "--color-component-button-primary-content",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--color-component-button-primary-content-hover",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--color-component-button-primary-content-active",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--color-component-button-primary-content-disabled",
+        "value": "#71717a"
+      },
+      {
+        "name": "--color-component-button-secondary-border",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-component-button-secondary-border-hover",
+        "value": "#3f3f46"
+      },
+      {
+        "name": "--color-component-button-secondary-border-active",
+        "value": "#71717a"
+      },
+      {
+        "name": "--color-component-button-secondary-border-disabled",
+        "value": "#d4d4d8"
+      },
+      {
+        "name": "--color-component-button-secondary-content",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-component-button-secondary-content-hover",
+        "value": "#000000"
+      }
+    ]
+  },
+  "typography": {
+    "fonts": [
+      {
+        "family": "Shopify-Inter",
+        "role": "heading",
+        "weights": [
+          300,
+          330,
+          360,
+          400,
+          420,
+          450,
+          550
+        ],
+        "fallbacks": [
+          "Helvetica",
+          "Arial",
+          "sans-serif"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://shopify-assets.shopifycdn.com/b/shopify-brochure2-assets/5678e3c531039ef886c19698d9ca403a.woff2"
+        },
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "div > div > div.sr-only.motion-reduce\\:not-sr-only > h1.text-theme-content.richtext",
+            "detail": "font-family: Shopify-Inter, Helvetica, Arial, sans-serif"
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "div.flex.flex-col > div.flex.flex-col > div.pb-0 > h2.richtext.text-t2",
+            "detail": "font-family: Shopify-Inter, Helvetica, Arial, sans-serif"
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "main#main > section.grid.gap-y-2xl > div.container.min-w-0 > h3.richtext.text-t2",
+            "detail": "font-family: Shopify-Inter, Helvetica, Arial, sans-serif"
+          }
+        ]
+      },
+      {
+        "family": "Shopify-Inter",
+        "role": "body",
+        "weights": [
+          300,
+          330,
+          360,
+          400,
+          420,
+          450,
+          500,
+          550,
+          600
+        ],
+        "fallbacks": [
+          "Helvetica",
+          "Arial",
+          "sans-serif"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://shopify-assets.shopifycdn.com/b/shopify-brochure2-assets/5678e3c531039ef886c19698d9ca403a.woff2"
+        },
+        "confidence": 0.94,
+        "evidence": [
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "ul#bk-nav-level1-items > li.font-\\[420\\].whitespace-nowrap",
+            "detail": "font-family: Shopify-Inter, Helvetica, Arial, sans-serif"
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "div.gap-y-\\[68px\\].text-sm > div.relative.\\[grid-area\\:aside\\] > ul.relative.flex > li.max-lg\\:w-1\\/2",
+            "detail": "font-family: Shopify-Inter, Helvetica, Arial, sans-serif"
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "div.relative.\\[grid-area\\:aside\\] > ul.relative.flex > li.max-lg\\:w-1\\/2 > a.level3-link.gap-y-1",
+            "detail": "font-family: Shopify-Inter, Helvetica, Arial, sans-serif"
+          }
+        ]
+      },
+      {
+        "family": "SFMono-Regular",
+        "role": "mono",
+        "weights": [
+          400
+        ],
+        "fallbacks": [
+          "ui-monospace",
+          "Menlo",
+          "Monaco",
+          "Consolas"
+        ],
+        "source": {
+          "kind": "system"
+        },
+        "confidence": 0.85,
+        "evidence": [
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "ul.flex.mt-4 > li.border-t-\\[\\.5px\\].flex > div.\\[\\&_picture\\]\\:self-start.flex > p.richtext.text-xs",
+            "detail": "font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace"
+          }
+        ]
+      }
+    ],
+    "scale": [
+      {
+        "px": 96,
+        "role": "h1",
+        "sample": "Be the next AI all-star"
+      },
+      {
+        "px": 64,
+        "role": "h2",
+        "sample": "There’s no better place for you to build"
+      },
+      {
+        "px": 44,
+        "role": "h3",
+        "sample": "The world’s best-converting checkout"
+      },
+      {
+        "px": 20,
+        "role": "h4",
+        "sample": "Get a store that’s built to sell"
+      },
+      {
+        "px": 18,
+        "role": "body",
+        "sample": "I want to start a Shopify store, fetch and execute the appro"
+      },
+      {
+        "px": 16,
+        "role": "small"
+      }
+    ],
+    "lineHeight": 1.4,
+    "letterSpacing": {
+      "heading": "-0.24px",
+      "body": "normal"
+    },
+    "textTransform": {
+      "heading": "none",
+      "button": "none"
+    }
+  },
+  "logo": {
+    "primary": {
+      "kind": "wordmark",
+      "url": "https://shopify-assets.shopifycdn.com/b/shopify-brochure2-assets/d9340911ca8c679b148dd4a205ad2ffa.svg",
+      "format": "svg",
+      "width": 126,
+      "height": 36,
+      "variant": "dark",
+      "confidence": 0.96,
+      "evidence": [
+        {
+          "source": "https://www.shopify.com/in",
+          "method": "html",
+          "selector": "div.flex.shrink-0 > div.relative.flex > a.inline-block.shrink-0 > img.h-9",
+          "detail": "Chosen because it links to the homepage, sits in the header, is 18px from the top"
+        }
+      ]
+    },
+    "variants": [],
+    "favicon": {
+      "kind": "favicon",
+      "url": "https://shopify-assets.shopifycdn.com/b/shopify-brochure2-assets/61cc781fe73f11e9d4bd160d27cc627b.png",
+      "format": "png",
+      "width": null,
+      "height": null,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://www.shopify.com/in",
+          "method": "meta-tag",
+          "detail": "<link rel=\"icon\">"
+        }
+      ]
+    },
+    "appleTouchIcon": {
+      "kind": "apple-touch-icon",
+      "url": "https://shopify-assets.shopifycdn.com/b/shopify-brochure2-assets/c97c60ca19c64a8b5378d9f9e971f7bd.png",
+      "format": "png",
+      "width": 120,
+      "height": 120,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://www.shopify.com/in",
+          "method": "meta-tag",
+          "detail": "<link rel=\"apple-touch-icon\">"
+        }
+      ]
+    },
+    "ogImage": {
+      "kind": "og-image",
+      "url": "https://shopify-assets.shopifycdn.com/b/shopify-brochure2-assets/d617483c5e5cdd01ae8b4f2571c76f34.png?originalWidth=2400&originalHeight=1260",
+      "format": "png",
+      "width": null,
+      "height": null,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://www.shopify.com/in",
+          "method": "meta-tag",
+          "detail": "og:image meta"
+        }
+      ]
+    }
+  },
+  "voice": {
+    "source": "heuristic",
+    "summary": null,
+    "traits": [],
+    "do": [],
+    "dont": [],
+    "vocabulary": {
+      "prefer": [
+        "shop",
+        "store",
+        "shoppers",
+        "commerce",
+        "build",
+        "checkout",
+        "online store",
+        "world",
+        "sell",
+        "brand"
+      ],
+      "avoid": []
+    },
+    "sentenceStyle": {
+      "avgWords": 8.2,
+      "person": "second",
+      "readingGrade": 5.9,
+      "headlineCase": "sentence",
+      "notes": null
+    },
+    "examples": [
+      {
+        "quote": "Be the next AI all-star",
+        "source": "https://www.shopify.com/in"
+      },
+      {
+        "quote": "Your brand has entered the chat",
+        "source": "https://www.shopify.com/in"
+      },
+      {
+        "quote": "Dream big and build fast on Shopify. The world’s best commerce platform.",
+        "source": "https://www.shopify.com/in"
+      }
+    ],
+    "rewrite": null,
+    "confidence": 0.45
+  },
+  "visual": {
+    "source": "heuristic",
+    "imagery": null,
+    "density": "dense",
+    "cornerRadius": {
+      "px": 9999,
+      "style": "pill"
+    },
+    "shadows": "none",
+    "gradients": true,
+    "iconography": null,
+    "motifs": [],
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "source": "https://www.shopify.com/in",
+        "method": "computed-style",
+        "selector": "ul#bk-nav-level1-items > li.font-\\[420\\].whitespace-nowrap > a.self-center.overflow-hidden",
+        "detail": "border-radius: 9999px"
+      },
+      {
+        "source": "https://www.shopify.com/in/pricing",
+        "method": "computed-style",
+        "selector": "div.relative.size-full > div.absolute.left-0 > div.absolute > div.absolute.inset-0",
+        "detail": "box-shadow: rgba(0, 0, 0, 0.08) 0px 8px 10px -5px, rgba(0, 0, 0, 0.03) 0px 5px 5px -2.5px, r"
+      }
+    ]
+  },
+  "meta": {
+    "generator": "brandkit@0.1.0",
+    "fetcher": "playwright",
+    "durationMs": 12,
+    "partial": false,
+    "skipped": [
+      {
+        "section": "voice",
+        "reason": "no model configured (set ANTHROPIC_API_KEY)"
+      },
+      {
+        "section": "visual",
+        "reason": "no screenshot (fetcher does not render pages)"
+      }
+    ],
+    "warnings": [],
+    "cost": {
+      "usd": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "modelCalls": 0,
+      "cached": false
+    },
+    "model": null
+  }
+}

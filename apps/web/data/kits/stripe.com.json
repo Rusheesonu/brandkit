@@ -1,0 +1,1418 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Rusheesonu/brandkit/main/packages/brandkit/schema/brandkit-1.0.json",
+  "schemaVersion": "1.0",
+  "domain": "stripe.com",
+  "name": "Stripe",
+  "url": "https://stripe.com/in",
+  "description": "Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models and manage money movement.",
+  "extractedAt": "2026-12-08T14:59:06.406Z",
+  "contentHash": "0a0a26a857cd51f818156159d0782d00",
+  "pages": [
+    {
+      "url": "https://stripe.com/in",
+      "title": "Stripe | Financial Infrastructure to Grow Your Revenue",
+      "kind": "home"
+    },
+    {
+      "url": "https://stripe.com/in/about",
+      "title": "About Us | Stripe",
+      "kind": "about"
+    },
+    {
+      "url": "https://stripe.com/in/pricing",
+      "title": "Pricing & Fees",
+      "kind": "pricing"
+    },
+    {
+      "url": "https://stripe.com/in/products",
+      "title": "Stripe Products and Features | Stripe",
+      "kind": "product"
+    }
+  ],
+  "colors": {
+    "roles": {
+      "primary": "#533afd",
+      "secondary": "#81b81a",
+      "accent": "#b51145",
+      "background": "#ffffff",
+      "surface": "#f8fafd",
+      "text": "#061b31",
+      "muted": "#425466"
+    },
+    "palette": [
+      {
+        "hex": "#533afd",
+        "role": "primary",
+        "name": "--hds-color-core-brand-600",
+        "score": 386.18,
+        "usage": [
+          "link text",
+          "brand CSS variable",
+          "button text",
+          "body text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "nav#navigation-menu > ul.navigation-buttons > li.hds-navigation-menu__item.navigation-item > a.hds-button.navigation-cta-button",
+            "detail": "color of button \"Sign in Sign in\""
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "css-variable",
+            "detail": "--hds-color-action-bg-solid: #533afd"
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "div.columns.columns--auto > div.feature-detail > div > a.hds-link.hds-link--callout",
+            "detail": "color of link \"View services\""
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "div.developers-scale-subsection > div > div > h4.hds-heading.hds-heading--xl",
+            "detail": "background gradient stop"
+          }
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "role": "background",
+        "name": "--hds-color-action-bg-translucent",
+        "score": 465.99,
+        "usage": [
+          "section background",
+          "card background",
+          "button text",
+          "heading text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "body",
+            "detail": "page background"
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "screenshot",
+            "detail": "66.8% of first viewport"
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "nav#navigation-menu > ul.navigation-buttons > li.hds-navigation-menu__item.navigation-item > a.hds-button.navigation-cta-button",
+            "detail": "border-color of outline button"
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "nav#navigation-menu > ul.navigation-buttons > li.hds-navigation-menu__item.navigation-item > a.hds-button.navigation-cta-button",
+            "detail": "color of button \"Contact sales\""
+          }
+        ]
+      },
+      {
+        "hex": "#f8fafd",
+        "role": "surface",
+        "name": "--hds-color-core-neutral-25",
+        "score": 157.2,
+        "usage": [
+          "card background",
+          "section background",
+          "header background",
+          "badge"
+        ],
+        "confidence": 0.93,
+        "evidence": [
+          {
+            "source": "https://stripe.com/in/pricing",
+            "method": "computed-style",
+            "selector": "body",
+            "detail": "page background"
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "div.section-row.section-row-gap > div > div.book-of-the-week > div",
+            "detail": "card background"
+          },
+          {
+            "source": "https://stripe.com/in/pricing",
+            "method": "computed-style",
+            "selector": "div#MktContent > header.SiteHeader.SiteHeader--noTransitions",
+            "detail": "header background"
+          },
+          {
+            "source": "https://stripe.com/in/pricing",
+            "method": "computed-style",
+            "selector": "section#metronome > div.Card.accent--Blurple > div",
+            "detail": "badge background"
+          }
+        ]
+      },
+      {
+        "hex": "#061b31",
+        "role": "text",
+        "name": "--hds-color-action-icon-navigation-solid",
+        "score": 233.76,
+        "usage": [
+          "heading text",
+          "body text",
+          "button text",
+          "logo"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://stripe.com/in",
+            "method": "html",
+            "selector": "nav#navigation-menu > a.hds-link.navigation-menu-home-link > svg",
+            "detail": "logo fill"
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "main#main-content > section.hds-color-mode.section",
+            "detail": "section background"
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "div.navigation-menu-content > ul.hds-navigation-menu__list.navigation-menu-list > li.hds-navigation-menu__item.navigation-item > button.hds-button.hds-button--transparent",
+            "detail": "color of button \"Products\""
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "section.hds-color-mode.section > div.section-container.section-row > div.section-title.section-title--span-8 > h2.hds-heading.hds-heading--lg",
+            "detail": "color of h2"
+          }
+        ]
+      },
+      {
+        "hex": "#425466",
+        "role": "muted",
+        "name": "--hds-color-core-neutral-700",
+        "score": 205.96,
+        "usage": [
+          "body text",
+          "button text",
+          "link text",
+          "heading text"
+        ],
+        "confidence": 0.93,
+        "evidence": [
+          {
+            "source": "https://stripe.com/in/pricing",
+            "method": "computed-style",
+            "selector": "section.List > ul.List__list > li.List__item.ListItem > button.PortalTooltipItem",
+            "detail": "color of button \"195 countries Accept payments around the\""
+          },
+          {
+            "source": "https://stripe.com/in/pricing",
+            "method": "computed-style",
+            "selector": "section.Card.Card--shadowMedium > div > div.HeroCard__copy > div.CopyBody.CopyBody--variantDetail",
+            "detail": "text color"
+          },
+          {
+            "source": "https://stripe.com/in/pricing",
+            "method": "computed-style",
+            "selector": "li > ul > li > a.Link",
+            "detail": "color of link \"Payments\""
+          },
+          {
+            "source": "https://stripe.com/in/pricing",
+            "method": "computed-style",
+            "selector": "div.RowLayout > div.Accordion > div.AccordionItem > h3",
+            "detail": "color of h3"
+          }
+        ]
+      },
+      {
+        "hex": "#50617a",
+        "role": "other",
+        "name": "--hds-color-action-icon-navigation-soft",
+        "score": 456.48,
+        "usage": [
+          "link text",
+          "body text",
+          "badge",
+          "button text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://stripe.com/in",
+            "method": "css-variable",
+            "detail": "--hds-color-action-icon-navigation-soft: #50617a"
+          },
+          {
+            "source": "https://stripe.com/in/products",
+            "method": "computed-style",
+            "selector": "ul.hds-list.hds-side-nav__list > li.hds-list__item.hds-side-nav__item > div.hds-text.hds-list__text > button.hds-link.hds-side-nav__link",
+            "detail": "color of button \"Risk\""
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "div.footer-links-section > div.section-row.section-row-gap > div.footer-links-block > a.hds-link.footer-links-block__item",
+            "detail": "color of link \"Pricing\""
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "div.section-row.section-row-gap > section.section-row.section-row-gap > header.section-header.section-header--title-span-5 > p.hds-text.hds-text--lg",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#0a2540",
+        "role": "other",
+        "name": "--hds-color-core-neutral-900",
+        "score": 374.17,
+        "usage": [
+          "heading text",
+          "link text",
+          "body text",
+          "button text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://stripe.com/in/pricing",
+            "method": "html",
+            "selector": "div > div.SiteHeader__logo > a > svg.UserLogo.variant--",
+            "detail": "logo fill"
+          },
+          {
+            "source": "https://stripe.com/in/pricing",
+            "method": "computed-style",
+            "selector": "div.ColumnLayout > section.Copy.variant--Hero > header > h1.Copy__title--wrapBalance",
+            "detail": "color of h1"
+          },
+          {
+            "source": "https://stripe.com/in/pricing",
+            "method": "computed-style",
+            "selector": "nav.SiteHeaderNav > ul.SiteHeaderNav__list > li.SiteHeaderNavItem.SiteHeaderNavItem--refreshed > button.SiteHeaderNavItem__link",
+            "detail": "color of button \"Products\""
+          },
+          {
+            "source": "https://stripe.com/in/pricing",
+            "method": "computed-style",
+            "selector": "nav.SiteHeaderNav > ul.SiteHeaderNav__list > li.SiteHeaderNavItem.SiteHeaderNavItem--refreshed > a.Link.SiteHeaderNavItem__link",
+            "detail": "color of link \"Pricing\""
+          }
+        ]
+      },
+      {
+        "hex": "#e5edf5",
+        "role": "other",
+        "name": "--hds-color-core-brand-75",
+        "score": 180.08,
+        "usage": [
+          "card background",
+          "border",
+          "button outline",
+          "brand CSS variable"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://stripe.com/in",
+            "method": "css-variable",
+            "detail": "--hds-color-action-bg-subdued: #e2e4ff"
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "div > div > button.modular-solutions-bento-card > div",
+            "detail": "section background"
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "div > div > button.modular-solutions-bento-card > div",
+            "detail": "card background"
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "div.book-of-the-week__text > div > div.hds-button-group > a.book-button",
+            "detail": "border-color of outline button"
+          }
+        ]
+      },
+      {
+        "hex": "#000000",
+        "role": "other",
+        "score": 99.04,
+        "usage": [
+          "button text",
+          "body text",
+          "link text",
+          "heading text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://stripe.com/in/products",
+            "method": "computed-style",
+            "selector": "div.section-container > div.section-row > div > h1",
+            "detail": "color of h1"
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "div.modular-solutions-bento > div > div > button.modular-solutions-bento-card",
+            "detail": "color of button \"Accept and optimise payments globally – \""
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "section.hds-color-mode.hero-section-container > div.section-container > div.hero-section__layout-grid > div",
+            "detail": "badge text"
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "ul > li.carousel__item.case-study-carousel__item > div > a.case-study-card",
+            "detail": "color of link \"Lovable grows into a vibe-coding juggern\""
+          }
+        ]
+      },
+      {
+        "hex": "#727f96",
+        "role": "other",
+        "score": 95.32,
+        "usage": [
+          "link text",
+          "body text"
+        ],
+        "confidence": 0.59,
+        "evidence": [
+          {
+            "source": "https://stripe.com/in/pricing",
+            "method": "computed-style",
+            "selector": "li > ul > li > a.Link",
+            "detail": "color of link \"English\""
+          },
+          {
+            "source": "https://stripe.com/in/pricing",
+            "method": "computed-style",
+            "selector": "div.RowLayout > div.LegalFooterSection > div > p",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#635bff",
+        "role": "other",
+        "name": "--hds-color-core-brand-500",
+        "score": 67.2,
+        "usage": [
+          "button text",
+          "link text",
+          "brand CSS variable",
+          "heading text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://stripe.com/in",
+            "method": "css-variable",
+            "detail": "--hds-color-util-action-bg-soft: #665efd"
+          },
+          {
+            "source": "https://stripe.com/in/pricing",
+            "method": "computed-style",
+            "selector": "div > div > div > a.CtaButton.variant--Link",
+            "detail": "color of button \"Sign in\""
+          },
+          {
+            "source": "https://stripe.com/in/pricing",
+            "method": "computed-style",
+            "selector": "div.SessionsBanner > div.SessionsBanner__card > div > a.Link.SessionsBanner__link",
+            "detail": "color of link \"Register now\""
+          },
+          {
+            "source": "https://stripe.com/in/pricing",
+            "method": "computed-style",
+            "selector": "div.RowLayout > section.Copy.PricingProductsDisplay__copy > header > h2",
+            "detail": "color of h2"
+          }
+        ]
+      },
+      {
+        "hex": "#64748d",
+        "role": "other",
+        "name": "--hds-color-action-icon-navigation-subdued",
+        "score": 53.22,
+        "usage": [
+          "body text",
+          "badge",
+          "link text",
+          "brand CSS variable"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://stripe.com/in",
+            "method": "css-variable",
+            "detail": "--hds-color-action-icon-navigation-subdued: #64748d"
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "section.hds-color-mode.section > div.section-container.section-row > div.section-title.section-title--span-8 > p.hds-heading.hds-heading--lg",
+            "detail": "text color"
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "div.section-container > div.hero-section__layout-grid > div > span.hero-section__eyebrow-value.tabular-nums--tight",
+            "detail": "badge text"
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "div.newsletter-signup > form.hds-form.newsletter-signup__form > span.hds-text.hds-text--xxs > a.hds-link.hds-link--secondary",
+            "detail": "color of link \"unsubscribe\""
+          }
+        ]
+      },
+      {
+        "hex": "#b9b9f9",
+        "role": "other",
+        "name": "--hds-color-core-brand-200",
+        "score": 47.4,
+        "usage": [
+          "button outline",
+          "brand CSS variable"
+        ],
+        "confidence": 0.74,
+        "evidence": [
+          {
+            "source": "https://stripe.com/in",
+            "method": "css-variable",
+            "detail": "--hds-color-action-border-subdued: #b9b9f9"
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "div.section-row.squeezy-carousel > div > div.squeezy-carousel__item-details > a.hds-button.hds-button--secondary",
+            "detail": "border-color of outline button"
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "css-variable",
+            "detail": "--hds-color-action-bg-subduedHover: #b9b9f9"
+          }
+        ]
+      },
+      {
+        "hex": "#7f7dfc",
+        "role": "other",
+        "name": "--hds-color-core-brand-400",
+        "score": 39.17,
+        "usage": [
+          "card background",
+          "brand CSS variable",
+          "heading text",
+          "link text"
+        ],
+        "confidence": 0.88,
+        "evidence": [
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "section.hds-color-mode.hero-section-container > div.section-container > div.hero-section__layout-grid > h1.hds-heading.hero-section__title--foreground",
+            "detail": "color of h1"
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "css-variable",
+            "detail": "--hds-color-util-action-border-subdued: #7f7dfc"
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "div.columns.columns-row-gap > div.feature-detail > div > a.hds-link.hds-link--callout",
+            "detail": "color of link \"Explore no-code\""
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "div.dom-graphic.dom-graphic--variant-card > div > div > div.billing-plan-graphic__bar",
+            "detail": "card background"
+          }
+        ]
+      }
+    ],
+    "contrast": [
+      {
+        "foreground": "#061b31",
+        "background": "#ffffff",
+        "ratio": 17.37,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#425466",
+        "background": "#ffffff",
+        "ratio": 7.8,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#533afd",
+        "background": "#ffffff",
+        "ratio": 6.19,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": false
+      },
+      {
+        "foreground": "#ffffff",
+        "background": "#533afd",
+        "ratio": 6.19,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": false
+      },
+      {
+        "foreground": "#061b31",
+        "background": "#f8fafd",
+        "ratio": 16.61,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#b51145",
+        "background": "#ffffff",
+        "ratio": 6.71,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": false
+      }
+    ],
+    "cssVariables": [
+      {
+        "name": "--hds-color-core-brand-25",
+        "value": "#f5f5ff"
+      },
+      {
+        "name": "--hds-color-core-brand-50",
+        "value": "#e8e9ff"
+      },
+      {
+        "name": "--hds-color-core-brand-75",
+        "value": "#e2e4ff"
+      },
+      {
+        "name": "--hds-color-core-brand-100",
+        "value": "#d6d9fc"
+      },
+      {
+        "name": "--hds-color-core-brand-200",
+        "value": "#b9b9f9"
+      },
+      {
+        "name": "--hds-color-core-brand-300",
+        "value": "#9a9afe"
+      },
+      {
+        "name": "--hds-color-core-brand-400",
+        "value": "#7f7dfc"
+      },
+      {
+        "name": "--hds-color-core-brand-400A",
+        "value": "#5451fb"
+      },
+      {
+        "name": "--hds-color-core-brand-500",
+        "value": "#665efd"
+      },
+      {
+        "name": "--hds-color-core-brand-600",
+        "value": "#533afd"
+      },
+      {
+        "name": "--hds-color-core-brand-700",
+        "value": "#4032c8"
+      },
+      {
+        "name": "--hds-color-core-brand-800",
+        "value": "#2e2b8c"
+      },
+      {
+        "name": "--hds-color-core-brand-900",
+        "value": "#1c1e54"
+      },
+      {
+        "name": "--hds-color-core-brand-925",
+        "value": "#1c1e54"
+      },
+      {
+        "name": "--hds-color-core-brand-950",
+        "value": "#161741"
+      },
+      {
+        "name": "--hds-color-core-brand-975",
+        "value": "#0f1137"
+      },
+      {
+        "name": "--hds-color-core-brandDark-25",
+        "value": "#f6f7ff"
+      },
+      {
+        "name": "--hds-color-core-brandDark-50",
+        "value": "#e4eaff"
+      },
+      {
+        "name": "--hds-color-core-brandDark-75",
+        "value": "#ccdaff"
+      },
+      {
+        "name": "--hds-color-core-brandDark-100",
+        "value": "#c3d3ff"
+      },
+      {
+        "name": "--hds-color-core-brandDark-200",
+        "value": "#a8bfff"
+      },
+      {
+        "name": "--hds-color-core-brandDark-300",
+        "value": "#92adff"
+      },
+      {
+        "name": "--hds-color-core-brandDark-400",
+        "value": "#7389ff"
+      },
+      {
+        "name": "--hds-color-core-brandDark-500",
+        "value": "#5d64fe"
+      },
+      {
+        "name": "--hds-color-core-brandDark-600",
+        "value": "#533afd"
+      },
+      {
+        "name": "--hds-color-core-brandDark-700",
+        "value": "#362baa"
+      },
+      {
+        "name": "--hds-color-core-brandDark-700A",
+        "value": "#4834db"
+      },
+      {
+        "name": "--hds-color-core-brandDark-800",
+        "value": "#2c2484"
+      },
+      {
+        "name": "--hds-color-core-brandDark-800A",
+        "value": "#4c32cf"
+      },
+      {
+        "name": "--hds-color-core-brandDark-900",
+        "value": "#222069"
+      },
+      {
+        "name": "--hds-color-core-brandDark-925",
+        "value": "#1c1b5a"
+      },
+      {
+        "name": "--hds-color-core-brandDark-950",
+        "value": "#191a51"
+      },
+      {
+        "name": "--hds-color-core-brandDark-975",
+        "value": "#171055"
+      },
+      {
+        "name": "--hds-color-core-error-100",
+        "value": "#feb9ac"
+      },
+      {
+        "name": "--hds-color-core-error-300",
+        "value": "#f4745c"
+      },
+      {
+        "name": "--hds-color-core-error-400",
+        "value": "#f3432a"
+      },
+      {
+        "name": "--hds-color-core-error-500",
+        "value": "#d8351e"
+      },
+      {
+        "name": "--hds-color-core-error-600",
+        "value": "#a01400"
+      },
+      {
+        "name": "--hds-color-core-error-700",
+        "value": "#721e11"
+      },
+      {
+        "name": "--hds-color-core-lemon-25",
+        "value": "#fff2d8"
+      },
+      {
+        "name": "--hds-color-core-lemon-100",
+        "value": "#ffe1a3"
+      },
+      {
+        "name": "--hds-color-core-lemon-200",
+        "value": "#f9b900"
+      },
+      {
+        "name": "--hds-color-core-lemon-300",
+        "value": "#e8a30b"
+      },
+      {
+        "name": "--hds-color-core-lemon-500",
+        "value": "#9b6829"
+      },
+      {
+        "name": "--hds-color-core-lemon-800",
+        "value": "#483414"
+      },
+      {
+        "name": "--hds-color-core-magenta-50",
+        "value": "#ffe6f5"
+      },
+      {
+        "name": "--hds-color-core-magenta-100",
+        "value": "#ffd7ef"
+      },
+      {
+        "name": "--hds-color-core-magenta-350",
+        "value": "#f44bcc"
+      },
+      {
+        "name": "--hds-color-core-magenta-500",
+        "value": "#cf2cab"
+      },
+      {
+        "name": "--hds-color-core-magenta-600",
+        "value": "#a51d85"
+      },
+      {
+        "name": "--hds-color-core-magenta-800",
+        "value": "#4f2055"
+      },
+      {
+        "name": "--hds-color-core-neutral-0",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--hds-color-core-neutral-25",
+        "value": "#f8fafd"
+      },
+      {
+        "name": "--hds-color-core-neutral-50",
+        "value": "#e5edf5"
+      },
+      {
+        "name": "--hds-color-core-neutral-100",
+        "value": "#d4dee9"
+      },
+      {
+        "name": "--hds-color-core-neutral-200",
+        "value": "#bac8da"
+      },
+      {
+        "name": "--hds-color-core-neutral-200A",
+        "value": "#7691b5"
+      },
+      {
+        "name": "--hds-color-core-neutral-300",
+        "value": "#95a4ba"
+      },
+      {
+        "name": "--hds-color-core-neutral-400",
+        "value": "#7d8ba4"
+      },
+      {
+        "name": "--hds-color-core-neutral-500",
+        "value": "#64748d"
+      },
+      {
+        "name": "--hds-color-core-neutral-600",
+        "value": "#50617a"
+      },
+      {
+        "name": "--hds-color-core-neutral-700",
+        "value": "#3c4f69"
+      },
+      {
+        "name": "--hds-color-core-neutral-800",
+        "value": "#273951"
+      },
+      {
+        "name": "--hds-color-core-neutral-900",
+        "value": "#1a2c44"
+      },
+      {
+        "name": "--hds-color-core-neutral-950",
+        "value": "#11273e"
+      },
+      {
+        "name": "--hds-color-core-neutral-975",
+        "value": "#0d253d"
+      },
+      {
+        "name": "--hds-color-core-neutral-990",
+        "value": "#061b31"
+      },
+      {
+        "name": "--hds-color-core-neutralDark-25",
+        "value": "#f2f7fe"
+      },
+      {
+        "name": "--hds-color-core-neutralDark-50",
+        "value": "#e3ecf7"
+      },
+      {
+        "name": "--hds-color-core-neutralDark-100",
+        "value": "#d4deef"
+      },
+      {
+        "name": "--hds-color-core-neutralDark-200",
+        "value": "#c0cee6"
+      },
+      {
+        "name": "--hds-color-core-neutralDark-300",
+        "value": "#a3b5d6"
+      },
+      {
+        "name": "--hds-color-core-neutralDark-400",
+        "value": "#839bc8"
+      },
+      {
+        "name": "--hds-color-core-neutralDark-500",
+        "value": "#6480b2"
+      },
+      {
+        "name": "--hds-color-core-neutralDark-600",
+        "value": "#45639d"
+      },
+      {
+        "name": "--hds-color-core-neutralDark-700",
+        "value": "#273f73"
+      },
+      {
+        "name": "--hds-color-core-neutralDark-800",
+        "value": "#23356e"
+      },
+      {
+        "name": "--hds-color-core-neutralDark-800A",
+        "value": "#30458a"
+      },
+      {
+        "name": "--hds-color-core-neutralDark-900",
+        "value": "#182659"
+      },
+      {
+        "name": "--hds-color-core-neutralDark-900A",
+        "value": "#24367a"
+      },
+      {
+        "name": "--hds-color-core-neutralDark-950",
+        "value": "#122054"
+      },
+      {
+        "name": "--hds-color-core-neutralDark-950A",
+        "value": "#182a70"
+      },
+      {
+        "name": "--hds-color-core-neutralDark-975",
+        "value": "#101d4e"
+      },
+      {
+        "name": "--hds-color-core-neutralDark-990",
+        "value": "#0d1738"
+      },
+      {
+        "name": "--hds-color-core-orange-50",
+        "value": "#ffe5da"
+      },
+      {
+        "name": "--hds-color-core-orange-100",
+        "value": "#ffd8c6"
+      },
+      {
+        "name": "--hds-color-core-orange-350",
+        "value": "#ff6118"
+      },
+      {
+        "name": "--hds-color-core-orange-500",
+        "value": "#d04900"
+      },
+      {
+        "name": "--hds-color-core-orange-600",
+        "value": "#ab3500"
+      },
+      {
+        "name": "--hds-color-core-orange-800",
+        "value": "#56281b"
+      },
+      {
+        "name": "--hds-color-core-ruby-50",
+        "value": "#fee8eb"
+      },
+      {
+        "name": "--hds-color-core-ruby-100",
+        "value": "#fed9de"
+      },
+      {
+        "name": "--hds-color-core-ruby-400",
+        "value": "#ea2261"
+      },
+      {
+        "name": "--hds-color-core-ruby-500",
+        "value": "#e2225f"
+      },
+      {
+        "name": "--hds-color-core-ruby-600",
+        "value": "#b51145"
+      },
+      {
+        "name": "--hds-color-core-ruby-800",
+        "value": "#5d1c3c"
+      },
+      {
+        "name": "--hds-color-core-success-100",
+        "value": "#b6f2c7"
+      },
+      {
+        "name": "--hds-color-core-success-400",
+        "value": "#00b261"
+      },
+      {
+        "name": "--hds-color-core-success-600",
+        "value": "#006f3a"
+      },
+      {
+        "name": "--hds-color-accent-border-quiet",
+        "value": "#d6d9fc"
+      },
+      {
+        "name": "--hds-color-accent-border-solid",
+        "value": "#533afd"
+      },
+      {
+        "name": "--hds-color-accent-charm-bg",
+        "value": "#533afd"
+      },
+      {
+        "name": "--hds-color-accent-charm-gradientEnd",
+        "value": "#4032c8"
+      },
+      {
+        "name": "--hds-color-accent-charm-gradientMiddle",
+        "value": "#533afd"
+      },
+      {
+        "name": "--hds-color-accent-charm-gradientStart",
+        "value": "#7f7dfc"
+      },
+      {
+        "name": "--hds-color-accent-icon-solid",
+        "value": "#533afd"
+      },
+      {
+        "name": "--hds-color-accent-icon-solidAlt",
+        "value": "#533afd"
+      },
+      {
+        "name": "--hds-color-accent-surface-solid",
+        "value": "#533afd"
+      },
+      {
+        "name": "--hds-color-accent-surface-subdued",
+        "value": "#e2e4ff"
+      },
+      {
+        "name": "--hds-color-accent-surface-subduedAlt",
+        "value": "#e2e4ff"
+      },
+      {
+        "name": "--hds-color-accent-text-solid",
+        "value": "#533afd"
+      },
+      {
+        "name": "--hds-color-accentColorMode-default-icon-gradientEnd",
+        "value": "#4032c8"
+      },
+      {
+        "name": "--hds-color-accentColorMode-default-icon-gradientMiddle",
+        "value": "#533afd"
+      },
+      {
+        "name": "--hds-color-accentColorMode-default-icon-gradientStart",
+        "value": "#7f7dfc"
+      },
+      {
+        "name": "--hds-color-accentColorMode-default-icon-solidAlt",
+        "value": "#533afd"
+      },
+      {
+        "name": "--hds-color-accentColorMode-default-surface-subduedAlt",
+        "value": "#e2e4ff"
+      },
+      {
+        "name": "--hds-color-accentColorMode-lemon-border-quiet",
+        "value": "#ffe1a3"
+      },
+      {
+        "name": "--hds-color-accentColorMode-lemon-icon-gradientEnd",
+        "value": "#ff9014"
+      },
+      {
+        "name": "--hds-color-accentColorMode-lemon-icon-gradientMiddle",
+        "value": "#ffaf2d"
+      },
+      {
+        "name": "--hds-color-accentColorMode-lemon-icon-gradientStart",
+        "value": "#ffd552"
+      }
+    ]
+  },
+  "typography": {
+    "fonts": [
+      {
+        "family": "sohne-var",
+        "role": "heading",
+        "weights": [
+          300,
+          400,
+          425,
+          500,
+          700
+        ],
+        "fallbacks": [
+          "SF Pro Display",
+          "sans-serif"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/media/Sohne.cb178166.woff2"
+        },
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "section.hds-color-mode.hero-section-container > div.section-container > div.hero-section__layout-grid > h1.hds-heading.hero-section__title--background",
+            "detail": "font-family: sohne-var, \"SF Pro Display\", sans-serif"
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "section.hds-color-mode.hero-section-container > div.section-container > div.hero-section__layout-grid > h1.hds-heading.hero-section__title--foreground",
+            "detail": "font-family: sohne-var, \"SF Pro Display\", sans-serif"
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "section.hds-color-mode.section > div.section-container.section-row > div.section-title.section-title--span-8 > h2.hds-heading.hds-heading--lg",
+            "detail": "font-family: sohne-var, \"SF Pro Display\", sans-serif"
+          }
+        ]
+      },
+      {
+        "family": "sohne-var",
+        "role": "body",
+        "weights": [
+          300,
+          400,
+          425,
+          500
+        ],
+        "fallbacks": [
+          "SF Pro Display",
+          "sans-serif"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/media/Sohne.cb178166.woff2"
+        },
+        "confidence": 0.94,
+        "evidence": [
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "nav#navigation-menu > div.navigation-menu-content > ul.hds-navigation-menu__list.navigation-menu-list > li.hds-navigation-menu__item.navigation-item",
+            "detail": "font-family: sohne-var, \"SF Pro Display\", sans-serif"
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "div.navigation-menu-content > ul.hds-navigation-menu__list.navigation-menu-list > li.hds-navigation-menu__item.navigation-item > button.hds-button.hds-button--transparent",
+            "detail": "font-family: sohne-var, \"SF Pro Display\", sans-serif"
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "div.navigation-menu-content > ul.hds-navigation-menu__list.navigation-menu-list > li.hds-navigation-menu__item.navigation-item > a.hds-button.hds-button--transparent",
+            "detail": "font-family: sohne-var, \"SF Pro Display\", sans-serif"
+          }
+        ]
+      },
+      {
+        "family": "SourceCodePro",
+        "role": "mono",
+        "weights": [
+          300,
+          400,
+          500
+        ],
+        "fallbacks": [
+          "SFMono-Regular",
+          "monospace"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/media/SourceCodePro-Medium.f5ba3e6a.woff2"
+        },
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "div > dl > dt > span",
+            "detail": "font-family: SourceCodePro, SFMono-Regular, monospace"
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "dl > dt > span > span",
+            "detail": "font-family: SourceCodePro, SFMono-Regular, monospace"
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "div > div.is-visible > div > div",
+            "detail": "font-family: SourceCodePro, SFMono-Regular, monospace"
+          }
+        ]
+      }
+    ],
+    "scale": [
+      {
+        "px": 48,
+        "role": "h1",
+        "sample": "Financial infrastructure to grow your revenue. Accept paymen"
+      },
+      {
+        "px": 32,
+        "role": "h2",
+        "sample": "Flexible solutions for every business model."
+      },
+      {
+        "px": 26,
+        "role": "h3",
+        "sample": "Accept and optimise payments globally – online, in person an"
+      },
+      {
+        "px": 16,
+        "role": "h4",
+        "sample": "Professional services."
+      },
+      {
+        "px": 15,
+        "role": "body",
+        "sample": "Access a complete payments platform with simple, pay-as-you-"
+      },
+      {
+        "px": 12,
+        "role": "small"
+      }
+    ],
+    "lineHeight": 1.6,
+    "letterSpacing": {
+      "heading": "0.2px",
+      "body": "normal"
+    },
+    "textTransform": {
+      "heading": "none",
+      "button": "none"
+    }
+  },
+  "logo": {
+    "primary": {
+      "kind": "wordmark",
+      "url": null,
+      "format": "svg",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"60\" height=\"25\" fill=\"#031323\" viewBox=\"0 0 60 25\" aria-label=\"Stripe logo\"><path fill=\"var(--hds-color-text-solid)\" fill-rule=\"evenodd\" d=\"M59.6444 14.2813h-8.062c.1843 1.9296 1.5983 2.5476 3.2032 2.5476 1.6352 0 2.9534-.3656 4.0453-.9506v3.3179c-1.1186.7115-2.5964 1.1068-4.5645 1.1068-4.011 0-6.8218-2.5122-6.8218-7.4783 0-4.19441 2.3837-7.52509 6.3017-7.52509 3.912 0 5.9537 3.28038 5.9537 7.49819 0 .3982-.0372 1.261-.0556 1.4835Zm-5.9241-5.62407c-1.0294 0-2.1739.72812-2.1739 2.58387h4.2573c0-1.85362-1.0721-2.58387-2.0834-2.58387ZM40.9547 20.303c-1.4411 0-2.322-.6087-2.9133-1.0417l-.0088 4.6271-4.1181.8755-.0014-19.19053h3.7543l.0864 1.01784c.6035-.52914 1.6114-1.29157 3.2256-1.29162 2.8925 0 5.6162 2.6052 5.6162 7.39971 0 5.2327-2.6948 7.6037-5.6409 7.6037Zm-.959-11.35573c-.9453 0-1.5376.34559-1.9669.81586l.0245 6.11967c.3997.433.9763.7813 1.9424.7813 1.5231 0 2.5437-1.6575 2.5437-3.8745 0-2.1544-1.037-3.84233-2.5437-3.84233Zm-11.7602-3.3739h4.1341V20.0088h-4.1341V5.57337Zm0-4.694699L32.3696 0v3.35821l-4.1341.87868V.878671ZM23.9198 10.2223v9.7861h-4.1156V5.57296h3.6867l.1317 1.21751c1.0035-1.7722 3.0722-1.41321 3.6209-1.21594v3.78524c-.5242-.16908-2.2894-.42779-3.3237.86253Zm-8.5525 4.7221c0 2.4275 2.5988 1.6719 3.1263 1.4609v3.3522c-.5492.3013-1.5437.5458-2.8901.5458-2.4441 0-4.2773-1.7999-4.2773-4.2379l.0173-13.17658 4.0206-.85464.0032 3.5395h3.1278V9.0857h-3.1278v5.8588-.0001Zm-4.9069.7026c0 2.9645-2.31051 4.6562-5.73464 4.6562-1.41958 0-2.92289-.2761-4.453935-.9347v-3.9319c1.382085.7516 3.093705 1.315 4.457755 1.315.91864 0 1.53106-.2459 1.53106-1.0069C6.26064 13.7786 0 14.5192 0 9.95995 0 7.04457 2.27622 5.2998 5.61655 5.2998c1.36404 0 2.72806.20934 4.09208.75351V9.9317c-1.25265-.67618-2.84332-1.05979-4.09588-1.05979-.86296 0-1.44753.24965-1.44753.8924.0001 1.85329 6.29518.97249 6.29518 5.88279v-.0001Z\" clip-rule=\"evenodd\"></path></svg>",
+      "width": 60,
+      "height": 25,
+      "variant": "light",
+      "confidence": 0.97,
+      "evidence": [
+        {
+          "source": "https://stripe.com/in",
+          "method": "html",
+          "selector": "nav#navigation-menu > a.hds-link.navigation-menu-home-link > svg",
+          "detail": "Chosen because it links to the homepage, sits in the header, is named logo, is 26px from the top"
+        }
+      ]
+    },
+    "variants": [],
+    "favicon": {
+      "kind": "favicon",
+      "url": "https://images.stripeassets.com/fzn2n1nzq965/1hgcBNd12BfT9VLgbId7By/01d91920114b124fb4cf6d448f9f06eb/favicon.svg",
+      "format": "svg",
+      "width": null,
+      "height": null,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://stripe.com/in",
+          "method": "meta-tag",
+          "detail": "<link rel=\"icon\">"
+        }
+      ]
+    },
+    "appleTouchIcon": {
+      "kind": "apple-touch-icon",
+      "url": "https://images.stripeassets.com/fzn2n1nzq965/4vVgZi0ZMoEzOhkcv7EVwK/8cce6fdcf2733b2ec8e99548908847ed/favicon.png?w=180&h=180",
+      "format": "png",
+      "width": 180,
+      "height": 180,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://stripe.com/in",
+          "method": "meta-tag",
+          "detail": "<link rel=\"apple-touch-icon\">"
+        }
+      ]
+    },
+    "ogImage": {
+      "kind": "og-image",
+      "url": "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/media/stripe.37119086.jpg",
+      "format": "jpg",
+      "width": null,
+      "height": null,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://stripe.com/in",
+          "method": "meta-tag",
+          "detail": "og:image meta"
+        }
+      ]
+    }
+  },
+  "voice": {
+    "source": "heuristic",
+    "summary": null,
+    "traits": [],
+    "do": [],
+    "dont": [],
+    "vocabulary": {
+      "prefer": [
+        "payments",
+        "revenue",
+        "financial",
+        "billing",
+        "pricing",
+        "fraud",
+        "businesses",
+        "build",
+        "available",
+        "business"
+      ],
+      "avoid": []
+    },
+    "sentenceStyle": {
+      "avgWords": 10.8,
+      "person": "second",
+      "readingGrade": 9.3,
+      "headlineCase": "sentence",
+      "notes": null
+    },
+    "examples": [
+      {
+        "quote": "Financial infrastructure to grow your revenue. Accept payments, offer financial services and implement custom revenue models – from your first transaction to your billionth.",
+        "source": "https://stripe.com/in"
+      },
+      {
+        "quote": "Flexible solutions for every business model.",
+        "source": "https://stripe.com/in"
+      },
+      {
+        "quote": "Grow your business with a comprehensive set of payments and financial tools⁠ – designed to work individually or together.",
+        "source": "https://stripe.com/in"
+      }
+    ],
+    "rewrite": null,
+    "confidence": 0.45
+  },
+  "visual": {
+    "source": "heuristic",
+    "imagery": null,
+    "density": "dense",
+    "cornerRadius": {
+      "px": 4,
+      "style": "soft"
+    },
+    "shadows": "none",
+    "gradients": false,
+    "iconography": null,
+    "motifs": [],
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "source": "https://stripe.com/in",
+        "method": "computed-style",
+        "selector": "div.navigation-menu-content > ul.hds-navigation-menu__list.navigation-menu-list > li.hds-navigation-menu__item.navigation-item > button.hds-button.hds-button--transparent",
+        "detail": "border-radius: 4px"
+      },
+      {
+        "source": "https://stripe.com/in",
+        "method": "computed-style",
+        "selector": "div > div > div.browser-graphic > div.browser-graphic__page",
+        "detail": "box-shadow: rgba(23, 23, 23, 0.06) 0px 3px 6px 0px"
+      }
+    ]
+  },
+  "meta": {
+    "generator": "brandkit@0.1.0",
+    "fetcher": "playwright",
+    "durationMs": 28,
+    "partial": false,
+    "skipped": [
+      {
+        "section": "voice",
+        "reason": "no model configured (set ANTHROPIC_API_KEY)"
+      },
+      {
+        "section": "visual",
+        "reason": "no screenshot (fetcher does not render pages)"
+      }
+    ],
+    "warnings": [],
+    "cost": {
+      "usd": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "modelCalls": 0,
+      "cached": false
+    },
+    "model": null
+  }
+}

@@ -1,0 +1,621 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Rusheesonu/brandkit/main/packages/brandkit/schema/brandkit-1.0.json",
+  "schemaVersion": "1.0",
+  "domain": "duolingo.com",
+  "name": "Duolingo",
+  "url": "https://www.duolingo.com/",
+  "description": "Free, fun, and effective courses in languages and more. Learn with quick, science-based lessons personalized to you.",
+  "extractedAt": "2026-12-08T14:59:06.570Z",
+  "contentHash": "a8710371b2f71c510de1081131ee246d",
+  "pages": [
+    {
+      "url": "https://www.duolingo.com/",
+      "title": "Duolingo - The world’s most popular way to learn",
+      "kind": "home"
+    }
+  ],
+  "colors": {
+    "roles": {
+      "primary": "#a5ed6e",
+      "secondary": "#1cb0f6",
+      "accent": "#100f3e",
+      "background": "#ffffff",
+      "surface": "#ddf4ff",
+      "text": "#3c3c3c",
+      "muted": "#777777"
+    },
+    "palette": [
+      {
+        "hex": "#a5ed6e",
+        "role": "primary",
+        "score": 134,
+        "usage": [
+          "link text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "div > ul > li > a",
+            "detail": "color of link \"Courses\""
+          }
+        ]
+      },
+      {
+        "hex": "#1cb0f6",
+        "role": "secondary",
+        "score": 8.8,
+        "usage": [
+          "button text",
+          "link text"
+        ],
+        "confidence": 0.59,
+        "evidence": [
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "div._15kfC > div._28m3G > div._1-0oK > button._2V6ug._1ursp",
+            "detail": "color of button \"I ALREADY HAVE AN ACCOUNT\""
+          },
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "div._2Yq-n > p.KsAV5 > span > a._1F7oE",
+            "detail": "color of link \"research shows that it works\""
+          }
+        ]
+      },
+      {
+        "hex": "#100f3e",
+        "role": "accent",
+        "score": 8,
+        "usage": [
+          "section background"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "div#root > div.qO_UG > main > section.LlPOq",
+            "detail": "section background"
+          }
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "role": "background",
+        "score": 57.99,
+        "usage": [
+          "section background",
+          "screenshot",
+          "link text",
+          "card background"
+        ],
+        "confidence": 0.93,
+        "evidence": [
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "body",
+            "detail": "page background"
+          },
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "screenshot",
+            "detail": "90.5% of first viewport"
+          },
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "div._15kfC > div._28m3G > div._1-0oK > a._1rcV8._1VYyp",
+            "detail": "color of link \"GET STARTED\""
+          },
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "div#root > div.qO_UG > header._39290 > div._3L2FE._1JEFf",
+            "detail": "card background"
+          }
+        ]
+      },
+      {
+        "hex": "#ddf4ff",
+        "role": "surface",
+        "score": 12,
+        "usage": [
+          "section background"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "div.qO_UG > main > div._2huhH > div._1NJUB._1Txiq",
+            "detail": "section background"
+          }
+        ]
+      },
+      {
+        "hex": "#3c3c3c",
+        "role": "text",
+        "score": 47.71,
+        "usage": [
+          "body text"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "nav._3isJn > div > ul._399s9 > li",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#777777",
+        "role": "muted",
+        "score": 40.71,
+        "usage": [
+          "link text",
+          "body text"
+        ],
+        "confidence": 0.59,
+        "evidence": [
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "div > ul._399s9 > li > a._1nZQi",
+            "detail": "color of link \"ENGLISH\""
+          },
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "section > section._3k9io > div._2Yq-n > p.KsAV5",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#58cc02",
+        "role": "other",
+        "score": 30.24,
+        "usage": [
+          "heading text",
+          "section background",
+          "card background",
+          "body text"
+        ],
+        "confidence": 0.71,
+        "evidence": [
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "div#root > div.qO_UG > footer._1nNuk",
+            "detail": "footer background"
+          },
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "section > div._1fSpL > div._3qFL2 > h1._1FmL9",
+            "detail": "color of h1"
+          },
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "section > div._1fSpL > div.dPoY0 > div._1IFT9",
+            "detail": "card background"
+          },
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "div._2Yq-n > h2._3X-2C > span > span",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#4b4b4b",
+        "role": "other",
+        "score": 14.37,
+        "usage": [
+          "heading text",
+          "link text",
+          "body text"
+        ],
+        "confidence": 0.71,
+        "evidence": [
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "header._39290 > div._15kfC > div._28m3G > h1",
+            "detail": "color of h1"
+          },
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "div._3pwPw > div._16Yyp > div._1CMLi > a._2V6ug._1ursp",
+            "detail": "color of link \"Download on the App Store\""
+          },
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "a._2V6ug._1ursp > span._3smle > span > span.subtext",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#042c60",
+        "role": "other",
+        "score": 5,
+        "usage": [
+          "heading text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "section.Gijhh > div._3pwPw > div._16Yyp > h1",
+            "detail": "color of h1"
+          }
+        ]
+      },
+      {
+        "hex": "#afafaf",
+        "role": "other",
+        "score": 4.8,
+        "usage": [
+          "button text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "div._3L2FE._1JEFf > nav.lZqWH > div.tFegI._1-AxT > button._1gEmM._7jW2t",
+            "detail": "color of button \"SITE LANGUAGE: ENGLISH\""
+          }
+        ]
+      },
+      {
+        "hex": "#000437",
+        "role": "other",
+        "score": 3,
+        "usage": [
+          "button text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "section.LlPOq > div._35MAo > div > button._1rcV8._1VYyp",
+            "detail": "color of button \"TRY 1 WEEK FREE\""
+          }
+        ]
+      }
+    ],
+    "contrast": [
+      {
+        "foreground": "#3c3c3c",
+        "background": "#ffffff",
+        "ratio": 11.03,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#777777",
+        "background": "#ffffff",
+        "ratio": 4.48,
+        "aa": false,
+        "aaLarge": true,
+        "aaa": false
+      },
+      {
+        "foreground": "#a5ed6e",
+        "background": "#ffffff",
+        "ratio": 1.41,
+        "aa": false,
+        "aaLarge": false,
+        "aaa": false
+      },
+      {
+        "foreground": "#ffffff",
+        "background": "#a5ed6e",
+        "ratio": 1.41,
+        "aa": false,
+        "aaLarge": false,
+        "aaa": false
+      },
+      {
+        "foreground": "#3c3c3c",
+        "background": "#ddf4ff",
+        "ratio": 9.7,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#100f3e",
+        "background": "#ffffff",
+        "ratio": 18.1,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#3c3c3c",
+        "background": "#a5ed6e",
+        "ratio": 7.85,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      }
+    ],
+    "cssVariables": []
+  },
+  "typography": {
+    "fonts": [
+      {
+        "family": "feather",
+        "role": "heading",
+        "weights": [
+          700
+        ],
+        "fallbacks": [
+          "sans-serif"
+        ],
+        "source": {
+          "kind": "unknown"
+        },
+        "confidence": 0.8,
+        "evidence": [
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "section > section._3k9io > div._2Yq-n > h2._3X-2C",
+            "detail": "font-family: feather, sans-serif"
+          },
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "section > section._36L7f._3k9io > div._2Yq-n > h2._3X-2C",
+            "detail": "font-family: feather, sans-serif"
+          },
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "section.Gijhh > div._3pwPw > div._16Yyp > h1",
+            "detail": "font-family: feather, sans-serif"
+          }
+        ]
+      },
+      {
+        "family": "duolingo-sans",
+        "role": "body",
+        "weights": [
+          400,
+          700
+        ],
+        "fallbacks": [
+          "sans-serif"
+        ],
+        "source": {
+          "kind": "unknown"
+        },
+        "confidence": 0.85,
+        "evidence": [
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "div._3L2FE._1JEFf > nav.lZqWH > div.tFegI._1-AxT > button._1gEmM._7jW2t",
+            "detail": "font-family: duolingo-sans, sans-serif"
+          },
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "div._15kfC > div._28m3G > div._1-0oK > a._1rcV8._1VYyp",
+            "detail": "font-family: duolingo-sans, sans-serif"
+          },
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "div._15kfC > div._28m3G > div._1-0oK > button._2V6ug._1ursp",
+            "detail": "font-family: duolingo-sans, sans-serif"
+          }
+        ]
+      }
+    ],
+    "scale": [
+      {
+        "px": 64,
+        "role": "h1",
+        "sample": "learn anytime, anywhere"
+      },
+      {
+        "px": 48,
+        "role": "h2",
+        "sample": "free. fun. effective."
+      },
+      {
+        "px": 17,
+        "role": "body",
+        "sample": "Learning with Duolingo is fun, and research shows that it wo"
+      },
+      {
+        "px": 14,
+        "role": "small"
+      }
+    ],
+    "lineHeight": 1.41,
+    "letterSpacing": {
+      "heading": "normal",
+      "body": "normal"
+    },
+    "textTransform": {
+      "heading": "none",
+      "button": "uppercase"
+    }
+  },
+  "logo": {
+    "primary": {
+      "kind": "wordmark",
+      "url": "https://d35aaqx5ub95lt.cloudfront.net/images/splash/f92d5f2f7d56636846861c458c0d0b6c.svg",
+      "format": "svg",
+      "width": 179,
+      "height": 42,
+      "variant": "light",
+      "confidence": 0.96,
+      "evidence": [
+        {
+          "source": "https://www.duolingo.com/",
+          "method": "html",
+          "selector": "div._3L2FE._1JEFf > nav.lZqWH > a > img._1KFhV",
+          "detail": "Chosen because it links to the homepage, sits in the header, is -1px from the top"
+        }
+      ]
+    },
+    "variants": [],
+    "favicon": {
+      "kind": "favicon",
+      "url": "https://d35aaqx5ub95lt.cloudfront.net/favicon.ico",
+      "format": "ico",
+      "width": null,
+      "height": null,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://www.duolingo.com/",
+          "method": "meta-tag",
+          "detail": "<link rel=\"icon\">"
+        }
+      ]
+    },
+    "appleTouchIcon": {
+      "kind": "apple-touch-icon",
+      "url": "https://d35aaqx5ub95lt.cloudfront.net/images/duolingo-touch-icon2.png",
+      "format": "png",
+      "width": null,
+      "height": null,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://www.duolingo.com/",
+          "method": "meta-tag",
+          "detail": "<link rel=\"apple-touch-icon\">"
+        }
+      ]
+    },
+    "ogImage": {
+      "kind": "og-image",
+      "url": "https://www.duolingo.com/images/facebook/duo-08523a2.jpg",
+      "format": "jpg",
+      "width": 1200,
+      "height": 630,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://www.duolingo.com/",
+          "method": "meta-tag",
+          "detail": "og:image meta"
+        }
+      ]
+    }
+  },
+  "voice": {
+    "source": "heuristic",
+    "summary": null,
+    "traits": [],
+    "do": [],
+    "dont": [],
+    "vocabulary": {
+      "prefer": [
+        "english",
+        "english test",
+        "learning",
+        "science",
+        "language",
+        "test",
+        "fun way",
+        "languages chess",
+        "fun effective",
+        "research shows"
+      ],
+      "avoid": []
+    },
+    "sentenceStyle": {
+      "avgWords": 21,
+      "person": "mixed",
+      "readingGrade": 11.2,
+      "headlineCase": "sentence",
+      "notes": null
+    },
+    "examples": [
+      {
+        "quote": "The most fun way to learn languages, chess, and more!",
+        "source": "https://www.duolingo.com/"
+      },
+      {
+        "quote": "Learning with Duolingo is fun, and research shows that it works! With quick, bite-sized lessons, you’ll earn points and unlock new levels while gaining real-world communication skills.",
+        "source": "https://www.duolingo.com/"
+      }
+    ],
+    "rewrite": null,
+    "confidence": 0.25
+  },
+  "visual": {
+    "source": "heuristic",
+    "imagery": null,
+    "density": "airy",
+    "cornerRadius": {
+      "px": 12,
+      "style": "rounded"
+    },
+    "shadows": "none",
+    "gradients": false,
+    "iconography": null,
+    "motifs": [],
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "source": "https://www.duolingo.com/",
+        "method": "computed-style",
+        "selector": "div._15kfC > div._28m3G > div._1-0oK > button._2V6ug._1ursp",
+        "detail": "border-radius: 12px"
+      }
+    ]
+  },
+  "meta": {
+    "generator": "brandkit@0.1.0",
+    "fetcher": "playwright",
+    "durationMs": 1,
+    "partial": false,
+    "skipped": [
+      {
+        "section": "voice",
+        "reason": "no model configured (set ANTHROPIC_API_KEY)"
+      },
+      {
+        "section": "visual",
+        "reason": "no screenshot (fetcher does not render pages)"
+      }
+    ],
+    "warnings": [],
+    "cost": {
+      "usd": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "modelCalls": 0,
+      "cached": false
+    },
+    "model": null
+  }
+}

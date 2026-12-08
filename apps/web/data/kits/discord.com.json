@@ -1,0 +1,1295 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Rusheesonu/brandkit/main/packages/brandkit/schema/brandkit-1.0.json",
+  "schemaVersion": "1.0",
+  "domain": "discord.com",
+  "name": "Discord",
+  "url": "https://discord.com/",
+  "description": "Discord is great for playing games and chilling with friends, or even building a worldwide community. Customize your own space to talk, play, and hang out.",
+  "extractedAt": "2026-12-08T14:59:06.632Z",
+  "contentHash": "de0a6bf316691c62571919a89a2229ae",
+  "pages": [
+    {
+      "url": "https://discord.com/",
+      "title": "Discord - Group Chat That’s All Fun & Games",
+      "kind": "home"
+    },
+    {
+      "url": "https://discord.com/company",
+      "title": "About Discord | Our Mission and Story",
+      "kind": "about"
+    }
+  ],
+  "colors": {
+    "roles": {
+      "primary": "#19175c",
+      "secondary": null,
+      "accent": null,
+      "background": "#1a2081",
+      "surface": "#000000",
+      "text": "#ffffff",
+      "muted": "#b3b3b3"
+    },
+    "palette": [
+      {
+        "hex": "#19175c",
+        "role": "primary",
+        "name": "--brand-gradient-blurple-dark",
+        "score": 12.58,
+        "usage": [
+          "brand CSS variable",
+          "screenshot",
+          "card background"
+        ],
+        "confidence": 0.86,
+        "evidence": [
+          {
+            "source": "https://discord.com/",
+            "method": "css-variable",
+            "detail": "--brand-gradient-blurple-dark: hsl(241.739 calc(1*60%) 22.549%/1)"
+          },
+          {
+            "source": "https://discord.com/",
+            "method": "screenshot",
+            "detail": "3.4% of first viewport"
+          },
+          {
+            "source": "https://discord.com/company",
+            "method": "computed-style",
+            "selector": "div.container-944px.is_2026 > div.relative > div.grid-logos.is-new-company > div.number-block.is_2026",
+            "detail": "card background"
+          },
+          {
+            "source": "https://discord.com/",
+            "method": "css-variable",
+            "detail": "--checkpoint-friends-gradient-end: hsl(259.481 calc(1*79.381%) 19.02%/1)"
+          }
+        ]
+      },
+      {
+        "hex": "#1a2081",
+        "role": "background",
+        "name": "--bg-animated-gradient-background-indigo-1",
+        "score": 33.86,
+        "usage": [
+          "section background",
+          "screenshot"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://discord.com/",
+            "method": "computed-style",
+            "selector": "body",
+            "detail": "page background"
+          },
+          {
+            "source": "https://discord.com/",
+            "method": "screenshot",
+            "detail": "4.1% of first viewport"
+          },
+          {
+            "source": "https://discord.com/",
+            "method": "css-variable",
+            "detail": "--bg-animated-gradient-background-indigo-1: hsl(241.5 calc(1*57.143%) 27.451%/1)"
+          }
+        ]
+      },
+      {
+        "hex": "#000000",
+        "role": "surface",
+        "name": "--black",
+        "score": 39.08,
+        "usage": [
+          "section background",
+          "button text",
+          "body text"
+        ],
+        "confidence": 0.81,
+        "evidence": [
+          {
+            "source": "https://discord.com/company",
+            "method": "computed-style",
+            "selector": "main#main",
+            "detail": "section background"
+          },
+          {
+            "source": "https://discord.com/",
+            "method": "computed-style",
+            "selector": "a#login",
+            "detail": "color of button \"Log In\""
+          },
+          {
+            "source": "https://discord.com/",
+            "method": "computed-style",
+            "selector": "div.nav_wrapper > div.nav_menu_wr > ul.nav_menu > li",
+            "detail": "text color"
+          },
+          {
+            "source": "https://discord.com/",
+            "method": "css-variable",
+            "detail": "--black: #000"
+          }
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "role": "text",
+        "name": "--white",
+        "score": 268.77,
+        "usage": [
+          "link text",
+          "heading text",
+          "button text",
+          "body text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://discord.com/company",
+            "method": "computed-style",
+            "selector": "body",
+            "detail": "page background"
+          },
+          {
+            "source": "https://discord.com/",
+            "method": "computed-style",
+            "selector": "div.home--2col_layout.is-hero > div.home--text-wr.is-mobile-center > div.text-mask.is_2025 > h1.heading--h1.is_2025",
+            "detail": "color of h1"
+          },
+          {
+            "source": "https://discord.com/",
+            "method": "computed-style",
+            "selector": "div#w-dropdown-toggle-0",
+            "detail": "color of button \"Discover 3 of 9\""
+          },
+          {
+            "source": "https://discord.com/",
+            "method": "computed-style",
+            "selector": "div.nav_menu_wr > ul.nav_menu > li > a.nav_link",
+            "detail": "color of link \"Download 1 of 9\""
+          }
+        ]
+      },
+      {
+        "hex": "#b3b3b3",
+        "role": "muted",
+        "name": "--neutral-21",
+        "score": 9.15,
+        "usage": [
+          "heading text"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://discord.com/",
+            "method": "computed-style",
+            "selector": "div.container-1762 > div.w-layout-grid.grid-footer > div > h3.desktop-only-footer-title",
+            "detail": "color of h3"
+          },
+          {
+            "source": "https://discord.com/",
+            "method": "css-variable",
+            "detail": "--neutral-21: hsl(240 calc(1*4.11%) 71.373%/1)"
+          }
+        ]
+      },
+      {
+        "hex": "#35ed7e",
+        "role": "other",
+        "name": "--brand-gradient-green",
+        "score": 18.6,
+        "usage": [
+          "brand CSS variable"
+        ],
+        "confidence": 0.62,
+        "evidence": [
+          {
+            "source": "https://discord.com/",
+            "method": "css-variable",
+            "detail": "--brand-gradient-green: hsl(143.804 calc(1*83.636%) 56.863%/1)"
+          },
+          {
+            "source": "https://discord.com/",
+            "method": "css-variable",
+            "detail": "--illo-green-40: hsl(143.804 calc(1*83.636%) 56.863%/1)"
+          }
+        ]
+      },
+      {
+        "hex": "#ca9ef9",
+        "role": "other",
+        "name": "--checkpoint-emojis-primary",
+        "score": 12.3,
+        "usage": [
+          "brand CSS variable"
+        ],
+        "confidence": 0.52,
+        "evidence": [
+          {
+            "source": "https://discord.com/",
+            "method": "css-variable",
+            "detail": "--checkpoint-emojis-primary: hsl(269.011 calc(1*88.35%) 79.804%/1)"
+          },
+          {
+            "source": "https://discord.com/",
+            "method": "css-variable",
+            "detail": "--illo-purple-30: hsl(269.011 calc(1*88.35%) 79.804%/1)"
+          }
+        ]
+      },
+      {
+        "hex": "#5865f2",
+        "role": "other",
+        "name": "--brand-gradient-blurple",
+        "score": 10.79,
+        "usage": [
+          "brand CSS variable",
+          "section background"
+        ],
+        "confidence": 0.74,
+        "evidence": [
+          {
+            "source": "https://discord.com/",
+            "method": "css-variable",
+            "detail": "--brand-gradient-blurple: hsl(234.935 calc(1*85.556%) 64.706%/1)"
+          },
+          {
+            "source": "https://discord.com/company",
+            "method": "computed-style",
+            "selector": "div.padding-global.is_2026 > div.company-hero-wr.is-new > div.company-hero-w.is-new > div.company-hero.is-new",
+            "detail": "section background"
+          },
+          {
+            "source": "https://discord.com/company",
+            "method": "computed-style",
+            "selector": "div.container-944px.is_2026 > div.max-width-720.is-center > a.relative-anim.w-inline-block > div.new-dark-button.download-new",
+            "detail": "card background"
+          },
+          {
+            "source": "https://discord.com/",
+            "method": "css-variable",
+            "detail": "--blurple: #5865f2"
+          }
+        ]
+      },
+      {
+        "hex": "#ff4cd2",
+        "role": "other",
+        "name": "--brand-gradient-pink",
+        "score": 10.6,
+        "usage": [
+          "brand CSS variable"
+        ],
+        "confidence": 0.52,
+        "evidence": [
+          {
+            "source": "https://discord.com/",
+            "method": "css-variable",
+            "detail": "--brand-gradient-pink: hsl(315.084 calc(1*100%) 64.902%/1)"
+          },
+          {
+            "source": "https://discord.com/",
+            "method": "css-variable",
+            "detail": "--guild-boosting-pink-refresh: hsl(315.084 calc(1*100%) 64.902%/1)"
+          }
+        ]
+      },
+      {
+        "hex": "#ffe047",
+        "role": "other",
+        "name": "--checkpoint-persona-seven-primary",
+        "score": 8.98,
+        "usage": [
+          "brand CSS variable"
+        ],
+        "confidence": 0.62,
+        "evidence": [
+          {
+            "source": "https://discord.com/",
+            "method": "css-variable",
+            "detail": "--checkpoint-persona-seven-primary: hsl(49.891 calc(1*100%) 63.922%/1)"
+          },
+          {
+            "source": "https://discord.com/",
+            "method": "css-variable",
+            "detail": "--checkpoint-persona-seven-gradient-start: hsl(49.891 calc(1*100%) 63.922%/1)"
+          }
+        ]
+      },
+      {
+        "hex": "#ff9606",
+        "role": "other",
+        "name": "--checkpoint-gaming-primary",
+        "score": 8.83,
+        "usage": [
+          "brand CSS variable"
+        ],
+        "confidence": 0.62,
+        "evidence": [
+          {
+            "source": "https://discord.com/",
+            "method": "css-variable",
+            "detail": "--checkpoint-gaming-primary: hsl(34.699 calc(1*100%) 51.176%/1)"
+          },
+          {
+            "source": "https://discord.com/",
+            "method": "css-variable",
+            "detail": "--orange: #fda220"
+          }
+        ]
+      },
+      {
+        "hex": "#5efde2",
+        "role": "other",
+        "name": "--checkpoint-guilds-primary",
+        "score": 8.15,
+        "usage": [
+          "brand CSS variable"
+        ],
+        "confidence": 0.52,
+        "evidence": [
+          {
+            "source": "https://discord.com/",
+            "method": "css-variable",
+            "detail": "--checkpoint-guilds-primary: hsl(169.811 calc(1*97.546%) 68.039%/1)"
+          },
+          {
+            "source": "https://discord.com/",
+            "method": "css-variable",
+            "detail": "--checkpoint-persona-one-gradient-start: hsl(169.811 calc(1*97.546%) 68.039%/1)"
+          }
+        ]
+      },
+      {
+        "hex": "#161cbb",
+        "role": "other",
+        "name": "--refresh-blue",
+        "score": 7.33,
+        "usage": [
+          "theme-color meta",
+          "screenshot"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://discord.com/",
+            "method": "meta-tag",
+            "detail": "theme-color #161cbb"
+          },
+          {
+            "source": "https://discord.com/",
+            "method": "screenshot",
+            "detail": "2.0% of first viewport"
+          },
+          {
+            "source": "https://discord.com/",
+            "method": "css-variable",
+            "detail": "--refresh-blue: #161cbb"
+          }
+        ]
+      },
+      {
+        "hex": "#23272a",
+        "role": "other",
+        "name": "--not-quite-black",
+        "score": 7.05,
+        "usage": [
+          "button text",
+          "screenshot"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://discord.com/",
+            "method": "computed-style",
+            "selector": "aside#landing-cta > div.ctaContainer-3mdKC4 > a.button-f2h6uQ.buttonWhite-2sDOrf",
+            "detail": "color of button \"Download for Mac\""
+          },
+          {
+            "source": "https://discord.com/",
+            "method": "screenshot",
+            "detail": "4.3% of first viewport"
+          },
+          {
+            "source": "https://discord.com/",
+            "method": "css-variable",
+            "detail": "--not-quite-black: #23272a"
+          }
+        ]
+      }
+    ],
+    "contrast": [
+      {
+        "foreground": "#ffffff",
+        "background": "#1a2081",
+        "ratio": 13.4,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#b3b3b3",
+        "background": "#1a2081",
+        "ratio": 6.39,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": false
+      },
+      {
+        "foreground": "#19175c",
+        "background": "#1a2081",
+        "ratio": 1.19,
+        "aa": false,
+        "aaLarge": false,
+        "aaa": false
+      },
+      {
+        "foreground": "#1a2081",
+        "background": "#19175c",
+        "ratio": 1.19,
+        "aa": false,
+        "aaLarge": false,
+        "aaa": false
+      },
+      {
+        "foreground": "#ffffff",
+        "background": "#000000",
+        "ratio": 21,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#ffffff",
+        "background": "#19175c",
+        "ratio": 15.93,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      }
+    ],
+    "cssVariables": [
+      {
+        "name": "--not-quite-black",
+        "value": "#23272a"
+      },
+      {
+        "name": "--blurple",
+        "value": "#5865f2"
+      },
+      {
+        "name": "--black",
+        "value": "#000000"
+      },
+      {
+        "name": "--white",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--dark-charcoal",
+        "value": "#2c2f33"
+      },
+      {
+        "name": "--dark-button-hover",
+        "value": "#3b3b3b"
+      },
+      {
+        "name": "--button-hover",
+        "value": "#8891f2"
+      },
+      {
+        "name": "--greyple",
+        "value": "#99aab5"
+      },
+      {
+        "name": "--spring-green",
+        "value": "#57f287"
+      },
+      {
+        "name": "--dim-grey",
+        "value": "#50555f"
+      },
+      {
+        "name": "--off-white",
+        "value": "#f6f6f6"
+      },
+      {
+        "name": "--dark-blurple",
+        "value": "#3442d9"
+      },
+      {
+        "name": "--fuchsia",
+        "value": "#eb459e"
+      },
+      {
+        "name": "--yellow",
+        "value": "#fee75c"
+      },
+      {
+        "name": "--mint-green",
+        "value": "#43b581"
+      },
+      {
+        "name": "--red",
+        "value": "#ed4245"
+      },
+      {
+        "name": "--ekko-red",
+        "value": "#de2761"
+      },
+      {
+        "name": "--vivid-cerulean",
+        "value": "#00b0f4"
+      },
+      {
+        "name": "--orange",
+        "value": "#fda220"
+      },
+      {
+        "name": "--pink",
+        "value": "#ffcdee"
+      },
+      {
+        "name": "--pinc-2",
+        "value": "#dc4195"
+      },
+      {
+        "name": "--green",
+        "value": "#52f180"
+      },
+      {
+        "name": "--purple",
+        "value": "#808aff"
+      },
+      {
+        "name": "--refresh-blue",
+        "value": "#161cbb"
+      },
+      {
+        "name": "--navy-blue",
+        "value": "#24173f"
+      },
+      {
+        "name": "--always-white",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--application-subscription-end",
+        "value": "#0177a4"
+      },
+      {
+        "name": "--application-subscription-start",
+        "value": "#3442d9"
+      },
+      {
+        "name": "--bg-animated-gradient-background-indigo-1",
+        "value": "#201e6e"
+      },
+      {
+        "name": "--bg-animated-gradient-background-indigo-2",
+        "value": "#1d0066"
+      },
+      {
+        "name": "--bg-animated-gradient-background-not-black",
+        "value": "#0d0d0f"
+      },
+      {
+        "name": "--bg-animated-gradient-background-pink-1",
+        "value": "#eb459e"
+      },
+      {
+        "name": "--bg-gradient-aurora-1",
+        "value": "#062053"
+      },
+      {
+        "name": "--bg-gradient-aurora-2",
+        "value": "#191fbb"
+      },
+      {
+        "name": "--bg-gradient-aurora-3",
+        "value": "#13929a"
+      },
+      {
+        "name": "--bg-gradient-aurora-4",
+        "value": "#218573"
+      },
+      {
+        "name": "--bg-gradient-aurora-5",
+        "value": "#051a81"
+      },
+      {
+        "name": "--bg-gradient-blurple-twilight-1",
+        "value": "#2c3fe7"
+      },
+      {
+        "name": "--bg-gradient-blurple-twilight-2",
+        "value": "#261d83"
+      },
+      {
+        "name": "--bg-gradient-chroma-glow-1",
+        "value": "#0eb5bf"
+      },
+      {
+        "name": "--bg-gradient-chroma-glow-2",
+        "value": "#4c0ce0"
+      },
+      {
+        "name": "--bg-gradient-chroma-glow-3",
+        "value": "#a308a7"
+      },
+      {
+        "name": "--bg-gradient-chroma-glow-4",
+        "value": "#9a53ff"
+      },
+      {
+        "name": "--bg-gradient-chroma-glow-5",
+        "value": "#218be0"
+      },
+      {
+        "name": "--bg-gradient-citrus-sherbert-1",
+        "value": "#f3b336"
+      },
+      {
+        "name": "--bg-gradient-citrus-sherbert-2",
+        "value": "#ee8558"
+      },
+      {
+        "name": "--bg-gradient-cotton-candy-1",
+        "value": "#f4abb8"
+      },
+      {
+        "name": "--bg-gradient-cotton-candy-2",
+        "value": "#b1c2fc"
+      },
+      {
+        "name": "--bg-gradient-crimson-moon-1",
+        "value": "#950909"
+      },
+      {
+        "name": "--bg-gradient-crimson-moon-2",
+        "value": "#000000"
+      },
+      {
+        "name": "--bg-gradient-desert-khaki-1",
+        "value": "#e7dbd0"
+      },
+      {
+        "name": "--bg-gradient-desert-khaki-2",
+        "value": "#dfd0b2"
+      },
+      {
+        "name": "--bg-gradient-desert-khaki-3",
+        "value": "#e0d6a3"
+      },
+      {
+        "name": "--bg-gradient-dusk-1",
+        "value": "#665069"
+      },
+      {
+        "name": "--bg-gradient-dusk-2",
+        "value": "#91a3d1"
+      },
+      {
+        "name": "--bg-gradient-easter-egg-1",
+        "value": "#7289da"
+      },
+      {
+        "name": "--bg-gradient-easter-egg-2",
+        "value": "#4e5d94"
+      },
+      {
+        "name": "--bg-gradient-forest-1",
+        "value": "#142215"
+      },
+      {
+        "name": "--bg-gradient-forest-2",
+        "value": "#2d4d39"
+      },
+      {
+        "name": "--bg-gradient-forest-3",
+        "value": "#454c32"
+      },
+      {
+        "name": "--bg-gradient-forest-4",
+        "value": "#5a7c58"
+      },
+      {
+        "name": "--bg-gradient-forest-5",
+        "value": "#a98e4b"
+      },
+      {
+        "name": "--bg-gradient-hanami-1",
+        "value": "#efaab3"
+      },
+      {
+        "name": "--bg-gradient-hanami-2",
+        "value": "#efd696"
+      },
+      {
+        "name": "--bg-gradient-hanami-3",
+        "value": "#a6daa2"
+      },
+      {
+        "name": "--bg-gradient-hexagon-1",
+        "value": "#f89a03"
+      },
+      {
+        "name": "--bg-gradient-hexagon-2",
+        "value": "#ff6698"
+      },
+      {
+        "name": "--bg-gradient-hexagon-3",
+        "value": "#af01f3"
+      },
+      {
+        "name": "--bg-gradient-hexagon-4",
+        "value": "#4645ff"
+      },
+      {
+        "name": "--bg-gradient-hexagon-promo-1",
+        "value": "#5060c3"
+      },
+      {
+        "name": "--bg-gradient-hexagon-promo-2",
+        "value": "#9a56c3"
+      },
+      {
+        "name": "--bg-gradient-hexagon-promo-3",
+        "value": "#e3809c"
+      },
+      {
+        "name": "--bg-gradient-hexagon-promo-4",
+        "value": "#e8a252"
+      },
+      {
+        "name": "--bg-gradient-lofi-vibes-1",
+        "value": "#a4c0f7"
+      },
+      {
+        "name": "--bg-gradient-lofi-vibes-2",
+        "value": "#a9e4e8"
+      },
+      {
+        "name": "--bg-gradient-lofi-vibes-3",
+        "value": "#b0e2b8"
+      },
+      {
+        "name": "--bg-gradient-lofi-vibes-4",
+        "value": "#cfdfa2"
+      },
+      {
+        "name": "--bg-gradient-mars-1",
+        "value": "#895240"
+      },
+      {
+        "name": "--bg-gradient-mars-2",
+        "value": "#8f4343"
+      },
+      {
+        "name": "--bg-gradient-midnight-blurple-1",
+        "value": "#5348ca"
+      },
+      {
+        "name": "--bg-gradient-midnight-blurple-2",
+        "value": "#140730"
+      },
+      {
+        "name": "--bg-gradient-mint-apple-1",
+        "value": "#56b69f"
+      },
+      {
+        "name": "--bg-gradient-mint-apple-2",
+        "value": "#63bc61"
+      },
+      {
+        "name": "--bg-gradient-mint-apple-3",
+        "value": "#9eca67"
+      },
+      {
+        "name": "--bg-gradient-neon-nights-1",
+        "value": "#01a89e"
+      },
+      {
+        "name": "--bg-gradient-neon-nights-2",
+        "value": "#7d60ba"
+      },
+      {
+        "name": "--bg-gradient-neon-nights-3",
+        "value": "#b43898"
+      },
+      {
+        "name": "--bg-gradient-retro-raincloud-1",
+        "value": "#3a7ca1"
+      },
+      {
+        "name": "--bg-gradient-retro-raincloud-2",
+        "value": "#7f7eb9"
+      },
+      {
+        "name": "--bg-gradient-retro-storm-1",
+        "value": "#3a7ca1"
+      },
+      {
+        "name": "--bg-gradient-retro-storm-2",
+        "value": "#58579a"
+      },
+      {
+        "name": "--bg-gradient-sepia-1",
+        "value": "#857664"
+      },
+      {
+        "name": "--bg-gradient-sepia-2",
+        "value": "#5b4421"
+      },
+      {
+        "name": "--bg-gradient-strawberry-lemonade-1",
+        "value": "#af1a6c"
+      },
+      {
+        "name": "--bg-gradient-strawberry-lemonade-2",
+        "value": "#c26b20"
+      },
+      {
+        "name": "--bg-gradient-strawberry-lemonade-3",
+        "value": "#e7a525"
+      },
+      {
+        "name": "--bg-gradient-sunrise-1",
+        "value": "#9f4175"
+      },
+      {
+        "name": "--bg-gradient-sunrise-2",
+        "value": "#c49064"
+      },
+      {
+        "name": "--bg-gradient-sunrise-3",
+        "value": "#a6953d"
+      },
+      {
+        "name": "--bg-gradient-sunset-1",
+        "value": "#48288c"
+      },
+      {
+        "name": "--bg-gradient-sunset-2",
+        "value": "#db7f4b"
+      },
+      {
+        "name": "--bg-gradient-under-the-sea-1",
+        "value": "#647962"
+      },
+      {
+        "name": "--bg-gradient-under-the-sea-2",
+        "value": "#588575"
+      },
+      {
+        "name": "--bg-gradient-under-the-sea-3",
+        "value": "#6a8482"
+      },
+      {
+        "name": "--black-500",
+        "value": "#000000"
+      },
+      {
+        "name": "--brand-gradient-blurple",
+        "value": "#5865f2"
+      },
+      {
+        "name": "--brand-gradient-blurple-dark",
+        "value": "#19175c"
+      },
+      {
+        "name": "--brand-gradient-blurple-light",
+        "value": "#e0e3ff"
+      },
+      {
+        "name": "--brand-gradient-green",
+        "value": "#35ed7e"
+      },
+      {
+        "name": "--brand-gradient-green-dark",
+        "value": "#002920"
+      },
+      {
+        "name": "--brand-gradient-green-light",
+        "value": "#c8ffef"
+      },
+      {
+        "name": "--brand-gradient-pink",
+        "value": "#ff4cd2"
+      },
+      {
+        "name": "--brand-gradient-pink-dark",
+        "value": "#381f2c"
+      },
+      {
+        "name": "--brand-gradient-pink-light",
+        "value": "#f5c9ff"
+      },
+      {
+        "name": "--checkpoint-emojis-gradient-end",
+        "value": "#1d0b24"
+      },
+      {
+        "name": "--checkpoint-emojis-gradient-start",
+        "value": "#7d42f2"
+      },
+      {
+        "name": "--checkpoint-emojis-primary",
+        "value": "#ca9ef9"
+      },
+      {
+        "name": "--checkpoint-emojis-secondary",
+        "value": "#a365e6"
+      },
+      {
+        "name": "--checkpoint-end-gradient-end",
+        "value": "#113e27"
+      },
+      {
+        "name": "--checkpoint-end-gradient-start",
+        "value": "#3fc07e"
+      }
+    ]
+  },
+  "typography": {
+    "fonts": [
+      {
+        "family": "Abcgintodiscordnord",
+        "role": "heading",
+        "weights": [
+          400,
+          700,
+          800
+        ],
+        "fallbacks": [
+          "Arial",
+          "sans-serif"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/67110b10efb84547ce5e8ef7_ABCGintoDiscordNord-Bold.woff2"
+        },
+        "confidence": 0.87,
+        "evidence": [
+          {
+            "source": "https://discord.com/",
+            "method": "computed-style",
+            "selector": "div.home--2col_layout.is-hero > div.home--text-wr.is-mobile-center > div.text-mask.is_2025 > h1.heading--h1.is_2025",
+            "detail": "font-family: Abcgintodiscordnord, Arial, sans-serif"
+          },
+          {
+            "source": "https://discord.com/",
+            "method": "computed-style",
+            "selector": "div.home--block-group.block-1 > div.home--2col_layout.is_2025 > div.home--text-wr.is-mobile-first > h2.heading--h2.is_2025",
+            "detail": "font-family: Abcgintodiscordnord, Arial, sans-serif"
+          },
+          {
+            "source": "https://discord.com/",
+            "method": "computed-style",
+            "selector": "div.home--block-group.is-reverse > div.home--2col_layout.block-2 > div.home--text-wr.is-mobile-first > h2.heading--h2.is_2025",
+            "detail": "font-family: Abcgintodiscordnord, Arial, sans-serif"
+          }
+        ]
+      },
+      {
+        "family": "Abcgintodiscord",
+        "role": "body",
+        "weights": [
+          400,
+          500
+        ],
+        "fallbacks": [
+          "sans-serif"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/67110a451d677abf8340c6da_ABCGintoDiscord-Regular.woff2"
+        },
+        "confidence": 0.91,
+        "evidence": [
+          {
+            "source": "https://discord.com/",
+            "method": "computed-style",
+            "selector": "div.nav_menu_wr > ul.nav_menu > li > a.nav_link",
+            "detail": "font-family: Abcgintodiscord, sans-serif"
+          },
+          {
+            "source": "https://discord.com/",
+            "method": "computed-style",
+            "selector": "div#w-dropdown-toggle-0",
+            "detail": "font-family: Abcgintodiscord, sans-serif"
+          },
+          {
+            "source": "https://discord.com/",
+            "method": "computed-style",
+            "selector": "div#w-dropdown-toggle-0 > div > span.menu-title",
+            "detail": "font-family: Abcgintodiscord, sans-serif"
+          }
+        ]
+      },
+      {
+        "family": "Source Code Pro",
+        "role": "mono",
+        "weights": [
+          400
+        ],
+        "fallbacks": [],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/css/discord-2022.shared.e0a4ffb76.min.css"
+        },
+        "confidence": 0.68,
+        "evidence": [
+          {
+            "source": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/css/discord-2022.shared.e0a4ffb76.min.css",
+            "method": "stylesheet",
+            "detail": "@font-face Source Code Pro"
+          }
+        ]
+      }
+    ],
+    "scale": [
+      {
+        "px": 56,
+        "role": "h1",
+        "sample": "GROUP CHAT THAT’S ALL FUN & GAMES"
+      },
+      {
+        "px": 36,
+        "role": "h2",
+        "sample": "MAKE YOUR GROUP CHATS MORE FUN"
+      },
+      {
+        "px": 18,
+        "role": "body",
+        "sample": "Jason Citron establishes a new studio, Phoenix Guild, to hel"
+      },
+      {
+        "px": 16,
+        "role": "h3",
+        "sample": "Product"
+      }
+    ],
+    "lineHeight": 1.33,
+    "letterSpacing": {
+      "heading": "-0.48px",
+      "body": "normal"
+    },
+    "textTransform": {
+      "heading": "uppercase",
+      "button": "none"
+    }
+  },
+  "logo": {
+    "primary": {
+      "kind": "wordmark",
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/66e90ab9506850e8a5dd48e3_Discrod_MainLogo.svg",
+      "format": "svg",
+      "width": 146,
+      "height": 40,
+      "variant": "dark",
+      "confidence": 0.97,
+      "evidence": [
+        {
+          "source": "https://discord.com/",
+          "method": "html",
+          "selector": "div.nav_padding > div.nav_wrapper > a.nav_brand.w-nav-brand > img.nav_brand_main-logo",
+          "detail": "Chosen because it links to the homepage, sits in the header, is named logo, is 40px from the top"
+        }
+      ]
+    },
+    "variants": [
+      {
+        "kind": "wordmark",
+        "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/67ed8194f41d7d8eade32c90_Logo.svg",
+        "format": "svg",
+        "width": 146,
+        "height": 24,
+        "variant": "light",
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://discord.com/",
+            "method": "html",
+            "selector": "div.nav_wrapper > a.nav_brand.w-nav-brand > div.nav_brand_main-black-logo > img.nav_brand_main-black-icon",
+            "detail": "Chosen because it links to the homepage, sits in the header, is named logo, is 48px from the top"
+          }
+        ]
+      },
+      {
+        "kind": "wordmark",
+        "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/67ece93be2524af5cf14dc1c_Logo-black-bg.svg",
+        "format": "svg",
+        "width": 146,
+        "height": 40,
+        "variant": "light",
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://discord.com/",
+            "method": "html",
+            "selector": "div.nav_wrapper > a.nav_brand.w-nav-brand > div.nav_brand_main-black-logo > img.nav_brand_main-logo-2",
+            "detail": "Chosen because it links to the homepage, sits in the header, is named logo, is 40px from the top"
+          }
+        ]
+      },
+      {
+        "kind": "wordmark",
+        "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/67d00cf7266d2c75571aebde_Example.svg",
+        "format": "svg",
+        "width": 146,
+        "height": 38,
+        "variant": "light",
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://discord.com/",
+            "method": "html",
+            "selector": "div.nav_wrapper > a.nav_brand.w-nav-brand > div.nav_brand_main-black-logo > img.nav_brand_main-logo-bg",
+            "detail": "Chosen because it links to the homepage, sits in the header, is named logo, is 41px from the top"
+          }
+        ]
+      }
+    ],
+    "favicon": {
+      "kind": "favicon",
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62fddf0fde45a8baedcc7ee5_847541504914fd33810e70a0ea73177e%20(2)-1.png",
+      "format": "png",
+      "width": null,
+      "height": null,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://discord.com/",
+          "method": "meta-tag",
+          "detail": "<link rel=\"shortcut icon\">"
+        }
+      ]
+    },
+    "appleTouchIcon": {
+      "kind": "apple-touch-icon",
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6266bc493fb42d4e27bb8393_847541504914fd33810e70a0ea73177e.ico",
+      "format": "ico",
+      "width": null,
+      "height": null,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://discord.com/",
+          "method": "meta-tag",
+          "detail": "<link rel=\"apple-touch-icon\">"
+        }
+      ]
+    },
+    "ogImage": {
+      "kind": "og-image",
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/665643dd8c7ac752237b5cef_Discord-OG-1200x630.jpg",
+      "format": "jpg",
+      "width": null,
+      "height": null,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://discord.com/",
+          "method": "meta-tag",
+          "detail": "og:image meta"
+        }
+      ]
+    }
+  },
+  "voice": {
+    "source": "heuristic",
+    "summary": null,
+    "traits": [],
+    "do": [],
+    "dont": [],
+    "vocabulary": {
+      "prefer": [
+        "chat",
+        "games",
+        "voice",
+        "playing",
+        "friends",
+        "game",
+        "spring",
+        "playing games",
+        "group",
+        "summer"
+      ],
+      "avoid": []
+    },
+    "sentenceStyle": {
+      "avgWords": 16.7,
+      "person": "second",
+      "readingGrade": 9.1,
+      "headlineCase": "upper",
+      "notes": null
+    },
+    "examples": [
+      {
+        "quote": "GROUP CHAT THAT’S ALL FUN & GAMES",
+        "source": "https://discord.com/"
+      },
+      {
+        "quote": "MAKE YOUR GROUP CHATS MORE FUN",
+        "source": "https://discord.com/"
+      },
+      {
+        "quote": "Discord is great for playing games and chilling with friends, or even building a worldwide community. Customize your own space to talk, play, and hang out.",
+        "source": "https://discord.com/"
+      }
+    ],
+    "rewrite": null,
+    "confidence": 0.45
+  },
+  "visual": {
+    "source": "heuristic",
+    "imagery": null,
+    "density": "balanced",
+    "cornerRadius": {
+      "px": 12,
+      "style": "rounded"
+    },
+    "shadows": "none",
+    "gradients": false,
+    "iconography": null,
+    "motifs": [],
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "source": "https://discord.com/",
+        "method": "computed-style",
+        "selector": "div#w-dropdown-toggle-0",
+        "detail": "border-radius: 12px"
+      }
+    ]
+  },
+  "meta": {
+    "generator": "brandkit@0.1.0",
+    "fetcher": "playwright",
+    "durationMs": 19,
+    "partial": false,
+    "skipped": [
+      {
+        "section": "voice",
+        "reason": "no model configured (set ANTHROPIC_API_KEY)"
+      },
+      {
+        "section": "visual",
+        "reason": "no screenshot (fetcher does not render pages)"
+      }
+    ],
+    "warnings": [],
+    "cost": {
+      "usd": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "modelCalls": 0,
+      "cached": false
+    },
+    "model": null
+  }
+}

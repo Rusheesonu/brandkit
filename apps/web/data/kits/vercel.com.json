@@ -1,0 +1,1256 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Rusheesonu/brandkit/main/packages/brandkit/schema/brandkit-1.0.json",
+  "schemaVersion": "1.0",
+  "domain": "vercel.com",
+  "name": "Vercel",
+  "url": "https://vercel.com/",
+  "description": "The autonomous stack for every app and agent.",
+  "extractedAt": "2026-12-08T14:59:06.439Z",
+  "contentHash": "89be9c58b856a7337dd0ee637ed2b127",
+  "pages": [
+    {
+      "url": "https://vercel.com/",
+      "title": "Agentic Infrastructure - Vercel",
+      "kind": "home"
+    },
+    {
+      "url": "https://vercel.com/about",
+      "title": "About Us - Vercel",
+      "kind": "about"
+    },
+    {
+      "url": "https://vercel.com/pricing",
+      "title": "Vercel Pricing: Hobby, Pro, and Enterprise plans",
+      "kind": "pricing"
+    },
+    {
+      "url": "https://vercel.com/products/previews",
+      "title": "Vercel's toolkit for fueling iteration.",
+      "kind": "product"
+    }
+  ],
+  "colors": {
+    "roles": {
+      "primary": "#171717",
+      "secondary": null,
+      "accent": null,
+      "background": "#fafafa",
+      "surface": "#ffffff",
+      "text": "#171717",
+      "muted": "#4d4d4d"
+    },
+    "palette": [
+      {
+        "hex": "#171717",
+        "role": "primary",
+        "name": "--color-gray-1000",
+        "score": 447.3,
+        "usage": [
+          "body text",
+          "heading text",
+          "button text",
+          "link text"
+        ],
+        "confidence": 0.93,
+        "evidence": [
+          {
+            "source": "https://vercel.com/",
+            "method": "computed-style",
+            "selector": "div.relative.flex > div.group\\/hero.relative > header.relative.z-10 > h1.mb-0.mt-0",
+            "detail": "color of h1"
+          },
+          {
+            "source": "https://vercel.com/",
+            "method": "computed-style",
+            "selector": "div.ml-auto.flex > div.contents.max-\\[880px\\]\\:hidden > div.contents > a.outline-none.m-0",
+            "detail": "color of button \"Get a Demo\""
+          },
+          {
+            "source": "https://vercel.com/",
+            "method": "computed-style",
+            "selector": "div.pointer-events-none.z-0 > div.absolute.left-1\\/2 > div.pointer-events-none.absolute > span.col-start-1.row-start-1",
+            "detail": "badge text"
+          },
+          {
+            "source": "https://vercel.com/",
+            "method": "computed-style",
+            "selector": "div.hidden.relative > nav.flex.flex-col > div.relative.group > span.block",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#fafafa",
+        "role": "background",
+        "name": "--header-import-flow-background",
+        "score": 121.28,
+        "usage": [
+          "section background",
+          "screenshot",
+          "card background",
+          "theme-color meta"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://vercel.com/",
+            "method": "computed-style",
+            "selector": "body",
+            "detail": "page background"
+          },
+          {
+            "source": "https://vercel.com/",
+            "method": "screenshot",
+            "detail": "95.1% of first viewport"
+          },
+          {
+            "source": "https://vercel.com/",
+            "method": "computed-style",
+            "selector": "div.absolute.inset-0 > div.absolute.inset-0 > div.absolute.inset-0 > div.relative.size-full",
+            "detail": "card background"
+          },
+          {
+            "source": "https://vercel.com/",
+            "method": "meta-tag",
+            "detail": "theme-color #FAFAFA"
+          }
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "role": "surface",
+        "name": "--color-background-100",
+        "score": 48.71,
+        "usage": [
+          "button text",
+          "card background",
+          "body text"
+        ],
+        "confidence": 0.81,
+        "evidence": [
+          {
+            "source": "https://vercel.com/",
+            "method": "computed-style",
+            "selector": "div.ml-auto.flex > div.contents.max-\\[880px\\]\\:hidden > div.contents > a.outline-none.m-0",
+            "detail": "color of button \"Sign Up\""
+          },
+          {
+            "source": "https://vercel.com/pricing",
+            "method": "computed-style",
+            "selector": "div.flex.flex-col > div.overflow-hidden.rounded-xs > div.grid.grid-cols-1 > div.flex.flex-col",
+            "detail": "card background"
+          },
+          {
+            "source": "https://vercel.com/",
+            "method": "computed-style",
+            "selector": "div.size-full.\\[--app-inset\\:48px\\] > div.pointer-events-none.absolute > div.absolute.flex > span",
+            "detail": "text color"
+          },
+          {
+            "source": "https://vercel.com/",
+            "method": "css-variable",
+            "detail": "--color-background-100: hsla(0, 0%, 100%, 1)"
+          }
+        ]
+      },
+      {
+        "hex": "#4d4d4d",
+        "role": "muted",
+        "name": "--color-gray-900",
+        "score": 642.62,
+        "usage": [
+          "link text",
+          "body text",
+          "button text"
+        ],
+        "confidence": 0.81,
+        "evidence": [
+          {
+            "source": "https://vercel.com/",
+            "method": "computed-style",
+            "selector": "div.mx-auto.flex > nav.flex.h-full > div > button.group.flex",
+            "detail": "color of button \"Products\""
+          },
+          {
+            "source": "https://vercel.com/",
+            "method": "computed-style",
+            "selector": "div.mx-auto.flex > nav.flex.h-full > div > a.cursor-pointer.focus-visible\\:outline-2",
+            "detail": "color of link \"Enterprise\""
+          },
+          {
+            "source": "https://vercel.com/about",
+            "method": "computed-style",
+            "selector": "div.grid.grid-cols-12 > div.col-span-full.flex > div.flex.flex-col > div.text-balance.text-gray-900",
+            "detail": "text color"
+          },
+          {
+            "source": "https://vercel.com/",
+            "method": "css-variable",
+            "detail": "--color-gray-900: hsla(0, 0%, 30%, 1)"
+          }
+        ]
+      },
+      {
+        "hex": "#8f8f8f",
+        "role": "other",
+        "name": "--color-gray-700",
+        "score": 17.81,
+        "usage": [
+          "body text",
+          "button text"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://vercel.com/",
+            "method": "computed-style",
+            "selector": "div.flex.items-center > div.flex.items-center > span.inline-flex.h-fit > button.group\\/agent-view-trigger.relative",
+            "detail": "color of button \"\""
+          },
+          {
+            "source": "https://vercel.com/",
+            "method": "computed-style",
+            "selector": "div.flex.items-center > fieldset.isolate.flex > span.h-full > label.group.rounded-full",
+            "detail": "text color"
+          },
+          {
+            "source": "https://vercel.com/",
+            "method": "css-variable",
+            "detail": "--color-gray-700: hsla(0, 0%, 56%, 1)"
+          }
+        ]
+      },
+      {
+        "hex": "#e6e6e6",
+        "role": "other",
+        "name": "--color-gray-300",
+        "score": 7.35,
+        "usage": [
+          "border",
+          "button outline"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://vercel.com/pricing",
+            "method": "computed-style",
+            "selector": "div > section.flex.flex-col > div.grid.grid-cols-1 > a.cursor-pointer.focus-visible\\:outline-2",
+            "detail": "border-color of outline button"
+          },
+          {
+            "source": "https://vercel.com/products/previews",
+            "method": "computed-style",
+            "selector": "div.px-\\(--geist-page-margin\\).mx-auto > ul.grid.grid-cols-12 > li.flex.flex-col > div.rounded-xs.border",
+            "detail": "card border"
+          },
+          {
+            "source": "https://vercel.com/",
+            "method": "css-variable",
+            "detail": "--color-gray-300: hsla(0, 0%, 90%, 1)"
+          }
+        ]
+      },
+      {
+        "hex": "#0072f5",
+        "role": "other",
+        "name": "--ds-blue-700",
+        "score": 4.11,
+        "usage": [
+          "body text"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://vercel.com/products/previews",
+            "method": "computed-style",
+            "selector": "li.flex.flex-initial > div.flex.flex-initial > span.text-label-12-mono > span.text-blue-700.\\[\\.dark-theme_\\&\\]\\:text-blue-900",
+            "detail": "text color"
+          },
+          {
+            "source": "https://vercel.com/",
+            "method": "css-variable",
+            "detail": "--ds-blue-700: hsla(212, 100%, 48%, 1)"
+          }
+        ]
+      },
+      {
+        "hex": "#ebebeb",
+        "role": "other",
+        "name": "--color-gray-200",
+        "score": 3.48,
+        "usage": [
+          "border"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://vercel.com/products/previews",
+            "method": "computed-style",
+            "selector": "div.rounded-xs.border > div.relative.flex > div.flex.flex-col > div.flex.flex-row",
+            "detail": "card border"
+          },
+          {
+            "source": "https://vercel.com/",
+            "method": "css-variable",
+            "detail": "--color-gray-200: hsla(0, 0%, 92%, 1)"
+          }
+        ]
+      },
+      {
+        "hex": "#000000",
+        "role": "other",
+        "name": "--ds-black",
+        "score": 3.45,
+        "usage": [],
+        "confidence": 0.45,
+        "evidence": [
+          {
+            "source": "https://vercel.com/",
+            "method": "screenshot",
+            "detail": "1.1% of first viewport"
+          },
+          {
+            "source": "https://vercel.com/",
+            "method": "css-variable",
+            "detail": "--ds-black: lab(0% 0 0)"
+          }
+        ]
+      },
+      {
+        "hex": "#666666",
+        "role": "other",
+        "name": "--accents-5",
+        "score": 2.31,
+        "usage": [
+          "body text"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://vercel.com/",
+            "method": "computed-style",
+            "selector": "div.flex.items-center > a.cursor-pointer.focus-visible\\:outline-2 > div.flex-\\[0_1_auto\\].min-w-0 > p.status-text.text-copy-14",
+            "detail": "text color"
+          },
+          {
+            "source": "https://vercel.com/",
+            "method": "css-variable",
+            "detail": "--accents-5: #666"
+          }
+        ]
+      },
+      {
+        "hex": "#0068d6",
+        "role": "other",
+        "name": "--ds-blue-900",
+        "score": 2.24,
+        "usage": [
+          "body text"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://vercel.com/products/previews",
+            "method": "computed-style",
+            "selector": "div.flex.flex-col > div.flex.flex-col > span.text-label-14.text-gray-900 > span.text-copy-14.inline-flex",
+            "detail": "text color"
+          },
+          {
+            "source": "https://vercel.com/",
+            "method": "css-variable",
+            "detail": "--ds-blue-900: hsla(211, 100%, 42%, 1)"
+          }
+        ]
+      },
+      {
+        "hex": "#7928ca",
+        "role": "other",
+        "name": "--geist-violet",
+        "score": 1.87,
+        "usage": [],
+        "confidence": 0.45,
+        "evidence": [
+          {
+            "source": "https://vercel.com/",
+            "method": "css-variable",
+            "detail": "--geist-violet: #7928ca"
+          }
+        ]
+      },
+      {
+        "hex": "#f2f2f2",
+        "role": "other",
+        "name": "--ds-overlay-backdrop-color",
+        "score": 1.77,
+        "usage": [],
+        "confidence": 0.45,
+        "evidence": [
+          {
+            "source": "https://vercel.com/products/previews",
+            "method": "computed-style",
+            "selector": "div.flex.w-full > div.flex.flex-col > div.flex.flex-row > div.flex.flex-initial",
+            "detail": "card background"
+          },
+          {
+            "source": "https://vercel.com/",
+            "method": "css-variable",
+            "detail": "--ds-overlay-backdrop-color: hsla(0, 0%, 95%, 1)"
+          }
+        ]
+      },
+      {
+        "hex": "#74bdfe",
+        "role": "other",
+        "score": 1.66,
+        "usage": [
+          "card background"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://vercel.com/",
+            "method": "computed-style",
+            "selector": "div.absolute.inset-0 > div.size-full.\\[--app-inset\\:48px\\] > div.pointer-events-none.absolute > div.absolute.flex",
+            "detail": "card background"
+          }
+        ]
+      }
+    ],
+    "contrast": [
+      {
+        "foreground": "#171717",
+        "background": "#fafafa",
+        "ratio": 17.18,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#4d4d4d",
+        "background": "#fafafa",
+        "ratio": 8.1,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#fafafa",
+        "background": "#171717",
+        "ratio": 17.18,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#171717",
+        "background": "#ffffff",
+        "ratio": 17.93,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#ffffff",
+        "background": "#171717",
+        "ratio": 17.93,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      }
+    ],
+    "cssVariables": [
+      {
+        "name": "--color-red-50",
+        "value": "#fef2f2"
+      },
+      {
+        "name": "--color-yellow-500",
+        "value": "#f0b100"
+      },
+      {
+        "name": "--color-slate-300",
+        "value": "#cad5e2"
+      },
+      {
+        "name": "--color-gray-50",
+        "value": "#f9fafb"
+      },
+      {
+        "name": "--color-gray-200",
+        "value": "#ebebeb"
+      },
+      {
+        "name": "--color-gray-300",
+        "value": "#e6e6e6"
+      },
+      {
+        "name": "--color-gray-500",
+        "value": "#c9c9c9"
+      },
+      {
+        "name": "--color-gray-600",
+        "value": "#a8a8a8"
+      },
+      {
+        "name": "--color-gray-700",
+        "value": "#8f8f8f"
+      },
+      {
+        "name": "--color-gray-800",
+        "value": "#7d7d7d"
+      },
+      {
+        "name": "--color-gray-900",
+        "value": "#4d4d4d"
+      },
+      {
+        "name": "--color-gray-950",
+        "value": "#030712"
+      },
+      {
+        "name": "--color-zinc-100",
+        "value": "#f4f4f5"
+      },
+      {
+        "name": "--color-zinc-600",
+        "value": "#52525c"
+      },
+      {
+        "name": "--color-zinc-900",
+        "value": "#18181b"
+      },
+      {
+        "name": "--color-neutral-700",
+        "value": "#404040"
+      },
+      {
+        "name": "--color-neutral-800",
+        "value": "#262626"
+      },
+      {
+        "name": "--color-background-100",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--color-gray-1000",
+        "value": "#171717"
+      },
+      {
+        "name": "--geist-cyan",
+        "value": "#50e3c2"
+      },
+      {
+        "name": "--geist-warning",
+        "value": "#f5a623"
+      },
+      {
+        "name": "--geist-error",
+        "value": "#ee0000"
+      },
+      {
+        "name": "--ds-black",
+        "value": "#000000"
+      },
+      {
+        "name": "--ds-white",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--ds-blue-100",
+        "value": "#f0f7ff"
+      },
+      {
+        "name": "--ds-blue-200",
+        "value": "#ebf5ff"
+      },
+      {
+        "name": "--ds-blue-300",
+        "value": "#e0f0ff"
+      },
+      {
+        "name": "--ds-blue-400",
+        "value": "#cce6ff"
+      },
+      {
+        "name": "--ds-blue-500",
+        "value": "#99ceff"
+      },
+      {
+        "name": "--ds-blue-600",
+        "value": "#52aeff"
+      },
+      {
+        "name": "--ds-blue-700",
+        "value": "#0072f5"
+      },
+      {
+        "name": "--ds-blue-800",
+        "value": "#0062d1"
+      },
+      {
+        "name": "--ds-blue-900",
+        "value": "#0068d6"
+      },
+      {
+        "name": "--ds-blue-1000",
+        "value": "#00254d"
+      },
+      {
+        "name": "--ds-red-100",
+        "value": "#fff0f0"
+      },
+      {
+        "name": "--ds-red-200",
+        "value": "#ffebeb"
+      },
+      {
+        "name": "--ds-red-300",
+        "value": "#ffe6e6"
+      },
+      {
+        "name": "--ds-red-400",
+        "value": "#fdd8d8"
+      },
+      {
+        "name": "--ds-red-500",
+        "value": "#f8b9b9"
+      },
+      {
+        "name": "--ds-red-600",
+        "value": "#f87275"
+      },
+      {
+        "name": "--ds-red-700",
+        "value": "#e5484d"
+      },
+      {
+        "name": "--ds-red-800",
+        "value": "#da2f35"
+      },
+      {
+        "name": "--ds-red-900",
+        "value": "#cb2a2f"
+      },
+      {
+        "name": "--ds-red-1000",
+        "value": "#391417"
+      },
+      {
+        "name": "--ds-amber-100",
+        "value": "#fff6e6"
+      },
+      {
+        "name": "--ds-amber-200",
+        "value": "#fff4d6"
+      },
+      {
+        "name": "--ds-amber-300",
+        "value": "#fef0cd"
+      },
+      {
+        "name": "--ds-amber-400",
+        "value": "#ffdd8f"
+      },
+      {
+        "name": "--ds-amber-500",
+        "value": "#ffc96b"
+      },
+      {
+        "name": "--ds-amber-600",
+        "value": "#f5b047"
+      },
+      {
+        "name": "--ds-amber-700",
+        "value": "#ffb224"
+      },
+      {
+        "name": "--ds-amber-800",
+        "value": "#ff990a"
+      },
+      {
+        "name": "--ds-amber-900",
+        "value": "#a35200"
+      },
+      {
+        "name": "--ds-amber-1000",
+        "value": "#4e2009"
+      },
+      {
+        "name": "--ds-green-100",
+        "value": "#effbef"
+      },
+      {
+        "name": "--ds-green-200",
+        "value": "#ebfaeb"
+      },
+      {
+        "name": "--ds-green-300",
+        "value": "#daf6da"
+      },
+      {
+        "name": "--ds-green-400",
+        "value": "#c6f1c7"
+      },
+      {
+        "name": "--ds-green-500",
+        "value": "#99e69e"
+      },
+      {
+        "name": "--ds-green-600",
+        "value": "#6cda75"
+      },
+      {
+        "name": "--ds-green-700",
+        "value": "#45a557"
+      },
+      {
+        "name": "--ds-green-800",
+        "value": "#398e4a"
+      },
+      {
+        "name": "--ds-green-900",
+        "value": "#297a3a"
+      },
+      {
+        "name": "--ds-green-1000",
+        "value": "#1b311e"
+      },
+      {
+        "name": "--ds-teal-100",
+        "value": "#eefcf9"
+      },
+      {
+        "name": "--ds-teal-200",
+        "value": "#e5faf6"
+      },
+      {
+        "name": "--ds-teal-300",
+        "value": "#d4f7f0"
+      },
+      {
+        "name": "--ds-teal-400",
+        "value": "#bef4eb"
+      },
+      {
+        "name": "--ds-teal-500",
+        "value": "#86ead9"
+      },
+      {
+        "name": "--ds-teal-600",
+        "value": "#45dec5"
+      },
+      {
+        "name": "--ds-teal-700",
+        "value": "#12a594"
+      },
+      {
+        "name": "--ds-teal-800",
+        "value": "#0d8c7d"
+      },
+      {
+        "name": "--ds-teal-900",
+        "value": "#067a6e"
+      },
+      {
+        "name": "--ds-teal-1000",
+        "value": "#073c34"
+      },
+      {
+        "name": "--ds-purple-100",
+        "value": "#f9f0ff"
+      },
+      {
+        "name": "--ds-purple-200",
+        "value": "#f9f1fe"
+      },
+      {
+        "name": "--ds-purple-300",
+        "value": "#f4e8fc"
+      },
+      {
+        "name": "--ds-purple-400",
+        "value": "#eddcf9"
+      },
+      {
+        "name": "--ds-purple-500",
+        "value": "#d5b1f1"
+      },
+      {
+        "name": "--ds-purple-600",
+        "value": "#bf89ec"
+      },
+      {
+        "name": "--ds-purple-700",
+        "value": "#8e4ec6"
+      },
+      {
+        "name": "--ds-purple-800",
+        "value": "#763da9"
+      },
+      {
+        "name": "--ds-purple-900",
+        "value": "#7820bc"
+      },
+      {
+        "name": "--ds-purple-1000",
+        "value": "#2e004d"
+      },
+      {
+        "name": "--ds-pink-100",
+        "value": "#ffebf5"
+      },
+      {
+        "name": "--ds-pink-200",
+        "value": "#feecf2"
+      },
+      {
+        "name": "--ds-pink-300",
+        "value": "#fce3ec"
+      },
+      {
+        "name": "--ds-pink-400",
+        "value": "#f9d7e2"
+      },
+      {
+        "name": "--ds-pink-500",
+        "value": "#f5b8cc"
+      },
+      {
+        "name": "--ds-pink-600",
+        "value": "#ee87a7"
+      },
+      {
+        "name": "--ds-pink-700",
+        "value": "#ea3e83"
+      },
+      {
+        "name": "--ds-pink-800",
+        "value": "#df2670"
+      },
+      {
+        "name": "--ds-pink-900",
+        "value": "#bd2864"
+      },
+      {
+        "name": "--ds-pink-1000",
+        "value": "#430a23"
+      },
+      {
+        "name": "--header-import-flow-background",
+        "value": "#fafafa"
+      },
+      {
+        "name": "--ds-overlay-backdrop-color",
+        "value": "#f2f2f2"
+      },
+      {
+        "name": "--geist-success-lighter",
+        "value": "#d3e5ff"
+      },
+      {
+        "name": "--geist-success-light",
+        "value": "#3291ff"
+      },
+      {
+        "name": "--geist-success",
+        "value": "#0070f3"
+      },
+      {
+        "name": "--geist-success-dark",
+        "value": "#0761d1"
+      },
+      {
+        "name": "--geist-error-lighter",
+        "value": "#f7d4d6"
+      },
+      {
+        "name": "--geist-error-light",
+        "value": "#ff1a1a"
+      },
+      {
+        "name": "--geist-error-dark",
+        "value": "#c50000"
+      },
+      {
+        "name": "--geist-warning-lighter",
+        "value": "#ffefcf"
+      },
+      {
+        "name": "--geist-warning-light",
+        "value": "#f7b955"
+      },
+      {
+        "name": "--geist-warning-dark",
+        "value": "#ab570a"
+      },
+      {
+        "name": "--geist-violet-lighter",
+        "value": "#d8ccf1"
+      },
+      {
+        "name": "--geist-violet-light",
+        "value": "#8a63d2"
+      },
+      {
+        "name": "--geist-violet",
+        "value": "#7928ca"
+      },
+      {
+        "name": "--geist-violet-dark",
+        "value": "#4c2889"
+      },
+      {
+        "name": "--geist-violet-background",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--geist-violet-background-secondary",
+        "value": "#291c3a"
+      },
+      {
+        "name": "--geist-violet-background-tertiary",
+        "value": "#eae5f4"
+      },
+      {
+        "name": "--geist-console-header",
+        "value": "#efe7ed"
+      },
+      {
+        "name": "--geist-console-purple",
+        "value": "#7928ca"
+      },
+      {
+        "name": "--geist-console-text-color-default",
+        "value": "#000000"
+      },
+      {
+        "name": "--geist-console-text-color-blue",
+        "value": "#0070f3"
+      },
+      {
+        "name": "--geist-console-text-color-pink",
+        "value": "#eb367f"
+      },
+      {
+        "name": "--geist-console-text-color-purple",
+        "value": "#7928ca"
+      },
+      {
+        "name": "--geist-cyan-lighter",
+        "value": "#aaffec"
+      }
+    ]
+  },
+  "typography": {
+    "fonts": [
+      {
+        "family": "GeistSans",
+        "role": "heading",
+        "weights": [
+          400,
+          450,
+          500
+        ],
+        "fallbacks": [],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/media/Geist_Variable-s.p.2wz-lhd5-5z0-.woff2"
+        },
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "source": "https://vercel.com/",
+            "method": "computed-style",
+            "selector": "div.relative.flex > div.group\\/hero.relative > header.relative.z-10 > h1.mb-0.mt-0",
+            "detail": "font-family: GeistSans, \"GeistSans Fallback\""
+          },
+          {
+            "source": "https://vercel.com/",
+            "method": "computed-style",
+            "selector": "div.flex.flex-col > div.flex.flex-col > section.flex.flex-col > h2.row-start-1.m-0",
+            "detail": "font-family: GeistSans, \"GeistSans Fallback\""
+          },
+          {
+            "source": "https://vercel.com/",
+            "method": "computed-style",
+            "selector": "div > div.flex.flex-col > section.flex.flex-col > h2.row-start-1.m-0",
+            "detail": "font-family: GeistSans, \"GeistSans Fallback\""
+          }
+        ]
+      },
+      {
+        "family": "GeistSans",
+        "role": "body",
+        "weights": [
+          400,
+          450,
+          500,
+          600
+        ],
+        "fallbacks": [],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/media/Geist_Variable-s.p.2wz-lhd5-5z0-.woff2"
+        },
+        "confidence": 0.94,
+        "evidence": [
+          {
+            "source": "https://vercel.com/",
+            "method": "computed-style",
+            "selector": "div.mx-auto.flex > nav.flex.h-full > div > button.group.flex",
+            "detail": "font-family: GeistSans, \"GeistSans Fallback\""
+          },
+          {
+            "source": "https://vercel.com/",
+            "method": "computed-style",
+            "selector": "div.mx-auto.flex > nav.flex.h-full > div > a.cursor-pointer.focus-visible\\:outline-2",
+            "detail": "font-family: GeistSans, \"GeistSans Fallback\""
+          },
+          {
+            "source": "https://vercel.com/",
+            "method": "computed-style",
+            "selector": "div.ml-auto.flex > div.contents.max-\\[880px\\]\\:hidden > div.contents > a.outline-none.m-0",
+            "detail": "font-family: GeistSans, \"GeistSans Fallback\""
+          }
+        ]
+      },
+      {
+        "family": "Geist Mono",
+        "role": "mono",
+        "weights": [
+          400,
+          500
+        ],
+        "fallbacks": [
+          "ui-monospace",
+          "SFMono-Regular",
+          "Menlo",
+          "Monaco"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/media/b0c6b664fd57c2c6.27spqqad3wyeo.woff2"
+        },
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "source": "https://vercel.com/",
+            "method": "computed-style",
+            "selector": "div.absolute.inset-0 > div.size-full.\\[--app-inset\\:48px\\] > div.pointer-events-none.absolute > div.absolute.flex",
+            "detail": "font-family: \"Geist Mono\", ui-monospace, SFMono-Regular, Menlo, Monaco, \"Liberation Mono\", \"DejaVu Sans Mono\", \"Courier New\", monospa"
+          },
+          {
+            "source": "https://vercel.com/",
+            "method": "computed-style",
+            "selector": "div.size-full.\\[--app-inset\\:48px\\] > div.pointer-events-none.absolute > div.absolute.flex > span",
+            "detail": "font-family: \"Geist Mono\", ui-monospace, SFMono-Regular, Menlo, Monaco, \"Liberation Mono\", \"DejaVu Sans Mono\", \"Courier New\", monospa"
+          },
+          {
+            "source": "https://vercel.com/",
+            "method": "computed-style",
+            "selector": "div > ul.list-none.m-0 > li.text-gray-900.py-0\\.5 > a.cursor-pointer.focus-visible\\:outline-2",
+            "detail": "font-family: \"Geist Mono\", ui-monospace, SFMono-Regular, Menlo, Monaco, \"Liberation Mono\", \"DejaVu Sans Mono\", \"Courier New\", monospa"
+          }
+        ]
+      }
+    ],
+    "scale": [
+      {
+        "px": 64,
+        "role": "h1",
+        "sample": "Agentic Infrastructure"
+      },
+      {
+        "px": 24,
+        "role": "h3",
+        "sample": "No idle, no waste"
+      },
+      {
+        "px": 16,
+        "role": "body",
+        "sample": "For coding agents to deploy in their native language, with V"
+      },
+      {
+        "px": 14,
+        "role": "h2",
+        "sample": "Agent Stack"
+      }
+    ],
+    "lineHeight": 1.5,
+    "letterSpacing": {
+      "heading": "normal",
+      "body": "normal"
+    },
+    "textTransform": {
+      "heading": "none",
+      "button": "none"
+    }
+  },
+  "logo": {
+    "primary": {
+      "kind": "symbol",
+      "url": null,
+      "format": "svg",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 115 100\" height=\"18\" width=\"21\" data-slot=\"geist-logo-svg\"><g><path fill=\"#171717\" fill-rule=\"evenodd\" d=\"M57.5 0 115 100H0z\" clip-rule=\"evenodd\"></path></g></svg>",
+      "width": 21,
+      "height": 18,
+      "variant": "light",
+      "confidence": 0.91,
+      "evidence": [
+        {
+          "source": "https://vercel.com/",
+          "method": "html",
+          "selector": "a#marketing-header-logo > svg",
+          "detail": "Chosen because it sits in the header, is named logo, is 23px from the top"
+        }
+      ]
+    },
+    "variants": [],
+    "favicon": {
+      "kind": "favicon",
+      "url": "https://assets.vercel.com/image/upload/q_auto/front/favicon/vercel/favicon.ico",
+      "format": "ico",
+      "width": null,
+      "height": null,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://vercel.com/",
+          "method": "meta-tag",
+          "detail": "<link rel=\"icon shortcut\">"
+        }
+      ]
+    },
+    "appleTouchIcon": {
+      "kind": "apple-touch-icon",
+      "url": "https://assets.vercel.com/image/upload/q_auto/front/favicon/vercel/apple-touch-icon-256x256.png",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://vercel.com/",
+          "method": "meta-tag",
+          "detail": "<link rel=\"apple-touch-icon\">"
+        }
+      ]
+    },
+    "ogImage": {
+      "kind": "og-image",
+      "url": "https://lishhsx6kmthaacj.public.blob.vercel-storage.com/og-home-not-x.png",
+      "format": "png",
+      "width": null,
+      "height": null,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://vercel.com/",
+          "method": "meta-tag",
+          "detail": "og:image meta"
+        }
+      ]
+    }
+  },
+  "voice": {
+    "source": "heuristic",
+    "summary": null,
+    "traits": [],
+    "do": [],
+    "dont": [],
+    "vocabulary": {
+      "prefer": [
+        "month included",
+        "included",
+        "month",
+        "starting",
+        "requests",
+        "agents",
+        "usage",
+        "data transfer",
+        "transfer",
+        "founder"
+      ],
+      "avoid": []
+    },
+    "sentenceStyle": {
+      "avgWords": 6.5,
+      "person": "mixed",
+      "readingGrade": 5.7,
+      "headlineCase": "sentence",
+      "notes": null
+    },
+    "examples": [
+      {
+        "quote": "Agentic Infrastructure",
+        "source": "https://vercel.com/"
+      },
+      {
+        "quote": "Build agents on infrastructure that thinks like them",
+        "source": "https://vercel.com/"
+      },
+      {
+        "quote": "Zapier serves over 100 million monthly website visits on Vercel.",
+        "source": "https://vercel.com/"
+      }
+    ],
+    "rewrite": null,
+    "confidence": 0.45
+  },
+  "visual": {
+    "source": "heuristic",
+    "imagery": null,
+    "density": "balanced",
+    "cornerRadius": {
+      "px": 6,
+      "style": "soft"
+    },
+    "shadows": "subtle",
+    "gradients": false,
+    "iconography": null,
+    "motifs": [],
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "source": "https://vercel.com/",
+        "method": "computed-style",
+        "selector": "div.ml-auto.flex > div.contents.max-\\[880px\\]\\:hidden > div.contents > a.outline-none.m-0",
+        "detail": "border-radius: 6px"
+      },
+      {
+        "source": "https://vercel.com/products/previews",
+        "method": "computed-style",
+        "selector": "div.flex.w-full > div.cursor-grab.touch-none > div.flex.flex-row > div.flex.flex-row",
+        "detail": "box-shadow: rgba(255, 255, 255, 0.145) 0px 0px 0px 1px, rgba(0, 0, 0, 0.02) 0px 1px 1px 0px,"
+      }
+    ]
+  },
+  "meta": {
+    "generator": "brandkit@0.1.0",
+    "fetcher": "playwright",
+    "durationMs": 13,
+    "partial": false,
+    "skipped": [
+      {
+        "section": "voice",
+        "reason": "no model configured (set ANTHROPIC_API_KEY)"
+      },
+      {
+        "section": "visual",
+        "reason": "no screenshot (fetcher does not render pages)"
+      }
+    ],
+    "warnings": [],
+    "cost": {
+      "usd": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "modelCalls": 0,
+      "cached": false
+    },
+    "model": null
+  }
+}

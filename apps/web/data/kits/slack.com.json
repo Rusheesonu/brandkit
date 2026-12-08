@@ -1,0 +1,789 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Rusheesonu/brandkit/main/packages/brandkit/schema/brandkit-1.0.json",
+  "schemaVersion": "1.0",
+  "domain": "slack.com",
+  "name": "Slack",
+  "url": "https://slack.com/intl/en-in/",
+  "description": "Boost productivity and save time with Slack‌ – ‌the AI work platform for managing projects, automating workflows and connecting teams securely. Start working smarter today.",
+  "extractedAt": "2026-12-08T14:59:06.508Z",
+  "contentHash": "d683a6f8c4f02005c49d4f19e5908815",
+  "pages": [
+    {
+      "url": "https://slack.com/intl/en-in/",
+      "title": "Slack | AI work platform and productivity tools",
+      "kind": "home"
+    },
+    {
+      "url": "https://slack.com/intl/en-in/about",
+      "title": "About us | Slack",
+      "kind": "about"
+    },
+    {
+      "url": "https://slack.com/intl/en-in/pricing",
+      "title": "Slack pricing for subscriptions: Find the right fit for your team | Slack",
+      "kind": "pricing"
+    },
+    {
+      "url": "https://slack.com/intl/en-in/features",
+      "title": "Slack features: Team collaboration tools | Slack",
+      "kind": "product"
+    }
+  ],
+  "colors": {
+    "roles": {
+      "primary": "#481a54",
+      "secondary": "#0b5cab",
+      "accent": null,
+      "background": "#ffffff",
+      "surface": "#f9f0ff",
+      "text": "#000000",
+      "muted": "#181818"
+    },
+    "palette": [
+      {
+        "hex": "#481a54",
+        "role": "primary",
+        "name": "--article-theme-primary",
+        "score": 48,
+        "usage": [
+          "section background",
+          "button text",
+          "brand CSS variable",
+          "gradient"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "main#main > section.o-section.o-section--feature",
+            "detail": "section background"
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "css-variable",
+            "detail": "--article-theme-primary: #481a54"
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "section.c-billboard.asset-text-carousel > div.o-content-container > div.c-billboard__icon.asset-text-carousel__text > button.c-billboard__icon-text",
+            "detail": "color of button \"Close deals\""
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "div > div > div > div",
+            "detail": "background gradient stop"
+          }
+        ]
+      },
+      {
+        "hex": "#0b5cab",
+        "role": "secondary",
+        "name": "--sidebar-highlight-color",
+        "score": 28.37,
+        "usage": [
+          "link text"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "div.o-content-container > header > div > a.link-arrow_blue",
+            "detail": "color of link \"See all updates\""
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "css-variable",
+            "detail": "--sidebar-highlight-color: #1264a3"
+          }
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "role": "background",
+        "name": "--article-theme-secondary",
+        "score": 176.53,
+        "usage": [
+          "section background",
+          "button text",
+          "screenshot",
+          "heading text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "body",
+            "detail": "page background"
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "screenshot",
+            "detail": "71.2% of first viewport"
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "div.c-nav__row.o-nav--primary > nav.c-nav__list.templates_layout > div.c-nav--signed-out > a.c-button.v--primary",
+            "detail": "color of button \"GET STARTED\""
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "main#main > section.o-section.o-section--feature > div.o-content-container > h2.c-dark-ai-headline",
+            "detail": "color of h2"
+          }
+        ]
+      },
+      {
+        "hex": "#f9f0ff",
+        "role": "surface",
+        "score": 31.81,
+        "usage": [
+          "badge",
+          "card background",
+          "screenshot"
+        ],
+        "confidence": 0.81,
+        "evidence": [
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "nav.c-switcher-nav > div.c-switcher-nav-item.asset-text-carousel__text > button > span.c-switcher-nav-item__new-badge",
+            "detail": "badge background"
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "screenshot",
+            "detail": "3.0% of first viewport"
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "div > div > div.asset-text-carousel__text.active > div.progress-bar-container",
+            "detail": "card background"
+          }
+        ]
+      },
+      {
+        "hex": "#000000",
+        "role": "text",
+        "name": "--attachment-color",
+        "score": 422.64,
+        "usage": [
+          "body text",
+          "button text",
+          "heading text",
+          "link text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "li#nav_features > button.dropdown_button",
+            "detail": "color of button \"Product\""
+          },
+          {
+            "source": "https://slack.com/intl/en-in/about",
+            "method": "computed-style",
+            "selector": "div.o-content-container.u-padding-top--medium > header > div.headline-container.u-flex > h1.o-hero__header__headline--jumbo",
+            "detail": "color of h1"
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "div.swiper.swiper-container-initialized > div.swiper-wrapper > div.swiper-slide.swiper-slide-active > a.s-card.s-card--tall",
+            "detail": "color of link \"Link may open in new tab New feature Sla\""
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "main#main > section.o-section.o-section--feature > div.c-promos--refs.o-content-container > div",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#181818",
+        "role": "muted",
+        "score": 208.08,
+        "usage": [
+          "button text",
+          "body text",
+          "heading text",
+          "link text"
+        ],
+        "confidence": 0.93,
+        "evidence": [
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "main#main > section.c-billboard.asset-text-carousel > div.o-content-container.headline-container > h1.v--slackbot-heading",
+            "detail": "color of h1"
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "div.o-content-container > header > div.c-home-whats-new-module__nav > button.c-home-whats-new-module__prev.swiper-button-disabled",
+            "detail": "color of button \"\""
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "div > div.asset-text-carousel__text.active > div.c-accordion-carousel__text > div",
+            "detail": "text color"
+          },
+          {
+            "source": "https://slack.com/intl/en-in/features",
+            "method": "computed-style",
+            "selector": "div.o-content-container.u-padding-top--large > div.o-one-column > div.c-feature-tiles.v--right > a.s-card.s-card--tile",
+            "detail": "color of link \"Channels Collaborate in real time with t\""
+          }
+        ]
+      },
+      {
+        "hex": "#5c5c5c",
+        "role": "other",
+        "score": 411.04,
+        "usage": [
+          "link text",
+          "button text",
+          "body text",
+          "badge"
+        ],
+        "confidence": 0.93,
+        "evidence": [
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "div.o-content-container.c-switcher-desktop > nav.c-switcher-nav > div.c-switcher-nav-item.asset-text-carousel__text > button",
+            "detail": "color of button \"Automate tasks using Slackbot skills New\""
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "li#link_watch_demo_exp_footer > a",
+            "detail": "color of link \"Watch demo\""
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "footer.c-nav.c-nav--expanded-footer > div > small.c-nav__legal-text",
+            "detail": "text color"
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "div.o-block-grid.v--four > a.s-card.s-card--tall > header.s-card-copy > span.s-card-copy_eyebrow",
+            "detail": "badge text"
+          }
+        ]
+      },
+      {
+        "hex": "#730394",
+        "role": "other",
+        "score": 48.02,
+        "usage": [
+          "button text",
+          "badge",
+          "gradient",
+          "body text"
+        ],
+        "confidence": 0.93,
+        "evidence": [
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "div.c-nav__row.o-nav--primary > nav.c-nav__list.templates_layout > div.c-nav--signed-out > a.c-button.v--secondary",
+            "detail": "color of button \"REQUEST A DEMO\""
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "nav.c-switcher-nav > div.c-switcher-nav-item.asset-text-carousel__text > button > span.c-switcher-nav-item__new-badge",
+            "detail": "badge text"
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "div > div > div > div",
+            "detail": "background gradient stop"
+          },
+          {
+            "source": "https://slack.com/intl/en-in/pricing",
+            "method": "computed-style",
+            "selector": "div > div.u-margin-top--small.ai_feature > div.ai_feature > span.u-margin-bottom--flush",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#1d1d1d",
+        "role": "other",
+        "score": 31.5,
+        "usage": [
+          "link text",
+          "button text"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "li#nav_enterprise > a",
+            "detail": "color of link \"Enterprise\""
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "button#new_locale_switcher",
+            "detail": "color of button \"Change region\""
+          }
+        ]
+      },
+      {
+        "hex": "#747474",
+        "role": "other",
+        "score": 13.93,
+        "usage": [
+          "button text",
+          "body text"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "main#main > div.c-bento-sticky-toc.v--tabs > button.c-bento-sticky-toc__item",
+            "detail": "color of button \"Knowledge\""
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "section.c-billboard.asset-text-carousel > div.o-content-container.headline-container > div.logo-bar_container > p",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#b5b5ba",
+        "role": "other",
+        "score": 8.66,
+        "usage": [
+          "body text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://slack.com/intl/en-in/pricing",
+            "method": "computed-style",
+            "selector": "div > div > div.greyed_out.height-1 > span",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#9602c7",
+        "role": "other",
+        "score": 7.48,
+        "usage": [
+          "gradient",
+          "body text"
+        ],
+        "confidence": 0.59,
+        "evidence": [
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "div > div > div > div",
+            "detail": "background gradient stop"
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "div > div.asset-text-carousel__text.active > div.c-accordion-carousel__text > div",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#444444",
+        "role": "other",
+        "score": 7.28,
+        "usage": [
+          "body text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://slack.com/intl/en-in/features",
+            "method": "computed-style",
+            "selector": "div.c-feature-tiles.c-features-tiles--with-four > a.s-card.s-card--tile > div.s-card-copy > span.s-card-copy_body",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#c9c9c9",
+        "role": "other",
+        "score": 6,
+        "usage": [
+          "button outline"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "div.o-content-container > header > div.c-home-whats-new-module__nav > button.c-home-whats-new-module__prev.swiper-button-disabled",
+            "detail": "border-color of outline button"
+          }
+        ]
+      }
+    ],
+    "contrast": [
+      {
+        "foreground": "#000000",
+        "background": "#ffffff",
+        "ratio": 21,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#181818",
+        "background": "#ffffff",
+        "ratio": 17.76,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#481a54",
+        "background": "#ffffff",
+        "ratio": 13.54,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#ffffff",
+        "background": "#481a54",
+        "ratio": 13.54,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#000000",
+        "background": "#f9f0ff",
+        "ratio": 18.94,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      }
+    ],
+    "cssVariables": [
+      {
+        "name": "--article-theme-primary",
+        "value": "#481a54"
+      },
+      {
+        "name": "--article-theme-secondary",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--sidebar-color",
+        "value": "#400d40"
+      },
+      {
+        "name": "--sidebar-highlight-color",
+        "value": "#1264a3"
+      },
+      {
+        "name": "--attachment-color",
+        "value": "#000000"
+      },
+      {
+        "name": "--swiper-theme-color",
+        "value": "#007aff"
+      }
+    ]
+  },
+  "typography": {
+    "fonts": [
+      {
+        "family": "Salesforce-Avant-Garde",
+        "role": "heading",
+        "weights": [
+          600,
+          700
+        ],
+        "fallbacks": [
+          "system-ui",
+          "-apple-system",
+          "blinkmacsystemfont",
+          "Segoe UI"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://a.slack-edge.com/bv1-13-br/avant-garde-181346a5874daa50.woff2"
+        },
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "main#main > section.c-billboard.asset-text-carousel > div.o-content-container.headline-container > h1.v--slackbot-heading",
+            "detail": "font-family: Salesforce-Avant-Garde, system-ui, -apple-system, blinkmacsystemfont, \"Segoe UI\", roboto, \"Helvetica Neue\", arial, \"Noto"
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "main#main > section.o-section.o-section--feature > div.o-content-container > h2.c-dark-ai-headline",
+            "detail": "font-family: Salesforce-Avant-Garde, system-ui, -apple-system, blinkmacsystemfont, \"Segoe UI\", roboto, \"Helvetica Neue\", arial, \"Noto"
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "div.o-content-container > header > div > h2",
+            "detail": "font-family: Salesforce-Avant-Garde, system-ui, -apple-system, blinkmacsystemfont, \"Segoe UI\", roboto, \"Helvetica Neue\", arial, \"Noto"
+          }
+        ]
+      },
+      {
+        "family": "Salesforce-Sans",
+        "role": "body",
+        "weights": [
+          200,
+          300,
+          400,
+          600,
+          700
+        ],
+        "fallbacks": [
+          "system-ui",
+          "-apple-system",
+          "blinkmacsystemfont",
+          "Segoe UI"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://a.slack-edge.com/bv1-13-br/salesforce-sans-thin-7c1ec0ce30b8c2cf.woff2"
+        },
+        "confidence": 0.93,
+        "evidence": [
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "li#nav_features",
+            "detail": "font-family: Salesforce-Sans, system-ui, -apple-system, blinkmacsystemfont, \"Segoe UI\", roboto, \"Helvetica Neue\", arial, \"Noto Sans\","
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "li#nav_features > button.dropdown_button",
+            "detail": "font-family: Salesforce-Sans, system-ui, -apple-system, blinkmacsystemfont, \"Segoe UI\", roboto, \"Helvetica Neue\", arial, \"Noto Sans\","
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "li#nav_solutions",
+            "detail": "font-family: Salesforce-Sans, system-ui, -apple-system, blinkmacsystemfont, \"Segoe UI\", roboto, \"Helvetica Neue\", arial, \"Noto Sans\","
+          }
+        ]
+      }
+    ],
+    "scale": [
+      {
+        "px": 64,
+        "role": "h1",
+        "sample": "All your people and AI agents working together"
+      },
+      {
+        "px": 32,
+        "role": "h2",
+        "sample": "What’s new in Slack"
+      },
+      {
+        "px": 24,
+        "role": "h3",
+        "sample": "Slack CRM: Generate meeting insights & Salesforce tasks"
+      },
+      {
+        "px": 18,
+        "role": "body",
+        "sample": "Slack connects your team. Slackbot multiplies what they can "
+      },
+      {
+        "px": 14,
+        "role": "small"
+      }
+    ],
+    "lineHeight": 1.56,
+    "letterSpacing": {
+      "heading": "-0.256px",
+      "body": "normal"
+    },
+    "textTransform": {
+      "heading": "none",
+      "button": "none"
+    }
+  },
+  "logo": {
+    "primary": {
+      "kind": "wordmark",
+      "url": "https://a.slack-edge.com/98078a4/marketing/img/nav/slack-salesforce-logo-nav-black.png",
+      "format": "png",
+      "width": 101,
+      "height": 38,
+      "variant": "light",
+      "confidence": 0.91,
+      "evidence": [
+        {
+          "source": "https://slack.com/intl/en-in/",
+          "method": "html",
+          "selector": "div.c-nav__row.o-nav--primary > div.c-slacklogo > a.c-slacklogo--white > img.c-slacklogo--color",
+          "detail": "Chosen because it sits in the header, is named logo, is 25px from the top"
+        }
+      ]
+    },
+    "variants": [],
+    "favicon": {
+      "kind": "favicon",
+      "url": "https://a.slack-edge.com/9cc0056/img/icons/favicon-32.png",
+      "format": "png",
+      "width": null,
+      "height": null,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://slack.com/intl/en-in/",
+          "method": "meta-tag",
+          "detail": "<link rel=\"shortcut icon\">"
+        }
+      ]
+    },
+    "appleTouchIcon": null,
+    "ogImage": {
+      "kind": "og-image",
+      "url": "https://a.slack-edge.com/737c9d1/marketing/img/homepage/revamped-24/unfurl/hp-revamp-unfurl.en-GB.jpg",
+      "format": "jpg",
+      "width": null,
+      "height": null,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://slack.com/intl/en-in/",
+          "method": "meta-tag",
+          "detail": "og:image meta"
+        }
+      ]
+    }
+  },
+  "voice": {
+    "source": "heuristic",
+    "summary": null,
+    "traits": [],
+    "do": [],
+    "dont": [],
+    "vocabulary": {
+      "prefer": [
+        "work",
+        "data",
+        "channels",
+        "team",
+        "slackbot",
+        "apps",
+        "people",
+        "salesforce",
+        "messages",
+        "working"
+      ],
+      "avoid": []
+    },
+    "sentenceStyle": {
+      "avgWords": 13.8,
+      "person": "second",
+      "readingGrade": 7.8,
+      "headlineCase": "sentence",
+      "notes": null
+    },
+    "examples": [
+      {
+        "quote": "All your people and AI agents working together",
+        "source": "https://slack.com/intl/en-in/"
+      },
+      {
+        "quote": "Reimagine what’s possible with AI and agents",
+        "source": "https://slack.com/intl/en-in/"
+      },
+      {
+        "quote": "Slack connects your team. Slackbot multiplies what they can do.",
+        "source": "https://slack.com/intl/en-in/"
+      }
+    ],
+    "rewrite": null,
+    "confidence": 0.45
+  },
+  "visual": {
+    "source": "heuristic",
+    "imagery": null,
+    "density": "balanced",
+    "cornerRadius": {
+      "px": 4,
+      "style": "pill"
+    },
+    "shadows": "subtle",
+    "gradients": true,
+    "iconography": null,
+    "motifs": [],
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "source": "https://slack.com/intl/en-in/",
+        "method": "computed-style",
+        "selector": "li#nav_features > button.dropdown_button",
+        "detail": "border-radius: 4px"
+      },
+      {
+        "source": "https://slack.com/intl/en-in/",
+        "method": "computed-style",
+        "selector": "div.c-nav__row.o-nav--primary > nav.c-nav__list.templates_layout > div.c-nav--signed-out > a.c-button.v--secondary",
+        "detail": "box-shadow: rgb(115, 3, 148) 0px 0px 0px 1.10942px inset"
+      }
+    ]
+  },
+  "meta": {
+    "generator": "brandkit@0.1.0",
+    "fetcher": "playwright",
+    "durationMs": 9,
+    "partial": false,
+    "skipped": [
+      {
+        "section": "voice",
+        "reason": "no model configured (set ANTHROPIC_API_KEY)"
+      },
+      {
+        "section": "visual",
+        "reason": "no screenshot (fetcher does not render pages)"
+      }
+    ],
+    "warnings": [],
+    "cost": {
+      "usd": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "modelCalls": 0,
+      "cached": false
+    },
+    "model": null
+  }
+}

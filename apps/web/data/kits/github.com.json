@@ -1,0 +1,1400 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Rusheesonu/brandkit/main/packages/brandkit/schema/brandkit-1.0.json",
+  "schemaVersion": "1.0",
+  "domain": "github.com",
+  "name": "GitHub",
+  "url": "https://github.com/",
+  "description": "Join the world's most widely adopted, AI-powered developer platform where millions of developers, businesses, and the largest open source community build software that advances humanity.",
+  "extractedAt": "2026-12-08T14:59:06.491Z",
+  "contentHash": "bf2eb793e28281b7aa03ca20cf844e84",
+  "pages": [
+    {
+      "url": "https://github.com/",
+      "title": "GitHub · Change is constant. GitHub keeps you ahead. · GitHub · GitHub",
+      "kind": "home"
+    },
+    {
+      "url": "https://github.com/about",
+      "title": "About GitHub · GitHub",
+      "kind": "about"
+    },
+    {
+      "url": "https://github.com/pricing",
+      "title": "GitHub plans and pricing · GitHub",
+      "kind": "pricing"
+    },
+    {
+      "url": "https://github.com/platform",
+      "title": "GitHub Platform · Repositories, Collaboration, and AI · GitHub",
+      "kind": "product"
+    }
+  ],
+  "colors": {
+    "roles": {
+      "primary": "#0055d5",
+      "secondary": "#08872b",
+      "accent": null,
+      "background": "#ffffff",
+      "surface": "#f2f5f3",
+      "text": "#000000",
+      "muted": "#58635b"
+    },
+    "palette": [
+      {
+        "hex": "#0055d5",
+        "role": "primary",
+        "name": "--brand-color-text-link-rest",
+        "score": 24.1,
+        "usage": [
+          "brand CSS variable",
+          "link text",
+          "body text"
+        ],
+        "confidence": 0.86,
+        "evidence": [
+          {
+            "source": "https://github.com/",
+            "method": "css-variable",
+            "detail": "--brand-color-text-link-rest: #0055d5"
+          },
+          {
+            "source": "https://github.com/pricing",
+            "method": "computed-style",
+            "selector": "ul > li > span > a",
+            "detail": "color of link \"GitHub Codespaces\""
+          },
+          {
+            "source": "https://github.com/platform",
+            "method": "computed-style",
+            "selector": "div > div > div > span",
+            "detail": "text color"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "css-variable",
+            "detail": "--base-color-scale-blue-6: #0055d5"
+          }
+        ]
+      },
+      {
+        "hex": "#08872b",
+        "role": "secondary",
+        "name": "--brand-color-text-emphasized",
+        "score": 16.44,
+        "usage": [
+          "brand CSS variable",
+          "body text",
+          "card background"
+        ],
+        "confidence": 0.86,
+        "evidence": [
+          {
+            "source": "https://github.com/",
+            "method": "css-variable",
+            "detail": "--brand-color-text-emphasized: #08872b"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "div > div > div > div",
+            "detail": "card background"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "ul.DataMarquee__track__zxp-zo > li > div > span",
+            "detail": "text color"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "screenshot",
+            "detail": "0.4% of first viewport"
+          }
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "role": "background",
+        "name": "--brand-color-text-onEmphasis",
+        "score": 512.36,
+        "usage": [
+          "section background",
+          "button text",
+          "link text",
+          "brand CSS variable"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "body",
+            "detail": "page background"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "screenshot",
+            "detail": "74.6% of first viewport"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "react-partial.loaded > div > div > header.HeaderMktg.header-logged-out",
+            "detail": "header background"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "css-variable",
+            "detail": "--brand-color-text-onEmphasis: #fff"
+          }
+        ]
+      },
+      {
+        "hex": "#f2f5f3",
+        "role": "surface",
+        "name": "--brand-color-canvas-inset",
+        "score": 54.69,
+        "usage": [
+          "section background",
+          "brand CSS variable",
+          "card background",
+          "badge"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "react-partial.loaded > div > div > footer",
+            "detail": "footer background"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "css-variable",
+            "detail": "--brand-color-canvas-inset: #f2f5f3"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "div > a > span > span",
+            "detail": "badge background"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "div > div > footer > div",
+            "detail": "card background"
+          }
+        ]
+      },
+      {
+        "hex": "#000000",
+        "role": "text",
+        "name": "--brand-color-text-default",
+        "score": 648.08,
+        "usage": [
+          "link text",
+          "button text",
+          "body text",
+          "heading text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://github.com/about",
+            "method": "computed-style",
+            "selector": "div > div > div > div.templateVars__fB_Ln5",
+            "detail": "section background"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "div > div > div > h1.Intro__header_title___UJ-qc",
+            "detail": "color of h1"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "css-variable",
+            "detail": "--brand-color-text-default: #000"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "ul > li > div > button",
+            "detail": "color of button \"Products\""
+          }
+        ]
+      },
+      {
+        "hex": "#58635b",
+        "role": "muted",
+        "name": "--brand-color-text-muted",
+        "score": 258.29,
+        "usage": [
+          "body text",
+          "link text",
+          "button text",
+          "heading text"
+        ],
+        "confidence": 0.93,
+        "evidence": [
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "div > div > div > button",
+            "detail": "color of button \"Search /\""
+          },
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "nav > ul > li > a",
+            "detail": "color of link \"TERMS\""
+          },
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "div > a > div.RepositoryContent___s_0Am > p",
+            "detail": "text color"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "span > span > span > span",
+            "detail": "badge text"
+          }
+        ]
+      },
+      {
+        "hex": "#0d1117",
+        "role": "other",
+        "name": "--color-notifications-row-read-bg",
+        "score": 49.25,
+        "usage": [
+          "section background",
+          "card background"
+        ],
+        "confidence": 0.59,
+        "evidence": [
+          {
+            "source": "https://github.com/about",
+            "method": "computed-style",
+            "selector": "body",
+            "detail": "page background"
+          },
+          {
+            "source": "https://github.com/about",
+            "method": "computed-style",
+            "selector": "div > react-partial.loaded > div > div",
+            "detail": "card background"
+          },
+          {
+            "source": "https://github.com/about",
+            "method": "css-variable",
+            "detail": "--color-notifications-row-read-bg: #0d1117"
+          }
+        ]
+      },
+      {
+        "hex": "#d2d9d4",
+        "role": "other",
+        "name": "--brand-color-border-subtle",
+        "score": 42.79,
+        "usage": [
+          "button outline",
+          "border",
+          "card background"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "div > div > div > a",
+            "detail": "border-color of outline button"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "div.Content__TWy-bF > div > div.ProductUI--green__9X_S5f > div",
+            "detail": "card border"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "div > div > div > div",
+            "detail": "card background"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "css-variable",
+            "detail": "--brand-color-border-subtle: #d2d9d4"
+          }
+        ]
+      },
+      {
+        "hex": "#a4aea6",
+        "role": "other",
+        "name": "--brand-color-text-muted",
+        "score": 32.33,
+        "usage": [
+          "body text",
+          "link text",
+          "button text",
+          "heading text"
+        ],
+        "confidence": 0.83,
+        "evidence": [
+          {
+            "source": "https://github.com/about",
+            "method": "computed-style",
+            "selector": "div > div > div > button",
+            "detail": "color of button \"Search /\""
+          },
+          {
+            "source": "https://github.com/about",
+            "method": "computed-style",
+            "selector": "div > div > div > p",
+            "detail": "text color"
+          },
+          {
+            "source": "https://github.com/about",
+            "method": "computed-style",
+            "selector": "nav > ul > li > a",
+            "detail": "color of link \"TERMS\""
+          },
+          {
+            "source": "https://github.com/about",
+            "method": "computed-style",
+            "selector": "h3#footer-title-products",
+            "detail": "color of h3"
+          }
+        ]
+      },
+      {
+        "hex": "#0969da",
+        "role": "other",
+        "name": "--fgColor-accent",
+        "score": 22.88,
+        "usage": [
+          "badge",
+          "brand CSS variable",
+          "button text"
+        ],
+        "confidence": 0.86,
+        "evidence": [
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "div > div > div > a",
+            "detail": "color of button \"GitHub Universe ‘26 Recap\""
+          },
+          {
+            "source": "https://github.com/",
+            "method": "css-variable",
+            "detail": "--fgColor-accent: #0969da"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "div > div > a > span",
+            "detail": "badge text"
+          },
+          {
+            "source": "https://github.com/about",
+            "method": "css-variable",
+            "detail": "--color-marketing-icon-secondary: #1f6feb"
+          }
+        ]
+      },
+      {
+        "hex": "#b6bfb8",
+        "role": "other",
+        "name": "--brand-color-border-default",
+        "score": 22.41,
+        "usage": [
+          "brand CSS variable",
+          "button outline",
+          "card background"
+        ],
+        "confidence": 0.74,
+        "evidence": [
+          {
+            "source": "https://github.com/",
+            "method": "css-variable",
+            "detail": "--brand-color-border-default: #b6bfb8"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "div > div > div > button",
+            "detail": "border-color of outline button"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "div > div > div > div",
+            "detail": "card background"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "css-variable",
+            "detail": "--base-color-scale-gray-4: #b6bfb8"
+          }
+        ]
+      },
+      {
+        "hex": "#353d37",
+        "role": "other",
+        "name": "--brand-color-neutral-emphasisPlus",
+        "score": 17.77,
+        "usage": [
+          "brand CSS variable",
+          "button outline"
+        ],
+        "confidence": 0.74,
+        "evidence": [
+          {
+            "source": "https://github.com/",
+            "method": "css-variable",
+            "detail": "--brand-color-neutral-emphasisPlus: #353d37"
+          },
+          {
+            "source": "https://github.com/about",
+            "method": "computed-style",
+            "selector": "div > div > div > button",
+            "detail": "border-color of outline button"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "css-variable",
+            "detail": "--base-color-scale-gray-8: #353d37"
+          }
+        ]
+      },
+      {
+        "hex": "#e4ebe6",
+        "role": "other",
+        "name": "--brand-color-neutral-subtle",
+        "score": 15.77,
+        "usage": [
+          "button outline",
+          "card background",
+          "border"
+        ],
+        "confidence": 0.81,
+        "evidence": [
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "div > div > div > a",
+            "detail": "border-color of outline button"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "div > div > footer > div",
+            "detail": "card border"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "div > div > div > div.GrayTile__M_WxSh",
+            "detail": "card background"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "css-variable",
+            "detail": "--brand-color-neutral-subtle: #e4ebe6fe"
+          }
+        ]
+      },
+      {
+        "hex": "#0d6731",
+        "role": "other",
+        "name": "--brand-color-accent-primary",
+        "score": 13.77,
+        "usage": [
+          "brand CSS variable",
+          "body text",
+          "card background"
+        ],
+        "confidence": 0.62,
+        "evidence": [
+          {
+            "source": "https://github.com/",
+            "method": "css-variable",
+            "detail": "--brand-color-accent-primary: #0d6731"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "section.FeatureGrid--platform__dlC_Pp > div > div > div",
+            "detail": "card background"
+          },
+          {
+            "source": "https://github.com/platform",
+            "method": "computed-style",
+            "selector": "div > div > div > p",
+            "detail": "text color"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "css-variable",
+            "detail": "--base-color-scale-green-7: #0d6731"
+          }
+        ]
+      }
+    ],
+    "contrast": [
+      {
+        "foreground": "#000000",
+        "background": "#ffffff",
+        "ratio": 21,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#58635b",
+        "background": "#ffffff",
+        "ratio": 6.27,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": false
+      },
+      {
+        "foreground": "#0055d5",
+        "background": "#ffffff",
+        "ratio": 6.44,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": false
+      },
+      {
+        "foreground": "#ffffff",
+        "background": "#0055d5",
+        "ratio": 6.44,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": false
+      },
+      {
+        "foreground": "#000000",
+        "background": "#f2f5f3",
+        "ratio": 19.13,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      }
+    ],
+    "cssVariables": [
+      {
+        "name": "--fgColor-onEmphasis",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--fgColor-accent",
+        "value": "#0969da"
+      },
+      {
+        "name": "--progressBar-track-bgColor",
+        "value": "#d1d9e0"
+      },
+      {
+        "name": "--color-workflow-card-bg",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--color-notifications-row-read-bg",
+        "value": "#f6f8fa"
+      },
+      {
+        "name": "--color-notifications-row-bg",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--color-user-mention-fg",
+        "value": "#1f2328"
+      },
+      {
+        "name": "--color-marketing-icon-primary",
+        "value": "#218bff"
+      },
+      {
+        "name": "--color-marketing-icon-secondary",
+        "value": "#54aeff"
+      },
+      {
+        "name": "--color-project-header-bg",
+        "value": "#24292f"
+      },
+      {
+        "name": "--color-project-sidebar-bg",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--color-project-gradient-in",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--color-text-white",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--brand-color-success-fg",
+        "value": "#08872b"
+      },
+      {
+        "name": "--brand-color-success-emphasis",
+        "value": "#0fbf3e"
+      },
+      {
+        "name": "--brand-color-success-muted",
+        "value": "#8cf2a7"
+      },
+      {
+        "name": "--brand-color-success-subtle",
+        "value": "#bfffd1"
+      },
+      {
+        "name": "--brand-color-danger-fg",
+        "value": "#cf2230"
+      },
+      {
+        "name": "--brand-color-danger-emphasis",
+        "value": "#cf2230"
+      },
+      {
+        "name": "--brand-color-danger-muted",
+        "value": "#ffaca8"
+      },
+      {
+        "name": "--brand-color-danger-subtle",
+        "value": "#ffebe9"
+      },
+      {
+        "name": "--brand-color-error-fg",
+        "value": "#cf2230"
+      },
+      {
+        "name": "--brand-color-error-emphasis",
+        "value": "#cf2230"
+      },
+      {
+        "name": "--brand-color-error-muted",
+        "value": "#ffaca8"
+      },
+      {
+        "name": "--brand-color-error-subtle",
+        "value": "#ffebe9"
+      },
+      {
+        "name": "--brand-color-accent-primary",
+        "value": "#0d6731"
+      },
+      {
+        "name": "--brand-color-accent-secondary",
+        "value": "#be7d00"
+      },
+      {
+        "name": "--brand-color-text-default",
+        "value": "#000000"
+      },
+      {
+        "name": "--brand-color-text-muted",
+        "value": "#58635b"
+      },
+      {
+        "name": "--brand-color-text-subtle",
+        "value": "#58635b"
+      },
+      {
+        "name": "--brand-color-text-onEmphasis",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--brand-color-text-emphasized",
+        "value": "#08872b"
+      },
+      {
+        "name": "--brand-color-text-link-rest",
+        "value": "#0055d5"
+      },
+      {
+        "name": "--brand-color-text-link-pressed",
+        "value": "#002f7a"
+      },
+      {
+        "name": "--brand-color-text-danger",
+        "value": "#cf222e"
+      },
+      {
+        "name": "--brand-color-text-error",
+        "value": "#cf222e"
+      },
+      {
+        "name": "--brand-color-neutral-emphasisPlus",
+        "value": "#353d37"
+      },
+      {
+        "name": "--brand-color-neutral-emphasis",
+        "value": "#77827a"
+      },
+      {
+        "name": "--brand-color-neutral-muted",
+        "value": "#c4ccc6"
+      },
+      {
+        "name": "--brand-color-neutral-subtle",
+        "value": "#e4ebe6"
+      },
+      {
+        "name": "--brand-color-canvas-default",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--brand-color-canvas-invert",
+        "value": "#000000"
+      },
+      {
+        "name": "--brand-color-canvas-overlay",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--brand-color-canvas-inset",
+        "value": "#f2f5f3"
+      },
+      {
+        "name": "--brand-color-canvas-subtle",
+        "value": "#f2f5f3"
+      },
+      {
+        "name": "--brand-color-canvas-muted",
+        "value": "#f9fbf9"
+      },
+      {
+        "name": "--brand-color-border-default",
+        "value": "#b6bfb8"
+      },
+      {
+        "name": "--brand-color-border-muted",
+        "value": "#e4ebe6"
+      },
+      {
+        "name": "--brand-color-border-subtle",
+        "value": "#d2d9d4"
+      },
+      {
+        "name": "--brand-color-focus",
+        "value": "#0377ff"
+      },
+      {
+        "name": "--base-color-scale-black-0",
+        "value": "#000000"
+      },
+      {
+        "name": "--base-color-scale-white-0",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--base-color-scale-gray-0",
+        "value": "#f2f5f3"
+      },
+      {
+        "name": "--base-color-scale-gray-1",
+        "value": "#e4ebe6"
+      },
+      {
+        "name": "--base-color-scale-gray-2",
+        "value": "#d2d9d4"
+      },
+      {
+        "name": "--base-color-scale-gray-3",
+        "value": "#c4ccc6"
+      },
+      {
+        "name": "--base-color-scale-gray-4",
+        "value": "#b6bfb8"
+      },
+      {
+        "name": "--base-color-scale-gray-5",
+        "value": "#96a199"
+      },
+      {
+        "name": "--base-color-scale-gray-6",
+        "value": "#77827a"
+      },
+      {
+        "name": "--base-color-scale-gray-7",
+        "value": "#58635b"
+      },
+      {
+        "name": "--base-color-scale-gray-8",
+        "value": "#353d37"
+      },
+      {
+        "name": "--base-color-scale-gray-9",
+        "value": "#191f1b"
+      },
+      {
+        "name": "--base-color-scale-blue-0",
+        "value": "#ddf4ff"
+      },
+      {
+        "name": "--base-color-scale-blue-1",
+        "value": "#bcecff"
+      },
+      {
+        "name": "--base-color-scale-blue-2",
+        "value": "#8dd6ff"
+      },
+      {
+        "name": "--base-color-scale-blue-3",
+        "value": "#5fb9ff"
+      },
+      {
+        "name": "--base-color-scale-blue-4",
+        "value": "#3094ff"
+      },
+      {
+        "name": "--base-color-scale-blue-5",
+        "value": "#0377ff"
+      },
+      {
+        "name": "--base-color-scale-blue-6",
+        "value": "#0055d5"
+      },
+      {
+        "name": "--base-color-scale-blue-7",
+        "value": "#0040a7"
+      },
+      {
+        "name": "--base-color-scale-blue-8",
+        "value": "#002f7a"
+      },
+      {
+        "name": "--base-color-scale-blue-9",
+        "value": "#001c4d"
+      },
+      {
+        "name": "--base-color-scale-green-0",
+        "value": "#ebf9f4"
+      },
+      {
+        "name": "--base-color-scale-green-1",
+        "value": "#bfffd1"
+      },
+      {
+        "name": "--base-color-scale-green-2",
+        "value": "#8cf2a6"
+      },
+      {
+        "name": "--base-color-scale-green-3",
+        "value": "#5fed83"
+      },
+      {
+        "name": "--base-color-scale-green-4",
+        "value": "#23ea57"
+      },
+      {
+        "name": "--base-color-scale-green-5",
+        "value": "#0fbf3e"
+      },
+      {
+        "name": "--base-color-scale-green-6",
+        "value": "#08872b"
+      },
+      {
+        "name": "--base-color-scale-green-7",
+        "value": "#0d6731"
+      },
+      {
+        "name": "--base-color-scale-green-8",
+        "value": "#0e4a2e"
+      },
+      {
+        "name": "--base-color-scale-green-9",
+        "value": "#0d3024"
+      },
+      {
+        "name": "--base-color-scale-yellow-0",
+        "value": "#fff8c5"
+      },
+      {
+        "name": "--base-color-scale-yellow-1",
+        "value": "#ffe777"
+      },
+      {
+        "name": "--base-color-scale-yellow-2",
+        "value": "#ffd743"
+      },
+      {
+        "name": "--base-color-scale-yellow-3",
+        "value": "#fabf21"
+      },
+      {
+        "name": "--base-color-scale-yellow-4",
+        "value": "#db9d00"
+      },
+      {
+        "name": "--base-color-scale-yellow-5",
+        "value": "#be7d00"
+      },
+      {
+        "name": "--base-color-scale-yellow-6",
+        "value": "#a06100"
+      },
+      {
+        "name": "--base-color-scale-yellow-7",
+        "value": "#824800"
+      },
+      {
+        "name": "--base-color-scale-yellow-8",
+        "value": "#653200"
+      },
+      {
+        "name": "--base-color-scale-yellow-9",
+        "value": "#471f00"
+      },
+      {
+        "name": "--base-color-scale-orange-0",
+        "value": "#fff1e5"
+      },
+      {
+        "name": "--base-color-scale-orange-1",
+        "value": "#fcceab"
+      },
+      {
+        "name": "--base-color-scale-orange-2",
+        "value": "#f4a876"
+      },
+      {
+        "name": "--base-color-scale-orange-3",
+        "value": "#f08a3a"
+      },
+      {
+        "name": "--base-color-scale-orange-4",
+        "value": "#da7210"
+      },
+      {
+        "name": "--base-color-scale-orange-5",
+        "value": "#b85b06"
+      },
+      {
+        "name": "--base-color-scale-orange-6",
+        "value": "#954502"
+      },
+      {
+        "name": "--base-color-scale-orange-7",
+        "value": "#703100"
+      },
+      {
+        "name": "--base-color-scale-orange-8",
+        "value": "#5c2300"
+      },
+      {
+        "name": "--base-color-scale-orange-9",
+        "value": "#471700"
+      },
+      {
+        "name": "--base-color-scale-red-0",
+        "value": "#ffebe9"
+      },
+      {
+        "name": "--base-color-scale-red-1",
+        "value": "#ffcecb"
+      },
+      {
+        "name": "--base-color-scale-red-2",
+        "value": "#ffaba8"
+      },
+      {
+        "name": "--base-color-scale-red-3",
+        "value": "#ff8182"
+      },
+      {
+        "name": "--base-color-scale-red-4",
+        "value": "#fa4549"
+      },
+      {
+        "name": "--base-color-scale-red-5",
+        "value": "#cf2230"
+      },
+      {
+        "name": "--base-color-scale-red-6",
+        "value": "#ae0b29"
+      },
+      {
+        "name": "--base-color-scale-red-7",
+        "value": "#860620"
+      },
+      {
+        "name": "--base-color-scale-red-8",
+        "value": "#730019"
+      },
+      {
+        "name": "--base-color-scale-red-9",
+        "value": "#420011"
+      },
+      {
+        "name": "--base-color-scale-purple-0",
+        "value": "#f0e5ff"
+      },
+      {
+        "name": "--base-color-scale-purple-1",
+        "value": "#dbbffd"
+      },
+      {
+        "name": "--base-color-scale-purple-2",
+        "value": "#c898fd"
+      },
+      {
+        "name": "--base-color-scale-purple-3",
+        "value": "#b870ff"
+      },
+      {
+        "name": "--base-color-scale-purple-4",
+        "value": "#9f51fa"
+      },
+      {
+        "name": "--base-color-scale-purple-5",
+        "value": "#8534f3"
+      },
+      {
+        "name": "--base-color-scale-purple-6",
+        "value": "#6619e1"
+      },
+      {
+        "name": "--base-color-scale-purple-7",
+        "value": "#43179e"
+      }
+    ]
+  },
+  "typography": {
+    "fonts": [
+      {
+        "family": "Mona Sans",
+        "role": "heading",
+        "weights": [
+          400,
+          440,
+          460,
+          480,
+          500,
+          550
+        ],
+        "fallbacks": [
+          "-apple-system",
+          "system-ui",
+          "Segoe UI",
+          "Helvetica"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://github.githubassets.com/assets/MonaSansVF-wdth-wght-opsz-7a868ff47c93bd97.woff2"
+        },
+        "confidence": 0.87,
+        "evidence": [
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "div > div > div > h1.Intro__header_title___UJ-qc",
+            "detail": "font-family: \"Mona Sans\", MonaSansFallback, -apple-system, \"system-ui\", \"Segoe UI\", Helvetica, Arial, sans-serif, \"Apple Color Emoji\""
+          },
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "div > div > div > h2",
+            "detail": "font-family: \"Mona Sans\", MonaSansFallback, -apple-system, \"system-ui\", \"Segoe UI\", Helvetica, Arial, sans-serif, \"Apple Color Emoji\""
+          },
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "section.FeatureGrid--platform__dlC_Pp > div > div > h2",
+            "detail": "font-family: \"Mona Sans\", MonaSansFallback, -apple-system, \"system-ui\", \"Segoe UI\", Helvetica, Arial, sans-serif, \"Apple Color Emoji\""
+          }
+        ]
+      },
+      {
+        "family": "Mona Sans",
+        "role": "body",
+        "weights": [
+          400,
+          480,
+          500,
+          600,
+          700
+        ],
+        "fallbacks": [
+          "-apple-system",
+          "system-ui",
+          "Segoe UI",
+          "Helvetica"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://github.githubassets.com/assets/MonaSansVF-wdth-wght-opsz-7a868ff47c93bd97.woff2"
+        },
+        "confidence": 0.94,
+        "evidence": [
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "div > global-banner > div > span.title__-TRbTf",
+            "detail": "font-family: \"Mona Sans\", MonaSansFallback, -apple-system, \"system-ui\", \"Segoe UI\", Helvetica, Arial, sans-serif, \"Apple Color Emoji\""
+          },
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "div > global-banner > div > a.link__mO-11U",
+            "detail": "font-family: \"Mona Sans\", MonaSansFallback, -apple-system, \"system-ui\", \"Segoe UI\", Helvetica, Arial, sans-serif, \"Apple Color Emoji\""
+          },
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "global-banner > div > div > button",
+            "detail": "font-family: \"Mona Sans\", MonaSansFallback, -apple-system, \"system-ui\", \"Segoe UI\", Helvetica, Arial, sans-serif, \"Apple Color Emoji\""
+          }
+        ]
+      },
+      {
+        "family": "Mona Sans Mono",
+        "role": "mono",
+        "weights": [
+          400,
+          480,
+          500
+        ],
+        "fallbacks": [
+          "monospace"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://github.githubassets.com/assets/MonaSansMonoVF-wght-da74d51ce1316829.woff2"
+        },
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "ul.DataMarquee__track__zxp-zo > li > div > span",
+            "detail": "font-family: \"Mona Sans Mono\", monospace"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "li > div > span > span",
+            "detail": "font-family: \"Mona Sans Mono\", monospace"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "div > figure > div > div",
+            "detail": "font-family: \"Mona Sans Mono\", monospace"
+          }
+        ]
+      }
+    ],
+    "scale": [
+      {
+        "px": 56,
+        "role": "h1",
+        "sample": "Software still starts with you"
+      },
+      {
+        "px": 40,
+        "role": "h2",
+        "sample": "Let Copilot handle the models"
+      },
+      {
+        "px": 20,
+        "role": "h3",
+        "sample": "Actions"
+      },
+      {
+        "px": 16,
+        "role": "h4",
+        "sample": "Featured add-ons"
+      },
+      {
+        "px": 14,
+        "role": "body",
+        "sample": "Join GitHub Copilot Day, live on December 15. New product an"
+      },
+      {
+        "px": 12,
+        "role": "small"
+      }
+    ],
+    "lineHeight": 1.5,
+    "letterSpacing": {
+      "heading": "normal",
+      "body": "0.21px"
+    },
+    "textTransform": {
+      "heading": "none",
+      "button": "none"
+    }
+  },
+  "logo": {
+    "primary": {
+      "kind": "symbol",
+      "url": null,
+      "format": "svg",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" data-component=\"Octicon\" aria-hidden=\"true\" focusable=\"false\" class=\"octicon octicon-mark-github\" viewBox=\"0 0 24 24\" width=\"32\" height=\"32\" fill=\"#000000\" display=\"inline-block\" overflow=\"visible\" style=\"vertical-align:text-bottom\"><path d=\"M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943\"></path></svg>",
+      "width": 32,
+      "height": 32,
+      "variant": "light",
+      "confidence": 0.97,
+      "evidence": [
+        {
+          "source": "https://github.com/",
+          "method": "html",
+          "selector": "div.topRow__-dqkhM > div > a > svg.octicon.octicon-mark-github",
+          "detail": "Chosen because it links to the homepage, sits in the header, is named logo, is 61px from the top"
+        }
+      ]
+    },
+    "variants": [],
+    "favicon": {
+      "kind": "favicon",
+      "url": "https://github.githubassets.com/favicons/favicon.svg",
+      "format": "svg",
+      "width": null,
+      "height": null,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://github.com/",
+          "method": "meta-tag",
+          "detail": "<link rel=\"icon\">"
+        }
+      ]
+    },
+    "appleTouchIcon": {
+      "kind": "manifest-icon",
+      "url": "https://github.githubassets.com/assets/app-icon-512-7f9c4ff2e960.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "variant": "unknown",
+      "confidence": 0.85,
+      "evidence": [
+        {
+          "source": "https://github.com/",
+          "method": "manifest",
+          "detail": "web app manifest icon"
+        }
+      ]
+    },
+    "ogImage": {
+      "kind": "og-image",
+      "url": "https://images.ctfassets.net/8aevphvgewt8/76epZKB2wF998m4e4bLLXn/c505f20b00ec70b88b1be5aec42c4be4/OG_image.jpg",
+      "format": "jpg",
+      "width": null,
+      "height": null,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://github.com/",
+          "method": "meta-tag",
+          "detail": "og:image meta"
+        }
+      ]
+    }
+  },
+  "voice": {
+    "source": "heuristic",
+    "summary": null,
+    "traits": [],
+    "do": [],
+    "dont": [],
+    "vocabulary": {
+      "prefer": [
+        "code",
+        "repositories",
+        "copilot",
+        "security",
+        "pull requests",
+        "public",
+        "public repositories",
+        "pull",
+        "repository",
+        "enterprise"
+      ],
+      "avoid": []
+    },
+    "sentenceStyle": {
+      "avgWords": 9.9,
+      "person": "second",
+      "readingGrade": 9.2,
+      "headlineCase": "sentence",
+      "notes": null
+    },
+    "examples": [
+      {
+        "quote": "Software still starts with you",
+        "source": "https://github.com/"
+      },
+      {
+        "quote": "Let Copilot handle the models",
+        "source": "https://github.com/"
+      },
+      {
+        "quote": "Copilot Fusion selects or combines models to balance quality, speed, and cost for the task.",
+        "source": "https://github.com/"
+      }
+    ],
+    "rewrite": null,
+    "confidence": 0.45
+  },
+  "visual": {
+    "source": "heuristic",
+    "imagery": null,
+    "density": "balanced",
+    "cornerRadius": {
+      "px": 6,
+      "style": "soft"
+    },
+    "shadows": "none",
+    "gradients": false,
+    "iconography": null,
+    "motifs": [],
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "source": "https://github.com/",
+        "method": "computed-style",
+        "selector": "div > div > div > button",
+        "detail": "border-radius: 6px"
+      }
+    ]
+  },
+  "meta": {
+    "generator": "brandkit@0.1.0",
+    "fetcher": "playwright",
+    "durationMs": 16,
+    "partial": false,
+    "skipped": [
+      {
+        "section": "voice",
+        "reason": "no model configured (set ANTHROPIC_API_KEY)"
+      },
+      {
+        "section": "visual",
+        "reason": "no screenshot (fetcher does not render pages)"
+      }
+    ],
+    "warnings": [],
+    "cost": {
+      "usd": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "modelCalls": 0,
+      "cached": false
+    },
+    "model": null
+  }
+}

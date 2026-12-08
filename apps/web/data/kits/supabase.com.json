@@ -1,0 +1,1313 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Rusheesonu/brandkit/main/packages/brandkit/schema/brandkit-1.0.json",
+  "schemaVersion": "1.0",
+  "domain": "supabase.com",
+  "name": "Supabase",
+  "url": "https://supabase.com/",
+  "description": "Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings. Start for free.",
+  "extractedAt": "2026-12-08T14:59:06.550Z",
+  "contentHash": "e8fcb432285400f4a2afa76f40ff9f60",
+  "pages": [
+    {
+      "url": "https://supabase.com/",
+      "title": "Supabase | The Postgres Development Platform",
+      "kind": "home"
+    },
+    {
+      "url": "https://supabase.com/company",
+      "title": "One of the world's fastest-growing open source communities | Supabase",
+      "kind": "about"
+    },
+    {
+      "url": "https://supabase.com/pricing",
+      "title": "Pricing & Fees | Supabase",
+      "kind": "pricing"
+    },
+    {
+      "url": "https://supabase.com/features",
+      "title": "Supabase Features",
+      "kind": "product"
+    }
+  ],
+  "colors": {
+    "roles": {
+      "primary": "#3ecf8e",
+      "secondary": null,
+      "accent": null,
+      "background": "#fdfdfd",
+      "surface": null,
+      "text": "#030303",
+      "muted": "#696969"
+    },
+    "palette": [
+      {
+        "hex": "#3ecf8e",
+        "role": "primary",
+        "name": "--color-brand",
+        "score": 50.7,
+        "usage": [
+          "logo",
+          "brand CSS variable",
+          "card background",
+          "border"
+        ],
+        "confidence": 0.86,
+        "evidence": [
+          {
+            "source": "https://supabase.com/",
+            "method": "html",
+            "selector": "a#radix-_R_aqebstalb_ > svg",
+            "detail": "logo fill"
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "css-variable",
+            "detail": "--color-brand: hsl(152.9deg 60% 52.9%)"
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "span > figure.absolute.inset-0 > div.absolute.will-change-transform > div.w-auto.h-auto",
+            "detail": "card border"
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "figure.absolute.inset-0 > div.absolute.will-change-transform > div.w-auto.h-auto > div.w-1\\.5.h-1\\.5",
+            "detail": "card background"
+          }
+        ]
+      },
+      {
+        "hex": "#fdfdfd",
+        "role": "background",
+        "name": "--primary-solid-foreground",
+        "score": 496.87,
+        "usage": [
+          "card background",
+          "section background",
+          "button text",
+          "screenshot"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "body",
+            "detail": "page background"
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "screenshot",
+            "detail": "89.7% of first viewport"
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "div.flex.items-center > div.flex.items-center > div.contents > a.relative.items-center",
+            "detail": "color of button \"Start your project\""
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "css-variable",
+            "detail": "--primary-solid-foreground: oklch(.99 .00275 157.5)"
+          }
+        ]
+      },
+      {
+        "hex": "#030303",
+        "role": "text",
+        "score": 1196.36,
+        "usage": [
+          "link text",
+          "body text",
+          "heading text",
+          "button text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "div.section-container.relative > div.flex.flex-col > div.grid.grid-cols-1 > h1.text-foreground.text-4xl",
+            "detail": "color of h1"
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "button#radix-_R_iqebstalb_-trigger-Product",
+            "detail": "color of button \"Product\""
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "div > div.relative.isolate > div.col-start-1.row-start-1 > a.group.inline-flex",
+            "detail": "color of link \"Supabase Storage: Versioning\""
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "div.section-container.relative > div.pt-12.flex > div.flex.gap-2 > button.py-1\\.5.px-3",
+            "detail": "border-color of outline button"
+          }
+        ]
+      },
+      {
+        "hex": "#696969",
+        "role": "muted",
+        "name": "--code-token-comment",
+        "score": 209.26,
+        "usage": [
+          "body text",
+          "link text",
+          "button text",
+          "heading text"
+        ],
+        "confidence": 0.93,
+        "evidence": [
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "div > div.relative.isolate > button.relative.inline-flex",
+            "detail": "color of button \"\""
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "div.section-container.relative > div.flex.flex-col > div.grid.grid-cols-1 > p.text-foreground-lighter.text-balance",
+            "detail": "text color"
+          },
+          {
+            "source": "https://supabase.com/features",
+            "method": "computed-style",
+            "selector": "h2#feature-tag-filters",
+            "detail": "color of h2"
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "div.xl\\:grid.xl\\:grid-cols-7 > div.xl\\:col-span-2.flex > div.flex.space-x-5 > a.text-foreground-lighter.hover\\:text-foreground",
+            "detail": "color of link \"Twitter\""
+          }
+        ]
+      },
+      {
+        "hex": "#464646",
+        "role": "other",
+        "score": 157.46,
+        "usage": [
+          "body text",
+          "button text",
+          "link text",
+          "heading text"
+        ],
+        "confidence": 0.93,
+        "evidence": [
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "div.section-container.relative > div.flex.items-center > div.flex.items-center > a.relative.items-center",
+            "detail": "color of link \"116K\""
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "div.grid.grid-cols-1 > div.border.border-border > div.relative.h-\\[440px\\] > a.absolute.bottom-4",
+            "detail": "color of button \"Read docs for React\""
+          },
+          {
+            "source": "https://supabase.com/pricing",
+            "method": "computed-style",
+            "selector": "div.relative.z-10 > div.mx-auto.max-w-7xl > div.mx-auto.max-w-3xl > p.p.text-lg",
+            "detail": "text color"
+          },
+          {
+            "source": "https://supabase.com/pricing",
+            "method": "computed-style",
+            "selector": "div.flex.flex-col > div.p-4.pb-0 > div.mb-2.flex > h3.text-foreground-light.text-lg",
+            "detail": "color of h3"
+          }
+        ]
+      },
+      {
+        "hex": "#0e7e4e",
+        "role": "other",
+        "name": "--primary",
+        "score": 48.56,
+        "usage": [
+          "brand CSS variable",
+          "link text",
+          "body text"
+        ],
+        "confidence": 0.86,
+        "evidence": [
+          {
+            "source": "https://supabase.com/",
+            "method": "css-variable",
+            "detail": "--color-brand-1100: #2b825b"
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "div.w-full.py-0\\! > div.section-container.relative > div.flex.flex-col > a.text-primary.hover\\:underline",
+            "detail": "color of link \"More on Security\""
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "span > figure.absolute.inset-0 > div.absolute.inset-0 > span.ml-1.text-primary",
+            "detail": "text color"
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "css-variable",
+            "detail": "--ch-6: hsl(156.5deg 86.5% 26.1%)"
+          }
+        ]
+      },
+      {
+        "hex": "#d7d7d7",
+        "role": "other",
+        "name": "--color-neutral-300",
+        "score": 31.05,
+        "usage": [
+          "button outline",
+          "border",
+          "screenshot"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://supabase.com/features",
+            "method": "computed-style",
+            "selector": "aside.mb-4.flex > div.hidden.md\\:flex > label.flex.cursor-pointer > button.peer.flex",
+            "detail": "border-color of outline button"
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "div.xl\\:col-span-2.flex > div > form.flex.flex-col > input.flex.w-full",
+            "detail": "input border"
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "screenshot",
+            "detail": "0.6% of first viewport"
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "css-variable",
+            "detail": "--color-neutral-300: oklch(87% 0 0)"
+          }
+        ]
+      },
+      {
+        "hex": "#40bf86",
+        "role": "other",
+        "name": "--color-brand-1000",
+        "score": 26.27,
+        "usage": [
+          "brand CSS variable"
+        ],
+        "confidence": 0.62,
+        "evidence": [
+          {
+            "source": "https://supabase.com/",
+            "method": "css-variable",
+            "detail": "--color-brand-1000: #40bf86"
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "css-variable",
+            "detail": "--ring: oklch(from oklch(from oklch(.525 .12 157.5) max(l,.7) max(c,.15) h) l c h/55%)"
+          }
+        ]
+      },
+      {
+        "hex": "#122b20",
+        "role": "other",
+        "name": "--color-brand-1200",
+        "score": 15.75,
+        "usage": [
+          "brand CSS variable"
+        ],
+        "confidence": 0.62,
+        "evidence": [
+          {
+            "source": "https://supabase.com/",
+            "method": "css-variable",
+            "detail": "--color-brand-1200: #122b20"
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "css-variable",
+            "detail": "--color-emerald-950: oklch(26.2% .051 172.552)"
+          }
+        ]
+      },
+      {
+        "hex": "#525252",
+        "role": "other",
+        "name": "--color-neutral-600",
+        "score": 14.65,
+        "usage": [
+          "body text"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "div.block.dark\\:hidden > pre.shiki.supabase-light > code > span.line",
+            "detail": "text color"
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "css-variable",
+            "detail": "--color-neutral-600: oklch(43.9% 0 0)"
+          }
+        ]
+      },
+      {
+        "hex": "#15593b",
+        "role": "other",
+        "name": "--code-token-constant",
+        "score": 8.92,
+        "usage": [
+          "body text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "pre.shiki.supabase-light > code > span.line > span",
+            "detail": "text color"
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "css-variable",
+            "detail": "--code-token-constant: #15593b"
+          }
+        ]
+      },
+      {
+        "hex": "#000000",
+        "role": "other",
+        "name": "--color-black",
+        "score": 8.68,
+        "usage": [
+          "card background"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "div.bg-surface-75.border > div.relative > div.flex.items-center > div.absolute.-left-1",
+            "detail": "card background"
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "css-variable",
+            "detail": "--color-black: #000"
+          }
+        ]
+      },
+      {
+        "hex": "#1c1c1c",
+        "role": "other",
+        "name": "--code-highlight-color",
+        "score": 8.15,
+        "usage": [
+          "theme-color meta"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://supabase.com/",
+            "method": "meta-tag",
+            "detail": "theme-color #1C1C1C"
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "css-variable",
+            "detail": "--code-highlight-color: #1c1c1c"
+          }
+        ]
+      },
+      {
+        "hex": "#16b674",
+        "role": "other",
+        "name": "--color-brand-500",
+        "score": 5.45,
+        "usage": [
+          "brand CSS variable"
+        ],
+        "confidence": 0.62,
+        "evidence": [
+          {
+            "source": "https://supabase.com/",
+            "method": "css-variable",
+            "detail": "--color-brand-500: hsl(155.3deg 78.4% 40%)"
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "css-variable",
+            "detail": "--chart-1-fill: hsl(155.3deg 78.4% 40%)"
+          }
+        ]
+      }
+    ],
+    "contrast": [
+      {
+        "foreground": "#030303",
+        "background": "#fdfdfd",
+        "ratio": 20.28,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#696969",
+        "background": "#fdfdfd",
+        "ratio": 5.4,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": false
+      },
+      {
+        "foreground": "#3ecf8e",
+        "background": "#fdfdfd",
+        "ratio": 1.96,
+        "aa": false,
+        "aaLarge": false,
+        "aaa": false
+      },
+      {
+        "foreground": "#fdfdfd",
+        "background": "#3ecf8e",
+        "ratio": 1.96,
+        "aa": false,
+        "aaLarge": false,
+        "aaa": false
+      },
+      {
+        "foreground": "#030303",
+        "background": "#3ecf8e",
+        "ratio": 10.33,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      }
+    ],
+    "cssVariables": [
+      {
+        "name": "--ch-1",
+        "value": "#6e7781"
+      },
+      {
+        "name": "--ch-2",
+        "value": "#0550ae"
+      },
+      {
+        "name": "--ch-3",
+        "value": "#953800"
+      },
+      {
+        "name": "--ch-4",
+        "value": "#24292f"
+      },
+      {
+        "name": "--ch-5",
+        "value": "#8250df"
+      },
+      {
+        "name": "--ch-6",
+        "value": "#097c4f"
+      },
+      {
+        "name": "--ch-7",
+        "value": "#cf222e"
+      },
+      {
+        "name": "--ch-8",
+        "value": "#3fcf8e"
+      },
+      {
+        "name": "--ch-9",
+        "value": "#82071e"
+      },
+      {
+        "name": "--ch-10",
+        "value": "#f6f8fa"
+      },
+      {
+        "name": "--ch-11",
+        "value": "#ffebe9"
+      },
+      {
+        "name": "--ch-12",
+        "value": "#dafbe1"
+      },
+      {
+        "name": "--ch-13",
+        "value": "#ffd8b5"
+      },
+      {
+        "name": "--ch-14",
+        "value": "#eaeef2"
+      },
+      {
+        "name": "--ch-15",
+        "value": "#57606a"
+      },
+      {
+        "name": "--ch-16",
+        "value": "#eeeeee"
+      },
+      {
+        "name": "--ch-17",
+        "value": "#add6ff"
+      },
+      {
+        "name": "--ch-18",
+        "value": "#1a85ff"
+      },
+      {
+        "name": "--ch-20",
+        "value": "#8c959f"
+      },
+      {
+        "name": "--ch-21",
+        "value": "#f6f8fa"
+      },
+      {
+        "name": "--ch-22",
+        "value": "#d0d7de"
+      },
+      {
+        "name": "--ch-23",
+        "value": "#fd8c73"
+      },
+      {
+        "name": "--color-emerald-50",
+        "value": "#ecfdf5"
+      },
+      {
+        "name": "--color-emerald-200",
+        "value": "#a4f4cf"
+      },
+      {
+        "name": "--color-emerald-300",
+        "value": "#5ee9b5"
+      },
+      {
+        "name": "--color-emerald-400",
+        "value": "#00d492"
+      },
+      {
+        "name": "--color-emerald-500",
+        "value": "#00bc7d"
+      },
+      {
+        "name": "--color-emerald-600",
+        "value": "#009966"
+      },
+      {
+        "name": "--color-emerald-700",
+        "value": "#007a55"
+      },
+      {
+        "name": "--color-emerald-900",
+        "value": "#004f3b"
+      },
+      {
+        "name": "--color-emerald-950",
+        "value": "#002c22"
+      },
+      {
+        "name": "--color-teal-500",
+        "value": "#00bba7"
+      },
+      {
+        "name": "--color-cyan-500",
+        "value": "#00b8db"
+      },
+      {
+        "name": "--color-neutral-50",
+        "value": "#fafafa"
+      },
+      {
+        "name": "--color-neutral-100",
+        "value": "#f5f5f5"
+      },
+      {
+        "name": "--color-neutral-200",
+        "value": "#e5e5e5"
+      },
+      {
+        "name": "--color-neutral-300",
+        "value": "#d4d4d4"
+      },
+      {
+        "name": "--color-neutral-400",
+        "value": "#a1a1a1"
+      },
+      {
+        "name": "--color-neutral-500",
+        "value": "#737373"
+      },
+      {
+        "name": "--color-neutral-600",
+        "value": "#525252"
+      },
+      {
+        "name": "--color-neutral-700",
+        "value": "#404040"
+      },
+      {
+        "name": "--color-neutral-800",
+        "value": "#262626"
+      },
+      {
+        "name": "--color-neutral-900",
+        "value": "#171717"
+      },
+      {
+        "name": "--color-stone-500",
+        "value": "#79716b"
+      },
+      {
+        "name": "--color-black",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-white",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--color-brand-500",
+        "value": "#16b674"
+      },
+      {
+        "name": "--color-brand",
+        "value": "#3fcf8e"
+      },
+      {
+        "name": "--color-amber-100",
+        "value": "#fefdfb"
+      },
+      {
+        "name": "--color-amber-200",
+        "value": "#fff9ed"
+      },
+      {
+        "name": "--color-amber-300",
+        "value": "#fff4d5"
+      },
+      {
+        "name": "--color-amber-400",
+        "value": "#ffecbc"
+      },
+      {
+        "name": "--color-amber-500",
+        "value": "#ffe3a2"
+      },
+      {
+        "name": "--color-amber-600",
+        "value": "#ffd386"
+      },
+      {
+        "name": "--color-amber-700",
+        "value": "#f3ba63"
+      },
+      {
+        "name": "--color-amber-800",
+        "value": "#ee9d2b"
+      },
+      {
+        "name": "--color-amber-900",
+        "value": "#ffb224"
+      },
+      {
+        "name": "--color-amber-1000",
+        "value": "#ffa01c"
+      },
+      {
+        "name": "--color-amber-1100",
+        "value": "#ad5700"
+      },
+      {
+        "name": "--color-amber-1200",
+        "value": "#4e2009"
+      },
+      {
+        "name": "--color-blue-100",
+        "value": "#fbfdff"
+      },
+      {
+        "name": "--color-blue-200",
+        "value": "#f5faff"
+      },
+      {
+        "name": "--color-blue-300",
+        "value": "#edf6ff"
+      },
+      {
+        "name": "--color-blue-400",
+        "value": "#e1f0ff"
+      },
+      {
+        "name": "--color-blue-500",
+        "value": "#cee7fe"
+      },
+      {
+        "name": "--color-blue-600",
+        "value": "#b7d9f8"
+      },
+      {
+        "name": "--color-blue-700",
+        "value": "#96c7f2"
+      },
+      {
+        "name": "--color-blue-800",
+        "value": "#5eb0ef"
+      },
+      {
+        "name": "--color-blue-900",
+        "value": "#0090ff"
+      },
+      {
+        "name": "--color-blue-1000",
+        "value": "#0081f1"
+      },
+      {
+        "name": "--color-blue-1100",
+        "value": "#006adc"
+      },
+      {
+        "name": "--color-blue-1200",
+        "value": "#00254d"
+      },
+      {
+        "name": "--color-crimson-100",
+        "value": "#fffcfd"
+      },
+      {
+        "name": "--color-crimson-200",
+        "value": "#fff7fb"
+      },
+      {
+        "name": "--color-crimson-300",
+        "value": "#feeff6"
+      },
+      {
+        "name": "--color-crimson-400",
+        "value": "#fce5f0"
+      },
+      {
+        "name": "--color-crimson-500",
+        "value": "#f9d8e7"
+      },
+      {
+        "name": "--color-crimson-600",
+        "value": "#f4c6db"
+      },
+      {
+        "name": "--color-crimson-700",
+        "value": "#edadc8"
+      },
+      {
+        "name": "--color-crimson-800",
+        "value": "#e58fb1"
+      },
+      {
+        "name": "--color-crimson-900",
+        "value": "#e93d82"
+      },
+      {
+        "name": "--color-crimson-1000",
+        "value": "#e03177"
+      },
+      {
+        "name": "--color-crimson-1100",
+        "value": "#d31e66"
+      },
+      {
+        "name": "--color-crimson-1200",
+        "value": "#3d0d1d"
+      },
+      {
+        "name": "--color-gold-100",
+        "value": "#fdfdfc"
+      },
+      {
+        "name": "--color-gold-200",
+        "value": "#fbf9f2"
+      },
+      {
+        "name": "--color-gold-300",
+        "value": "#f5f2e9"
+      },
+      {
+        "name": "--color-gold-400",
+        "value": "#eeeadd"
+      },
+      {
+        "name": "--color-gold-500",
+        "value": "#e5dfd0"
+      },
+      {
+        "name": "--color-gold-600",
+        "value": "#dad1bd"
+      },
+      {
+        "name": "--color-gold-700",
+        "value": "#cbbda4"
+      },
+      {
+        "name": "--color-gold-800",
+        "value": "#b8a383"
+      },
+      {
+        "name": "--color-gold-900",
+        "value": "#978365"
+      },
+      {
+        "name": "--color-gold-1000",
+        "value": "#8c795d"
+      },
+      {
+        "name": "--color-gold-1100",
+        "value": "#776750"
+      },
+      {
+        "name": "--color-gold-1200",
+        "value": "#3b352b"
+      },
+      {
+        "name": "--color-gray-100",
+        "value": "#fcfcfc"
+      },
+      {
+        "name": "--color-gray-200",
+        "value": "#f8f8f8"
+      },
+      {
+        "name": "--color-gray-300",
+        "value": "#f3f3f3"
+      },
+      {
+        "name": "--color-gray-400",
+        "value": "#ededed"
+      },
+      {
+        "name": "--color-gray-500",
+        "value": "#e8e8e8"
+      },
+      {
+        "name": "--color-gray-600",
+        "value": "#e2e2e2"
+      },
+      {
+        "name": "--color-gray-700",
+        "value": "#dbdbdb"
+      },
+      {
+        "name": "--color-gray-800",
+        "value": "#c7c7c7"
+      },
+      {
+        "name": "--color-gray-900",
+        "value": "#8f8f8f"
+      },
+      {
+        "name": "--color-gray-1000",
+        "value": "#858585"
+      },
+      {
+        "name": "--color-gray-1100",
+        "value": "#6f6f6f"
+      },
+      {
+        "name": "--color-gray-1200",
+        "value": "#171717"
+      },
+      {
+        "name": "--color-green-100",
+        "value": "#fbfefc"
+      },
+      {
+        "name": "--color-green-200",
+        "value": "#f2fcf5"
+      },
+      {
+        "name": "--color-green-300",
+        "value": "#e9f9ee"
+      },
+      {
+        "name": "--color-green-400",
+        "value": "#ddf3e4"
+      },
+      {
+        "name": "--color-green-500",
+        "value": "#ccebd7"
+      },
+      {
+        "name": "--color-green-600",
+        "value": "#b4dfc4"
+      },
+      {
+        "name": "--color-green-700",
+        "value": "#92ceac"
+      },
+      {
+        "name": "--color-green-800",
+        "value": "#5bb98c"
+      },
+      {
+        "name": "--color-green-900",
+        "value": "#30a46c"
+      },
+      {
+        "name": "--color-green-1000",
+        "value": "#299764"
+      },
+      {
+        "name": "--color-green-1100",
+        "value": "#18794e"
+      },
+      {
+        "name": "--color-green-1200",
+        "value": "#153226"
+      }
+    ]
+  },
+  "typography": {
+    "fonts": [
+      {
+        "family": "Manrope",
+        "role": "heading",
+        "weights": [
+          450,
+          500,
+          600
+        ],
+        "fallbacks": [
+          "system-ui",
+          "Helvetica Neue",
+          "Helvetica",
+          "Arial"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://supabase.com/_next/static/media/a1f87af3f44fadbb-s.woff2?dpl=dpl_2Bbzaqbj3hog1xH1X2KQg8xmC27d"
+        },
+        "confidence": 0.93,
+        "evidence": [
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "div.section-container.relative > div.flex.flex-col > div.grid.grid-cols-1 > h1.text-foreground.text-4xl",
+            "detail": "font-family: Manrope, \"Manrope Fallback\", system-ui, \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "div.z-10.relative > div.relative.z-10 > div.flex.items-center > h2",
+            "detail": "font-family: Manrope, \"Manrope Fallback\", system-ui, \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "section#dashboard > div.section-container.relative > div.pt-12.flex > h3.text-2xl.md\\:text-4xl",
+            "detail": "font-family: Manrope, \"Manrope Fallback\", system-ui, \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+          }
+        ]
+      },
+      {
+        "family": "Inter",
+        "role": "body",
+        "weights": [
+          400,
+          450,
+          500
+        ],
+        "fallbacks": [
+          "system-ui",
+          "Helvetica Neue",
+          "Helvetica",
+          "Arial"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://supabase.com/_next/static/media/ba9851c3c22cd980-s.woff2?dpl=dpl_2Bbzaqbj3hog1xH1X2KQg8xmC27d"
+        },
+        "confidence": 0.75,
+        "evidence": [
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "div > div.relative.isolate > div.col-start-1.row-start-1 > p.flex.flex-wrap",
+            "detail": "font-family: Inter, \"Inter Fallback\", system-ui, \"Helvetica Neue\", Helvetica, Arial, sans-serif, Inter, \"Helvetica Neue\", Helvetica, "
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "div > div.relative.isolate > div.col-start-1.row-start-1 > a.group.inline-flex",
+            "detail": "font-family: Inter, \"Inter Fallback\", system-ui, \"Helvetica Neue\", Helvetica, Arial, sans-serif, Inter, \"Helvetica Neue\", Helvetica, "
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "div > div.relative.isolate > button.relative.inline-flex",
+            "detail": "font-family: Inter, \"Inter Fallback\", system-ui, \"Helvetica Neue\", Helvetica, Arial, sans-serif, Inter, \"Helvetica Neue\", Helvetica, "
+          }
+        ]
+      },
+      {
+        "family": "Source Code Pro",
+        "role": "mono",
+        "weights": [
+          450,
+          500
+        ],
+        "fallbacks": [
+          "Office Code Pro",
+          "Menlo",
+          "monospace",
+          "ui-monospace"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://supabase.com/_next/static/media/50cc6d76ab2a2da3-s.woff2?dpl=dpl_2Bbzaqbj3hog1xH1X2KQg8xmC27d"
+        },
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "div.block.dark\\:hidden > pre.shiki.supabase-light > code > span.line",
+            "detail": "font-family: \"Source Code Pro\", \"Source Code Pro Fallback\", \"Source Code Pro\", \"Office Code Pro\", Menlo, monospace, \"Source Code Pro\""
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "pre.shiki.supabase-light > code > span.line > span",
+            "detail": "font-family: \"Source Code Pro\", \"Source Code Pro Fallback\", \"Source Code Pro\", \"Office Code Pro\", Menlo, monospace, \"Source Code Pro\""
+          },
+          {
+            "source": "https://supabase.com/pricing",
+            "method": "computed-style",
+            "selector": "div.flex.flex-col > div.flex.items-center > div.flex.flex-1 > h3.text-foreground.text-2xl",
+            "detail": "font-family: \"Source Code Pro\", \"Source Code Pro Fallback\", \"Source Code Pro\", \"Office Code Pro\", Menlo, monospace, \"Source Code Pro\""
+          }
+        ]
+      }
+    ],
+    "scale": [
+      {
+        "px": 46,
+        "role": "h1",
+        "sample": "Build in a weekend Scale to millions"
+      },
+      {
+        "px": 34,
+        "role": "h3",
+        "sample": "Stay productive and manage your app without leaving the dash"
+      },
+      {
+        "px": 16,
+        "role": "h2",
+        "sample": "Postgres Database"
+      },
+      {
+        "px": 14,
+        "role": "h4",
+        "sample": "Stripe Subscriptions Starter"
+      },
+      {
+        "px": 12,
+        "role": "small"
+      }
+    ],
+    "lineHeight": 1.5,
+    "letterSpacing": {
+      "heading": "normal",
+      "body": "normal"
+    },
+    "textTransform": {
+      "heading": "none",
+      "button": "none"
+    }
+  },
+  "logo": {
+    "primary": {
+      "kind": "wordmark",
+      "url": null,
+      "format": "svg",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 581 113\" fill=\"none\" width=\"124\" height=\"24\" aria-label=\"Supabase Logo\" role=\"img\"><path d=\"M151.397 66.7608C151.996 72.3621 157.091 81.9642 171.877 81.9642C184.764 81.9642 190.959 73.7624 190.959 65.7607C190.959 58.559 186.063 52.6577 176.373 50.6571L169.379 49.1569C166.682 48.6568 164.884 47.1565 164.884 44.7559C164.884 41.9552 167.681 39.8549 171.178 39.8549C176.772 39.8549 178.87 43.5556 179.27 46.4564L190.359 43.9558C189.76 38.6546 185.064 29.7527 171.078 29.7527C160.488 29.7527 152.696 37.0543 152.696 45.8561C152.696 52.7576 156.991 58.4591 166.482 60.5594L172.976 62.0598C176.772 62.8599 178.271 64.6605 178.271 66.8609C178.271 69.4615 176.173 71.762 171.777 71.762C165.983 71.762 163.085 68.1611 162.786 64.2602L151.397 66.7608Z\" fill=\"#030303\"></path><path d=\"M233.421 80.4639H246.109C245.909 78.7635 245.609 75.3628 245.609 71.5618V31.2529H232.321V59.8592C232.321 65.5606 228.925 69.5614 223.031 69.5614C216.837 69.5614 214.039 65.1604 214.039 59.6592V31.2529H200.752V62.3599C200.752 73.0622 207.545 81.7642 219.434 81.7642C224.628 81.7642 230.325 79.7638 233.022 75.1627C233.022 77.1631 233.221 79.4636 233.421 80.4639Z\" fill=\"#030303\"></path><path d=\"M273.076 99.4682V75.663C275.473 78.9636 280.469 81.6644 287.263 81.6644C301.149 81.6644 310.439 70.6617 310.439 55.7584C310.439 41.1553 302.148 30.1528 287.762 30.1528C280.37 30.1528 274.875 33.4534 272.677 37.2544V31.253H259.79V99.4682H273.076ZM297.352 55.8585C297.352 64.6606 291.958 69.7616 285.164 69.7616C278.372 69.7616 272.877 64.5605 272.877 55.8585C272.877 47.1566 278.372 42.0554 285.164 42.0554C291.958 42.0554 297.352 47.1566 297.352 55.8585Z\" fill=\"#030303\"></path><path d=\"M317.964 67.0609C317.964 74.7627 324.357 81.8643 334.848 81.8643C342.139 81.8643 346.835 78.4634 349.332 74.5625C349.332 76.463 349.532 79.1635 349.832 80.4639H362.02C361.72 78.7635 361.422 75.2627 361.422 72.6622V48.4567C361.422 38.5545 355.627 29.7527 340.043 29.7527C326.855 29.7527 319.761 38.2544 318.963 45.9562L330.751 48.4567C331.151 44.1558 334.348 40.455 340.141 40.455C345.737 40.455 348.434 43.3556 348.434 46.8564C348.434 48.5568 347.536 49.9572 344.738 50.3572L332.65 52.1576C324.458 53.3579 317.964 58.2589 317.964 67.0609ZM337.644 71.962C333.349 71.962 331.25 69.1614 331.25 66.2608C331.25 62.4599 333.947 60.5594 337.345 60.0594L348.434 58.359V60.5594C348.434 69.2615 343.239 71.962 337.644 71.962Z\" fill=\"#030303\"></path><path d=\"M387.703 80.4641V74.4627C390.299 78.6637 395.494 81.6644 402.288 81.6644C416.276 81.6644 425.467 70.5618 425.467 55.6585C425.467 41.0552 417.174 29.9528 402.788 29.9528C395.494 29.9528 390.1 33.1535 387.902 36.6541V8.04785H374.815V80.4641H387.703ZM412.178 55.7584C412.178 64.7605 406.784 69.7616 399.99 69.7616C393.297 69.7616 387.703 64.6606 387.703 55.7584C387.703 46.7564 393.297 41.8554 399.99 41.8554C406.784 41.8554 412.178 46.7564 412.178 55.7584Z\" fill=\"#030303\"></path><path d=\"M432.99 67.0609C432.99 74.7627 439.383 81.8643 449.873 81.8643C457.165 81.8643 461.862 78.4634 464.358 74.5625C464.358 76.463 464.559 79.1635 464.858 80.4639H477.046C476.748 78.7635 476.448 75.2627 476.448 72.6622V48.4567C476.448 38.5545 470.653 29.7527 455.068 29.7527C441.881 29.7527 434.788 38.2544 433.989 45.9562L445.776 48.4567C446.177 44.1558 449.374 40.455 455.167 40.455C460.763 40.455 463.46 43.3556 463.46 46.8564C463.46 48.5568 462.561 49.9572 459.763 50.3572L447.676 52.1576C439.484 53.3579 432.99 58.2589 432.99 67.0609ZM452.671 71.962C448.375 71.962 446.276 69.1614 446.276 66.2608C446.276 62.4599 448.973 60.5594 452.371 60.0594L463.46 58.359V60.5594C463.46 69.2615 458.265 71.962 452.671 71.962Z\" fill=\"#030303\"></path><path d=\"M485.645 66.7608C486.243 72.3621 491.339 81.9642 506.124 81.9642C519.012 81.9642 525.205 73.7624 525.205 65.7607C525.205 58.559 520.311 52.6577 510.62 50.6571L503.626 49.1569C500.929 48.6568 499.132 47.1565 499.132 44.7559C499.132 41.9552 501.928 39.8549 505.425 39.8549C511.021 39.8549 513.118 43.5556 513.519 46.4564L524.607 43.9558C524.007 38.6546 519.312 29.7527 505.326 29.7527C494.735 29.7527 486.944 37.0543 486.944 45.8561C486.944 52.7576 491.238 58.4591 500.73 60.5594L507.224 62.0598C511.021 62.8599 512.519 64.6605 512.519 66.8609C512.519 69.4615 510.421 71.762 506.025 71.762C500.23 71.762 497.334 68.1611 497.034 64.2602L485.645 66.7608Z\" fill=\"#030303\"></path><path d=\"M545.385 50.2571C545.685 45.7562 549.482 40.5549 556.375 40.5549C563.967 40.5549 567.165 45.3561 567.365 50.2571H545.385ZM568.664 63.0601C567.065 67.4609 563.668 70.5617 557.474 70.5617C550.88 70.5617 545.385 65.8606 545.087 59.3593H580.252C580.252 59.159 580.451 57.1587 580.451 55.2582C580.451 39.4547 571.361 29.7527 556.175 29.7527C543.588 29.7527 531.998 39.9548 531.998 55.6584C531.998 72.262 543.886 81.9642 557.374 81.9642C569.462 81.9642 577.255 74.8626 579.753 66.3607L568.664 63.0601Z\" fill=\"#030303\"></path><path d=\"M63.7076 110.284C60.8481 113.885 55.0502 111.912 54.9813 107.314L53.9738 40.0627L99.1935 40.0627C107.384 40.0627 111.952 49.5228 106.859 55.9374L63.7076 110.284Z\" fill=\"url(#_R_baqebstalb_-paint0)\"></path><path d=\"M63.7076 110.284C60.8481 113.885 55.0502 111.912 54.9813 107.314L53.9738 40.0627L99.1935 40.0627C107.384 40.0627 111.952 49.5228 106.859 55.9374L63.7076 110.284Z\" fill=\"url(#_R_baqebstalb_-paint1)\" fill-opacity=\"0.2\"></path><path d=\"M45.317 2.07103C48.1765 -1.53037 53.9745 0.442937 54.0434 5.041L54.4849 72.2922H9.83113C1.64038 72.2922 -2.92775 62.8321 2.1655 56.4175L45.317 2.07103Z\" fill=\"#3ECF8E\"></path><defs><linearGradient id=\"_R_baqebstalb_-paint0\" x1=\"53.9738\" y1=\"54.974\" x2=\"94.1635\" y2=\"71.8295\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#249361\"></stop><stop offset=\"1\" stop-color=\"#3ECF8E\"></stop></linearGradient><linearGradient id=\"_R_baqebstalb_-paint1\" x1=\"36.1558\" y1=\"30.578\" x2=\"54.4844\" y2=\"65.0806\" gradientUnits=\"userSpaceOnUse\"><stop></stop><stop offset=\"1\" stop-opacity=\"0\"></stop></linearGradient></defs></svg>",
+      "width": 124,
+      "height": 24,
+      "variant": "light",
+      "confidence": 0.97,
+      "evidence": [
+        {
+          "source": "https://supabase.com/",
+          "method": "html",
+          "selector": "a#radix-_R_aqebstalb_ > svg",
+          "detail": "Chosen because it links to the homepage, sits in the header, is named logo, is 76px from the top"
+        }
+      ]
+    },
+    "variants": [],
+    "favicon": {
+      "kind": "favicon",
+      "url": "https://supabase.com/favicon/favicon.ico",
+      "format": "ico",
+      "width": null,
+      "height": null,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://supabase.com/",
+          "method": "meta-tag",
+          "detail": "<link rel=\"icon\">"
+        }
+      ]
+    },
+    "appleTouchIcon": {
+      "kind": "apple-touch-icon",
+      "url": "https://supabase.com/favicon/apple-icon-180x180.png",
+      "format": "png",
+      "width": 180,
+      "height": 180,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://supabase.com/",
+          "method": "meta-tag",
+          "detail": "<link rel=\"apple-touch-icon\">"
+        }
+      ]
+    },
+    "ogImage": {
+      "kind": "og-image",
+      "url": "https://supabase.com/images/og/supabase-og.png",
+      "format": "png",
+      "width": 800,
+      "height": 600,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://supabase.com/",
+          "method": "meta-tag",
+          "detail": "og:image meta"
+        }
+      ]
+    }
+  },
+  "voice": {
+    "source": "heuristic",
+    "summary": null,
+    "traits": [],
+    "do": [],
+    "dont": [],
+    "vocabulary": {
+      "prefer": [
+        "database",
+        "postgres",
+        "project",
+        "storage",
+        "plan",
+        "realtime",
+        "projects",
+        "compute",
+        "postgres database",
+        "authentication"
+      ],
+      "avoid": []
+    },
+    "sentenceStyle": {
+      "avgWords": 8.6,
+      "person": "second",
+      "readingGrade": 7.8,
+      "headlineCase": "mixed",
+      "notes": null
+    },
+    "examples": [
+      {
+        "quote": "Build in a weekend Scale to millions",
+        "source": "https://supabase.com/"
+      },
+      {
+        "quote": "Open source from day one",
+        "source": "https://supabase.com/"
+      },
+      {
+        "quote": "Start your project with a Postgres database. Add Authentication, Data APIs, Edge Functions, Realtime Data, Storage, and Vector embeddings.",
+        "source": "https://supabase.com/"
+      }
+    ],
+    "rewrite": null,
+    "confidence": 0.45
+  },
+  "visual": {
+    "source": "heuristic",
+    "imagery": null,
+    "density": "dense",
+    "cornerRadius": {
+      "px": 5.33333,
+      "style": "soft"
+    },
+    "shadows": "none",
+    "gradients": true,
+    "iconography": null,
+    "motifs": [],
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "source": "https://supabase.com/",
+        "method": "computed-style",
+        "selector": "div.flex.-mb-8 > div.w-24.aspect-\\[9\\/16\\] > div.flex.flex-col > div.rounded.w-8",
+        "detail": "border-radius: 5.33333px"
+      },
+      {
+        "source": "https://supabase.com/",
+        "method": "computed-style",
+        "selector": "div.py-24.flex > div.section-container.relative > div.hidden.lg\\:grid > div.text-left.flex",
+        "detail": "box-shadow: rgba(255, 255, 255, 0.12) 0px 0px 0px 1px inset"
+      }
+    ]
+  },
+  "meta": {
+    "generator": "brandkit@0.1.0",
+    "fetcher": "playwright",
+    "durationMs": 28,
+    "partial": false,
+    "skipped": [
+      {
+        "section": "voice",
+        "reason": "no model configured (set ANTHROPIC_API_KEY)"
+      },
+      {
+        "section": "visual",
+        "reason": "no screenshot (fetcher does not render pages)"
+      }
+    ],
+    "warnings": [],
+    "cost": {
+      "usd": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "modelCalls": 0,
+      "cached": false
+    },
+    "model": null
+  }
+}
