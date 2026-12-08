@@ -12,4 +12,5 @@ coverage/
 next-env.d.ts
 .vercel
 .scratch/
-evals/review/
+**/evals/review/
+*.tsbuildinfo

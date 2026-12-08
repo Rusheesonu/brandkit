@@ -73,7 +73,7 @@ function brandWord(domain: string): string {
 function toAsset(c: LogoCandidate, page: PageSnapshot, score: number): LogoAsset {
   const aspect = c.height ? c.width / c.height : 1;
   const kind: LogoAsset["kind"] = aspect >= 2.2 ? "wordmark" : aspect <= 1.35 && aspect >= 0.75 ? "symbol" : "logo";
-  const svg = c.svg ? sanitizeSvg(c.svg) : undefined;
+  const svg = c.svg ? bakeFill(sanitizeSvg(c.svg), c.fillColors) : undefined;
   const reasons = [
     c.linksHome && "links to the homepage",
     c.inHeader && "sits in the header",
@@ -100,9 +100,14 @@ function variantOf(c: LogoCandidate): LogoAsset["variant"] {
     if (avg > 0.85) return "dark";
     if (avg < 0.6) return "light";
   }
-  const hint = `${c.hint} ${c.src ?? ""}`;
-  if (/(^|[-_ ])(white|light-?text|inverse|reversed|on-?dark|negative)([-_ .]|$)|dark-?mode|for-dark/.test(hint)) return "dark";
-  if (/(^|[-_ ])(black|dark-?text|on-?light|positive)([-_ .]|$)/.test(hint)) return "light";
+  // The file's own name beats class names on wrappers (Slack: a "--white" link around "logo-black.png").
+  const DARK = /(^|[-_ ])(white|light-?text|inverse|reversed|on-?dark|negative)([-_ .]|$)|dark-?mode|for-dark/;
+  const LIGHT = /(^|[-_ ])(black|dark-?text|on-?light|positive)([-_ .]|$)/;
+  const file = (c.src ?? "").split(/[?#]/)[0]!.split("/").pop()!.toLowerCase();
+  if (DARK.test(file)) return "dark";
+  if (LIGHT.test(file)) return "light";
+  if (DARK.test(c.hint)) return "dark";
+  if (LIGHT.test(c.hint)) return "light";
   const bgL = lightness(c.effectiveBackground);
   if (!c.hidden) return bgL < 0.45 ? "dark" : "light";
   return "unknown";
@@ -114,6 +119,15 @@ export function formatOf(url: string | null | undefined): LogoAsset["format"] {
   const ext = /\.(svg|png|jpe?g|webp|ico|gif|avif)(\?|#|$)/i.exec(url)?.[1]?.toLowerCase();
   if (!ext) return "unknown";
   return (ext === "jpeg" ? "jpg" : ext) as LogoAsset["format"];
+}
+
+/**
+ * SVGs that get their color from the page's CSS render black once they leave the page.
+ * If the markup declares no fill of its own, bake in the computed one at the root.
+ */
+export function bakeFill(svg: string, fills: string[]): string {
+  if (!fills.length || /\sfill\s*=|fill\s*:/i.test(svg)) return svg;
+  return svg.replace(/<svg\b/i, `<svg fill="${fills[0]}"`);
 }
 
 /** Strip anything executable from SVG markup before we hand it to other tools. */
