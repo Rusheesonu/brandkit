@@ -135,3 +135,46 @@ export function hueDistance(a: string, b: string): number {
   const d = Math.abs(hue(a) - hue(b)) % 360;
   return d > 180 ? 360 - d : d;
 }
+
+const clamp255 = (x: number) => Math.max(0, Math.min(255, Math.round(x)));
+const unit = (v: string, scale = 1) => (v.endsWith("%") ? parseFloat(v) / 100 : parseFloat(v) / scale);
+
+function hslToRgb(h: number, s: number, l: number): RGB {
+  const k = (n: number) => (n + h / 30) % 12;
+  const a = s * Math.min(l, 1 - l);
+  const f = (n: number) => l - a * Math.max(-1, Math.min(k(n) - 3, 9 - k(n), 1));
+  return { r: clamp255(f(0) * 255), g: clamp255(f(8) * 255), b: clamp255(f(4) * 255) };
+}
+
+function oklchToRgb(L: number, C: number, h: number): RGB {
+  const a = C * Math.cos((h * Math.PI) / 180);
+  const b = C * Math.sin((h * Math.PI) / 180);
+  const l = (L + 0.3963377774 * a + 0.2158037573 * b) ** 3;
+  const m = (L - 0.1055613458 * a - 0.0638541728 * b) ** 3;
+  const s = (L - 0.0894841775 * a - 1.291485548 * b) ** 3;
+  const gamma = (x: number) => (x <= 0.0031308 ? 12.92 * x : 1.055 * Math.max(x, 0) ** (1 / 2.4) - 0.055) * 255;
+  return {
+    r: clamp255(gamma(4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * s)),
+    g: clamp255(gamma(-1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * s)),
+    b: clamp255(gamma(-0.0041960863 * l - 0.7034186147 * m + 1.707614701 * s)),
+  };
+}
+
+/**
+ * Colors as design-token files write them, converted without a browser: hex, rgb(),
+ * hsl(), oklch(), and the bare channel lists design systems store in variables
+ * ("222 47% 11%" for hsl, "83 58 253" for rgb). Returns lowercase #rrggbb, or null.
+ */
+export function parseTokenColor(input: string): string | null {
+  const s = input.trim().toLowerCase().replace(/\s*!important$/, "");
+  const css = parseCssColor(s);
+  if (css) return css.alpha < 0.95 ? null : toHex(css.rgb); // translucent tokens are overlays, not brand colors
+  const fn = /^(hsla?|oklch)\(\s*([^)]+)\)$/.exec(s);
+  const parts = (fn ? fn[2]! : s).split(/[\s,/]+/).filter(Boolean);
+  const kind = fn ? fn[1]!.replace("hsla", "hsl") : parts.length >= 3 && parts[1]!.endsWith("%") && parts[2]!.endsWith("%") ? "hsl" : /^\d{1,3} \d{1,3} \d{1,3}$/.test(s) ? "rgb" : null;
+  if (!kind || parts.length < 3 || parts.slice(0, 3).some((p) => !/^-?[\d.]+(%|deg)?$/.test(p))) return null;
+  const [p0, p1, p2] = parts as [string, string, string];
+  if (kind === "rgb") return toHex({ r: clamp255(+p0), g: clamp255(+p1), b: clamp255(+p2) });
+  if (kind === "hsl") return toHex(hslToRgb(parseFloat(p0), unit(p1, 100), unit(p2, 100)));
+  return toHex(oklchToRgb(unit(p0), p1.endsWith("%") ? (parseFloat(p1) / 100) * 0.4 : parseFloat(p1), parseFloat(p2)));
+}

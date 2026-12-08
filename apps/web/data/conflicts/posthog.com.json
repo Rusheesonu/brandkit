@@ -1,0 +1,152 @@
+{
+  "version": "1.0",
+  "domain": "posthog.com",
+  "repo": "PostHog/posthog.com",
+  "sha": "3fa24996713230647a18a28018b5830e74c7ffdc",
+  "checkedAt": "2026-12-08T15:39:51.231Z",
+  "summary": {
+    "agrees": 8,
+    "drift": 0,
+    "siteOnly": 0,
+    "repoOnly": 0
+  },
+  "items": [
+    {
+      "subject": "primary",
+      "status": "agrees",
+      "site": {
+        "value": "#b17816",
+        "where": "aside.flex.items-center > div.relative.mr-1 > span > a.relative.items-center (border-color of outline button)",
+        "url": "https://posthog.com/"
+      },
+      "repo": {
+        "value": "#b17816",
+        "name": "theme.extend.borderColor.button",
+        "where": "tailwind.config.js:115",
+        "url": "https://github.com/PostHog/posthog.com/blob/3fa24996713230647a18a28018b5830e74c7ffdc/tailwind.config.js#L115"
+      },
+      "deltaE": 0,
+      "note": "The site's primary is declared as theme.extend.borderColor.button."
+    },
+    {
+      "subject": "secondary",
+      "status": "agrees",
+      "site": {
+        "value": "#f54e00",
+        "where": "div > div.flex.items-center > p.text-sm.text-secondary > button.font-bold.dark\\:text-yellow (color of button \"today\")",
+        "url": "https://posthog.com/"
+      },
+      "repo": {
+        "value": "#f54e00",
+        "name": "theme.extend.colors.red",
+        "where": "tailwind.config.js:198",
+        "url": "https://github.com/PostHog/posthog.com/blob/3fa24996713230647a18a28018b5830e74c7ffdc/tailwind.config.js#L198"
+      },
+      "deltaE": 0,
+      "note": "The site's secondary is declared as theme.extend.colors.red."
+    },
+    {
+      "subject": "accent",
+      "status": "agrees",
+      "site": {
+        "value": "#b62ad9",
+        "where": "rendered page"
+      },
+      "repo": {
+        "value": "#b62ad9",
+        "name": "theme.extend.colors.purple",
+        "where": "tailwind.config.js:195",
+        "url": "https://github.com/PostHog/posthog.com/blob/3fa24996713230647a18a28018b5830e74c7ffdc/tailwind.config.js#L195"
+      },
+      "deltaE": 0,
+      "note": "The site's accent is declared as theme.extend.colors.purple."
+    },
+    {
+      "subject": "background",
+      "status": "agrees",
+      "site": {
+        "value": "#eeefe9",
+        "where": "body (page background)",
+        "url": "https://posthog.com/"
+      },
+      "repo": {
+        "value": "#eeefe9",
+        "name": "theme.extend.colors.light-2",
+        "where": "tailwind.config.js:141",
+        "url": "https://github.com/PostHog/posthog.com/blob/3fa24996713230647a18a28018b5830e74c7ffdc/tailwind.config.js#L141"
+      },
+      "deltaE": 0,
+      "note": "The site's background is declared as theme.extend.colors.light-2."
+    },
+    {
+      "subject": "text",
+      "status": "agrees",
+      "site": {
+        "value": "#000000",
+        "where": "li.list-none > ul.flex.gap-2 > li > button.py-2.px-3 (border-color of outline button)",
+        "url": "https://posthog.com/"
+      },
+      "repo": {
+        "value": "#000000",
+        "name": "theme.extend.colors.black",
+        "where": "tailwind.config.js:160",
+        "url": "https://github.com/PostHog/posthog.com/blob/3fa24996713230647a18a28018b5830e74c7ffdc/tailwind.config.js#L160"
+      },
+      "deltaE": 0,
+      "note": "The site's text is declared as theme.extend.colors.black."
+    },
+    {
+      "subject": "heading font",
+      "status": "agrees",
+      "site": {
+        "value": "RoundHog",
+        "where": "div.text-center.\\@xl\\:text-left > div.group.grid > div > h1.\\!text-3xl.\\@xl\\:\\!text-4xl",
+        "url": "https://posthog.com/"
+      },
+      "repo": {
+        "value": "RoundHog",
+        "name": "theme.extend.fontFamily.rounded",
+        "where": "tailwind.config.js:267",
+        "url": "https://github.com/PostHog/posthog.com/blob/3fa24996713230647a18a28018b5830e74c7ffdc/tailwind.config.js#L267"
+      },
+      "deltaE": null,
+      "note": "RoundHog is declared as theme.extend.fontFamily.rounded."
+    },
+    {
+      "subject": "body font",
+      "status": "agrees",
+      "site": {
+        "value": "RoundHog",
+        "where": "button#radix-\\:R9qapH1\\:",
+        "url": "https://posthog.com/"
+      },
+      "repo": {
+        "value": "RoundHog",
+        "name": "theme.extend.fontFamily.rounded",
+        "where": "tailwind.config.js:267",
+        "url": "https://github.com/PostHog/posthog.com/blob/3fa24996713230647a18a28018b5830e74c7ffdc/tailwind.config.js#L267"
+      },
+      "deltaE": null,
+      "note": "RoundHog is declared as theme.extend.fontFamily.rounded."
+    },
+    {
+      "subject": "mono font",
+      "status": "agrees",
+      "site": {
+        "value": "Source Code Pro",
+        "where": "div.grid.grid-cols-\\[minmax\\(0\\,1fr\\)\\] > div.\\[grid-area\\:1\\/1\\] > div.text-\\[11px\\].\\@3xl\\:text-\\[13\\.5px\\] > p.m-0.mt-5",
+        "url": "https://posthog.com/"
+      },
+      "repo": {
+        "value": "Source Code Pro",
+        "name": "theme.extend.fontFamily.code",
+        "where": "tailwind.config.js:266",
+        "url": "https://github.com/PostHog/posthog.com/blob/3fa24996713230647a18a28018b5830e74c7ffdc/tailwind.config.js#L266"
+      },
+      "deltaE": null,
+      "note": "Source Code Pro is declared as theme.extend.fontFamily.code."
+    }
+  ],
+  "warnings": [],
+  "closeness": "Same repo as the website"
+}

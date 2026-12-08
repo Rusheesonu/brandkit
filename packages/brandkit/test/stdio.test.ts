@@ -45,9 +45,9 @@ describe.skipIf(!existsSync(cli))("MCP over stdio, as the client snippets launch
     await rm(dir, { recursive: true, force: true });
   });
 
-  it("lists the four tools", async () => {
+  it("lists the five tools", async () => {
     const names = (await client.listTools()).tools.map((t) => t.name).sort();
-    expect(names).toEqual(["brand_prompt", "check_on_brand", "extract_brand", "get_brand"]);
+    expect(names).toEqual(["brand_prompt", "check_on_brand", "compare_sources", "extract_brand", "get_brand"]);
   });
 
   it("serves cached kits as resources and prompts", async () => {

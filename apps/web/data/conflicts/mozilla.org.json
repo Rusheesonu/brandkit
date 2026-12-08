@@ -1,0 +1,102 @@
+{
+  "version": "1.0",
+  "domain": "mozilla.org",
+  "repo": "mozilla/protocol + mozilla/protocol-tokens",
+  "sha": "2f3114298ff9 + edc087af2389",
+  "checkedAt": "2026-12-08T15:39:56.779Z",
+  "summary": {
+    "agrees": 5,
+    "drift": 0,
+    "siteOnly": 0,
+    "repoOnly": 0
+  },
+  "items": [
+    {
+      "subject": "primary",
+      "status": "agrees",
+      "site": {
+        "value": "#0060df",
+        "where": "div.mzp-c-picto > div.mzp-c-picto-body > p.show-else > a.mzp-c-button.mzp-t-product (color of button \"Download Firefox\")",
+        "url": "https://www.mozilla.org/en-US/products/"
+      },
+      "repo": {
+        "value": "#0060df",
+        "name": "token-link-color",
+        "where": "mozilla/protocol/assets/sass/protocol/includes/themes/_mozilla.scss:34",
+        "url": "https://github.com/mozilla/protocol/blob/2f3114298ff9606f2978adb66eab21270db22edf/assets/sass/protocol/includes/themes/_mozilla.scss#L34"
+      },
+      "deltaE": 0,
+      "note": "The site's primary is declared as token-link-color."
+    },
+    {
+      "subject": "background",
+      "status": "agrees",
+      "site": {
+        "value": "#ffffff",
+        "where": "body (page background)",
+        "url": "https://www.mozilla.org/en-US/"
+      },
+      "repo": {
+        "value": "#ffffff",
+        "name": "token-background-color",
+        "where": "mozilla/protocol/assets/sass/protocol/includes/themes/_mozilla.scss:24",
+        "url": "https://github.com/mozilla/protocol/blob/2f3114298ff9606f2978adb66eab21270db22edf/assets/sass/protocol/includes/themes/_mozilla.scss#L24"
+      },
+      "deltaE": 0,
+      "note": "The site's background is declared as token-background-color."
+    },
+    {
+      "subject": "text",
+      "status": "agrees",
+      "site": {
+        "value": "#000000",
+        "where": "aside > button (color of button \"Close\")",
+        "url": "https://www.mozilla.org/en-US/"
+      },
+      "repo": {
+        "value": "#000000",
+        "name": "token-background-color-inverse",
+        "where": "mozilla/protocol/assets/sass/protocol/includes/themes/_mozilla.scss:23",
+        "url": "https://github.com/mozilla/protocol/blob/2f3114298ff9606f2978adb66eab21270db22edf/assets/sass/protocol/includes/themes/_mozilla.scss#L23"
+      },
+      "deltaE": 0,
+      "note": "The site's text is declared as token-background-color-inverse."
+    },
+    {
+      "subject": "heading font",
+      "status": "agrees",
+      "site": {
+        "value": "Mozilla Headline",
+        "where": "div > section > div > h1",
+        "url": "https://www.mozilla.org/en-US/"
+      },
+      "repo": {
+        "value": "Mozilla Headline",
+        "name": "token-heading-font-family",
+        "where": "mozilla/protocol/assets/sass/protocol/includes/themes/_mozilla.scss:13",
+        "url": "https://github.com/mozilla/protocol/blob/2f3114298ff9606f2978adb66eab21270db22edf/assets/sass/protocol/includes/themes/_mozilla.scss#L13"
+      },
+      "deltaE": null,
+      "note": "Mozilla Headline is declared as token-heading-font-family."
+    },
+    {
+      "subject": "body font",
+      "status": "agrees",
+      "site": {
+        "value": "Mozilla Text",
+        "where": "aside > div > p",
+        "url": "https://www.mozilla.org/en-US/"
+      },
+      "repo": {
+        "value": "Mozilla Text",
+        "name": "token-body-font-family",
+        "where": "mozilla/protocol/assets/sass/protocol/includes/themes/_mozilla.scss:10",
+        "url": "https://github.com/mozilla/protocol/blob/2f3114298ff9606f2978adb66eab21270db22edf/assets/sass/protocol/includes/themes/_mozilla.scss#L10"
+      },
+      "deltaE": null,
+      "note": "Mozilla Text is declared as token-body-font-family."
+    }
+  ],
+  "warnings": [],
+  "closeness": "Protocol, the design system mozilla.org is built with"
+}

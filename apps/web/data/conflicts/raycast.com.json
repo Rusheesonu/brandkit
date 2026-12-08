@@ -1,0 +1,131 @@
+{
+  "version": "1.0",
+  "domain": "raycast.com",
+  "repo": "raycast/ray-so",
+  "sha": "1298a944166d53d59e6211609366cbfdd08da623",
+  "checkedAt": "2026-12-08T15:39:58.926Z",
+  "summary": {
+    "agrees": 5,
+    "drift": 1,
+    "siteOnly": 1,
+    "repoOnly": 0
+  },
+  "items": [
+    {
+      "subject": "primary",
+      "status": "agrees",
+      "site": {
+        "value": "#ff6363",
+        "where": "div > div > a > svg (logo fill)",
+        "url": "https://www.raycast.com/"
+      },
+      "repo": {
+        "value": "#ff6161",
+        "name": "brand",
+        "where": "app/globals.css:11",
+        "url": "https://github.com/raycast/ray-so/blob/1298a944166d53d59e6211609366cbfdd08da623/app/globals.css#L11"
+      },
+      "deltaE": 0.004,
+      "note": "The site's primary is declared as brand."
+    },
+    {
+      "subject": "secondary",
+      "status": "agrees",
+      "site": {
+        "value": "#56c2ff",
+        "where": "div > div._7OAhXG_featureTitle > span._7OAhXG_newFeatureTag > span (badge text)",
+        "url": "https://www.raycast.com/pricing"
+      },
+      "repo": {
+        "value": "#56c2fe",
+        "name": "blue",
+        "where": "app/globals.css:13",
+        "url": "https://github.com/raycast/ray-so/blob/1298a944166d53d59e6211609366cbfdd08da623/app/globals.css#L13"
+      },
+      "deltaE": 0.001,
+      "note": "The site's secondary is declared as blue."
+    },
+    {
+      "subject": "background",
+      "status": "drift",
+      "site": {
+        "value": "#07080a",
+        "where": "body (page background)",
+        "url": "https://www.raycast.com/"
+      },
+      "repo": {
+        "value": "#0d0d0d",
+        "name": "background",
+        "where": "app/globals.css:7",
+        "url": "https://github.com/raycast/ray-so/blob/1298a944166d53d59e6211609366cbfdd08da623/app/globals.css#L7"
+      },
+      "deltaE": 0.026,
+      "note": "Close but not equal: the site renders #07080a, the nearest token is background #0d0d0d."
+    },
+    {
+      "subject": "text",
+      "status": "agrees",
+      "site": {
+        "value": "#ffffff",
+        "where": "div#root > div > div > h1 (color of h1)",
+        "url": "https://www.raycast.com/"
+      },
+      "repo": {
+        "value": "#ffffff",
+        "name": "white",
+        "where": "app/globals.css:9",
+        "url": "https://github.com/raycast/ray-so/blob/1298a944166d53d59e6211609366cbfdd08da623/app/globals.css#L9"
+      },
+      "deltaE": 0,
+      "note": "The site's text is declared as white."
+    },
+    {
+      "subject": "heading font",
+      "status": "agrees",
+      "site": {
+        "value": "Inter",
+        "where": "div#root > div > div > h1",
+        "url": "https://www.raycast.com/"
+      },
+      "repo": {
+        "value": "Inter",
+        "name": "theme.extend.fontFamily.sans",
+        "where": "tailwind.config.ts:97",
+        "url": "https://github.com/raycast/ray-so/blob/1298a944166d53d59e6211609366cbfdd08da623/tailwind.config.ts#L97"
+      },
+      "deltaE": null,
+      "note": "Inter is declared as theme.extend.fontFamily.sans."
+    },
+    {
+      "subject": "body font",
+      "status": "agrees",
+      "site": {
+        "value": "Inter",
+        "where": "div#navbar > div > div > a",
+        "url": "https://www.raycast.com/"
+      },
+      "repo": {
+        "value": "Inter",
+        "name": "theme.extend.fontFamily.sans",
+        "where": "tailwind.config.ts:97",
+        "url": "https://github.com/raycast/ray-so/blob/1298a944166d53d59e6211609366cbfdd08da623/tailwind.config.ts#L97"
+      },
+      "deltaE": null,
+      "note": "Inter is declared as theme.extend.fontFamily.sans."
+    },
+    {
+      "subject": "mono font",
+      "status": "site-only",
+      "site": {
+        "value": "GeistMono",
+        "where": "div#root > div > div > p",
+        "url": "https://www.raycast.com/"
+      },
+      "repo": null,
+      "deltaE": null,
+      "note": "No font token declares GeistMono."
+    }
+  ],
+  "warnings": [],
+  "closeness": "ray.so, a sibling site built by Raycast"
+}

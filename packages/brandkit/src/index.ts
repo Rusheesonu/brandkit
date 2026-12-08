@@ -10,3 +10,6 @@ export { FileCache, MemoryCache, type Cache } from "./cache.js";
 export { checkOnBrand, type OnBrandReport } from "./check.js";
 export { brandPrompt } from "./prompt.js";
 export * as color from "./color.js";
+export { reconcile, sameFamily, ConflictReport, ConflictItem, CONFLICTS_VERSION } from "./conflicts.js";
+export { fetchSources, fetchRepoTokens, parseRepoSpec, type RepoSpec, type RepoTokens, type RepoToken } from "./sources/repo.js";
+export { parseTokens, declarationsOf, formatOf as tokenFormatOf, type Token, type TokenFormat } from "./sources/tokens.js";

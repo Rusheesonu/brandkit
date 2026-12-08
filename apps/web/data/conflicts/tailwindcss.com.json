@@ -1,0 +1,102 @@
+{
+  "version": "1.0",
+  "domain": "tailwindcss.com",
+  "repo": "tailwindlabs/tailwindcss.com + tailwindlabs/tailwindcss",
+  "sha": "7f92c2213315 + ca814191bda1",
+  "checkedAt": "2026-12-08T15:39:54.931Z",
+  "summary": {
+    "agrees": 5,
+    "drift": 0,
+    "siteOnly": 0,
+    "repoOnly": 0
+  },
+  "items": [
+    {
+      "subject": "primary",
+      "status": "agrees",
+      "site": {
+        "value": "#00bcff",
+        "where": "div.flex.h-14 > div.flex.items-center > a.shrink-0 > svg.h-5.text-black (logo fill)",
+        "url": "https://tailwindcss.com/"
+      },
+      "repo": {
+        "value": "#00bcff",
+        "name": "color-sky-400",
+        "where": "tailwindlabs/tailwindcss/packages/tailwindcss/theme.css:122",
+        "url": "https://github.com/tailwindlabs/tailwindcss/blob/ca814191bda1d89d736dd67e66df3cf04832e9d1/packages/tailwindcss/theme.css#L122"
+      },
+      "deltaE": 0,
+      "note": "The site's primary is declared as color-sky-400."
+    },
+    {
+      "subject": "background",
+      "status": "agrees",
+      "site": {
+        "value": "#ffffff",
+        "where": "body (page background)",
+        "url": "https://tailwindcss.com/"
+      },
+      "repo": {
+        "value": "#ffffff",
+        "name": "color-white",
+        "where": "tailwindlabs/tailwindcss/packages/tailwindcss/theme.css:323",
+        "url": "https://github.com/tailwindlabs/tailwindcss/blob/ca814191bda1d89d736dd67e66df3cf04832e9d1/packages/tailwindcss/theme.css#L323"
+      },
+      "deltaE": 0,
+      "note": "The site's background is declared as color-white."
+    },
+    {
+      "subject": "text",
+      "status": "agrees",
+      "site": {
+        "value": "#030712",
+        "where": "div.grid.gap-24 > div > div.relative.before\\:absolute > h1.px-2.text-4xl (color of h1)",
+        "url": "https://tailwindcss.com/"
+      },
+      "repo": {
+        "value": "#030712",
+        "name": "color-gray-950",
+        "where": "tailwindlabs/tailwindcss/packages/tailwindcss/theme.css:236",
+        "url": "https://github.com/tailwindlabs/tailwindcss/blob/ca814191bda1d89d736dd67e66df3cf04832e9d1/packages/tailwindcss/theme.css#L236"
+      },
+      "deltaE": 0,
+      "note": "The site's text is declared as color-gray-950."
+    },
+    {
+      "subject": "heading font",
+      "status": "agrees",
+      "site": {
+        "value": "inter",
+        "where": "div.grid.gap-24 > div > div.relative.before\\:absolute > h1.px-2.text-4xl",
+        "url": "https://tailwindcss.com/"
+      },
+      "repo": {
+        "value": "Inter",
+        "name": "font-sans",
+        "where": "tailwindlabs/tailwindcss.com/src/app/globals.css:6",
+        "url": "https://github.com/tailwindlabs/tailwindcss.com/blob/7f92c2213315c195dae583d68752da4042da3ade/src/app/globals.css#L6"
+      },
+      "deltaE": null,
+      "note": "inter is declared as font-sans."
+    },
+    {
+      "subject": "body font",
+      "status": "agrees",
+      "site": {
+        "value": "plexMono",
+        "where": "div.grid.gap-24 > div > div.flex.h-16 > span.hidden.xl\\:inline",
+        "url": "https://tailwindcss.com/"
+      },
+      "repo": {
+        "value": "Plex Mono",
+        "name": "font-mono",
+        "where": "tailwindlabs/tailwindcss.com/src/app/globals.css:9",
+        "url": "https://github.com/tailwindlabs/tailwindcss.com/blob/7f92c2213315c195dae583d68752da4042da3ade/src/app/globals.css#L9"
+      },
+      "deltaE": null,
+      "note": "plexMono is declared as font-mono."
+    }
+  ],
+  "warnings": [],
+  "closeness": "Same repo as the website, plus the framework's default theme"
+}

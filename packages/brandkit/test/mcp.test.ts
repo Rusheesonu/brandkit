@@ -15,10 +15,10 @@ async function connect() {
 const text = (r: Awaited<ReturnType<Client["callTool"]>>) => (r.content as { text: string }[])[0]!.text;
 
 describe("MCP server", () => {
-  it("exposes the four tools with descriptions", async () => {
+  it("exposes the five tools with descriptions", async () => {
     const c = await connect();
     const tools = (await c.listTools()).tools;
-    expect(tools.map((t) => t.name).sort()).toEqual(["brand_prompt", "check_on_brand", "extract_brand", "get_brand"]);
+    expect(tools.map((t) => t.name).sort()).toEqual(["brand_prompt", "check_on_brand", "compare_sources", "extract_brand", "get_brand"]);
     expect(tools.every((t) => (t.description ?? "").length > 40)).toBe(true);
   });
 

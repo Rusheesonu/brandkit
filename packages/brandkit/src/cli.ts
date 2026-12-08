@@ -12,6 +12,8 @@ import { AnthropicProvider, defaultProvider } from "./llm/anthropic.js";
 import { brandPrompt } from "./prompt.js";
 import { brandKitJsonSchema, type BrandKit } from "./schema.js";
 import { parseHex } from "./color.js";
+import { reconcile, type ConflictReport } from "./conflicts.js";
+import { fetchSources, parseRepoSpec } from "./sources/repo.js";
 
 loadDotenv();
 
@@ -101,6 +103,19 @@ program
   });
 
 program
+  .command("conflicts")
+  .argument("<domain>", "a domain you've already extracted")
+  .requiredOption("-r, --repo <spec...>", "token files: owner/name[@ref]:path[,path] (repeat for several repos)")
+  .option("--json", "print the report as JSON")
+  .description("Compare the site with the design tokens its repo declares, citing both sides")
+  .action(async (domain: string, o) => {
+    const kit = await requireKit(domain);
+    const report = reconcile(kit, await fetchSources((o.repo as string[]).map(parseRepoSpec)));
+    if (o.json) console.log(JSON.stringify(report, null, 2));
+    else printConflicts(report);
+  });
+
+program
   .command("mcp")
   .description("Run the MCP server (stdio by default)")
   .option("--http", "serve Streamable HTTP instead of stdio")
@@ -153,4 +168,20 @@ function loadDotenv() {
       /* no .env here */
     }
   }
+}
+
+function printConflicts(r: ConflictReport) {
+  const paint = (code: number, s: string) => (tty ? `\x1b[${code}m${s}\x1b[0m` : s);
+  const mark = { agrees: paint(32, "="), drift: paint(33, "~"), "site-only": paint(36, "+"), "repo-only": paint(35, "-") };
+  console.log(`\n  ${bold(r.domain)} vs ${r.repo} ${dim(r.sha ? `@ ${r.sha.slice(0, 12)}` : "")}\n`);
+  for (const i of r.items) {
+    console.log(`  ${mark[i.status]} ${i.subject.padEnd(13)} ${i.note}`);
+    if (i.status !== "agrees") {
+      if (i.site) console.log(dim(`      site  ${i.site.value}  ${i.site.where}`));
+      if (i.repo) console.log(dim(`      repo  ${i.repo.value}  ${i.repo.url ?? i.repo.where}`));
+    }
+  }
+  const s = r.summary;
+  console.log(`\n  ${s.agrees} agree · ${s.drift} drift · ${s.siteOnly} only on the site · ${s.repoOnly} only in the repo`);
+  for (const w of r.warnings) console.log(dim(`  note: ${w}`));
 }

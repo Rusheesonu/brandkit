@@ -3,6 +3,8 @@ import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
 import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/streamableHttp.js";
 import { createServer } from "node:http";
 import { z } from "zod";
+import { reconcile } from "../conflicts.js";
+import { fetchSources, parseRepoSpec } from "../sources/repo.js";
 import { FileCache, type Cache } from "../cache.js";
 import { checkOnBrand } from "../check.js";
 import { extractBrand, getCachedBrand, GENERATOR, listCachedBrands } from "../extract.js";
@@ -119,6 +121,35 @@ export function createBrandkitServer(deps: ServerDeps = {}): McpServer {
       const kit = await getCachedBrand(domain, cache);
       if (!kit) return error(`No kit cached for ${domainOf(domain)}. Call extract_brand first.`);
       return json(await checkOnBrand(kit, { text, colors }, provider));
+    },
+  );
+
+  server.registerTool(
+    "compare_sources",
+    {
+      title: "Compare brand sources",
+      description:
+        "Compare what a brand's website renders with the design tokens it publishes in public GitHub repos. Returns each color role and font as agrees, drift (close or same-named but different), site-only, or repo-only, citing the page element and the token file line (pinned to a commit) for both sides. It reports conflicts; it does not decide which source is right.",
+      inputSchema: {
+        domain: z.string().describe("A domain that has been extracted"),
+        repos: z
+          .array(z.string())
+          .min(1)
+          .max(4)
+          .describe("Token sources as owner/name[@ref]:path[,path], e.g. 'supabase/supabase@master:apps/www/styles/globals.css'"),
+      },
+      annotations: { readOnlyHint: true, openWorldHint: true },
+    },
+    async ({ domain, repos }) => {
+      const kit = await getCachedBrand(domain, cache);
+      if (!kit) return error(`No kit cached for ${domainOf(domain)}. Call extract_brand first.`);
+      let specs;
+      try {
+        specs = repos.map(parseRepoSpec);
+      } catch (e) {
+        return error(e instanceof Error ? e.message : String(e));
+      }
+      return json(reconcile(kit, await fetchSources(specs)));
     },
   );
 

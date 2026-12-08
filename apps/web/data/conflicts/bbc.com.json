@@ -1,0 +1,102 @@
+{
+  "version": "1.0",
+  "domain": "bbc.com",
+  "repo": "bbc/simorgh",
+  "sha": "98dc1035b9b8cb65ff595340eb797dfb87d1c03f",
+  "checkedAt": "2026-12-08T15:40:00.660Z",
+  "summary": {
+    "agrees": 4,
+    "drift": 0,
+    "siteOnly": 1,
+    "repoOnly": 0
+  },
+  "items": [
+    {
+      "subject": "primary",
+      "status": "site-only",
+      "site": {
+        "value": "#da532c",
+        "where": "meta-tag (msapplication-TileColor #da532c)",
+        "url": "https://www.bbc.com/"
+      },
+      "repo": {
+        "value": "#e51854",
+        "name": "ERROR_CORE",
+        "where": "src/app/components/ThemeProvider/palette.ts:15",
+        "url": "https://github.com/bbc/simorgh/blob/98dc1035b9b8cb65ff595340eb797dfb87d1c03f/src/app/components/ThemeProvider/palette.ts#L15"
+      },
+      "deltaE": 0.097,
+      "note": "No token declares the site's primary #da532c; closest is ERROR_CORE #e51854."
+    },
+    {
+      "subject": "background",
+      "status": "agrees",
+      "site": {
+        "value": "#ffffff",
+        "where": "body (page background)",
+        "url": "https://www.bbc.com/"
+      },
+      "repo": {
+        "value": "#ffffff",
+        "name": "WHITE",
+        "where": "src/app/components/ThemeProvider/palette.ts:60",
+        "url": "https://github.com/bbc/simorgh/blob/98dc1035b9b8cb65ff595340eb797dfb87d1c03f/src/app/components/ThemeProvider/palette.ts#L60"
+      },
+      "deltaE": 0,
+      "note": "The site's background is declared as WHITE."
+    },
+    {
+      "subject": "text",
+      "status": "agrees",
+      "site": {
+        "value": "#202224",
+        "where": "a.hygVWX > div.dWFLGi > div.cZmUuP > h2.goCKSV (color of h2)",
+        "url": "https://www.bbc.com/"
+      },
+      "repo": {
+        "value": "#202224",
+        "name": "GREY_8",
+        "where": "src/app/components/ThemeProvider/palette.ts:24",
+        "url": "https://github.com/bbc/simorgh/blob/98dc1035b9b8cb65ff595340eb797dfb87d1c03f/src/app/components/ThemeProvider/palette.ts#L24"
+      },
+      "deltaE": 0,
+      "note": "The site's text is declared as GREY_8."
+    },
+    {
+      "subject": "heading font",
+      "status": "agrees",
+      "site": {
+        "value": "BBC Reith Serif",
+        "where": "a.hygVWX > div.dWFLGi > div.cZmUuP > h2.goCKSV",
+        "url": "https://www.bbc.com/"
+      },
+      "repo": {
+        "value": "ReithSerif",
+        "name": "REITH_SERIF",
+        "where": "src/app/components/ThemeProvider/fontFamilies.ts:27",
+        "url": "https://github.com/bbc/simorgh/blob/98dc1035b9b8cb65ff595340eb797dfb87d1c03f/src/app/components/ThemeProvider/fontFamilies.ts#L27"
+      },
+      "deltaE": null,
+      "note": "BBC Reith Serif is declared as REITH_SERIF."
+    },
+    {
+      "subject": "body font",
+      "status": "agrees",
+      "site": {
+        "value": "BBC Reith Serif",
+        "where": "div.dmFbl > div.exhVNd > div.kqglIV > p.fEAAPe",
+        "url": "https://www.bbc.com/"
+      },
+      "repo": {
+        "value": "ReithSerif",
+        "name": "REITH_SERIF",
+        "where": "src/app/components/ThemeProvider/fontFamilies.ts:27",
+        "url": "https://github.com/bbc/simorgh/blob/98dc1035b9b8cb65ff595340eb797dfb87d1c03f/src/app/components/ThemeProvider/fontFamilies.ts#L27"
+      },
+      "deltaE": null,
+      "note": "BBC Reith Serif is declared as REITH_SERIF."
+    }
+  ],
+  "warnings": [],
+  "closeness": "BBC's World Service site code, not the bbc.com homepage"
+}

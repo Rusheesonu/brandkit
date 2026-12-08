@@ -1,0 +1,10 @@
+:root {
+  --brand-primary: #533afd;
+  --color-text: rgb(6, 27, 49);
+  --background: 0 0% 100%;
+  --accent: var(--brand-primary);
+  --font-sans: "Sohne", -apple-system, sans-serif;
+  --font-size-lg: 18px;
+  --radius: 8px;
+}
+.dark { --brand-primary: #ffffff; }

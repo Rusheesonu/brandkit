@@ -1,0 +1,119 @@
+{
+  "version": "1.0",
+  "domain": "supabase.com",
+  "repo": "supabase/supabase",
+  "sha": "f88693deb5b14792d36854164d8b7c254e727f44",
+  "checkedAt": "2026-12-08T15:39:50.408Z",
+  "summary": {
+    "agrees": 5,
+    "drift": 1,
+    "siteOnly": 0,
+    "repoOnly": 0
+  },
+  "items": [
+    {
+      "subject": "primary",
+      "status": "agrees",
+      "site": {
+        "value": "#3ecf8e",
+        "where": "a#radix-_R_aqebstalb_ > svg (logo fill)",
+        "url": "https://supabase.com/"
+      },
+      "repo": {
+        "value": "#3ecf8e",
+        "name": "variables-colors-brand-primary",
+        "where": "packages/ui/build/css/source/global.css:100",
+        "url": "https://github.com/supabase/supabase/blob/f88693deb5b14792d36854164d8b7c254e727f44/packages/ui/build/css/source/global.css#L100"
+      },
+      "deltaE": 0,
+      "note": "The site's primary is declared as variables-colors-brand-primary."
+    },
+    {
+      "subject": "background",
+      "status": "agrees",
+      "site": {
+        "value": "#fdfdfd",
+        "where": "body (page background)",
+        "url": "https://supabase.com/"
+      },
+      "repo": {
+        "value": "#fcfcfc",
+        "name": "colors-gray-light-100",
+        "where": "packages/ui/build/css/source/global.css:28",
+        "url": "https://github.com/supabase/supabase/blob/f88693deb5b14792d36854164d8b7c254e727f44/packages/ui/build/css/source/global.css#L28"
+      },
+      "deltaE": 0.003,
+      "note": "The site's background is declared as colors-gray-light-100."
+    },
+    {
+      "subject": "text",
+      "status": "drift",
+      "site": {
+        "value": "#030303",
+        "where": "div.section-container.relative > div.flex.flex-col > div.grid.grid-cols-1 > h1.text-foreground.text-4xl (color of h1)",
+        "url": "https://supabase.com/"
+      },
+      "repo": {
+        "value": "#00080c",
+        "name": "colors-slate-light-alpha-1200",
+        "where": "packages/ui/build/css/source/global.css:99",
+        "url": "https://github.com/supabase/supabase/blob/f88693deb5b14792d36854164d8b7c254e727f44/packages/ui/build/css/source/global.css#L99"
+      },
+      "deltaE": 0.035,
+      "note": "Close but not equal: the site renders #030303, the nearest token is colors-slate-light-alpha-1200 #00080c."
+    },
+    {
+      "subject": "heading font",
+      "status": "agrees",
+      "site": {
+        "value": "Manrope",
+        "where": "div.section-container.relative > div.flex.flex-col > div.grid.grid-cols-1 > h1.text-foreground.text-4xl",
+        "url": "https://supabase.com/"
+      },
+      "repo": {
+        "value": "Manrope",
+        "name": "font-heading",
+        "where": "apps/www/styles/globals.css:20",
+        "url": "https://github.com/supabase/supabase/blob/f88693deb5b14792d36854164d8b7c254e727f44/apps/www/styles/globals.css#L20"
+      },
+      "deltaE": null,
+      "note": "Manrope is declared as font-heading."
+    },
+    {
+      "subject": "body font",
+      "status": "agrees",
+      "site": {
+        "value": "Inter",
+        "where": "div > div.relative.isolate > div.col-start-1.row-start-1 > p.flex.flex-wrap",
+        "url": "https://supabase.com/"
+      },
+      "repo": {
+        "value": "Inter",
+        "name": "font-sans",
+        "where": "apps/www/styles/globals.css:18",
+        "url": "https://github.com/supabase/supabase/blob/f88693deb5b14792d36854164d8b7c254e727f44/apps/www/styles/globals.css#L18"
+      },
+      "deltaE": null,
+      "note": "Inter is declared as font-sans."
+    },
+    {
+      "subject": "mono font",
+      "status": "agrees",
+      "site": {
+        "value": "Source Code Pro",
+        "where": "div.block.dark\\:hidden > pre.shiki.supabase-light > code > span.line",
+        "url": "https://supabase.com/"
+      },
+      "repo": {
+        "value": "Source Code Pro",
+        "name": "font-mono",
+        "where": "apps/www/styles/globals.css:21",
+        "url": "https://github.com/supabase/supabase/blob/f88693deb5b14792d36854164d8b7c254e727f44/apps/www/styles/globals.css#L21"
+      },
+      "deltaE": null,
+      "note": "Source Code Pro is declared as font-mono."
+    }
+  ],
+  "warnings": [],
+  "closeness": "Same repo as the website"
+}

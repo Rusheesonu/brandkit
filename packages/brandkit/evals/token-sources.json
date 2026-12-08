@@ -1,0 +1,209 @@
+{
+  "checkedOn": "2026-12-08",
+  "sources": {
+    "github.com": {
+      "repo": "primer/primitives",
+      "branch": "main",
+      "closeness": "shared design system (Primer, used by github.com UI)",
+      "files": [
+        {
+          "path": "src/tokens/base/color/light/light.json5",
+          "format": "tokens-json",
+          "holds": ["colors"],
+          "notes": "DTCG tokens in JSON5; each color has colorSpace/components plus a hex field. Accent blue is base.color.blue.5: `'5': { $value: { colorSpace: 'hsl', components: [212.4, 92.1, 44.5], hex: '#0969da' } }`. Green base.color.green.5 is hsl(137.2 66% 30%)."
+        },
+        {
+          "path": "src/tokens/functional/color/fgColor.json5",
+          "format": "tokens-json",
+          "holds": ["colors"],
+          "notes": "Semantic aliases: `accent: { $value: '{base.color.blue.5}', ... }` with per-mode overrides, e.g. `dark: '#4493F8'`. Resolve references against light.json5."
+        },
+        {
+          "path": "src/tokens/functional/typography/font-stack.json5",
+          "format": "tokens-json",
+          "holds": ["fonts"],
+          "notes": "fontStack.sansSerif / sansSerifDisplay / system: `$value: \"'Mona Sans VF', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans Backtick Fix', 'Noto Sans', Helvetica, Arial, sans-serif, ...\"`; monospace: `'ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace'`."
+        }
+      ]
+    },
+    "supabase.com": {
+      "repo": "supabase/supabase",
+      "branch": "master",
+      "closeness": "same repo as the site (apps/www imports packages/config + packages/ui tokens)",
+      "files": [
+        {
+          "path": "apps/www/styles/globals.css",
+          "format": "css-vars",
+          "holds": ["fonts"],
+          "notes": "Marketing site entry CSS (Tailwind v4 @theme). `--font-sans: var(--font-inter), Inter, Helvetica Neue, Helvetica, ui-sans-serif, system-ui, sans-serif;` `--font-heading: var(--font-manrope, var(--font-sans));` `--font-mono: var(--font-source-code-pro), 'Source Code Pro', ...`. First line: `@import 'config/tailwind.config.css';`."
+        },
+        {
+          "path": "packages/ui/build/css/themes/dark.css",
+          "format": "css-vars",
+          "holds": ["colors"],
+          "notes": "Brand green as bare HSL channels (wrap in hsl()): `--brand-default: 153.1deg 60.2% 52.7%;` (~#3ECF8E) `--brand-600: 154.9deg 59.5% 70%;`. Light theme in themes/light.css: `--brand-default: 152.9deg 60% 52.9%;`."
+        },
+        {
+          "path": "packages/ui/build/css/source/global.css",
+          "format": "css-vars",
+          "holds": ["colors", "fonts"],
+          "notes": "`--variables-colors-brand-primary: 153.1deg 60.2% 52.7%;` `--variables-colors-brand-accent: 152.9deg 56.1% 46.5%;` `--font-family-body: Inter;`."
+        },
+        {
+          "path": "packages/config/css/theme.css",
+          "format": "css-vars",
+          "holds": ["colors", "fonts"],
+          "notes": "Tailwind v4 theme mapping: `--color-brand: hsl(var(--brand-default));` and `--font-mono: var(--font-source-code-pro, Source Code Pro, Office Code Pro, Menlo, monospace);` (--font-sans is a var() fallback chain)."
+        }
+      ]
+    },
+    "posthog.com": {
+      "repo": "PostHog/posthog.com",
+      "branch": "master",
+      "closeness": "same repo as the site",
+      "files": [
+        {
+          "path": "tailwind.config.js",
+          "format": "tailwind",
+          "holds": ["colors", "fonts"],
+          "notes": "theme colors include `red: '#F54E00',` `yellow: '#F7A501',` `blue: '#2F80FA',` `orange: '#EB9D2A',` and button color `button: '#B17816',`; neutrals `'light-12': '#23251D'`. fontFamily: `sans: ['-apple-system', 'BlinkMacSystemFont', 'avenir next', 'avenir', 'segoe ui', ...]`, `serif: ['Garamond', 'Times New Roman', 'serif']`."
+        },
+        {
+          "path": "src/styles/global.css",
+          "format": "css-vars",
+          "holds": ["colors"],
+          "notes": "Theme vars as RGB channels: `--text-primary: 17 17 17;` `--accent: 229 231 224;` `--primary: var(--text-primary);` (light/dark blocks)."
+        }
+      ]
+    },
+    "mozilla.org": {
+      "repo": "mozilla/protocol-tokens",
+      "branch": "main",
+      "closeness": "shared design system (Protocol; mozilla.org is built from mozilla/bedrock, which consumes @mozilla-protocol/core + tokens)",
+      "files": [
+        {
+          "path": "tokens/_aliases.yml",
+          "format": "tokens-yaml",
+          "holds": ["colors", "fonts"],
+          "notes": "Theo-style YAML aliases (not in the requested enum; parse as YAML `aliases:` map). Brand: `color-moz-green: '#00d230'`, `color-moz-black: '#161616'`; links `color-link: '{!color-blue-50}'` with `color-blue-50: '#0060df'`. Fonts: `font-stack-mozilla-text: \"'Mozilla Text', 'Helvetica Neue', Arial, X-LocaleSpecific, sans-serif\"`, `font-stack-mozilla-headline: \"'Mozilla Headline', ...\"`."
+        },
+        {
+          "repo": "mozilla/protocol",
+          "branch": "main",
+          "path": "assets/sass/protocol/includes/themes/_mozilla.scss",
+          "format": "scss",
+          "holds": ["colors", "fonts"],
+          "notes": "Mozilla theme map turning tokens into CSS custom props: `--token-body-font-family: #{tokens.$font-stack-mozilla-text};` `--token-heading-font-family: #{tokens.$font-stack-mozilla-headline};` `--token-link-color: #{tokens.$color-link};`. Values must be resolved via protocol-tokens/_aliases.yml."
+        }
+      ]
+    },
+    "tailwindcss.com": {
+      "repo": "tailwindlabs/tailwindcss.com",
+      "branch": "main",
+      "closeness": "same repo as the site (fonts); colors come from the framework's default theme",
+      "files": [
+        {
+          "path": "src/app/globals.css",
+          "format": "css-vars",
+          "holds": ["fonts"],
+          "notes": "`@theme inline { --font-sans: var(--font-inter), system-ui; --font-mono: var(--font-plex-mono), monospace; ... }`. No custom brand colors here; site uses Tailwind default palette (sky/cyan etc.)."
+        },
+        {
+          "repo": "tailwindlabs/tailwindcss",
+          "branch": "main",
+          "path": "packages/tailwindcss/theme.css",
+          "format": "css-vars",
+          "holds": ["colors", "fonts"],
+          "notes": "Default palette in OKLCH: `--color-sky-400: oklch(74.6% 0.16 232.661);` `--color-sky-500: oklch(68.5% 0.169 237.323);` `--color-white: #fff;`. Comparisons need OKLCH -> sRGB conversion."
+        }
+      ]
+    },
+    "firecrawl.dev": {
+      "repo": "firecrawl/open-lovable",
+      "branch": "main",
+      "closeness": "shared design system (firecrawl.dev site source is private; this official Firecrawl app ships the same 'heat' palette)",
+      "files": [
+        {
+          "path": "styles/colors.json",
+          "format": "tokens-json",
+          "holds": ["colors"],
+          "notes": "Flat map of name -> {hex (8-digit RRGGBBAA, no #), p3}. Brand orange: `\"heat-100\": { \"hex\": \"fa5d19ff\", \"p3\": \"0.980392 0.364706 0.098039 / 1.000000\" }`; heat-4..heat-90 are alpha steps of #fa5d19. Same content also at repo-root colors.json. No font tokens (fonts set in app/layout.tsx via next/font: Inter, Geist, Roboto Mono)."
+        }
+      ]
+    },
+    "bbc.com": {
+      "repo": "bbc/simorgh",
+      "branch": "latest",
+      "closeness": "same organisation's live site code, but for BBC World Service / News language sites (bbc.com/<service>), not the bbc.com homepage",
+      "files": [
+        {
+          "path": "src/app/components/ThemeProvider/palette.ts",
+          "format": "js",
+          "holds": ["colors"],
+          "notes": "Exported constants: `export const POSTBOX = '#B80000';` (BBC News red) `export const POSTBOX_30 = '#EAB3B3';` `export const EBON = '#222222';`."
+        },
+        {
+          "path": "src/app/components/ThemeProvider/fontFamilies.ts",
+          "format": "js",
+          "holds": ["fonts"],
+          "notes": "`export const REITH_SANS = 'ReithSans, Helvetica, Arial, sans-serif';` `export const REITH_SERIF = 'ReithSerif, Helvetica, Arial, sans-serif;';`."
+        },
+        {
+          "path": "src/app/components/ThemeProviderSCSSModules/themes/news/palette.scss",
+          "format": "scss",
+          "holds": ["colors"],
+          "notes": "`--brand-background: #{palette.$postbox};` with `$postbox: #b80000;` in ThemeProviderSCSSModules/palette.scss."
+        }
+      ]
+    },
+    "raycast.com": {
+      "repo": "raycast/ray-so",
+      "branch": "main",
+      "closeness": "sibling site (ray.so, built by Raycast with Raycast branding), not raycast.com itself",
+      "files": [
+        {
+          "path": "app/globals.css",
+          "format": "css-vars",
+          "holds": ["colors"],
+          "notes": "Bare HSL channels: `--brand: 0 100% 69%;` (= #FF6363, Raycast red) `--background: 0 0% 5%;` `--purple: 255.6 99.2% 75.9%;`."
+        },
+        {
+          "path": "tailwind.config.ts",
+          "format": "tailwind",
+          "holds": ["colors", "fonts"],
+          "notes": "`brand: \"hsl(var(--brand) / <alpha-value>)\",` and `fontFamily: { sans: [\"Inter\", \"ui-sans-serif\", \"system-ui\", ...] }`."
+        }
+      ]
+    },
+    "shopify.com": {
+      "repo": "Shopify/polaris-react-archive",
+      "branch": "main",
+      "closeness": "unrelated-ish: Polaris is the Shopify admin design system, the repo is ARCHIVED (Shopify/polaris redirects here), and shopify.com marketing does not use it",
+      "files": [
+        {
+          "path": "polaris-tokens/src/themes/base/font.ts",
+          "format": "js",
+          "holds": ["fonts"],
+          "notes": "`'font-family-sans': { value: \"'Inter', -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif\" }`."
+        },
+        {
+          "path": "polaris-tokens/src/themes/base/color.ts",
+          "format": "js",
+          "holds": ["colors"],
+          "notes": "Semantic tokens referencing a scale: `'color-bg-fill-brand': { value: colors.gray[15], ...}` (brand fill is near-black, not Shopify green). Needs resolving against the colors import."
+        }
+      ]
+    }
+  },
+  "notFound": {
+    "vercel.com": "No public token source. vercel/geist and vercel/geist-ui do not exist (404); vercel/geist-font holds only the font files, no color tokens. The Geist design system is closed.",
+    "stripe.com": "No public repo with Stripe marketing/brand tokens found in the stripe org.",
+    "linear.app": "Only linear/linear-vscode-theme (an editor theme, not the site's tokens); site source is private.",
+    "figma.com": "figma/sds (Simple Design System) has tokens.json but it is a generic demo design system, not figma.com's brand.",
+    "discord.com": "No public brand/token repo (org search hits are unrelated: postcss-theme-shorthand, dtokenz is a GCP token lib).",
+    "airbnb.com": "Only old libs (react-with-styles, lunar); no current Airbnb brand tokens public.",
+    "zapier.com": "No matching public repo found.",
+    "mailchimp.com": "Only mailchimp/email-blueprints (email templates); no site/brand tokens.",
+    "canva.com": "No matching public repo found."
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "version": "1.0",
+  "domain": "github.com",
+  "repo": "primer/primitives",
+  "sha": "e484b61007d251589f298829ab5a817707023072",
+  "checkedAt": "2026-12-08T15:39:53.016Z",
+  "summary": {
+    "agrees": 3,
+    "drift": 3,
+    "siteOnly": 1,
+    "repoOnly": 0
+  },
+  "items": [
+    {
+      "subject": "primary",
+      "status": "drift",
+      "site": {
+        "value": "#0055d5",
+        "where": "css-variable (--brand-color-text-link-rest: #0055d5)",
+        "url": "https://github.com/"
+      },
+      "repo": {
+        "value": "#0969da",
+        "name": "base.color.blue.5",
+        "where": "src/tokens/base/color/light/light.json5:299",
+        "url": "https://github.com/primer/primitives/blob/e484b61007d251589f298829ab5a817707023072/src/tokens/base/color/light/light.json5#L299"
+      },
+      "deltaE": 0.051,
+      "note": "Close but not equal: the site renders #0055d5, the nearest token is base.color.blue.5 #0969da."
+    },
+    {
+      "subject": "secondary",
+      "status": "drift",
+      "site": {
+        "value": "#08872b",
+        "where": "css-variable (--brand-color-text-emphasized: #08872b)",
+        "url": "https://github.com/"
+      },
+      "repo": {
+        "value": "#1a7f37",
+        "name": "base.color.green.5",
+        "where": "src/tokens/base/color/light/light.json5:431",
+        "url": "https://github.com/primer/primitives/blob/e484b61007d251589f298829ab5a817707023072/src/tokens/base/color/light/light.json5#L431"
+      },
+      "deltaE": 0.031,
+      "note": "Close but not equal: the site renders #08872b, the nearest token is base.color.green.5 #1a7f37."
+    },
+    {
+      "subject": "background",
+      "status": "agrees",
+      "site": {
+        "value": "#ffffff",
+        "where": "body (page background)",
+        "url": "https://github.com/"
+      },
+      "repo": {
+        "value": "#ffffff",
+        "name": "base.color.inset",
+        "where": "src/tokens/base/color/light/light.json5:21",
+        "url": "https://github.com/primer/primitives/blob/e484b61007d251589f298829ab5a817707023072/src/tokens/base/color/light/light.json5#L21"
+      },
+      "deltaE": 0,
+      "note": "The site's background is declared as base.color.inset."
+    },
+    {
+      "subject": "text",
+      "status": "site-only",
+      "site": {
+        "value": "#000000",
+        "where": "div > div > div > div.templateVars__fB_Ln5 (section background)",
+        "url": "https://github.com/about"
+      },
+      "repo": {
+        "value": "#1f2328",
+        "name": "base.color.black",
+        "where": "src/tokens/base/color/light/light.json5:8",
+        "url": "https://github.com/primer/primitives/blob/e484b61007d251589f298829ab5a817707023072/src/tokens/base/color/light/light.json5#L8"
+      },
+      "deltaE": 0.254,
+      "note": "No token declares the site's text #000000; closest is base.color.black #1f2328."
+    },
+    {
+      "subject": "heading font",
+      "status": "agrees",
+      "site": {
+        "value": "Mona Sans",
+        "where": "div > div > div > h1.Intro__header_title___UJ-qc",
+        "url": "https://github.com/"
+      },
+      "repo": {
+        "value": "Mona Sans VF",
+        "name": "fontStack.system",
+        "where": "src/tokens/functional/typography/font-stack.json5:3",
+        "url": "https://github.com/primer/primitives/blob/e484b61007d251589f298829ab5a817707023072/src/tokens/functional/typography/font-stack.json5#L3"
+      },
+      "deltaE": null,
+      "note": "Mona Sans is declared as fontStack.system."
+    },
+    {
+      "subject": "body font",
+      "status": "agrees",
+      "site": {
+        "value": "Mona Sans",
+        "where": "div > global-banner > div > span.title__-TRbTf",
+        "url": "https://github.com/"
+      },
+      "repo": {
+        "value": "Mona Sans VF",
+        "name": "fontStack.system",
+        "where": "src/tokens/functional/typography/font-stack.json5:3",
+        "url": "https://github.com/primer/primitives/blob/e484b61007d251589f298829ab5a817707023072/src/tokens/functional/typography/font-stack.json5#L3"
+      },
+      "deltaE": null,
+      "note": "Mona Sans is declared as fontStack.system."
+    },
+    {
+      "subject": "mono font",
+      "status": "drift",
+      "site": {
+        "value": "Mona Sans Mono",
+        "where": "ul.DataMarquee__track__zxp-zo > li > div > span",
+        "url": "https://github.com/"
+      },
+      "repo": {
+        "value": "ui-monospace",
+        "name": "fontStack.monospace",
+        "where": "src/tokens/functional/typography/font-stack.json5:44",
+        "url": "https://github.com/primer/primitives/blob/e484b61007d251589f298829ab5a817707023072/src/tokens/functional/typography/font-stack.json5#L44"
+      },
+      "deltaE": null,
+      "note": "The repo's fontStack.monospace is ui-monospace, but the site's mono text renders in Mona Sans Mono."
+    }
+  ],
+  "warnings": [],
+  "closeness": "Primer, the design system github.com is built with"
+}

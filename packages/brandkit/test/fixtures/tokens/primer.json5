@@ -1,0 +1,10 @@
+{
+  // base scale
+  base: {
+    color: {
+      blue: { 5: { $value: '#0969da', $type: 'color' }, },
+    },
+  },
+  fgColor: { accent: { $value: '{base.color.blue.5}', $type: 'color' } },
+  palette: { 'heat-100': { value: 'fa5d19ff' } },
+}

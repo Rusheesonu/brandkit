@@ -1,0 +1,121 @@
+{
+  "version": "1.0",
+  "domain": "firecrawl.dev",
+  "repo": "firecrawl/open-lovable",
+  "sha": "806b8072f28afea11fa2b028cac1449eff74c511",
+  "checkedAt": "2026-12-08T15:39:57.717Z",
+  "summary": {
+    "agrees": 3,
+    "drift": 1,
+    "siteOnly": 3,
+    "repoOnly": 0
+  },
+  "items": [
+    {
+      "subject": "primary",
+      "status": "drift",
+      "site": {
+        "value": "#ff4d00",
+        "where": "div.relative > a.flex.items-center > span.brand-mark-default.flex > svg.size-28.-top-2 (logo fill)",
+        "url": "https://www.firecrawl.dev/"
+      },
+      "repo": {
+        "value": "#fa5d19",
+        "name": "heat-100",
+        "where": "styles/colors.json:30",
+        "url": "https://github.com/firecrawl/open-lovable/blob/806b8072f28afea11fa2b028cac1449eff74c511/styles/colors.json#L30"
+      },
+      "deltaE": 0.024,
+      "note": "Close but not equal: the site renders #ff4d00, the nearest token is heat-100 #fa5d19."
+    },
+    {
+      "subject": "secondary",
+      "status": "agrees",
+      "site": {
+        "value": "#006fff",
+        "where": "css-variable (--accent-bluetron: color(display-p3 0.164706 0.427451 0.984314 / 1.000000))",
+        "url": "https://www.firecrawl.dev/"
+      },
+      "repo": {
+        "value": "#2a6dfb",
+        "name": "accent-bluetron",
+        "where": "styles/colors.json:46",
+        "url": "https://github.com/firecrawl/open-lovable/blob/806b8072f28afea11fa2b028cac1449eff74c511/styles/colors.json#L46"
+      },
+      "deltaE": 0.015,
+      "note": "The site's secondary is declared as accent-bluetron."
+    },
+    {
+      "subject": "background",
+      "status": "agrees",
+      "site": {
+        "value": "#f9f9f9",
+        "where": "body (page background)",
+        "url": "https://www.firecrawl.dev/"
+      },
+      "repo": {
+        "value": "#f9f9f9",
+        "name": "background-base",
+        "where": "styles/colors.json:178",
+        "url": "https://github.com/firecrawl/open-lovable/blob/806b8072f28afea11fa2b028cac1449eff74c511/styles/colors.json#L178"
+      },
+      "deltaE": 0,
+      "note": "The site's background is declared as background-base."
+    },
+    {
+      "subject": "text",
+      "status": "agrees",
+      "site": {
+        "value": "#262626",
+        "where": "div#hero-content > div.relative.container > h1.text-title-h1.lg\\:text-title-h2 (color of h1)",
+        "url": "https://www.firecrawl.dev/"
+      },
+      "repo": {
+        "value": "#262626",
+        "name": "accent-black",
+        "where": "styles/colors.json:34",
+        "url": "https://github.com/firecrawl/open-lovable/blob/806b8072f28afea11fa2b028cac1449eff74c511/styles/colors.json#L34"
+      },
+      "deltaE": 0,
+      "note": "The site's text is declared as accent-black."
+    },
+    {
+      "subject": "heading font",
+      "status": "site-only",
+      "site": {
+        "value": "suisse",
+        "where": "div#hero-content > div.relative.container > h1.text-title-h1.lg\\:text-title-h2",
+        "url": "https://www.firecrawl.dev/"
+      },
+      "repo": null,
+      "deltaE": null,
+      "note": "No font token declares suisse."
+    },
+    {
+      "subject": "body font",
+      "status": "site-only",
+      "site": {
+        "value": "suisse",
+        "where": "main.overflow-x-clip > div.banner-root.container > div.banner-pill.p-10 > span.relative.z-10",
+        "url": "https://www.firecrawl.dev/"
+      },
+      "repo": null,
+      "deltaE": null,
+      "note": "No font token declares suisse."
+    },
+    {
+      "subject": "mono font",
+      "status": "site-only",
+      "site": {
+        "value": "Roboto Mono",
+        "where": "section#alexandria > div._9B7XaW_hall > pre._9B7XaW_layer.pointer-events-none > span",
+        "url": "https://www.firecrawl.dev/"
+      },
+      "repo": null,
+      "deltaE": null,
+      "note": "No font token declares Roboto Mono."
+    }
+  ],
+  "warnings": [],
+  "closeness": "An official Firecrawl app sharing its palette; the site's own source is private"
+}
