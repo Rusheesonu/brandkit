@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-08",
+  "brands": 20,
+  "fields": {
+    "primary": 0.65,
+    "background": 1,
+    "text": 0.95,
+    "headingFont": 0.9,
+    "bodyFont": 0.85,
+    "logo": 0.8
+  },
+  "overall": 0.8583333333333333
+}

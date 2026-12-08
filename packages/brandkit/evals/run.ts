@@ -4,6 +4,7 @@
  *   npm run eval                     score recorded snapshots (offline, deterministic)
  *   npm run eval -- --live           re-fetch every site first (slow, sites drift)
  *   npm run eval -- --check          exit 1 if any field scores below evals/baseline.json
+ *   npm run eval -- --holdout        score the held-out brands (never used for tuning)
  *   npm run eval -- --update-baseline
  *   npm run eval -- --markdown       print the README table
  *
@@ -66,7 +67,10 @@ export function scoreBrand(site: SiteSnapshot, gold: GoldBrand): Record<Field, V
   const p = logo.primary;
   const kind = p ? (p.svg ? "svg" : "img") : "none";
   const wantKind = gold.logo.kind === "background" ? "img" : gold.logo.kind;
-  const sel = (p?.evidence[0]?.selector ?? "").toLowerCase();
+  // Identify the chosen element by its selector plus its link's aria-label/alt text,
+  // which is how the gold labels name it ("Airbnb homepage").
+  const chosen = site.pages[0]!.logoCandidates.find((c) => c.selector === p?.evidence[0]?.selector);
+  const sel = `${p?.evidence[0]?.selector ?? ""} ${chosen?.hint ?? ""} ${chosen?.alt ?? ""}`.toLowerCase();
   const url = (p?.url ?? "").toLowerCase();
   const urlOk = gold.logo.urlIncludes ? url.includes(gold.logo.urlIncludes.toLowerCase()) : false;
   const selOk = gold.logo.selectorHint ? sel.includes(gold.logo.selectorHint.toLowerCase()) : false;
@@ -105,8 +109,8 @@ export interface EvalResult {
   missing: string[];
 }
 
-export async function runEval(live = false): Promise<EvalResult> {
-  const gold = JSON.parse(await readFile(path.join(here, "gold.json"), "utf8")) as { brands: Record<string, GoldBrand> };
+export async function runEval(live = false, split: "dev" | "holdout" = "dev"): Promise<EvalResult> {
+  const gold = JSON.parse(await readFile(path.join(here, split === "holdout" ? "gold.holdout.json" : "gold.json"), "utf8")) as { brands: Record<string, GoldBrand> };
   const perBrand: EvalResult["perBrand"] = {};
   const missing: string[] = [];
   const fetcher = live ? new PlaywrightFetcher() : null;
@@ -143,7 +147,8 @@ function label(f: Field) {
 }
 
 async function main() {
-  const r = await runEval(args.has("--live"));
+  const split = args.has("--holdout") ? "holdout" : "dev";
+  const r = await runEval(args.has("--live"), split);
   if (args.has("--markdown")) {
     console.log(markdown(r));
     return;
@@ -154,7 +159,7 @@ async function main() {
   }
   const tty = process.stdout.isTTY;
   const ok = (b: boolean) => (tty ? (b ? "\x1b[32m✓\x1b[0m" : "\x1b[31m✗\x1b[0m") : b ? "✓" : "✗");
-  console.log(`\nbrandkit eval · ${r.brands} brands · ${r.mode}\n`);
+  console.log(`\nbrandkit eval · ${split} set · ${r.brands} brands · ${r.mode}\n`);
   console.log(`${"".padEnd(18)}${FIELDS.map((f) => label(f).padEnd(13)).join("")}`);
   for (const [d, v] of Object.entries(r.perBrand)) console.log(`${d.padEnd(18)}${FIELDS.map((f) => `${ok(v[f].pass)}            `).join("")}`);
   console.log(`\n${"accuracy".padEnd(18)}${FIELDS.map((f) => pct(r.fields[f]).padEnd(13)).join("")}`);
@@ -166,7 +171,7 @@ async function main() {
       for (const f of FIELDS) if (!v[f].pass) console.log(`  ${d.padEnd(18)} ${f.padEnd(12)} got ${v[f].got}  want ${v[f].want}`);
   }
 
-  const baselinePath = path.join(here, "baseline.json");
+  const baselinePath = path.join(here, split === "holdout" ? "baseline.holdout.json" : "baseline.json");
   if (args.has("--update-baseline")) {
     await writeFile(baselinePath, JSON.stringify({ date: r.date, brands: r.brands, fields: r.fields, overall: r.overall }, null, 2) + "\n");
     console.log(`\nBaseline updated: ${baselinePath}`);

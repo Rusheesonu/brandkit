@@ -18,6 +18,14 @@
     "./schema": {
       "types": "./dist/schema.d.ts",
       "import": "./dist/schema.js"
+    },
+    "./browser": {
+      "types": "./dist/browser.d.ts",
+      "import": "./dist/browser.js"
+    },
+    "./card": {
+      "types": "./dist/card.d.ts",
+      "import": "./dist/card.js"
     }
   },
   "files": [
@@ -31,7 +39,8 @@
     "typecheck": "tsc --noEmit",
     "eval": "tsx evals/run.ts",
     "schema": "tsx scripts/emit-schema.ts",
-    "eval:record": "tsx evals/record.ts"
+    "eval:record": "tsx evals/record.ts",
+    "gallery": "tsx scripts/build-gallery.ts"
   },
   "engines": {
     "node": ">=20"

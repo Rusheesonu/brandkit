@@ -1,0 +1,584 @@
+{
+  "$comment": "Hand-verified gold labels for the brandkit eval. Labelled on 2026-12-08 from the live sites and 1440x900 screenshots, independently of the extractor.",
+  "labelledOn": "2026-12-08",
+  "brands": {
+    "stripe.com": {
+      "type": "payments / fintech platform",
+      "primary": [
+        "#533afd",
+        "#635bff"
+      ],
+      "background": [
+        "#ffffff"
+      ],
+      "text": [
+        "#061b31",
+        "#000000"
+      ],
+      "headingFont": [
+        "sohne-var",
+        "Söhne"
+      ],
+      "bodyFont": [
+        "sohne-var",
+        "Söhne"
+      ],
+      "logo": {
+        "kind": "svg",
+        "urlIncludes": null,
+        "selectorHint": "navigation-menu-home-link"
+      },
+      "confidence": "high",
+      "notes": "CTAs (Contact sales, Request an invite/Start now) and the logo SVG compute to #533afd; official blurple #635bff also accepted. Body/html are transparent and render white; h2 text #061b31. Geo-redirected to stripe.com/in."
+    },
+    "linear.app": {
+      "type": "project management / developer tool SaaS",
+      "primary": [
+        "#5e6ad2",
+        "#7170ff",
+        "#e5e5e6"
+      ],
+      "background": [
+        "#08090a"
+      ],
+      "text": [
+        "#f7f8f8"
+      ],
+      "headingFont": [
+        "Inter Variable",
+        "Inter"
+      ],
+      "bodyFont": [
+        "Inter Variable",
+        "Inter"
+      ],
+      "logo": {
+        "kind": "svg",
+        "urlIncludes": null,
+        "selectorHint": "logoLink"
+      },
+      "confidence": "medium",
+      "notes": "Dark site: body #08090a, text #f7f8f8. Visible CTA is a monochrome light button (#e5e5e6); brand indigo #5e6ad2 and accent #7170ff come from the site's CSS variables (--color-indigo, --color-accent), not the hero. Logo is inline svg[aria-label=Linear] inside a[aria-label='Navigate to home']."
+    },
+    "vercel.com": {
+      "type": "developer platform / cloud hosting",
+      "primary": [
+        "#171717",
+        "#000000"
+      ],
+      "background": [
+        "#fafafa",
+        "#ffffff"
+      ],
+      "text": [
+        "#171717"
+      ],
+      "headingFont": [
+        "GeistSans",
+        "Geist",
+        "Geist Sans"
+      ],
+      "bodyFont": [
+        "GeistSans",
+        "Geist",
+        "Geist Sans"
+      ],
+      "logo": {
+        "kind": "svg",
+        "urlIncludes": null,
+        "selectorHint": "marketing-header-logo"
+      },
+      "confidence": "high",
+      "notes": "Monochrome: Sign Up / Deploy now buttons #171717, body #fafafa, text #171717, secondary buttons white. Logo is inline svg in a#marketing-header-logo[aria-label=Vercel]."
+    },
+    "notion.com": {
+      "type": "productivity / workspace SaaS",
+      "primary": [
+        "#000000"
+      ],
+      "background": [
+        "#ffffff"
+      ],
+      "text": [
+        "#000000",
+        "#0d0d0d"
+      ],
+      "headingFont": [
+        "Die Grotesk"
+      ],
+      "bodyFont": [
+        "Die Grotesk",
+        "NotionInter",
+        "Inter"
+      ],
+      "logo": {
+        "kind": "svg",
+        "urlIncludes": null,
+        "selectorHint": "Notion homepage"
+      },
+      "confidence": "high",
+      "notes": "Monochrome: 'Get Notion free' CTA #000000; text is rgba(0,0,0,0.95) (≈#0d0d0d on white). Headings and hero paragraphs use 'Die Grotesk'; body element default is NotionInter. Centered logo is inline svg in a[aria-label='Notion homepage']."
+    },
+    "airbnb.com": {
+      "type": "travel / lodging marketplace",
+      "primary": [
+        "#ff385c"
+      ],
+      "background": [
+        "#ffffff"
+      ],
+      "text": [
+        "#222222"
+      ],
+      "headingFont": [
+        "Airbnb Cereal VF",
+        "Airbnb Cereal",
+        "Circular"
+      ],
+      "bodyFont": [
+        "Airbnb Cereal VF",
+        "Airbnb Cereal",
+        "Circular"
+      ],
+      "logo": {
+        "kind": "svg",
+        "urlIncludes": null,
+        "selectorHint": "Airbnb homepage"
+      },
+      "confidence": "high",
+      "notes": "Logo SVG fill computes to #ff385c (Rausch), also the search button color. Redirected to airbnb.co.in; screenshot shows a 'one price' modal dimming the page."
+    },
+    "spotify.com": {
+      "type": "music streaming service",
+      "primary": [
+        "#1ed760",
+        "#1db954"
+      ],
+      "background": [
+        "#121212",
+        "#000000"
+      ],
+      "text": [
+        "#ffffff",
+        "#b3b3b3"
+      ],
+      "headingFont": [
+        "SpotifyMixUITitle",
+        "SpotifyMixUI",
+        "Spotify Mix"
+      ],
+      "bodyFont": [
+        "SpotifyMixUI",
+        "Spotify Mix"
+      ],
+      "logo": {
+        "kind": "svg",
+        "urlIncludes": null,
+        "selectorHint": "Spotify"
+      },
+      "confidence": "medium",
+      "notes": "spotify.com redirects to the open.spotify.com web player (dark: html #121212, frame #000000). No green is visible above the fold (logo renders white); #1ed760 is measured from --essential-bright-accent / --text-bright-accent, #1db954 is the classic brand green. Logo is svg[aria-label=Spotify] in the top-left link."
+    },
+    "github.com": {
+      "type": "developer platform / code hosting",
+      "primary": [
+        "#08872b",
+        "#000000"
+      ],
+      "background": [
+        "#ffffff"
+      ],
+      "text": [
+        "#1f2328",
+        "#000000"
+      ],
+      "headingFont": [
+        "Mona Sans",
+        "Mona Sans VF"
+      ],
+      "bodyFont": [
+        "Mona Sans",
+        "Mona Sans VF"
+      ],
+      "logo": {
+        "kind": "svg",
+        "urlIncludes": null,
+        "selectorHint": "Homepage"
+      },
+      "confidence": "high",
+      "notes": "Hero CTA 'Sign up for GitHub' is #08872b; header 'Sign up' is black #000000. h1 #000000, body color #1f2328. Logo is inline svg (octicon) in a.logo__…[aria-label=Homepage]."
+    },
+    "figma.com": {
+      "type": "design / collaboration tool SaaS",
+      "primary": [
+        "#000000"
+      ],
+      "background": [
+        "#ffffff"
+      ],
+      "text": [
+        "#000000"
+      ],
+      "headingFont": [
+        "figmaSans",
+        "Figma Sans"
+      ],
+      "bodyFont": [
+        "figmaSans",
+        "Figma Sans"
+      ],
+      "logo": {
+        "kind": "svg",
+        "urlIncludes": null,
+        "selectorHint": "Homepage"
+      },
+      "confidence": "high",
+      "notes": "Monochrome: 'Get started' CTAs #000000 with white text; body transparent renders white. Multicolour Figma mark is an inline svg inside span[aria-label=Homepage] within the home link. Cookie banner in the screenshot."
+    },
+    "slack.com": {
+      "type": "team communication SaaS",
+      "primary": [
+        "#730394",
+        "#4a154b"
+      ],
+      "background": [
+        "#ffffff"
+      ],
+      "text": [
+        "#181818",
+        "#000000"
+      ],
+      "headingFont": [
+        "Salesforce-Avant-Garde",
+        "Salesforce Avant Garde"
+      ],
+      "bodyFont": [
+        "Salesforce-Sans",
+        "Salesforce Sans"
+      ],
+      "logo": {
+        "kind": "img",
+        "urlIncludes": "slack-salesforce-logo",
+        "selectorHint": "c-slacklogo"
+      },
+      "confidence": "high",
+      "notes": "GET STARTED buttons are #730394 (current site aubergine/purple); classic Slack aubergine #4a154b also accepted. Logo is a PNG <img class=c-slacklogo--color> (slack-salesforce-logo-nav-black.png) in a[aria-label=Slack]. Geo-redirected to /intl/en-in/."
+    },
+    "shopify.com": {
+      "type": "e-commerce platform",
+      "primary": [
+        "#95bf47",
+        "#000000"
+      ],
+      "background": [
+        "#000000"
+      ],
+      "text": [
+        "#ffffff",
+        "#a1a1aa"
+      ],
+      "headingFont": [
+        "Shopify-Inter",
+        "Inter"
+      ],
+      "bodyFont": [
+        "Shopify-Inter",
+        "Inter"
+      ],
+      "logo": {
+        "kind": "img",
+        "urlIncludes": "d9340911ca8c679b148dd4a205ad2ffa",
+        "selectorHint": "logo-home"
+      },
+      "confidence": "medium",
+      "notes": "Dark hero over video: body #000000, h1 white, paragraphs #a1a1aa, CTAs are white pills with black text. The only chromatic brand color is the logo bag green #95bf47 (read from the logo SVG fills), so primary is ambiguous. Logo is an <img> svg in a[data-component-name=logo-home]. Redirected to /in."
+    },
+    "supabase.com": {
+      "type": "developer backend platform (Postgres BaaS)",
+      "primary": [
+        "#0e7e4e",
+        "#3ecf8e"
+      ],
+      "background": [
+        "#fdfdfd",
+        "#ffffff"
+      ],
+      "text": [
+        "#030303"
+      ],
+      "headingFont": [
+        "Manrope"
+      ],
+      "bodyFont": [
+        "Inter"
+      ],
+      "logo": {
+        "kind": "svg",
+        "urlIncludes": null,
+        "selectorHint": "Supabase Logo"
+      },
+      "confidence": "high",
+      "notes": "'Start your project' CTA and 'Scale to millions' accent compute to #0e7e4e (oklch); official Supabase green #3ecf8e (logo) also accepted. Body oklch(0.995 0 0) = #fdfdfd. Manrope (h1/h2) and Inter (body) confirmed loaded via document.fonts."
+    },
+    "tailwindcss.com": {
+      "type": "CSS framework documentation site",
+      "primary": [
+        "#00bcff",
+        "#38bdf8",
+        "#000000"
+      ],
+      "background": [
+        "#ffffff"
+      ],
+      "text": [
+        "#030712",
+        "#4a5565"
+      ],
+      "headingFont": [
+        "inter",
+        "Inter"
+      ],
+      "bodyFont": [
+        "inter",
+        "Inter"
+      ],
+      "logo": {
+        "kind": "svg",
+        "urlIncludes": null,
+        "selectorHint": "Home"
+      },
+      "confidence": "medium",
+      "notes": "Logo mark uses fill-sky-400 = #00bcff (v4 oklch; classic sky-400 #38bdf8 accepted); inline code highlights are #00a6f4. Main 'Get started' CTA is black #000000, so black is accepted too. h1 #030712 (gray-950), paragraphs #4a5565. Logo is svg in a[aria-label=Home]."
+    },
+    "duolingo.com": {
+      "type": "language learning app",
+      "primary": [
+        "#58cc02"
+      ],
+      "background": [
+        "#ffffff"
+      ],
+      "text": [
+        "#4b4b4b",
+        "#3c3c3c",
+        "#777777"
+      ],
+      "headingFont": [
+        "duolingo-sans",
+        "feather",
+        "Feather"
+      ],
+      "bodyFont": [
+        "duolingo-sans",
+        "DIN Next Rounded"
+      ],
+      "logo": {
+        "kind": "img",
+        "urlIncludes": "f92d5f2f7d56636846861c458c0d0b6c",
+        "selectorHint": "Duolingo"
+      },
+      "confidence": "high",
+      "notes": "GET STARTED button and section h2s are #58cc02 (feather green; button fill confirmed by screenshot pixel since its CSS background sits on a pseudo layer). h1 #4b4b4b in duolingo-sans; h2 uses 'feather'. Logo is an <img alt=Duolingo> svg from cloudfront /images/splash/."
+    },
+    "mailchimp.com": {
+      "type": "email marketing SaaS",
+      "primary": [
+        "#ffe01b"
+      ],
+      "background": [
+        "#ffffff"
+      ],
+      "text": [
+        "#231e15",
+        "#000000"
+      ],
+      "headingFont": [
+        "Means Web",
+        "Means"
+      ],
+      "bodyFont": [
+        "Tally",
+        "Graphik Web",
+        "Graphik"
+      ],
+      "logo": {
+        "kind": "img",
+        "urlIncludes": "Cornerstone_Brand_Lockups",
+        "selectorHint": "Mailchimp Home"
+      },
+      "confidence": "medium",
+      "notes": "Sign Up CTAs and --cta-background-color are #ffe01b (Cavendish yellow), text #231e15. Header logo is now an Intuit Mailchimp lockup <img> (Cornerstone_Brand_Lockups.svg, fill #0d0031) in a.iaNav__cta[aria-label='Mailchimp Home']; a small co-brand mailchimp icon img also sits in the top Intuit bar. A 'Make Mailchimp work for you' survey modal covers the screenshot."
+    },
+    "dropbox.com": {
+      "type": "cloud storage / file sharing SaaS",
+      "primary": [
+        "#0061fe",
+        "#0061ff"
+      ],
+      "background": [
+        "#f7f5f2",
+        "#ffffff"
+      ],
+      "text": [
+        "#1e1919"
+      ],
+      "headingFont": [
+        "Sharp Grotesk"
+      ],
+      "bodyFont": [
+        "Atlas Grotesk Web",
+        "Atlas Grotesk"
+      ],
+      "logo": {
+        "kind": "svg",
+        "urlIncludes": null,
+        "selectorHint": "dwg-nav-logo-button"
+      },
+      "confidence": "high",
+      "notes": "'Get started' / 'Try Dropbox free' CTAs #0061fe; page body (coconut) #f7f5f2 with white nav; text #1e1919 (graphite). Site A/B-tests the hero (one load showed a #0b2c9e blue hero) — labels follow the screenshot variant. Logo is inline svg (glyph + wordmark) in a.dwg-nav-logo-button."
+    },
+    "theverge.com": {
+      "type": "tech news / media publication",
+      "primary": [
+        "#5200ff",
+        "#3cffd0"
+      ],
+      "background": [
+        "#ffffff"
+      ],
+      "text": [
+        "#131313",
+        "#4a4a4a"
+      ],
+      "headingFont": [
+        "polySans",
+        "PolySans"
+      ],
+      "bodyFont": [
+        "fkRomanStandard",
+        "FK Roman Standard"
+      ],
+      "logo": {
+        "kind": "svg",
+        "urlIncludes": null,
+        "selectorHint": "The Verge"
+      },
+      "confidence": "high",
+      "notes": "SUBSCRIBE and LATEST pill are #5200ff; brand mint #3cffd0 appears on the consent button. Body #ffffff, text #131313. Headlines polySans, dek/body paragraphs fkRomanStandard (serif). Logo is inline svg with <title>The Verge</title> in the nav home link. Ad slot and PMC terms banner in screenshot."
+    },
+    "allbirds.com": {
+      "type": "e-commerce / footwear retail",
+      "primary": [
+        "#212121",
+        "#000000"
+      ],
+      "background": [
+        "#ece9e2",
+        "#ffffff"
+      ],
+      "text": [
+        "#212121",
+        "#000000"
+      ],
+      "headingFont": [
+        "Geograph"
+      ],
+      "bodyFont": [
+        "Geograph"
+      ],
+      "logo": {
+        "kind": "svg",
+        "urlIncludes": null,
+        "selectorHint": "header-logo-link"
+      },
+      "confidence": "medium",
+      "notes": "Monochrome brand: buttons #212121 with white text (or white with #212121 text on the hero), logo svg black. Body background #ece9e2 (bg-natural-white-60). Logo is inline svg in a[data-testid=header-logo-link-desktop]. A 'Where are we shipping to?' geofence modal overlays the screenshot."
+    },
+    "firecrawl.dev": {
+      "type": "developer API / web scraping tool",
+      "primary": [
+        "#fa5d19",
+        "#ff4c00"
+      ],
+      "background": [
+        "#f9f9f9"
+      ],
+      "text": [
+        "#262626"
+      ],
+      "headingFont": [
+        "suisse",
+        "Suisse Int'l"
+      ],
+      "bodyFont": [
+        "suisse",
+        "Suisse Int'l"
+      ],
+      "logo": {
+        "kind": "svg",
+        "urlIncludes": null,
+        "selectorHint": "brand-mark"
+      },
+      "confidence": "high",
+      "notes": "'Start for free' CTA and the 'smarter' accent use --heat-100 = color(display-p3 0.98 0.365 0.098), i.e. #fa5d19 as declared; converted to sRGB it renders ~#ff4c00, both accepted. Body #f9f9f9, text #262626. Logo is inline svg in span.brand-mark-default inside the home link."
+    },
+    "coinbase.com": {
+      "type": "crypto exchange / fintech",
+      "primary": [
+        "#0052ff"
+      ],
+      "background": [
+        "#ffffff"
+      ],
+      "text": [
+        "#0a0b0d"
+      ],
+      "headingFont": [
+        "CoinbaseDisplay",
+        "Coinbase Display"
+      ],
+      "bodyFont": [
+        "CoinbaseText",
+        "CoinbaseSans",
+        "Coinbase Text",
+        "Coinbase Sans"
+      ],
+      "logo": {
+        "kind": "img",
+        "urlIncludes": "coinbaseLogoNavigation",
+        "selectorHint": "header-home-link"
+      },
+      "confidence": "high",
+      "notes": "Sign up CTAs #0052ff, matching the logo SVG fill. Body transparent renders white; text #0a0b0d. Apex domain failed TLS in headless Chromium, inspected via www.coinbase.com (redirected to /en-in). Logo is <img alt='Coinbase Logo'> in a[data-testid=header-home-link]."
+    },
+    "discord.com": {
+      "type": "chat / community platform",
+      "primary": [
+        "#5865f2"
+      ],
+      "background": [
+        "#1a2081"
+      ],
+      "text": [
+        "#ffffff"
+      ],
+      "headingFont": [
+        "Abcgintodiscordnord",
+        "ABC Ginto Nord"
+      ],
+      "bodyFont": [
+        "Abcgintodiscord",
+        "ABC Ginto",
+        "Ggsans",
+        "gg sans"
+      ],
+      "logo": {
+        "kind": "img",
+        "urlIncludes": "Discrod_MainLogo",
+        "selectorHint": "nav_brand"
+      },
+      "confidence": "high",
+      "notes": "'Open Discord in your browser' button #5865f2 (blurple; also --brand-gradient-blurple). Body background #1a2081 (dark blue, with starfield/gradient art), text white. Logo is an <img> (filename misspelled 'Discrod_MainLogo.svg') in a.nav_brand; other hidden logo variants exist in the same link."
+    }
+  }
+}

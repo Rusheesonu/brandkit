@@ -21,3 +21,20 @@ export const BRANDS: { domain: string; type: string }[] = [
   { domain: "coinbase.com", type: "fintech, consumer" },
   { domain: "discord.com", type: "consumer social" },
 ];
+
+/**
+ * Held-out brands: never used for tuning. Their score is the honest estimate of how
+ * brandkit does on a site it hasn't seen. Don't change extractor code to fix these.
+ */
+export const HOLDOUT: { domain: string; type: string }[] = [
+  { domain: "apple.com", type: "consumer hardware, image-led" },
+  { domain: "asana.com", type: "work management SaaS" },
+  { domain: "canva.com", type: "design tool, consumer" },
+  { domain: "zapier.com", type: "automation SaaS" },
+  { domain: "posthog.com", type: "dev tool, playful" },
+  { domain: "ramp.com", type: "fintech, B2B" },
+  { domain: "raycast.com", type: "dev tool, dark theme" },
+  { domain: "mozilla.org", type: "non-profit" },
+  { domain: "patagonia.com", type: "outdoor retail e-commerce" },
+  { domain: "bbc.com", type: "news publisher" },
+];

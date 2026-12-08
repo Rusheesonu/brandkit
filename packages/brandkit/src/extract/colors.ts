@@ -28,6 +28,7 @@ type Signal =
   | "css-var"
   | "theme-color"
   | "logo"
+  | "logo-palette"
   | "screenshot";
 
 interface Vote {
@@ -192,6 +193,11 @@ function pageVotes(page: PageSnapshot, pageWeight: number): Vote[] {
 
   for (const v of page.cssVariables) {
     if (!v.hex) continue;
+    // A variable named for the logo (--palette-logo-brand) is as good as the logo's ink.
+    if (/(^|[-_])logo([-_]|$)/i.test(v.name) && chroma(v.hex) >= 0.045) {
+      add(v.hex, 10, "logo", { method: "css-variable", detail: `${v.name}: ${v.value}` });
+      continue;
+    }
     const bw = brandVarWeight(v.name);
     const brand = bw > 0;
     // Scale steps like --brand-500 are definitions, not usage; plain brand names vote.
@@ -207,9 +213,12 @@ function pageVotes(page: PageSnapshot, pageWeight: number): Vote[] {
   const tile = page.meta["msapplication-tilecolor"];
   if (tile && parseHex(tile)) add(toHex(parseHex(tile)!), 2, "theme-color", { method: "meta-tag", detail: `msapplication-TileColor ${tile}` });
 
+  // A one-color logo's ink is the brand color. A multi-color logo (Figma, Google) is a palette.
   const logo = page.logoCandidates.find((l) => l.linksHome && l.type === "svg" && !l.hidden) ?? null;
+  const inks = (logo?.fillColors ?? []).filter((f) => chroma(f) >= 0.045);
   for (const fill of logo?.fillColors ?? []) {
-    add(fill, 5, "logo", { method: "html", selector: logo!.selector, detail: "logo fill" });
+    const w = chroma(fill) < 0.045 ? 3 : inks.length === 1 ? 12 : inks.length === 2 ? 6 : 1.5;
+    add(fill, w, inks.length > 2 && chroma(fill) >= 0.045 ? "logo-palette" : "logo", { method: "html", selector: logo!.selector, detail: inks.length > 2 ? "multi-color logo fill" : "logo fill" });
   }
 
   for (const p of page.screenshotPalette.slice(0, 16)) {
@@ -279,11 +288,18 @@ function cluster(votes: Vote[]): Cluster[] {
 
 const sig = (c: Cluster, ...s: Signal[]) => sumBy(s, (x) => c.signals.get(x) ?? 0);
 
+/** Diminishing returns: forty footer links shouldn't outvote one logo. */
+function damp(x: number, knee = 8): number {
+  return x <= knee ? x : knee + Math.sqrt(x - knee) * 2;
+}
+
 function brandScore(c: Cluster): number {
   // How strongly a color behaves like a brand color (interactive, named, logo).
-  const interactive = sig(c, "button-bg") * 1.5 + sig(c, "link") + sig(c, "button-border") + sig(c, "button-text") * 0.5;
-  const named = sig(c, "css-var-brand") * 2 + sig(c, "theme-color") * 2 + sig(c, "logo") * 2;
-  const ambient = sig(c, "badge", "gradient", "heading") * 0.6 + sig(c, "section-bg", "header-bg", "card-bg") * 0.5 + sig(c, "screenshot") * 0.4;
+  const interactive = damp(sig(c, "button-bg") * 1.5, 20) + damp(sig(c, "link")) + damp(sig(c, "button-border")) + damp(sig(c, "button-text") * 0.5);
+  // Design systems alias one shade to many variables; count the claim, not the aliases.
+  const named = damp(sig(c, "css-var-brand"), 6) * 2 + sig(c, "theme-color") * 2 + sig(c, "logo") * 2;
+  // Colored headings are a deliberate brand choice; colored body text usually isn't.
+  const ambient = damp(sig(c, "heading")) + damp(sig(c, "badge", "gradient") * 0.6) + damp(sig(c, "section-bg", "header-bg", "card-bg") * 0.5) + sig(c, "screenshot") * 0.4;
   const multiPage = c.pages.size > 1 ? 1.25 : 1;
   return (interactive + named + ambient) * multiPage;
 }
@@ -317,10 +333,18 @@ function assignRoles(clusters: Cluster[], home: PageSnapshot): Colors["roles"] {
 
   // Primary: most brand-like chromatic color. Monochrome brands fall back to the
   // dominant button fill (Vercel, Apple, Notion are black-and-white on purpose).
+  // A brand-named variable can stand on its own only when the site names exactly one
+  // chromatic brand color (Linear). A whole --brand-* palette (Discord) must be judged by use.
+  // Tiered: one color named "brand" is unambiguous even if another is named "primary".
+  const namedAt = (c: Cluster, tier: number) => c.votes.some((v) => v.signal === "css-var-brand" && brandVarWeight(v.evidence.detail?.split(":")[0] ?? "") >= tier);
+  const chromaticClusters = clusters.filter((c) => chroma(c.hex) >= 0.045);
+  const soleBrand = [6, 4].map((tier) => chromaticClusters.filter((c) => namedAt(c, tier))).find((xs) => xs.length > 0);
+  const unambiguous = soleBrand?.length === 1 ? soleBrand[0]! : null;
+  const unambiguousBrandVar = !!unambiguous;
   // A brand color must be *used* somewhere visible, not only declared in CSS.
   const seenInUse = (c: Cluster) => sig(c, "button-bg", "link", "button-border", "button-text", "heading", "badge", "logo", "theme-color", "header-bg", "section-bg", "card-bg") > 0.5;
   const chromatic = clusters
-    .filter((c) => free(c) && chroma(c.hex) >= 0.045 && (seenInUse(c) || sig(c, "css-var-brand") >= 5))
+    .filter((c) => free(c) && chroma(c.hex) >= 0.045 && (seenInUse(c) || c === unambiguous))
     .map((c) => ({ c, s: brandScore(c) }))
     .sort((a, b) => b.s - a.s);
   const buttonFill = clusters.filter((c) => c.hex !== background && sig(c, "button-bg") > 0).sort((a, b) => sig(b, "button-bg") - sig(a, "button-bg"))[0];
@@ -385,6 +409,7 @@ const SIGNAL_LABEL: Record<Signal, string> = {
   "css-var": "CSS variable",
   "theme-color": "theme-color meta",
   logo: "logo",
+  "logo-palette": "logo (multi-color)",
   screenshot: "screenshot",
 };
 

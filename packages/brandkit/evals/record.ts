@@ -8,11 +8,12 @@ import { gzipSync } from "node:zlib";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { PlaywrightFetcher } from "../src/fetchers/playwright.js";
-import { BRANDS } from "./brands.js";
+import { BRANDS, HOLDOUT } from "./brands.js";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const only = process.argv.slice(2);
-const targets = BRANDS.filter((b) => !only.length || only.includes(b.domain));
+const all = [...BRANDS, ...HOLDOUT];
+const targets = only.length ? all.filter((b) => only.includes(b.domain)) : all;
 const fetcher = new PlaywrightFetcher();
 await mkdir(path.join(here, "snapshots"), { recursive: true });
 await mkdir(path.join(here, "review"), { recursive: true });
