@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.next/
+.env
+.env.*
+!.env.example
+.brandkit-cache/
+out/
+*.log
+.DS_Store
+coverage/
+next-env.d.ts
+.vercel
+.scratch/

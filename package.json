@@ -1,0 +1,15 @@
+{
+  "name": "brandkit-monorepo",
+  "private": true,
+  "type": "module",
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "build": "npm run build -w brandkit",
+    "test": "npm run test -w brandkit",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "eslint .",
+    "eval": "npm run eval -w brandkit",
+    "dev:web": "npm run dev -w @brandkit/web"
+  },
+  "engines": { "node": ">=20" }
+}

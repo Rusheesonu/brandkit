@@ -1,0 +1,53 @@
+{
+  "name": "brandkit",
+  "version": "0.1.0",
+  "description": "Turn any brand's website into a structured brand kit (colors, fonts, logo, voice) for agents. CLI + MCP server.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "brandkit": "./dist/cli.js",
+    "brandkit-mcp": "./dist/mcp/bin.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./schema": {
+      "types": "./dist/schema.d.ts",
+      "import": "./dist/schema.js"
+    }
+  },
+  "files": [
+    "dist",
+    "schema"
+  ],
+  "scripts": {
+    "build": "tsup && tsc -p tsconfig.build.json",
+    "dev": "tsx src/cli.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "eval": "tsx evals/run.ts",
+    "schema": "tsx scripts/emit-schema.ts"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.18.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "commander": "^15.1.0",
+    "playwright": "^1.65.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@mendable/firecrawl-js": "^4.58.0",
+    "@types/node": "^26.6.11",
+    "tsup": "^9.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
