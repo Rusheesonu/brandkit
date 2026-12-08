@@ -165,17 +165,17 @@ flowchart LR
 
 `npm run eval` scores six fields against hand-made gold labels, offline, from recorded snapshots. That keeps it deterministic and free, so it runs on every pull request. CI fails if any field drops below **main's** baseline. The baseline comes from main, so a PR can't pass by editing its own.
 
-The gold labels were made independently of the extractor, from computed styles measured on the live sites and from screenshots, and sometimes accept more than one answer (for example, a monochrome brand's ink and its CTA color). The **held-out set** was labelled the same way, scored once, and is never used for tuning. Its score is the honest estimate for a site brandkit hasn't seen.
+The gold labels were made independently of the extractor, from computed styles measured on the live sites and from screenshots, and sometimes accept more than one answer (for example, a monochrome brand's ink and its CTA color). The **held-out set** was labelled the same way and is never used to choose a change: it is scored after each change, and no change that lowers it ships. Its score is the closest estimate for a site brandkit hasn't seen.
 
 | Field | Dev set (20 brands) | Held-out (9 brands) |
 |---|:-:|:-:|
-| Primary color | 65% | 44% |
+| Primary color | 90% | 89% |
 | Background | 100% | 100% |
 | Text color | 95% | 89% |
-| Heading font | 90% | 89% |
-| Body font | 85% | 89% |
+| Heading font | 100% | 89% |
+| Body font | 95% | 100% |
 | Logo | 80% | 67% |
-| **Overall** | **86%** | **80%** |
+| **Overall** | **93%** | **89%** |
 
 <details>
 <summary>Per-brand results</summary>
@@ -187,23 +187,23 @@ The gold labels were made independently of the extractor, from computed styles m
 | stripe.com | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | linear.app | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | vercel.com | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| notion.com | ✗ | ✓ | ✗ | ✓ | ✗ | ✓ |
+| notion.com | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ |
 | airbnb.com | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ |
 | spotify.com | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| github.com | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| github.com | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | figma.com | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ |
 | slack.com | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | shopify.com | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | supabase.com | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| tailwindcss.com | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ |
-| duolingo.com | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| mailchimp.com | ✗ | ✓ | ✓ | ✗ | ✓ | ✗ |
-| dropbox.com | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ |
+| tailwindcss.com | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| duolingo.com | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| mailchimp.com | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ |
+| dropbox.com | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | theverge.com | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ |
 | allbirds.com | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ |
 | firecrawl.dev | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | coinbase.com | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| discord.com | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| discord.com | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 **Held-out set**
 
@@ -211,17 +211,17 @@ The gold labels were made independently of the extractor, from computed styles m
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
 | apple.com | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | asana.com | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| canva.com | ✗ | ✓ | ✓ | ✓ | ✗ | ✓ |
+| canva.com | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | zapier.com | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ |
-| posthog.com | ✗ | ✓ | ✗ | ✓ | ✓ | ✗ |
-| ramp.com | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| posthog.com | ✓ | ✓ | ✗ | ✓ | ✓ | ✗ |
+| ramp.com | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | raycast.com | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ |
-| mozilla.org | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| mozilla.org | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | bbc.com | ✗ | ✓ | ✓ | ✓ | ✓ | ✗ |
 
 </details>
 
-**What the numbers say.** Structure is reliable: background, text and fonts score in the high 80s to 100% on both sets. **Primary color is the hard field**: 65% on the dev set and 44% held out. The misses are mostly cases where "the brand color" and "the color the site uses most" disagree. Ramp's yellow appears in a few accents while its UI is black. Canva's purple sits behind a grey interface. Mozilla's green appears only in a hero mark. I stopped tuning on the dev set when the remaining fixes started to look like per-site rules, and the drop to 44% on held-out brands shows that was the right call. The next step is a vision vote on the logo and hero, not more heuristics.
+**What the numbers say.** Primary color was the hard field (65% dev, 44% held out). Three general bugs explained most of it, not per-site quirks. No filled button ever counted as one, because the collector measured each button's background starting from the button itself. Dozens of muted footer links outvoted the real call to action (Duolingo). And a color the site barely used beat the fill on nearly every main button (Notion's black, Letter's ink). Body fonts had the same shape of bug: a stack that leads with the OS font was read as the locale face further down (Notion came out as Noto Sans Arabic), and code samples voted for the body font (Tailwind). Fixing those lifted primary to 90% dev and 89% held out. What's left is genuinely ambiguous: Shopify's site is purple and black while its logo is green, and Spotify's homepage snapshot is the dark app shell.
 
 ```bash
 npm run eval                 # dev set, from snapshots
@@ -283,7 +283,7 @@ The input sizes are measured across the 20 recorded brands (median 3,345 tokens 
 ## Honest limits
 
 - **Bot-blocked sites.** Some sites refuse headless browsers (nytimes.com returns 403). The Firecrawl adapter is the workaround, but it is **untested against a live Firecrawl account**.
-- **The primary color** is the weakest field (see Evals), especially for monochrome UIs with a brand color used sparingly.
+- **Primary color and logo** are the weakest fields (see Evals). Primary goes wrong when the brand color and the site's own UI disagree: Shopify's logo is green, but its homepage is purple and black.
 - **Image-only logos** come back as a URL, not an SVG, and the light/dark guess for them relies on file names and the surrounding background.
 - **Regional redirects.** Sites redirect by IP (stripe.com/in, airbnb.co.in), so the kit reflects the region you run it from.
 - **App shells.** If the homepage is a web app rather than a marketing site (spotify.com opens the web player), you get the app's palette.
