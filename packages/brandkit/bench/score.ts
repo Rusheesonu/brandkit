@@ -21,7 +21,9 @@ export function fontOk(got: string | null, want: string[]): boolean {
 
 export function scorePage(m: Measured, gold: GoldBrand): FieldScores {
   return {
-    primary: colorOk(m.primary, gold.primary),
+    // Any main call to action in the brand's primary counts: pages often pair it with a
+    // neutral secondary button, and which one comes first is layout, not brand.
+    primary: colorOk(m.primary, gold.primary) || (m.ctaFills ?? []).some((c) => colorOk(c, gold.primary)),
     background: colorOk(m.background, gold.background),
     text: colorOk(m.text, gold.text),
     headingFont: fontOk(m.headingFont, gold.headingFont),

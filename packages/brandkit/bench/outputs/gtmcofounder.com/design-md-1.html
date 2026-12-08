@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;font-family:Tahoma,"MS Sans Serif",Verdana,sans-serif;font-size:13px;letter-spacing:-.1px;color:#000;position:relative;background:#9CC8F0}
+.bev{background:#C0C0C0;border:2px solid;border-color:#fff #000 #000 #fff;box-shadow:inset -1px -1px 0 #808080,inset 1px 1px 0 #dfdfdf}
+.win{position:absolute;padding:3px}
+.tb{background:linear-gradient(90deg,#000080,#1084D0);color:#fff;font-weight:bold;font-size:12px;height:22px;display:flex;align-items:center;padding:0 3px 0 4px;gap:6px}
+.tb.off{background:#808080;color:#c0c0c0}
+.tb .t{flex:1}
+.ctl{width:16px;height:14px;font-size:10px;line-height:10px;text-align:center;color:#000;padding:0}
+.logo{width:14px;height:14px;background:#fff;border:1px solid #000;display:inline-block;position:relative}
+.logo:after{content:"";position:absolute;left:3px;top:3px;width:6px;height:6px;background:#000080}
+.btn{display:inline-block;padding:7px 16px;font-family:inherit;font-size:13px;color:#000;text-decoration:none}
+.btn.def{outline:1px solid #000;outline-offset:0}
+.inset{border:2px solid;border-color:#808080 #fff #fff #808080;box-shadow:inset 1px 1px 0 #000}
+.icon{position:absolute;left:22px;width:76px;text-align:center;color:#fff;font-size:12px;text-shadow:1px 1px 0 #000}
+.icon .g{font-size:30px;display:block;margin-bottom:3px;text-shadow:none}
+h1{font-family:Archivo,sans-serif;font-weight:700;font-size:21px;text-align:center;line-height:1.25}
+.eye{font-size:11px;color:#000080;text-transform:uppercase;letter-spacing:1px;text-align:center}
+.pill{background:#FFFF00;border:1px solid #000;border-radius:10px;padding:2px 10px;font-size:11px;font-weight:bold}
+.term{background:#000;color:#33CC66;font-family:"Courier New",monospace;font-size:12px;padding:10px 12px;line-height:1.6}
+.mute{color:#888}
+a{color:#000080}
+</style></head><body>
+<svg width="1440" height="900" style="position:absolute;top:0;left:0">
+<circle cx="1240" cy="140" r="46" fill="#FFF3A0"/>
+<g fill="#fff" opacity=".9"><ellipse cx="300" cy="150" rx="110" ry="26"/><ellipse cx="360" cy="135" rx="70" ry="28"/><ellipse cx="980" cy="90" rx="90" ry="20"/><ellipse cx="760" cy="230" rx="80" ry="18"/></g>
+<path d="M0 640 Q360 470 760 600 T1440 560 V900 H0Z" fill="#8CC05A"/>
+<path d="M0 760 Q500 600 980 720 T1440 700 V900 H0Z" fill="#7DB24A"/>
+</svg>
+
+<div class="icon" style="top:20px"><span class="g">🖥️</span>My Computer</div>
+<div class="icon" style="top:86px"><span class="g"><span class="logo" style="width:28px;height:28px"></span></span>The GTM Co-Founder</div>
+<div class="icon" style="top:162px"><span class="g">📁</span>skills</div>
+<div class="icon" style="top:228px"><span class="g">📄</span>README.txt</div>
+<div class="icon" style="top:294px"><span class="g">🧢</span>I ♥ GTM Caps</div>
+<div class="icon" style="top:360px"><span class="g">🗑️</span>Recycle Bin</div>
+
+<!-- secondary window -->
+<div class="win bev" style="left:930px;top:70px;width:380px">
+<div class="tb off"><span class="t">assistant-demo.exe</span><span class="ctl bev">_</span><span class="ctl bev">✕</span></div>
+<div style="padding:12px">
+<div class="inset" style="background:#fff;padding:10px;font-size:12px;line-height:1.55">
+<b>You:</b> Who should I email first?<br><br>
+<b>Assistant:</b> Your ICP file says Series A devtools. 14 of your leads match. I drafted 3 emails. The other 11 have no named buyer, so I'd skip them for now.<br><br>
+<span style="color:#000080">▤ 3 drafts saved to <code>outreach/</code></span>
+</div>
+<div style="margin-top:8px;display:flex;gap:6px"><div class="inset" style="flex:1;background:#fff;padding:5px;color:#888">Ask anything…</div><span class="btn bev" style="padding:4px 12px">Send</span></div>
+</div></div>
+
+<div class="win bev" style="left:1010px;top:420px;width:300px">
+<div class="tb off"><span class="t">limits.txt - Notepad</span><span class="ctl bev">✕</span></div>
+<div class="inset" style="background:#fff;margin:4px;padding:10px;font-family:'Courier New',monospace;font-size:12px;line-height:1.5">It won't guess your revenue.<br>It won't send email without you.<br>It reads your files. Nobody else does.</div>
+</div>
+
+<!-- main -->
+<div class="win bev" style="left:490px;top:120px;width:470px">
+<div class="tb"><span class="logo"></span><span class="t">The GTM Co-Founder — Assistant</span><span class="ctl bev">_</span><span class="ctl bev">□</span><span class="ctl bev">✕</span></div>
+<div style="padding:20px 20px 18px">
+<div style="text-align:center;margin-bottom:12px"><span class="pill">NEW · ASSISTANT</span></div>
+<div class="eye" style="margin-bottom:8px">Built into The GTM Co-Founder</div>
+<h1>Ask it a question.<br>It answers, then does the work.</h1>
+<p style="text-align:center;margin:12px 0 16px;line-height:1.5">The Assistant knows your market research, your ICP and all 20 skills. Ask why deals stall, and it tells you straight. Ask for a launch plan, and it writes one. Still free. Still MIT-licensed.</p>
+<div class="term">$ npx gtm-cofounder assistant<br><span class="mute">&gt; reading icp.md, market.md…</span><br>&gt; ready. what are we fixing today?</div>
+<p class="mute" style="font-size:11px;margin:6px 0 16px">(requires Node.js · runs on your machine, no account)</p>
+<div style="display:flex;gap:8px;justify-content:center">
+<a class="btn bev def" href="#"><b>⧉ Try the Assistant</b></a>
+<a class="btn bev" href="#">▤ View on GitHub</a>
+</div>
+</div></div>
+
+<!-- taskbar -->
+<div class="bev" style="position:absolute;bottom:0;left:0;width:1440px;height:30px;display:flex;align-items:center;gap:4px;padding:0 3px;border-width:2px 0 0 0">
+<span class="btn bev" style="padding:2px 8px;font-weight:bold;display:flex;gap:5px;align-items:center"><span class="logo"></span>Start</span>
+<span class="btn inset" style="padding:3px 10px;width:200px;background:#dcdcdc"><b>GTM Co-Founder — Assistant</b></span>
+<span class="btn bev" style="padding:3px 10px;width:170px">assistant-demo.exe</span>
+<span class="btn bev" style="padding:3px 10px;width:150px">limits.txt</span>
+<span style="flex:1"></span>
+<span class="inset" style="padding:3px 12px;font-size:12px">9:41 AM</span>
+</div>
+</body></html>

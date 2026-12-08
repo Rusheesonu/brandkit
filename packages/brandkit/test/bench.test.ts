@@ -42,6 +42,24 @@ describe("rendering and measuring", () => {
     expect(measured).toMatchObject({ primary: "#b3261e", primarySource: "cta-fill", background: "#f4efe6" });
   });
 
+  it("takes the hero's main button over a nav button, and body color under gradient text", async () => {
+    const html = `<html><head><style>body{margin:0;background:#08090a;color:#f7f8f8}
+      header{height:60px} header a{background:#fff;color:#000;padding:8px 14px;display:inline-block}
+      h1{background:linear-gradient(#fff,#888);-webkit-background-clip:text;color:transparent}
+      .go{display:inline-block;padding:16px 28px;background:#5e6ad2;color:#fff}</style></head>
+      <body><header><a href="#">Sign up</a></header><h1>Plan and build</h1>
+      <p style="color:#8a8f98">Purpose-built for planning and building products with a team.</p><a class="go" href="#">Start building</a>
+      <a href="#" style="display:block;width:900px;height:300px;background:#0f1011">a big app mock, not a button</a></body></html>`;
+    const { measured } = await renderPage(browser, html);
+    expect(measured).toMatchObject({ primary: "#5e6ad2", text: "#ffffff" });
+  });
+
+  it("sees a color whose blue channel is zero (rgb(255, 77, 0) is orange, not transparent)", async () => {
+    const html = `<html><body style="margin:0;padding-top:120px;background:#f9f9f9"><h1>Crawl</h1><a href="#" style="display:inline-block;padding:16px 24px;background:#ff4d00">Start</a></body></html>`;
+    const { measured } = await renderPage(browser, html);
+    expect(measured).toMatchObject({ primary: "#ff4d00", ctaFills: ["#ff4d00"] });
+  });
+
   it("blocks network requests other than Google Fonts", async () => {
     const { measured } = await renderPage(browser, `<html><body style="background:url(https://example.com/x.png) #fff"><h1>Hi</h1><link rel=stylesheet href="https://evil.example/x.css"></body></html>`);
     expect(measured.background).toBe("#ffffff");
@@ -49,7 +67,7 @@ describe("rendering and measuring", () => {
 
   it("scores against gold with the eval's tolerances", () => {
     const gold = benchGold()["letter.dev"]!;
-    const s = scorePage({ primary: "#201e20", primarySource: "cta-fill", background: "#ffffff", text: "#000000", headingFont: "Ibarra Real Nova", bodyFont: "Inter", copy: "" }, gold);
+    const s = scorePage({ primary: "#201e20", primarySource: "cta-fill", ctaFills: [], background: "#ffffff", text: "#000000", headingFont: "Ibarra Real Nova", bodyFont: "Inter", copy: "" }, gold);
     expect(s).toEqual({ primary: true, background: true, text: false, headingFont: true, bodyFont: false });
     expect(fontOk("Söhne", ["sohne-var", "Söhne"])).toBe(true);
     expect(fontOk("Mona Sans Mono", ["Mona Sans"])).toBe(false);

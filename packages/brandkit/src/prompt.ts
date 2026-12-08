@@ -1,3 +1,4 @@
+import { lightness } from "./color.js";
 import type { BrandKit } from "./schema.js";
 
 /**
@@ -13,6 +14,7 @@ export function brandPrompt(kit: BrandKit, opts: { for?: "writing" | "design" | 
   const lines: string[] = [];
   lines.push(`<brand name="${kit.name}" domain="${kit.domain}" source="brandkit ${kit.schemaVersion}, extracted ${kit.extractedAt.slice(0, 10)}">`);
   if (kit.description) lines.push(`About: ${kit.description}`);
+  if (mode !== "writing") lines.push("", ...applyRules(kit));
 
   if (mode !== "design") {
     lines.push("", "## Voice");
@@ -64,4 +66,36 @@ export function brandPrompt(kit: BrandKit, opts: { for?: "writing" | "design" | 
   }
   lines.push("</brand>");
   return lines.join("\n");
+}
+
+/**
+ * What to do with the values, not just what they are. A palette alone leaves the agent to
+ * guess which color fills the button and whether the page is light or dark, and agents
+ * guess from habit (a white button, a dark hero) rather than from the brand.
+ */
+function applyRules(kit: BrandKit): string[] {
+  const r = kit.colors.roles;
+  const font = (role: string) => kit.typography.fonts.find((f) => f.role === role);
+  const stack = (f: ReturnType<typeof font>) =>
+    f ? [...new Set([`"${f.family}"`, ...f.fallbacks.map((x) => (/\s/.test(x) && !/^["']/.test(x) ? `"${x}"` : x))])].join(", ") : null;
+  const out = ["## Apply these exactly"];
+  if (r.background) out.push(`- Page background ${r.background}: a ${isDark(r.background) ? "dark" : "light"} page. Keep it ${isDark(r.background) ? "dark" : "light"}, including the hero.`);
+  if (r.text) out.push(`- Headlines and body text in ${r.text}${r.muted ? `; secondary text in ${r.muted}` : ""}.`);
+  if (r.primary) {
+    const on = kit.colors.contrast.find((c) => c.background === r.primary && c.aa)?.foreground;
+    out.push(`- Main call to action: a button filled with ${r.primary}${on ? `, text ${on}` : ""}. Secondary actions are outlined or plain, never a new color.`);
+  }
+  const extras = [r.secondary, r.accent].filter(Boolean);
+  if (extras.length) out.push(`- ${extras.join(" and ")} only for small accents, never for the page or the main button.`);
+  const heading = font("heading") ?? font("display");
+  const body = font("body") ?? heading;
+  if (heading) out.push(`- Headings: font-family: ${stack(heading)}.`);
+  if (body) out.push(`- Body: font-family: ${stack(body)}.`);
+  if (font("display") && font("heading")) out.push(`- "${font("display")!.family}" is a display face: at most one oversized word or numeral, never the headline.`);
+  out.push("- Use these hex values and family names as written; don't swap in a similar color or a popular font.");
+  return out;
+}
+
+function isDark(hex: string): boolean {
+  return lightness(hex) < 0.5;
 }
