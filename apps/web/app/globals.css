@@ -132,6 +132,8 @@ code, pre, .mono { font-family: var(--font-mono); }
 .swatch { position: relative; border-radius: 14px; padding: 14px; display: flex; flex-direction: column; justify-content: space-between; border: 0; text-align: left; box-shadow: inset 0 0 0 1px rgba(127,127,127,.18); transition: transform .15s ease; }
 .swatch:hover { transform: translateY(-1px); }
 .swatch.big { grid-column: span 2; grid-row: span 2; padding: 22px; }
+.swatch.big.flat { grid-row: span 1; padding: 14px 18px; }
+.swatch.big.flat .hex { font-size: 22px; }
 .swatch .role { font-size: 12px; text-transform: uppercase; letter-spacing: .1em; font-weight: 600; opacity: .85; }
 .swatch .hex { font-family: var(--font-mono); font-size: 15px; }
 .swatch.big .hex { font-size: 28px; letter-spacing: -0.01em; }

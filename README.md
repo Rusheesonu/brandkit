@@ -1,0 +1,264 @@
+# brandkit
+
+**Any website in. A brand kit your agents can use.**
+
+brandkit renders a brand's site in a real browser and turns it into structured JSON: colors with roles and WCAG contrast, fonts with weights, scale and where they're served from, the logo as clean SVG with light and dark variants, and a tone of voice grounded in quotes from the site's own copy. Every value carries the evidence it came from and a confidence score. You can use it as a CLI, a library, an MCP server, or a web app.
+
+![The brandkit gallery](docs/home.png)
+
+| Stripe, as a brand kit | Linear, themed from its own kit |
+|---|---|
+| ![Stripe brand page](docs/brand-page.png) | ![Linear brand page](docs/brand-page-dark.png) |
+
+## Quickstart (60 seconds)
+
+```bash
+npx brandkit stripe.com
+```
+
+```
+  Stripe https://stripe.com/
+
+   primary     #533afd
+   secondary   #81b81a
+   accent      #b51145
+   background  #ffffff
+   surface     #f8fafd
+   text        #061b31
+   muted       #425466
+
+  heading          sohne-var 300/400/425/500/700 · self-hosted
+  body             sohne-var 300/400/425/500 · self-hosted
+  mono             SourceCodePro 300/400/500 · self-hosted
+  logo             wordmark, svg (inline)
+  voice            10.8 words/sentence, grade 9.3, second person
+
+  4 pages · 6.7s · 0 model calls · $0.0000
+
+  Wrote brand.json and brand-card.png in 9.0s
+```
+
+(In a terminal, each color prints with a truecolor swatch.)
+
+The first run downloads Chromium through Playwright (`npx playwright install chromium`). Without an API key you still get colors, fonts, logo and measured voice and visual statistics, because all of that is deterministic. Add a key and two small model calls fill in voice traits, do and don't rules, an on-brand rewrite, and a vision read of the imagery:
+
+```bash
+ANTHROPIC_API_KEY=sk-ant-... npx brandkit stripe.com
+```
+
+`brand-card.png` is a shareable one-page summary:
+
+![Stripe brand card](docs/card-stripe.png)
+
+Other commands:
+
+```bash
+npx brandkit prompt stripe.com --for writing   # a compact block for any agent's context
+npx brandkit check stripe.com -t "Leverage our synergies!" -c "#ff00aa"
+npx brandkit schema > brandkit-1.0.json        # the published JSON Schema
+npx brandkit mcp [--http --port 3333]          # MCP server, stdio or Streamable HTTP
+```
+
+## Use it from Claude, Cursor or any MCP client
+
+**Claude Desktop:** add this to `~/Library/Application Support/Claude/claude_desktop_config.json` on macOS (`%APPDATA%\Claude\claude_desktop_config.json` on Windows), then restart Claude Desktop.
+
+```json
+{
+  "mcpServers": {
+    "brandkit": {
+      "command": "npx",
+      "args": ["-y", "brandkit", "mcp"],
+      "env": { "ANTHROPIC_API_KEY": "sk-ant-..." }
+    }
+  }
+}
+```
+
+**Cursor:** add this to `.cursor/mcp.json` in your project, or `~/.cursor/mcp.json` for every project.
+
+```json
+{
+  "mcpServers": {
+    "brandkit": { "command": "npx", "args": ["-y", "brandkit", "mcp"] }
+  }
+}
+```
+
+> Use `npx -y brandkit mcp`, not `npx brandkit-mcp`. The npm name `brandkit-mcp` belongs to an unrelated project.
+
+To run it from a clone, use `"command": "node"` with `"args": ["/path/to/brandkit/packages/brandkit/dist/mcp/bin.js"]`. The repo includes a test that drives these exact commands through the MCP SDK's stdio client.
+
+| Tool | What it does |
+|---|---|
+| `extract_brand { url }` | The full kit. Sends progress notifications while it works. Takes 10-40s the first time; cached after that. |
+| `get_brand { domain }` | A cached kit, with no fetching. |
+| `brand_prompt { domain, for }` | A few hundred tokens of colors, type and voice rules, written for a model to follow. |
+| `check_on_brand { domain, text?, colors? }` | A 0-100 score with specific fixes, for example *"leverage" sounds off-brand* or *#ff00aa is not in the palette; use the primary #5e6ad2*. |
+
+Every cached kit is also exposed as a `brand://{domain}` resource, and the `on_brand` prompt wraps a task in the brand's rules.
+
+## How it works
+
+```mermaid
+flowchart LR
+  URL[url] --> F{Fetcher}
+  F -->|default| PW[Playwright<br/>home + 2-4 key pages]
+  F -->|optional| FC[Firecrawl]
+  PW --> S[(Site snapshot<br/>computed styles, CSS vars,<br/>@font-face, logo candidates,<br/>copy, screenshot)]
+  FC --> S
+  S --> C[Colors<br/>vote + OKLab cluster<br/>→ roles + WCAG]
+  S --> T[Typography<br/>stacks → families,<br/>weights, scale, source]
+  S --> L[Logo<br/>score candidates,<br/>sanitize SVG, variants]
+  S --> V[Voice<br/>measure in code,<br/>then 1 model call]
+  S --> VI[Visual<br/>measure in code,<br/>then 1 vision call]
+  V & VI -.-> R[ModelRunner<br/>cache · budget · deadline]
+  C & T & L & V & VI --> K[BrandKit JSON<br/>zod-validated, schema 1.0]
+  K --> CLI[CLI + card]
+  K --> MCP[MCP server]
+  K --> WEB[Web app]
+```
+
+1. **Fetch.** Chromium loads the homepage, then picks up to three key pages (about, pricing, product) from the navigation. A collector script runs inside each page and records computed styles for buttons, links, headings, body text, cards, sections and the header. It also collects root CSS custom properties, `@font-face` rules (cross-origin stylesheets are fetched from Node, since the page can't read them), every plausible logo element, the page copy, and a screenshot. Every color is normalised to sRGB hex through a canvas, so `oklch()` and `color(display-p3 …)` come out right.
+2. **Extract, deterministically.** Colors are *voted on*: each use is a signal with a weight (a button fill counts for more than a border; a single-ink logo counts for a lot). Signals get diminishing returns, so forty footer links can't outvote a logo. Votes are clustered in OKLab, and roles come from where each cluster is used. Fonts are resolved from their stacks to real families and matched to their source (Google Fonts, Adobe Fonts, self-hosted, system). Logo candidates are scored on position, link-to-home, naming and shape, then sanitised.
+3. **Judge, sparingly.** Only two things need a model: describing a voice, and reading imagery. Both get pre-measured facts (sentence length, reading grade, person, headline case, vocabulary) and return structured output validated by zod. Every quote the model cites is checked against the site's copy, and quotes that can't be found are dropped.
+4. **Validate.** The result is parsed against the versioned zod schema before anything sees it. The same schema is published as [JSON Schema](packages/brandkit/schema/brandkit-1.0.json).
+
+## Evals
+
+`npm run eval` scores six fields against hand-made gold labels, offline, from recorded snapshots. That keeps it deterministic and free, so it runs on every pull request. CI fails if any field drops below **main's** baseline. The baseline comes from main, so a PR can't pass by editing its own.
+
+The gold labels were made independently of the extractor, from computed styles measured on the live sites and from screenshots, and sometimes accept more than one answer (for example, a monochrome brand's ink and its CTA color). The **held-out set** was labelled the same way, scored once, and is never used for tuning. Its score is the honest estimate for a site brandkit hasn't seen.
+
+| Field | Dev set (20 brands) | Held-out (9 brands) |
+|---|:-:|:-:|
+| Primary color | 65% | 44% |
+| Background | 100% | 100% |
+| Text color | 95% | 89% |
+| Heading font | 90% | 89% |
+| Body font | 85% | 89% |
+| Logo | 80% | 67% |
+| **Overall** | **86%** | **80%** |
+
+<details>
+<summary>Per-brand results</summary>
+
+**Dev set**
+
+| Brand | Primary | Background | Text | Heading font | Body font | Logo |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|
+| stripe.com | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| linear.app | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| vercel.com | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| notion.com | ✗ | ✓ | ✗ | ✓ | ✗ | ✓ |
+| airbnb.com | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ |
+| spotify.com | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| github.com | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| figma.com | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ |
+| slack.com | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| shopify.com | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| supabase.com | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| tailwindcss.com | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ |
+| duolingo.com | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| mailchimp.com | ✗ | ✓ | ✓ | ✗ | ✓ | ✗ |
+| dropbox.com | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ |
+| theverge.com | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ |
+| allbirds.com | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ |
+| firecrawl.dev | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| coinbase.com | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| discord.com | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ |
+
+**Held-out set**
+
+| Brand | Primary | Background | Text | Heading font | Body font | Logo |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|
+| apple.com | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| asana.com | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| canva.com | ✗ | ✓ | ✓ | ✓ | ✗ | ✓ |
+| zapier.com | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ |
+| posthog.com | ✗ | ✓ | ✗ | ✓ | ✓ | ✗ |
+| ramp.com | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| raycast.com | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ |
+| mozilla.org | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| bbc.com | ✗ | ✓ | ✓ | ✓ | ✓ | ✗ |
+
+</details>
+
+**What the numbers say.** Structure is reliable: background, text and fonts score in the high 80s to 100% on both sets. **Primary color is the hard field**: 65% on the dev set and 44% held out. The misses are mostly cases where "the brand color" and "the color the site uses most" disagree. Ramp's yellow appears in a few accents while its UI is black. Canva's purple sits behind a grey interface. Mozilla's green appears only in a hero mark. I stopped tuning on the dev set when the remaining fixes started to look like per-site rules, and the drop to 44% on held-out brands shows that was the right call. The next step is a vision vote on the logo and hero, not more heuristics.
+
+```bash
+npm run eval                 # dev set, from snapshots
+npm run eval -- --holdout    # held-out set
+npm run eval -- --live -v    # re-fetch the live sites and list every miss
+npm run eval:record          # refresh the snapshots
+```
+
+## Cost
+
+The deterministic passes cost nothing. With a model, each extraction makes **two calls**, and the budget is checked *before* each one with a worst-case estimate.
+
+| | Claude Opus 5.5 (default) | Claude Sonnet 5.5 | Claude Haiku 5.5 |
+|---|:-:|:-:|:-:|
+| Voice (about 3.3k input tokens) | ~$0.04 | ~$0.02 | <$0.01 |
+| Visual (1 screenshot) | ~$0.02 | ~$0.01 | <$0.01 |
+| **Per brand, typical** | **~$0.06** | **~$0.03** | **<$0.01** |
+| Re-run on an unchanged site | $0 | $0 | $0 |
+
+The input sizes are measured across the 20 recorded brands (median 3,345 tokens for voice). The per-call output size is an estimate. Responses are cached by a hash of exactly what the model would see, so an unchanged site never pays twice. `--max-usd` (or `BRANDKIT_MAX_USD`, default $0.50) is a hard cap. A pass that would exceed it is skipped and recorded under `meta.skipped`, and the rest of the kit is still returned. Change the model with `BRANDKIT_MODEL`.
+
+## Design decisions
+
+- **Deterministic first.** Anything code can measure, code measures: colors, fonts, the logo, sentence length, reading grade. The model only gets the parts that need judgment, and it receives the measurements as facts. That makes the core reproducible, testable and free, and keeps model calls small.
+- **Evidence on every field.** A brand kit is only useful if you can trust it. Every color records the elements and variables that voted for it. Every font records its stack and source, and every quote links to the page it came from. The web app shows all of it.
+- **Rendered pages, not HTML.** Brand colors live in computed styles, CSS variables and cross-origin stylesheets, not in markup. A real browser is slower than a fetch but gets the answer right.
+- **Partial over nothing.** A global deadline, per-pass budgets and per-page timeouts all degrade gracefully. You get a valid kit with `meta.partial` and `meta.skipped` explaining what's missing.
+- **Pluggable fetchers.** `Fetcher` is one method. Playwright is the default; Firecrawl is included for serverless hosts that can't run a browser; `SnapshotFetcher` replays recorded sites for tests and evals.
+- **A versioned schema.** `schemaVersion: "1.0"`, validated by zod, published as JSON Schema, so other tools can depend on the shape.
+
+## Honest limits
+
+- **Bot-blocked sites.** Some sites refuse headless browsers (nytimes.com returns 403). The Firecrawl adapter is the workaround, but it is **untested against a live Firecrawl account**.
+- **The primary color** is the weakest field (see Evals), especially for monochrome UIs with a brand color used sparingly.
+- **Image-only logos** come back as a URL, not an SVG, and the light/dark guess for them relies on file names and the surrounding background.
+- **Regional redirects.** Sites redirect by IP (stripe.com/in, airbnb.co.in), so the kit reflects the region you run it from.
+- **App shells.** If the homepage is a web app rather than a marketing site (spotify.com opens the web player), you get the app's palette.
+- **Font files** often can't be embedded elsewhere because of CORS or licensing. The web app proxies them for previews only; using them in your product is up to the font's license.
+- **Single-page sites with no about or pricing pages** give the voice pass less to read, and the confidence scores reflect that.
+
+## The web app
+
+`apps/web` is a Next.js app with a gallery of the 20 dev-set brands, and a page per brand that re-themes itself from the kit. It shows colors with their evidence and contrast, type specimens rendered in the brand's own font files, logo variants, voice, and a mock section built only from the tokens. It also has JSON, agent prompt and MCP setup tabs.
+
+```bash
+npm install && npm run build && npm run dev:web    # http://localhost:3000
+```
+
+It deploys to Vercel as is. Serverless functions can't run Chromium, so live extraction there needs `FIRECRAWL_API_KEY`; without it the gallery still works. Extraction is rate-limited per IP and capped at `BRANDKIT_MAX_USD` (default $0.25 there).
+
+## Library
+
+```ts
+import { extractBrand, brandPrompt, checkOnBrand } from "brandkit";
+
+const kit = await extractBrand("linear.app", { maxUsd: 0.1, timeoutMs: 45_000 });
+kit.colors.roles.primary;        // "#5e6ad2"
+kit.typography.fonts[0].family;  // "Inter Variable"
+brandPrompt(kit, { for: "design" });
+```
+
+`brandkit/browser` exports the schema, prompt builder and color math without Node dependencies.
+
+## Development
+
+```bash
+npm install
+npx playwright install chromium
+npm run build && npm test && npm run lint && npm run typecheck
+npm run eval -- --check
+```
+
+The repo is laid out as `packages/brandkit` (core, CLI, MCP server, evals) and `apps/web` (Next.js). Configuration is in [.env.example](.env.example).
+
+## License
+
+MIT

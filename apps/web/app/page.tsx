@@ -133,7 +133,7 @@ export default async function Home() {
               <span className="k">&quot;brandkit&quot;</span>
               {": {\n    "}
               <span className="k">&quot;command&quot;</span>: <span className="s">&quot;npx&quot;</span>,{"\n    "}
-              <span className="k">&quot;args&quot;</span>: [<span className="s">&quot;-y&quot;</span>, <span className="s">&quot;brandkit-mcp&quot;</span>]{"\n  }\n} }"}
+              <span className="k">&quot;args&quot;</span>: [<span className="s">&quot;-y&quot;</span>, <span className="s">&quot;brandkit&quot;</span>, <span className="s">&quot;mcp&quot;</span>]{"\n  }\n} }"}
             </pre>
           </div>
           <div className="how-card">

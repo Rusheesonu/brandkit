@@ -151,14 +151,14 @@ function EvidenceList({ items, label = "Evidence" }: { items: Evidence[]; label?
   );
 }
 
-function Swatch({ color, role, big, bg }: { color: Color | undefined; role: string; big?: boolean; bg: string }) {
+function Swatch({ color, role, big, flat, bg }: { color: Color | undefined; role: string; big?: boolean; flat?: boolean; bg: string }) {
   const [copied, setCopied] = useState(false);
   if (!color) return null;
   const fg = ink(color.hex);
   const vsBg = contrastRatio(color.hex, bg);
   return (
     <button
-      className={`swatch${big ? " big" : ""}${copied ? " is-copied" : ""}`}
+      className={`swatch${big ? " big" : ""}${big && flat ? " flat" : ""}${copied ? " is-copied" : ""}`}
       style={{ background: color.hex, color: fg }}
       onClick={() => {
         void navigator.clipboard?.writeText(color.hex);
@@ -194,7 +194,7 @@ function ColorsBlock({ kit }: { kit: BrandKit }) {
       </div>
       <div className="swatches">
         {roles.map((role, i) => (
-          <Swatch key={role} role={role} color={byHex.get(r[role]!) ?? { hex: r[role]!, role, score: 0, usage: [], confidence: 0.5, evidence: [] }} big={i === 0} bg={r.background ?? "#ffffff"} />
+          <Swatch key={role} role={role} color={byHex.get(r[role]!) ?? { hex: r[role]!, role, score: 0, usage: [], confidence: 0.5, evidence: [] }} big={i === 0} flat={roles.length <= 5} bg={r.background ?? "#ffffff"} />
         ))}
       </div>
       <div className="grid-2" style={{ marginTop: 14 }}>
@@ -723,8 +723,8 @@ function PromptTab({ kit }: { kit: BrandKit }) {
 }
 
 function McpTab({ kit }: { kit: BrandKit }) {
-  const desktop = JSON.stringify({ mcpServers: { brandkit: { command: "npx", args: ["-y", "brandkit-mcp"], env: { ANTHROPIC_API_KEY: "sk-ant-..." } } } }, null, 2);
-  const cursor = JSON.stringify({ mcpServers: { brandkit: { command: "npx", args: ["-y", "brandkit-mcp"] } } }, null, 2);
+  const desktop = JSON.stringify({ mcpServers: { brandkit: { command: "npx", args: ["-y", "brandkit", "mcp"], env: { ANTHROPIC_API_KEY: "sk-ant-..." } } } }, null, 2);
+  const cursor = JSON.stringify({ mcpServers: { brandkit: { command: "npx", args: ["-y", "brandkit", "mcp"] } } }, null, 2);
   const tools = [
     ["extract_brand", `{ "url": "${kit.domain}" }`, "The full kit. 10-40s the first time, cached after."],
     ["get_brand", `{ "domain": "${kit.domain}" }`, "The cached kit, no fetching."],
