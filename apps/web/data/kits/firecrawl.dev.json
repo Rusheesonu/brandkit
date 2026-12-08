@@ -5,7 +5,7 @@
   "name": "Firecrawl",
   "url": "https://www.firecrawl.dev/",
   "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-  "extractedAt": "2026-12-08T14:59:06.608Z",
+  "extractedAt": "2026-12-08T16:46:01.218Z",
   "contentHash": "6209760b9d062d32cb9c5ec16e4115ad",
   "pages": [
     {
@@ -39,15 +39,21 @@
         "hex": "#ff4d00",
         "role": "primary",
         "name": "--alexandria-orange",
-        "score": 103.42,
+        "score": 190.42,
         "usage": [
+          "button background",
           "link text",
           "body text",
-          "logo",
-          "card background"
+          "logo"
         ],
         "confidence": 0.97,
         "evidence": [
+          {
+            "source": "https://www.firecrawl.dev/",
+            "method": "computed-style",
+            "selector": "div.flex.flex-col > div.flex.items-center > a.contents > button.lg-max\\:w-full.\\[\\&\\>span\\]\\:px-6",
+            "detail": "background-color of button \"Start for free\""
+          },
           {
             "source": "https://www.firecrawl.dev/",
             "method": "html",
@@ -65,12 +71,6 @@
             "method": "computed-style",
             "selector": "main.overflow-x-clip > div.banner-root.container > div.banner-pill.p-10",
             "detail": "badge background"
-          },
-          {
-            "source": "https://www.firecrawl.dev/",
-            "method": "computed-style",
-            "selector": "div.w-300.relative > button.w-full.text-left > div.mt-8 > a.inline-flex.items-center",
-            "detail": "color of link \"Learn more\""
           }
         ]
       },
@@ -140,20 +140,20 @@
         "hex": "#ffffff",
         "role": "surface",
         "name": "--accent-white",
-        "score": 63.86,
+        "score": 63.81,
         "usage": [
-          "button text",
           "link text",
-          "card background",
-          "body text"
+          "button text",
+          "button background",
+          "card background"
         ],
         "confidence": 0.97,
         "evidence": [
           {
             "source": "https://www.firecrawl.dev/",
             "method": "computed-style",
-            "selector": "div.flex.flex-col > div.flex.items-center > a.contents > button.lg-max\\:w-full.\\[\\&\\>span\\]\\:px-6",
-            "detail": "color of button \"Start for free\""
+            "selector": "section#alexandria > div.relative.z-\\[1\\] > div.mx-auto.mt-32 > a.inline-flex.h-40",
+            "detail": "background-color of button \"Browse Alexandria\""
           },
           {
             "source": "https://www.firecrawl.dev/",
@@ -178,7 +178,7 @@
         "hex": "#262626",
         "role": "text",
         "name": "--accent-black",
-        "score": 543.69,
+        "score": 539.19,
         "usage": [
           "button text",
           "link text",
@@ -237,30 +237,6 @@
         ]
       },
       {
-        "hex": "#606060",
-        "role": "other",
-        "score": 263.16,
-        "usage": [
-          "link text",
-          "body text"
-        ],
-        "confidence": 0.69,
-        "evidence": [
-          {
-            "source": "https://www.firecrawl.dev/",
-            "method": "computed-style",
-            "selector": "div.lg\\:flex.relative > div.flex-1.min-w-0 > div.flex-1.min-w-0 > a.text-body-medium.group",
-            "detail": "color of link \"Linkedin\""
-          },
-          {
-            "source": "https://www.firecrawl.dev/",
-            "method": "computed-style",
-            "selector": "div.relative.py-88 > div.relative > div > div.section-head-title.max-w-369",
-            "detail": "text color"
-          }
-        ]
-      },
-      {
         "hex": "#ffe6db",
         "role": "other",
         "name": "--border-faint",
@@ -295,6 +271,30 @@
             "source": "https://www.firecrawl.dev/",
             "method": "screenshot",
             "detail": "1.7% of first viewport"
+          }
+        ]
+      },
+      {
+        "hex": "#606060",
+        "role": "other",
+        "score": 86.16,
+        "usage": [
+          "link text",
+          "body text"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://www.firecrawl.dev/",
+            "method": "computed-style",
+            "selector": "div.relative.py-88 > div.relative > div > div.section-head-title.max-w-369",
+            "detail": "text color"
+          },
+          {
+            "source": "https://www.firecrawl.dev/",
+            "method": "computed-style",
+            "selector": "div.lg\\:flex.relative > div.flex-1.min-w-0 > div.flex-1.min-w-0 > a.text-body-medium.group",
+            "detail": "color of link \"Linkedin\""
           }
         ]
       },
@@ -659,7 +659,7 @@
           "kind": "self-hosted",
           "url": "https://www.firecrawl.dev/_next/static/immutable/media/400-s.p.0sbn468ex08t1.woff2"
         },
-        "confidence": 0.86,
+        "confidence": 0.95,
         "evidence": [
           {
             "source": "https://www.firecrawl.dev/",
@@ -916,7 +916,7 @@
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 8,
+    "durationMs": 9,
     "partial": false,
     "skipped": [
       {

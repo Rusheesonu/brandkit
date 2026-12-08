@@ -5,7 +5,7 @@
   "name": "Figma",
   "url": "https://www.figma.com/",
   "description": "Figma is the canvas where design, code, and AI come together. From first idea to shipped product — go from concept to production with your whole team, in one place.",
-  "extractedAt": "2026-12-08T14:59:06.499Z",
+  "extractedAt": "2026-12-08T16:46:01.106Z",
   "contentHash": "d782e56be71549304f8fcb7985d8e486",
   "pages": [
     {
@@ -39,15 +39,21 @@
         "hex": "#000000",
         "role": "primary",
         "name": "--fig-theme-fg",
-        "score": 674.48,
+        "score": 811.23,
         "usage": [
           "body text",
-          "link text",
+          "button background",
           "button text",
-          "heading text"
+          "link text"
         ],
         "confidence": 0.93,
         "evidence": [
+          {
+            "source": "https://www.figma.com/",
+            "method": "computed-style",
+            "selector": "div.fig-o26arq > ul.fig-1i3xy0h > li > a.fig-4rcs94",
+            "detail": "background-color of button \"Get started for free\""
+          },
           {
             "source": "https://www.figma.com/",
             "method": "computed-style",
@@ -65,11 +71,6 @@
             "method": "computed-style",
             "selector": "div#app > div.fig-1d61hkn > div.fig-bnx8r6 > button.fig-1xsbq6c",
             "detail": "color of button \"Allow all cookies\""
-          },
-          {
-            "source": "https://www.figma.com/",
-            "method": "screenshot",
-            "detail": "8.2% of first viewport"
           }
         ]
       },
@@ -77,11 +78,11 @@
         "hex": "#ffffff",
         "role": "background",
         "name": "--global-statsig-overlay",
-        "score": 639.84,
+        "score": 470.04,
         "usage": [
-          "link text",
           "section background",
           "body text",
+          "link text",
           "button text"
         ],
         "confidence": 0.97,
@@ -166,6 +167,23 @@
             "method": "computed-style",
             "selector": "h2#\\35 e8ddabf60eb",
             "detail": "color of h2"
+          }
+        ]
+      },
+      {
+        "hex": "#e2e2e2",
+        "role": "other",
+        "score": 20,
+        "usage": [
+          "button background"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://www.figma.com/solutions/",
+            "method": "computed-style",
+            "selector": "div > ul.fig-zw9gyt > li > a.fig-gdypag",
+            "detail": "background-color of button \"\""
           }
         ]
       },

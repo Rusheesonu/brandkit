@@ -5,7 +5,7 @@
   "name": "Dropbox",
   "url": "https://www.dropbox.com/",
   "description": "Easily store, sync, sign, and share your files from any device. Join over 700 million users who trust Dropbox and start a free trial today.",
-  "extractedAt": "2026-12-08T14:59:06.586Z",
+  "extractedAt": "2026-12-08T16:46:01.195Z",
   "contentHash": "e427b8d023c550ab6b9124261dc5b4a6",
   "pages": [
     {
@@ -44,9 +44,9 @@
         "hex": "#0061fe",
         "role": "primary",
         "name": "--dwg-theme__color__core__accent",
-        "score": 71.77,
+        "score": 141.77,
         "usage": [
-          "button outline",
+          "button background",
           "logo",
           "brand CSS variable",
           "link text"
@@ -55,15 +55,15 @@
         "evidence": [
           {
             "source": "https://www.dropbox.com/",
-            "method": "html",
-            "selector": "div.dwg-box.dwg-display--flex > a.dwg-nav-logo-button.dwg-box > span.dwg-box.dwg-display--flex > svg",
-            "detail": "logo fill"
+            "method": "computed-style",
+            "selector": "nav.dwg-nav.dwg-nav--sticky > div.dwg-box.dwg-display--flex > div.dwg-box.dwg-display--none > a.dwg-button2.dwg-box",
+            "detail": "background-color of button \"Get started\""
           },
           {
             "source": "https://www.dropbox.com/",
-            "method": "computed-style",
-            "selector": "nav.dwg-nav.dwg-nav--sticky > div.dwg-box.dwg-display--flex > div.dwg-box.dwg-display--none > a.dwg-button2.dwg-box",
-            "detail": "border-color of outline button"
+            "method": "html",
+            "selector": "div.dwg-box.dwg-display--flex > a.dwg-nav-logo-button.dwg-box > span.dwg-box.dwg-display--flex > svg",
+            "detail": "logo fill"
           },
           {
             "source": "https://www.dropbox.com/",
@@ -82,12 +82,12 @@
         "hex": "#f7f5f2",
         "role": "background",
         "name": "--DWG__TEMP__color__brand__coconut",
-        "score": 731.2,
+        "score": 530.2,
         "usage": [
-          "link text",
           "body text",
+          "card background",
           "button text",
-          "card background"
+          "link text"
         ],
         "confidence": 0.97,
         "evidence": [
@@ -157,15 +157,21 @@
         "hex": "#1e1919",
         "role": "text",
         "name": "--DWG__TEMP__color__brand__graphite",
-        "score": 575.78,
+        "score": 612.33,
         "usage": [
           "button text",
           "body text",
           "heading text",
-          "brand CSS variable"
+          "button background"
         ],
         "confidence": 0.97,
         "evidence": [
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "computed-style",
+            "selector": "div#root > div > a.skip-to-main-content.dwg-box",
+            "detail": "background-color of button \"Skip to main content\""
+          },
           {
             "source": "https://www.dropbox.com/",
             "method": "computed-style",
@@ -182,12 +188,6 @@
             "method": "computed-style",
             "selector": "button#nav-item-horizontal-0-controller",
             "detail": "color of button \"Products\""
-          },
-          {
-            "source": "https://www.dropbox.com/about",
-            "method": "computed-style",
-            "selector": "main#main-content > div.dwg-hero-l3-plank.dwg-plank-frame",
-            "detail": "section background"
           }
         ]
       },
@@ -309,6 +309,29 @@
         ]
       },
       {
+        "hex": "#3984ff",
+        "role": "other",
+        "name": "--dwg-theme__color__inverse__attention__text",
+        "score": 23.75,
+        "usage": [
+          "button background"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://www.dropbox.com/features",
+            "method": "computed-style",
+            "selector": "div.dwg-flex-grid__cell.dwg-box > div.dwg-box > div.dwg-stack.dwg-stack--v2 > a.dwg-button2.dwg-button2--button-size-large",
+            "detail": "background-color of button \"Compare plans\""
+          },
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "css-variable",
+            "detail": "--dwg-theme__color__inverse__attention__text: #3984ff"
+          }
+        ]
+      },
+      {
         "hex": "#2b2929",
         "role": "other",
         "name": "--DWG__TEMP__color__brand__graphite_200",
@@ -368,29 +391,6 @@
             "source": "https://www.dropbox.com/",
             "method": "css-variable",
             "detail": "--DWG__TEMP__color__brand__graphite_500: #161313"
-          }
-        ]
-      },
-      {
-        "hex": "#3984ff",
-        "role": "other",
-        "name": "--dwg-theme__color__inverse__attention__text",
-        "score": 7.65,
-        "usage": [
-          "button outline"
-        ],
-        "confidence": 0.57,
-        "evidence": [
-          {
-            "source": "https://www.dropbox.com/features",
-            "method": "computed-style",
-            "selector": "div.dwg-flex-grid__cell.dwg-box > div.dwg-box > div.dwg-stack.dwg-stack--v2 > a.dwg-button2.dwg-button2--button-size-large",
-            "detail": "border-color of outline button"
-          },
-          {
-            "source": "https://www.dropbox.com/",
-            "method": "css-variable",
-            "detail": "--dwg-theme__color__inverse__attention__text: #3984ff"
           }
         ]
       },
@@ -721,7 +721,7 @@
           "kind": "self-hosted",
           "url": "https://cfl.dropboxstatic.com/static/metaserver/static/fonts/dig-fonts/atlas_grotesk/AtlasGrotesk-Regular-Web-vflk7bxjs.woff2"
         },
-        "confidence": 0.89,
+        "confidence": 0.93,
         "evidence": [
           {
             "source": "https://www.dropbox.com/",

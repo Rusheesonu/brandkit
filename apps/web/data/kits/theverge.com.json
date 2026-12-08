@@ -5,7 +5,7 @@
   "name": "The Verge",
   "url": "https://www.theverge.com/",
   "description": "The Verge is about technology and how it makes us feel. Founded in 2011, we offer our audience everything from breaking news to reviews to award-winning features and investigations, on our site, in video, and in podcasts.",
-  "extractedAt": "2026-12-08T14:59:06.596Z",
+  "extractedAt": "2026-12-08T16:46:01.206Z",
   "contentHash": "c83f1871f095cd73a38f0bc5040b0ba8",
   "pages": [
     {
@@ -23,7 +23,7 @@
     "roles": {
       "primary": "#5200ff",
       "secondary": "#3cffd0",
-      "accent": "#d6f31f",
+      "accent": null,
       "background": "#ffffff",
       "surface": "#f6f6f6",
       "text": "#131313",
@@ -34,15 +34,21 @@
         "hex": "#5200ff",
         "role": "primary",
         "name": "--coral-comp-coral-primary-color",
-        "score": 240.9,
+        "score": 256.9,
         "usage": [
           "body text",
+          "button background",
           "brand CSS variable",
-          "button text",
-          "button outline"
+          "button text"
         ],
         "confidence": 0.97,
         "evidence": [
+          {
+            "source": "https://www.theverge.com/",
+            "method": "computed-style",
+            "selector": "button#storyStream-tab",
+            "detail": "background-color of button \"LATEST\""
+          },
           {
             "source": "https://www.theverge.com/features",
             "method": "computed-style",
@@ -60,52 +66,37 @@
             "method": "computed-style",
             "selector": "div > div.duet--app._1044qiz1 > a.duet--cta--button._11kb06m2",
             "detail": "border-color of outline button"
-          },
-          {
-            "source": "https://www.theverge.com/",
-            "method": "css-variable",
-            "detail": "--coral-comp-coral-primary-color: #5200ff"
           }
         ]
       },
       {
         "hex": "#3cffd0",
         "role": "secondary",
-        "score": 16.62,
+        "score": 13.37,
         "usage": [
+          "button background",
           "link text",
           "card background"
         ],
-        "confidence": 0.69,
+        "confidence": 0.81,
         "evidence": [
           {
-            "source": "https://www.theverge.com/",
+            "source": "https://www.theverge.com/features",
             "method": "computed-style",
-            "selector": "div._1fwf6sa8 > ul > li > a",
-            "detail": "color of link \"Facebook\""
+            "selector": "div > div > div > button.duet--cta--button._11kb06m1",
+            "detail": "background-color of button \"Follow\""
           },
           {
             "source": "https://www.theverge.com/",
             "method": "computed-style",
             "selector": "div > div._7uluu53 > div._1cnxcye3 > div._1j7g5t30.xhcq400",
             "detail": "card background"
-          }
-        ]
-      },
-      {
-        "hex": "#d6f31f",
-        "role": "accent",
-        "score": 3,
-        "usage": [
-          "button text"
-        ],
-        "confidence": 0.47,
-        "evidence": [
+          },
           {
             "source": "https://www.theverge.com/",
             "method": "computed-style",
-            "selector": "div._81r1jut._81r1ju4 > div._81r1juc > div._81r1juk > button._81r1juo",
-            "detail": "color of button \"PLAY VIDEO\""
+            "selector": "div._1fwf6sa8 > ul > li > a",
+            "detail": "color of link \"Facebook\""
           }
         ]
       },
@@ -113,12 +104,12 @@
         "hex": "#ffffff",
         "role": "background",
         "name": "--coral-sys-color-background",
-        "score": 277.59,
+        "score": 224.19,
         "usage": [
           "section background",
           "link text",
-          "button text",
-          "body text"
+          "body text",
+          "button text"
         ],
         "confidence": 0.97,
         "evidence": [
@@ -136,8 +127,8 @@
           {
             "source": "https://www.theverge.com/",
             "method": "computed-style",
-            "selector": "button#storyStream-tab",
-            "detail": "color of button \"LATEST\""
+            "selector": "div.duet--app._1044qiz1 > aside._1bjmjup0 > div._1bjmjup1 > button._1bjmjup7",
+            "detail": "color of button \"Close\""
           },
           {
             "source": "https://www.theverge.com/",
@@ -174,7 +165,7 @@
         "hex": "#131313",
         "role": "text",
         "name": "--coral-comp-coral-username-color",
-        "score": 644.42,
+        "score": 665.97,
         "usage": [
           "link text",
           "body text",
@@ -183,6 +174,12 @@
         ],
         "confidence": 0.97,
         "evidence": [
+          {
+            "source": "https://www.theverge.com/",
+            "method": "computed-style",
+            "selector": "div > nav > h4 > button",
+            "detail": "background-color of button \"OUR SITES\""
+          },
           {
             "source": "https://www.theverge.com/",
             "method": "computed-style",
@@ -200,12 +197,6 @@
             "method": "computed-style",
             "selector": "section._1ks5mod0 > header._1e7ii3f0 > div._1e7ii3f1 > h2._1e7ii3f2",
             "detail": "color of h2"
-          },
-          {
-            "source": "https://www.theverge.com/",
-            "method": "html",
-            "selector": "ul > div._1c6ljn7t > a._1c6ljn7u > svg",
-            "detail": "logo fill"
           }
         ]
       },
@@ -213,25 +204,25 @@
         "hex": "#4a4a4a",
         "role": "muted",
         "name": "--coral-sys-color-muted",
-        "score": 140.24,
+        "score": 137.84,
         "usage": [
           "body text",
-          "button text",
-          "link text"
+          "link text",
+          "button text"
         ],
         "confidence": 0.81,
         "evidence": [
           {
             "source": "https://www.theverge.com/",
             "method": "computed-style",
-            "selector": "button#follows-tab",
-            "detail": "color of button \"FOLLOWING\""
+            "selector": "div._1bzhflw4 > div._1c6ljn7x > div._152op7n0 > a._152op7n2._971sicd",
+            "detail": "color of link \"SIGN IN\""
           },
           {
             "source": "https://www.theverge.com/",
             "method": "computed-style",
-            "selector": "div._1bzhflw4 > div._1c6ljn7x > div._152op7n0 > a._152op7n2._971sicd",
-            "detail": "color of link \"SIGN IN\""
+            "selector": "button#follows-tab",
+            "detail": "color of button \"FOLLOWING\""
           },
           {
             "source": "https://www.theverge.com/",
@@ -282,15 +273,61 @@
         ]
       },
       {
+        "hex": "#000000",
+        "role": "other",
+        "name": "--coral-sys-global-link-standard-color",
+        "score": 45.45,
+        "usage": [
+          "button background",
+          "body text",
+          "link text",
+          "logo"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://www.theverge.com/",
+            "method": "computed-style",
+            "selector": "div._1y5ugvb1 > div._1ywoyhx1._1ywoyhx0 > div._1ywoyhx4 > button._1ywoyhx5",
+            "detail": "background-color of button \"Allow\""
+          },
+          {
+            "source": "https://www.theverge.com/features",
+            "method": "computed-style",
+            "selector": "div._1bzhflw1._1bzhflw0 > div._1bzhflw4 > div._1bzhflw6._1bzhflw5 > a",
+            "detail": "color of link \"The homepage\""
+          },
+          {
+            "source": "https://www.theverge.com/features",
+            "method": "html",
+            "selector": "div._1bzhflw4 > div._1bzhflw6._1bzhflw5 > a > svg._1bzhflw8",
+            "detail": "logo fill"
+          },
+          {
+            "source": "https://www.theverge.com/",
+            "method": "computed-style",
+            "selector": "div._7uluu53 > div._1cnxcye3 > div._1j7g5t30.xhcq400 > p._1j7g5t32.xhcq402",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
         "hex": "#e9e9e9",
         "role": "other",
         "name": "--coral-sys-color-light",
-        "score": 12.42,
+        "score": 28.42,
         "usage": [
+          "button background",
           "card background"
         ],
-        "confidence": 0.57,
+        "confidence": 0.69,
         "evidence": [
+          {
+            "source": "https://www.theverge.com/",
+            "method": "computed-style",
+            "selector": "button#follows-tab",
+            "detail": "background-color of button \"FOLLOWING\""
+          },
           {
             "source": "https://www.theverge.com/",
             "method": "computed-style",
@@ -328,43 +365,6 @@
         ]
       },
       {
-        "hex": "#000000",
-        "role": "other",
-        "name": "--coral-sys-global-link-standard-color",
-        "score": 5.45,
-        "usage": [
-          "body text",
-          "link text",
-          "logo"
-        ],
-        "confidence": 0.86,
-        "evidence": [
-          {
-            "source": "https://www.theverge.com/features",
-            "method": "computed-style",
-            "selector": "div._1bzhflw1._1bzhflw0 > div._1bzhflw4 > div._1bzhflw6._1bzhflw5 > a",
-            "detail": "color of link \"The homepage\""
-          },
-          {
-            "source": "https://www.theverge.com/features",
-            "method": "html",
-            "selector": "div._1bzhflw4 > div._1bzhflw6._1bzhflw5 > a > svg._1bzhflw8",
-            "detail": "logo fill"
-          },
-          {
-            "source": "https://www.theverge.com/",
-            "method": "computed-style",
-            "selector": "div._7uluu53 > div._1cnxcye3 > div._1j7g5t30.xhcq400 > p._1j7g5t32.xhcq402",
-            "detail": "text color"
-          },
-          {
-            "source": "https://www.theverge.com/",
-            "method": "screenshot",
-            "detail": "0.9% of first viewport"
-          }
-        ]
-      },
-      {
         "hex": "#949494",
         "role": "other",
         "score": 3.1,
@@ -378,6 +378,23 @@
             "method": "computed-style",
             "selector": "div > div > div > p",
             "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#d6f31f",
+        "role": "other",
+        "score": 1.5,
+        "usage": [
+          "button text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://www.theverge.com/",
+            "method": "computed-style",
+            "selector": "div._81r1jut._81r1ju4 > div._81r1juc > div._81r1juk > button._81r1juo",
+            "detail": "color of button \"PLAY VIDEO\""
           }
         ]
       }
@@ -422,14 +439,6 @@
         "aa": true,
         "aaLarge": true,
         "aaa": true
-      },
-      {
-        "foreground": "#d6f31f",
-        "background": "#ffffff",
-        "ratio": 1.26,
-        "aa": false,
-        "aaLarge": false,
-        "aaa": false
       }
     ],
     "cssVariables": [
@@ -518,7 +527,7 @@
           "kind": "self-hosted",
           "url": "https://www.theverge.com/_next/static/media/PolySans_Slim-s.p.2dp7r4etvx_w1.woff2"
         },
-        "confidence": 0.9,
+        "confidence": 0.92,
         "evidence": [
           {
             "source": "https://www.theverge.com/",
@@ -560,7 +569,7 @@
           "kind": "self-hosted",
           "url": "https://www.theverge.com/_next/static/media/PolySans_Slim-s.p.2dp7r4etvx_w1.woff2"
         },
-        "confidence": 0.77,
+        "confidence": 0.81,
         "evidence": [
           {
             "source": "https://www.theverge.com/",

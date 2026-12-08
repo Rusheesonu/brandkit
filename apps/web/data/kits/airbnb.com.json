@@ -5,7 +5,7 @@
   "name": "Airbnb",
   "url": "https://www.airbnb.co.in/?locale=en",
   "description": "Get an Airbnb for every kind of trip → 7 million holiday rentals → 2 million Guest Favourites → 220+ countries and regions worldwide",
-  "extractedAt": "2026-12-08T14:59:06.469Z",
+  "extractedAt": "2026-12-08T16:46:01.078Z",
   "contentHash": "67b717c19eb046fdf8d2ba9b3b17db62",
   "pages": [
     {
@@ -52,12 +52,12 @@
         "hex": "#ffffff",
         "role": "background",
         "name": "--palette-bg-on-banner-action",
-        "score": 82.37,
+        "score": 79.97,
         "usage": [
           "brand CSS variable",
           "section background",
-          "button text",
-          "card background"
+          "card background",
+          "theme-color meta"
         ],
         "confidence": 0.97,
         "evidence": [
@@ -74,14 +74,14 @@
           },
           {
             "source": "https://www.airbnb.co.in/?locale=en",
-            "method": "computed-style",
-            "selector": "div.atm_9s_1txwivl.atm_ar_1bp4okc > div.atm_am_ggq5uc.atm_3f_glywfm_jo46a5 > div.czec8r4.atm_9s_1txwivl > button.atm_npmupv_14b5rvc_10saat9.atm_4s4swg_18xq13z_10saat9",
-            "detail": "color of button \"Got it\""
+            "method": "meta-tag",
+            "detail": "theme-color #ffffff"
           },
           {
             "source": "https://www.airbnb.co.in/?locale=en",
-            "method": "meta-tag",
-            "detail": "theme-color #ffffff"
+            "method": "computed-style",
+            "selector": "div.atm_wq_z68epy.atm_mk_1n9t6rb > div.rzqlnu.atm_9s_1bgihbq > div.rzqlnu.atm_9s_1bgihbq > div.atm_ks_zryt35.atm_kd_glywfm_pfnrn2",
+            "detail": "card background"
           }
         ]
       },
@@ -112,7 +112,7 @@
         "hex": "#222222",
         "role": "text",
         "name": "--palette-text-on-banner-action",
-        "score": 471.06,
+        "score": 428.56,
         "usage": [
           "button text",
           "body text",
@@ -121,6 +121,12 @@
         ],
         "confidence": 0.97,
         "evidence": [
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "computed-style",
+            "selector": "div.atm_9s_1txwivl.atm_ar_1bp4okc > div.atm_am_ggq5uc.atm_3f_glywfm_jo46a5 > div.czec8r4.atm_9s_1txwivl > button.atm_npmupv_14b5rvc_10saat9.atm_4s4swg_18xq13z_10saat9",
+            "detail": "background-color of button \"Got it\""
+          },
           {
             "source": "https://www.airbnb.co.in/?locale=en",
             "method": "computed-style",
@@ -137,12 +143,6 @@
             "source": "https://www.airbnb.co.in/?locale=en",
             "method": "css-variable",
             "detail": "--palette-text-on-banner-action: #222222"
-          },
-          {
-            "source": "https://www.airbnb.co.in/?locale=en",
-            "method": "computed-style",
-            "selector": "a#search-block-tab-ALL",
-            "detail": "color of link \"All All\""
           }
         ]
       },
@@ -185,10 +185,46 @@
         ]
       },
       {
+        "hex": "#f2f2f2",
+        "role": "other",
+        "name": "--palette-bg-primary-disabled",
+        "score": 198.38,
+        "usage": [
+          "button background",
+          "card background",
+          "screenshot"
+        ],
+        "confidence": 0.71,
+        "evidence": [
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "computed-style",
+            "selector": "nav.atm_mk_h2mmj6.atm_9s_1txwivl > div.atm_9s_1txwivl.atm_am_1wugsn5 > div.atm_mk_h2mmj6.atm_9s_1o8liyq > button.atm_npmupv_14b5rvc_10saat9.atm_4s4swg_18xq13z_10saat9",
+            "detail": "background-color of button \"\""
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "screenshot",
+            "detail": "7.8% of first viewport"
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "computed-style",
+            "selector": "div.rzqlnu.atm_9s_1bgihbq > div.rzqlnu.atm_9s_1bgihbq > div.atm_ks_zryt35.atm_kd_glywfm_pfnrn2 > div.atm_9s_1txwivl.atm_ar_1bp4okc",
+            "detail": "card background"
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "css-variable",
+            "detail": "--palette-bg-primary-disabled: #F2F2F2"
+          }
+        ]
+      },
+      {
         "hex": "#c1c1c1",
         "role": "other",
         "name": "--palette-bg-beige-secondary-hover",
-        "score": 53.01,
+        "score": 41.31,
         "usage": [
           "body text",
           "button text"
@@ -254,7 +290,7 @@
         "hex": "#eeeeee",
         "role": "other",
         "name": "--palette-bebe",
-        "score": 29.6,
+        "score": 29.45,
         "usage": [
           "border"
         ],
@@ -329,35 +365,6 @@
             "source": "https://www.airbnb.co.in/?locale=en",
             "method": "css-variable",
             "detail": "--palette-black: #000000"
-          }
-        ]
-      },
-      {
-        "hex": "#f4f2ec",
-        "role": "other",
-        "name": "--palette-bg-fill-disabled",
-        "score": 10.53,
-        "usage": [
-          "card background",
-          "screenshot"
-        ],
-        "confidence": 0.59,
-        "evidence": [
-          {
-            "source": "https://www.airbnb.co.in/?locale=en",
-            "method": "screenshot",
-            "detail": "7.8% of first viewport"
-          },
-          {
-            "source": "https://www.airbnb.co.in/?locale=en",
-            "method": "computed-style",
-            "selector": "div.rzqlnu.atm_9s_1bgihbq > div.rzqlnu.atm_9s_1bgihbq > div.atm_ks_zryt35.atm_kd_glywfm_pfnrn2 > div.atm_9s_1txwivl.atm_ar_1bp4okc",
-            "detail": "card background"
-          },
-          {
-            "source": "https://www.airbnb.co.in/?locale=en",
-            "method": "css-variable",
-            "detail": "--palette-bg-fill-disabled: #F4F2EC"
           }
         ]
       },
@@ -1180,7 +1187,7 @@
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 9,
+    "durationMs": 6,
     "partial": false,
     "skipped": [
       {

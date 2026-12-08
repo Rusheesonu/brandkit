@@ -5,7 +5,7 @@
   "name": "Vercel",
   "url": "https://vercel.com/",
   "description": "The autonomous stack for every app and agent.",
-  "extractedAt": "2026-12-08T14:59:06.439Z",
+  "extractedAt": "2026-12-08T16:46:01.042Z",
   "contentHash": "89be9c58b856a7337dd0ee637ed2b127",
   "pages": [
     {
@@ -34,8 +34,8 @@
       "primary": "#171717",
       "secondary": null,
       "accent": null,
-      "background": "#fafafa",
-      "surface": "#ffffff",
+      "background": "#ffffff",
+      "surface": "#fafafa",
       "text": "#171717",
       "muted": "#4d4d4d"
     },
@@ -44,15 +44,21 @@
         "hex": "#171717",
         "role": "primary",
         "name": "--color-gray-1000",
-        "score": 447.3,
+        "score": 528.8,
         "usage": [
           "body text",
           "heading text",
-          "button text",
+          "button background",
           "link text"
         ],
         "confidence": 0.93,
         "evidence": [
+          {
+            "source": "https://vercel.com/",
+            "method": "computed-style",
+            "selector": "div.ml-auto.flex > div.contents.max-\\[880px\\]\\:hidden > div.contents > a.outline-none.m-0",
+            "detail": "background-color of button \"Sign Up\""
+          },
           {
             "source": "https://vercel.com/",
             "method": "computed-style",
@@ -62,35 +68,68 @@
           {
             "source": "https://vercel.com/",
             "method": "computed-style",
-            "selector": "div.ml-auto.flex > div.contents.max-\\[880px\\]\\:hidden > div.contents > a.outline-none.m-0",
-            "detail": "color of button \"Get a Demo\""
+            "selector": "section.mt-40.\\@md\\:mt-52 > div.\\@container.mt-20 > section.grid.grid-cols-1 > a.cursor-pointer.focus-visible\\:outline-2",
+            "detail": "color of button \"BackendQueueDaemonBackendsRun Python bac\""
           },
           {
             "source": "https://vercel.com/",
             "method": "computed-style",
             "selector": "div.pointer-events-none.z-0 > div.absolute.left-1\\/2 > div.pointer-events-none.absolute > span.col-start-1.row-start-1",
             "detail": "badge text"
+          }
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "role": "background",
+        "name": "--color-background-100",
+        "score": 194.61,
+        "usage": [
+          "button background",
+          "button text",
+          "card background",
+          "body text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://vercel.com/",
+            "method": "computed-style",
+            "selector": "div.ml-auto.flex > div.contents.max-\\[880px\\]\\:hidden > div.contents > a.outline-none.m-0",
+            "detail": "background-color of button \"Get a Demo\""
           },
           {
             "source": "https://vercel.com/",
             "method": "computed-style",
-            "selector": "div.hidden.relative > nav.flex.flex-col > div.relative.group > span.block",
-            "detail": "text color"
+            "selector": "div.ml-auto.flex > div.contents.max-\\[880px\\]\\:hidden > div.contents > a.outline-none.m-0",
+            "detail": "color of button \"Sign Up\""
+          },
+          {
+            "source": "https://vercel.com/pricing",
+            "method": "computed-style",
+            "selector": "div.flex.flex-col > div.overflow-hidden.rounded-xs > div.grid.grid-cols-1 > div.flex.flex-col",
+            "detail": "card background"
+          },
+          {
+            "source": "https://vercel.com/",
+            "method": "computed-style",
+            "selector": "div.absolute.inset-0 > div.size-full.\\[--app-inset\\:48px\\] > div.pointer-events-none.absolute > div.absolute.flex",
+            "detail": "card border"
           }
         ]
       },
       {
         "hex": "#fafafa",
-        "role": "background",
+        "role": "surface",
         "name": "--header-import-flow-background",
-        "score": 121.28,
+        "score": 118.88,
         "usage": [
           "section background",
           "screenshot",
           "card background",
           "theme-color meta"
         ],
-        "confidence": 0.97,
+        "confidence": 0.93,
         "evidence": [
           {
             "source": "https://vercel.com/",
@@ -117,50 +156,13 @@
         ]
       },
       {
-        "hex": "#ffffff",
-        "role": "surface",
-        "name": "--color-background-100",
-        "score": 48.71,
-        "usage": [
-          "button text",
-          "card background",
-          "body text"
-        ],
-        "confidence": 0.81,
-        "evidence": [
-          {
-            "source": "https://vercel.com/",
-            "method": "computed-style",
-            "selector": "div.ml-auto.flex > div.contents.max-\\[880px\\]\\:hidden > div.contents > a.outline-none.m-0",
-            "detail": "color of button \"Sign Up\""
-          },
-          {
-            "source": "https://vercel.com/pricing",
-            "method": "computed-style",
-            "selector": "div.flex.flex-col > div.overflow-hidden.rounded-xs > div.grid.grid-cols-1 > div.flex.flex-col",
-            "detail": "card background"
-          },
-          {
-            "source": "https://vercel.com/",
-            "method": "computed-style",
-            "selector": "div.size-full.\\[--app-inset\\:48px\\] > div.pointer-events-none.absolute > div.absolute.flex > span",
-            "detail": "text color"
-          },
-          {
-            "source": "https://vercel.com/",
-            "method": "css-variable",
-            "detail": "--color-background-100: hsla(0, 0%, 100%, 1)"
-          }
-        ]
-      },
-      {
         "hex": "#4d4d4d",
         "role": "muted",
         "name": "--color-gray-900",
-        "score": 642.62,
+        "score": 346.37,
         "usage": [
-          "link text",
           "body text",
+          "link text",
           "button text"
         ],
         "confidence": 0.81,
@@ -419,32 +421,16 @@
     "contrast": [
       {
         "foreground": "#171717",
-        "background": "#fafafa",
-        "ratio": 17.18,
+        "background": "#ffffff",
+        "ratio": 17.93,
         "aa": true,
         "aaLarge": true,
         "aaa": true
       },
       {
         "foreground": "#4d4d4d",
-        "background": "#fafafa",
-        "ratio": 8.1,
-        "aa": true,
-        "aaLarge": true,
-        "aaa": true
-      },
-      {
-        "foreground": "#fafafa",
-        "background": "#171717",
-        "ratio": 17.18,
-        "aa": true,
-        "aaLarge": true,
-        "aaa": true
-      },
-      {
-        "foreground": "#171717",
         "background": "#ffffff",
-        "ratio": 17.93,
+        "ratio": 8.45,
         "aa": true,
         "aaLarge": true,
         "aaa": true
@@ -453,6 +439,14 @@
         "foreground": "#ffffff",
         "background": "#171717",
         "ratio": 17.93,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#171717",
+        "background": "#fafafa",
+        "ratio": 17.18,
         "aa": true,
         "aaLarge": true,
         "aaa": true
@@ -992,7 +986,7 @@
           "kind": "self-hosted",
           "url": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/media/Geist_Variable-s.p.2wz-lhd5-5z0-.woff2"
         },
-        "confidence": 0.94,
+        "confidence": 0.95,
         "evidence": [
           {
             "source": "https://vercel.com/",

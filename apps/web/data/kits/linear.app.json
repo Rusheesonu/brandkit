@@ -5,7 +5,7 @@
   "name": "Linear",
   "url": "https://linear.app/",
   "description": "Purpose-built for planning and building products with AI agents.",
-  "extractedAt": "2026-12-08T14:59:06.425Z",
+  "extractedAt": "2026-12-08T16:46:01.028Z",
   "contentHash": "9d30758a3da966f3bf98e82b6e1998b7",
   "pages": [
     {
@@ -27,7 +27,7 @@
   "colors": {
     "roles": {
       "primary": "#5e6ad2",
-      "secondary": null,
+      "secondary": "#e4f222",
       "accent": null,
       "background": "#08090a",
       "surface": "#0f1011",
@@ -58,10 +58,27 @@
         ]
       },
       {
+        "hex": "#e4f222",
+        "role": "secondary",
+        "score": 10,
+        "usage": [
+          "button background"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "section#customers > div > a.I_mUeq_root",
+            "detail": "background-color of button \"Our speed is intense and Linear helps us\""
+          }
+        ]
+      },
+      {
         "hex": "#08090a",
         "role": "background",
         "name": "--color-bg-primary",
-        "score": 190.99,
+        "score": 181.24,
         "usage": [
           "section background",
           "screenshot",
@@ -83,14 +100,14 @@
           },
           {
             "source": "https://linear.app/",
-            "method": "computed-style",
-            "selector": "li.TZTsQG_rightSideWrapper > ul.TZTsQG_buttons > li.TZTsQG_buttonItem.TZTsQG_item > a.I_mUeq_root",
-            "detail": "color of button \"Sign up\""
+            "method": "meta-tag",
+            "detail": "theme-color #08090a"
           },
           {
             "source": "https://linear.app/",
-            "method": "meta-tag",
-            "detail": "theme-color #08090a"
+            "method": "computed-style",
+            "selector": "li.TZTsQG_rightSideWrapper > ul.TZTsQG_buttons > li.TZTsQG_buttonItem.TZTsQG_item > a.I_mUeq_root",
+            "detail": "color of button \"Sign up\""
           }
         ]
       },
@@ -134,7 +151,7 @@
         "hex": "#f7f8f8",
         "role": "text",
         "name": "--color-text-primary",
-        "score": 329.85,
+        "score": 325.35,
         "usage": [
           "body text",
           "heading text",
@@ -212,10 +229,10 @@
         "hex": "#8a8f98",
         "role": "other",
         "name": "--color-text-tertiary",
-        "score": 345.52,
+        "score": 240.52,
         "usage": [
-          "link text",
           "body text",
+          "link text",
           "button text",
           "badge"
         ],
@@ -244,43 +261,6 @@
             "method": "computed-style",
             "selector": "div.KFZpfa_panel > div._1uFtza_viewBar > div.ImRUSq_root.ImRUSq_align-center > div._1uFtza_pillButton.KFZpfa_splitButton",
             "detail": "badge text"
-          }
-        ]
-      },
-      {
-        "hex": "#62666d",
-        "role": "other",
-        "name": "--color-text-quaternary",
-        "score": 118.77,
-        "usage": [
-          "body text",
-          "button text",
-          "link text"
-        ],
-        "confidence": 0.81,
-        "evidence": [
-          {
-            "source": "https://linear.app/",
-            "method": "computed-style",
-            "selector": "nav > div.ImRUSq_root.ImRUSq_align-center > div.ImRUSq_root > button",
-            "detail": "color of button \"\""
-          },
-          {
-            "source": "https://linear.app/",
-            "method": "computed-style",
-            "selector": "div > div.hide-laptop > div.Fzcv4W_inset > a.I_mUeq_root",
-            "detail": "color of link \"Privacy\""
-          },
-          {
-            "source": "https://linear.app/",
-            "method": "computed-style",
-            "selector": "div.KFZpfa_activityList > div.KFZpfa_activityListRow > div.KFZpfa_activityText > span",
-            "detail": "text color"
-          },
-          {
-            "source": "https://linear.app/",
-            "method": "css-variable",
-            "detail": "--color-text-quaternary: #62666d"
           }
         ]
       },
@@ -321,12 +301,49 @@
         ]
       },
       {
+        "hex": "#62666d",
+        "role": "other",
+        "name": "--color-text-quaternary",
+        "score": 109.77,
+        "usage": [
+          "body text",
+          "button text",
+          "link text"
+        ],
+        "confidence": 0.81,
+        "evidence": [
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "nav > div.ImRUSq_root.ImRUSq_align-center > div.ImRUSq_root > button",
+            "detail": "color of button \"\""
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "div.KFZpfa_activityList > div.KFZpfa_activityListRow > div.KFZpfa_activityText > span",
+            "detail": "text color"
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "div > div.hide-laptop > div.Fzcv4W_inset > a.I_mUeq_root",
+            "detail": "color of link \"Privacy\""
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "css-variable",
+            "detail": "--color-text-quaternary: #62666d"
+          }
+        ]
+      },
+      {
         "hex": "#e5e5e6",
         "role": "other",
         "name": "--color-button-invert-bg",
-        "score": 29.96,
+        "score": 75.46,
         "usage": [
-          "button outline",
+          "button background",
           "button text",
           "body text"
         ],
@@ -336,7 +353,7 @@
             "source": "https://linear.app/",
             "method": "computed-style",
             "selector": "li.TZTsQG_rightSideWrapper > ul.TZTsQG_buttons > li.TZTsQG_buttonItem.TZTsQG_item > a.I_mUeq_root",
-            "detail": "border-color of outline button"
+            "detail": "background-color of button \"Sign up\""
           },
           {
             "source": "https://linear.app/",
@@ -438,35 +455,6 @@
             "source": "https://linear.app/",
             "method": "css-variable",
             "detail": "--color-accent-hover: #828fff"
-          }
-        ]
-      },
-      {
-        "hex": "#2e2e32",
-        "role": "other",
-        "name": "--sx-1uv3w6h",
-        "score": 8.01,
-        "usage": [
-          "button outline",
-          "screenshot"
-        ],
-        "confidence": 0.57,
-        "evidence": [
-          {
-            "source": "https://linear.app/",
-            "method": "computed-style",
-            "selector": "div.KFZpfa_propertiesColumn > div.KFZpfa_category > div.ImRUSq_root > button._1uFtza_labelButton",
-            "detail": "border-color of outline button"
-          },
-          {
-            "source": "https://linear.app/",
-            "method": "screenshot",
-            "detail": "2.0% of first viewport"
-          },
-          {
-            "source": "https://linear.app/",
-            "method": "css-variable",
-            "detail": "--sx-1uv3w6h: #2c2d32"
           }
         ]
       }
@@ -1065,7 +1053,7 @@
           "kind": "self-hosted",
           "url": "https://static.linear.app/fonts/InterVariable.woff2?v=4.1"
         },
-        "confidence": 0.91,
+        "confidence": 0.95,
         "evidence": [
           {
             "source": "https://linear.app/",

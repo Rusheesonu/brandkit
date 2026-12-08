@@ -5,7 +5,7 @@
   "name": "Mailchimp",
   "url": "https://mailchimp.com/",
   "description": "Utilize real-time user behavior data and artificial intelligence to convert more customers. Easy to use, get started for free!",
-  "extractedAt": "2026-12-08T14:59:06.575Z",
+  "extractedAt": "2026-12-08T16:46:01.183Z",
   "contentHash": "49cdf319dff35ad40f997cb395e6b3de",
   "pages": [
     {
@@ -26,8 +26,8 @@
   ],
   "colors": {
     "roles": {
-      "primary": "#004e56",
-      "secondary": "#ffe01b",
+      "primary": "#ffe01b",
+      "secondary": null,
       "accent": null,
       "background": "#ffffff",
       "surface": "#f5f5f5",
@@ -36,39 +36,22 @@
     },
     "palette": [
       {
-        "hex": "#004e56",
+        "hex": "#ffe01b",
         "role": "primary",
-        "score": 65.25,
+        "name": "--cta-background-color",
+        "score": 115.5,
         "usage": [
-          "link text",
-          "heading text"
+          "button background",
+          "brand CSS variable"
         ],
-        "confidence": 0.69,
+        "confidence": 0.74,
         "evidence": [
           {
             "source": "https://mailchimp.com/",
             "method": "computed-style",
-            "selector": "ul > li > article.spotlightCard.backgroundCoconut > a",
-            "detail": "color of link \"Design with ease\""
+            "selector": "section > ul.holder.globalNavResponsivenessFlagOn > li > a.ctaPrimary.gse_signup_experiment_button",
+            "detail": "background-color of button \"Sign Up\""
           },
-          {
-            "source": "https://mailchimp.com/about/",
-            "method": "computed-style",
-            "selector": "article.recirculation__item.cell > div.recirculation__link > div.recirculation__info > h3.margin--bottom-1",
-            "detail": "color of h3"
-          }
-        ]
-      },
-      {
-        "hex": "#ffe01b",
-        "role": "secondary",
-        "name": "--cta-background-color",
-        "score": 8.5,
-        "usage": [
-          "brand CSS variable"
-        ],
-        "confidence": 0.62,
-        "evidence": [
           {
             "source": "https://mailchimp.com/",
             "method": "css-variable",
@@ -89,7 +72,7 @@
       {
         "hex": "#ffffff",
         "role": "background",
-        "score": 159.59,
+        "score": 158.09,
         "usage": [
           "section background",
           "screenshot",
@@ -194,7 +177,7 @@
         "hex": "#231e15",
         "role": "muted",
         "name": "--cta-stroke-color",
-        "score": 620.56,
+        "score": 602.51,
         "usage": [
           "button text",
           "heading text",
@@ -203,6 +186,12 @@
         ],
         "confidence": 0.97,
         "evidence": [
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "div.module--content.module--content-12of12 > div.flex.flex--wrap > div.margin--bottom-3 > a.ctaPrimary",
+            "detail": "background-color of button \"Start Free Trial\""
+          },
           {
             "source": "https://mailchimp.com/",
             "method": "computed-style",
@@ -220,11 +209,30 @@
             "method": "computed-style",
             "selector": "section#\\36 eQufkjBGpuzG8PZjM1bx4 > div.module--content > div.margin--bottom-6 > h2",
             "detail": "color of h2"
-          },
+          }
+        ]
+      },
+      {
+        "hex": "#004e56",
+        "role": "other",
+        "score": 65.25,
+        "usage": [
+          "link text",
+          "heading text"
+        ],
+        "confidence": 0.69,
+        "evidence": [
           {
             "source": "https://mailchimp.com/",
-            "method": "css-variable",
-            "detail": "--cta-stroke-color: #231e15"
+            "method": "computed-style",
+            "selector": "ul > li > article.spotlightCard.backgroundCoconut > a",
+            "detail": "color of link \"Design with ease\""
+          },
+          {
+            "source": "https://mailchimp.com/about/",
+            "method": "computed-style",
+            "selector": "article.recirculation__item.cell > div.recirculation__link > div.recirculation__info > h3.margin--bottom-1",
+            "detail": "color of h3"
           }
         ]
       },
@@ -438,25 +446,33 @@
         "aaa": true
       },
       {
-        "foreground": "#004e56",
+        "foreground": "#ffe01b",
         "background": "#ffffff",
-        "ratio": 9.44,
-        "aa": true,
-        "aaLarge": true,
-        "aaa": true
+        "ratio": 1.32,
+        "aa": false,
+        "aaLarge": false,
+        "aaa": false
       },
       {
         "foreground": "#ffffff",
-        "background": "#004e56",
-        "ratio": 9.44,
+        "background": "#ffe01b",
+        "ratio": 1.32,
+        "aa": false,
+        "aaLarge": false,
+        "aaa": false
+      },
+      {
+        "foreground": "#000000",
+        "background": "#f5f5f5",
+        "ratio": 19.26,
         "aa": true,
         "aaLarge": true,
         "aaa": true
       },
       {
         "foreground": "#000000",
-        "background": "#f5f5f5",
-        "ratio": 19.26,
+        "background": "#ffe01b",
+        "ratio": 15.93,
         "aa": true,
         "aaLarge": true,
         "aaa": true

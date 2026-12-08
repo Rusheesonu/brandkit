@@ -5,7 +5,7 @@
   "name": "Tailwind CSS",
   "url": "https://tailwindcss.com/",
   "description": "Tailwind CSS is a utility-first CSS framework for rapidly building modern websites without ever leaving your HTML.",
-  "extractedAt": "2026-12-08T14:59:06.568Z",
+  "extractedAt": "2026-12-08T16:46:01.176Z",
   "contentHash": "8423b6821fc3591984946d900b440b0f",
   "pages": [
     {
@@ -16,9 +16,9 @@
   ],
   "colors": {
     "roles": {
-      "primary": "#00bcff",
-      "secondary": null,
-      "accent": null,
+      "primary": "#000000",
+      "secondary": "#00bcff",
+      "accent": "#f6339a",
       "background": "#ffffff",
       "surface": "#cbfbf1",
       "text": "#030712",
@@ -26,8 +26,45 @@
     },
     "palette": [
       {
-        "hex": "#00bcff",
+        "hex": "#000000",
         "role": "primary",
+        "name": "--color-black",
+        "score": 33.95,
+        "usage": [
+          "button background",
+          "button text",
+          "logo"
+        ],
+        "confidence": 0.76,
+        "evidence": [
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div > div.mt-4.sm\\:mt-10 > div.flex.gap-4 > a.z-1.max-sm\\:hidden",
+            "detail": "background-color of button \"Get started\""
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.bg-white.dark\\:bg-gray-950 > div.flex.h-14 > div.flex.items-center > button.inline-flex.items-center",
+            "detail": "color of button \"⌘K\""
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "html",
+            "selector": "div.flex.h-14 > div.flex.items-center > a.shrink-0 > svg.h-5.text-black",
+            "detail": "logo fill"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "css-variable",
+            "detail": "--color-black: #000"
+          }
+        ]
+      },
+      {
+        "hex": "#00bcff",
+        "role": "secondary",
         "name": "--color-sky-400",
         "score": 15.72,
         "usage": [
@@ -62,15 +99,45 @@
         ]
       },
       {
+        "hex": "#f6339a",
+        "role": "accent",
+        "name": "--color-pink-500",
+        "score": 10.79,
+        "usage": [
+          "button background",
+          "body text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.flex.flex-1 > div.grid.grid-cols-1 > div > button.w-full.rounded-lg",
+            "detail": "background-color of button \"Check availability\""
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.grid.gap-24 > div.relative.max-w-full > div.\\32 xl\\:before\\:hidden.\\32 xl\\:after\\:hidden > p.text-pink-500.dark\\:text-pink-400",
+            "detail": "text color"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "css-variable",
+            "detail": "--color-pink-500: lab(56.9303% 76.8162 -8.07021)"
+          }
+        ]
+      },
+      {
         "hex": "#ffffff",
         "role": "background",
         "name": "--color-white",
-        "score": 154.46,
+        "score": 149.06,
         "usage": [
           "card background",
           "section background",
-          "button text",
-          "screenshot"
+          "screenshot",
+          "button text"
         ],
         "confidence": 0.93,
         "evidence": [
@@ -88,14 +155,14 @@
           {
             "source": "https://tailwindcss.com/",
             "method": "computed-style",
-            "selector": "div > div.mt-4.sm\\:mt-10 > div.flex.gap-4 > a.z-1.max-sm\\:hidden",
-            "detail": "color of button \"Get started\""
+            "selector": "div.relative.max-w-full > div.mt-16.relative > div.grid.w-full > div.\\@container.isolate",
+            "detail": "card background"
           },
           {
             "source": "https://tailwindcss.com/",
             "method": "computed-style",
-            "selector": "div.relative.max-w-full > div.mt-16.relative > div.grid.w-full > div.\\@container.isolate",
-            "detail": "card background"
+            "selector": "div.flex.flex-col > div.isolate.flex > div.sticky.top-0 > button.isolate.rounded-sm",
+            "detail": "color of button \"index.html\""
           }
         ]
       },
@@ -103,7 +170,7 @@
         "hex": "#030712",
         "role": "text",
         "name": "--color-gray-950",
-        "score": 158.48,
+        "score": 144.98,
         "usage": [
           "link text",
           "body text",
@@ -333,66 +400,6 @@
         ]
       },
       {
-        "hex": "#364153",
-        "role": "other",
-        "name": "--color-gray-700",
-        "score": 8.11,
-        "usage": [
-          "body text",
-          "link text"
-        ],
-        "confidence": 0.59,
-        "evidence": [
-          {
-            "source": "https://tailwindcss.com/",
-            "method": "computed-style",
-            "selector": "div.px-2.pt-10 > div.mx-auto.flex > div.flex.flex-col > a.hover\\:underline",
-            "detail": "color of link \"Trademark Policy\""
-          },
-          {
-            "source": "https://tailwindcss.com/",
-            "method": "computed-style",
-            "selector": "div.h-112.p-4 > div.-mt-27.-mr-124 > div.flex.flex-col > p.text-lg\\/7.font-medium",
-            "detail": "text color"
-          },
-          {
-            "source": "https://tailwindcss.com/",
-            "method": "css-variable",
-            "detail": "--color-gray-700: lab(27.1134% -.956401 -12.3224)"
-          }
-        ]
-      },
-      {
-        "hex": "#000000",
-        "role": "other",
-        "name": "--color-black",
-        "score": 7.95,
-        "usage": [
-          "button text",
-          "logo"
-        ],
-        "confidence": 0.64,
-        "evidence": [
-          {
-            "source": "https://tailwindcss.com/",
-            "method": "computed-style",
-            "selector": "div.bg-white.dark\\:bg-gray-950 > div.flex.h-14 > div.flex.items-center > button.inline-flex.items-center",
-            "detail": "color of button \"⌘K\""
-          },
-          {
-            "source": "https://tailwindcss.com/",
-            "method": "html",
-            "selector": "div.flex.h-14 > div.flex.items-center > a.shrink-0 > svg.h-5.text-black",
-            "detail": "logo fill"
-          },
-          {
-            "source": "https://tailwindcss.com/",
-            "method": "css-variable",
-            "detail": "--color-black: #000"
-          }
-        ]
-      },
-      {
         "hex": "#cccccc",
         "role": "other",
         "score": 7.56,
@@ -458,20 +465,20 @@
         "aaa": true
       },
       {
-        "foreground": "#00bcff",
+        "foreground": "#000000",
         "background": "#ffffff",
-        "ratio": 2.18,
-        "aa": false,
-        "aaLarge": false,
-        "aaa": false
+        "ratio": 21,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
       },
       {
         "foreground": "#ffffff",
-        "background": "#00bcff",
-        "ratio": 2.18,
-        "aa": false,
-        "aaLarge": false,
-        "aaa": false
+        "background": "#000000",
+        "ratio": 21,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
       },
       {
         "foreground": "#030712",
@@ -482,12 +489,12 @@
         "aaa": true
       },
       {
-        "foreground": "#030712",
-        "background": "#00bcff",
-        "ratio": 9.24,
-        "aa": true,
+        "foreground": "#f6339a",
+        "background": "#ffffff",
+        "ratio": 3.58,
+        "aa": false,
         "aaLarge": true,
-        "aaa": true
+        "aaa": false
       }
     ],
     "cssVariables": [
@@ -1013,8 +1020,46 @@
         ]
       },
       {
-        "family": "plexMono",
+        "family": "inter",
         "role": "body",
+        "weights": [
+          400,
+          500,
+          600,
+          700
+        ],
+        "fallbacks": [
+          "system-ui"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://tailwindcss.com/_next/static/media/InterVariable-s.p.0r27kd5h06n72.woff2"
+        },
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "button#headlessui-menu-button-_R_ualudb_",
+            "detail": "font-family: inter, \"inter Fallback\", system-ui"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.bg-white.dark\\:bg-gray-950 > div.flex.h-14 > div.flex.items-center > button.inline-flex.items-center",
+            "detail": "font-family: inter, \"inter Fallback\", system-ui"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.bg-white.dark\\:bg-gray-950 > div.flex.h-14 > div.flex.items-center > a.text-sm\\/6.text-gray-950",
+            "detail": "font-family: inter, \"inter Fallback\", system-ui"
+          }
+        ]
+      },
+      {
+        "family": "plexMono",
+        "role": "mono",
         "weights": [
           400,
           600
@@ -1026,7 +1071,7 @@
           "kind": "self-hosted",
           "url": "https://tailwindcss.com/_next/static/media/IBMPlexMono_Regular-s.p.182ynbf68e-7x.woff2"
         },
-        "confidence": 0.8,
+        "confidence": 0.95,
         "evidence": [
           {
             "source": "https://tailwindcss.com/",

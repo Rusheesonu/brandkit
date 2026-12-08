@@ -5,7 +5,7 @@
   "name": "Stripe",
   "url": "https://stripe.com/in",
   "description": "Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models and manage money movement.",
-  "extractedAt": "2026-12-08T14:59:06.406Z",
+  "extractedAt": "2026-12-08T16:46:01.010Z",
   "contentHash": "0a0a26a857cd51f818156159d0782d00",
   "pages": [
     {
@@ -32,8 +32,8 @@
   "colors": {
     "roles": {
       "primary": "#533afd",
-      "secondary": "#81b81a",
-      "accent": "#b51145",
+      "secondary": "#00d4ff",
+      "accent": "#81b81a",
       "background": "#ffffff",
       "surface": "#f8fafd",
       "text": "#061b31",
@@ -44,15 +44,21 @@
         "hex": "#533afd",
         "role": "primary",
         "name": "--hds-color-core-brand-600",
-        "score": 386.18,
+        "score": 496.68,
         "usage": [
           "link text",
           "brand CSS variable",
-          "button text",
-          "body text"
+          "button background",
+          "button text"
         ],
         "confidence": 0.97,
         "evidence": [
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "nav#navigation-menu > ul.navigation-buttons > li.hds-navigation-menu__item.navigation-item > a.hds-button.navigation-cta-button",
+            "detail": "background-color of button \"Contact sales\""
+          },
           {
             "source": "https://stripe.com/in",
             "method": "computed-style",
@@ -69,12 +75,6 @@
             "method": "computed-style",
             "selector": "div.columns.columns--auto > div.feature-detail > div > a.hds-link.hds-link--callout",
             "detail": "color of link \"View services\""
-          },
-          {
-            "source": "https://stripe.com/in",
-            "method": "computed-style",
-            "selector": "div.developers-scale-subsection > div > div > h4.hds-heading.hds-heading--xl",
-            "detail": "background gradient stop"
           }
         ]
       },
@@ -82,7 +82,7 @@
         "hex": "#ffffff",
         "role": "background",
         "name": "--hds-color-action-bg-translucent",
-        "score": 465.99,
+        "score": 461.14,
         "usage": [
           "section background",
           "card background",
@@ -103,16 +103,16 @@
             "detail": "66.8% of first viewport"
           },
           {
-            "source": "https://stripe.com/in",
+            "source": "https://stripe.com/in/pricing",
             "method": "computed-style",
-            "selector": "nav#navigation-menu > ul.navigation-buttons > li.hds-navigation-menu__item.navigation-item > a.hds-button.navigation-cta-button",
-            "detail": "border-color of outline button"
+            "selector": "div.Accordion > div.AccordionItem > h3 > button",
+            "detail": "background-color of button \"How are payment fees calculated?\""
           },
           {
             "source": "https://stripe.com/in",
             "method": "computed-style",
             "selector": "nav#navigation-menu > ul.navigation-buttons > li.hds-navigation-menu__item.navigation-item > a.hds-button.navigation-cta-button",
-            "detail": "color of button \"Contact sales\""
+            "detail": "border-color of outline button"
           }
         ]
       },
@@ -198,12 +198,12 @@
         "hex": "#425466",
         "role": "muted",
         "name": "--hds-color-core-neutral-700",
-        "score": 205.96,
+        "score": 199.96,
         "usage": [
           "body text",
           "button text",
-          "link text",
-          "heading text"
+          "heading text",
+          "link text"
         ],
         "confidence": 0.93,
         "evidence": [
@@ -222,14 +222,53 @@
           {
             "source": "https://stripe.com/in/pricing",
             "method": "computed-style",
-            "selector": "li > ul > li > a.Link",
-            "detail": "color of link \"Payments\""
+            "selector": "div.RowLayout > div.Accordion > div.AccordionItem > h3",
+            "detail": "color of h3"
           },
           {
             "source": "https://stripe.com/in/pricing",
             "method": "computed-style",
-            "selector": "div.RowLayout > div.Accordion > div.AccordionItem > h3",
-            "detail": "color of h3"
+            "selector": "div.ColumnLayout > section.Copy.variant--Subsection > footer > div.CtaGroup.CtaGroup--inline",
+            "detail": "badge text"
+          }
+        ]
+      },
+      {
+        "hex": "#0a2540",
+        "role": "other",
+        "name": "--hds-color-core-neutral-900",
+        "score": 311.22,
+        "usage": [
+          "heading text",
+          "body text",
+          "link text",
+          "button text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://stripe.com/in/pricing",
+            "method": "html",
+            "selector": "div > div.SiteHeader__logo > a > svg.UserLogo.variant--",
+            "detail": "logo fill"
+          },
+          {
+            "source": "https://stripe.com/in/pricing",
+            "method": "computed-style",
+            "selector": "div.newsletter-signup__input-group > div > div.newsletter-signup__swap.newsletter-signup__button-slot > button.Button",
+            "detail": "background-color of button \"Continue\""
+          },
+          {
+            "source": "https://stripe.com/in/pricing",
+            "method": "computed-style",
+            "selector": "div.ColumnLayout > section.Copy.variant--Hero > header > h1.Copy__title--wrapBalance",
+            "detail": "color of h1"
+          },
+          {
+            "source": "https://stripe.com/in/pricing",
+            "method": "computed-style",
+            "selector": "nav.SiteHeaderNav > ul.SiteHeaderNav__list > li.SiteHeaderNavItem.SiteHeaderNavItem--refreshed > button.SiteHeaderNavItem__link",
+            "detail": "color of button \"Products\""
           }
         ]
       },
@@ -237,10 +276,10 @@
         "hex": "#50617a",
         "role": "other",
         "name": "--hds-color-action-icon-navigation-soft",
-        "score": 456.48,
+        "score": 265.23,
         "usage": [
-          "link text",
           "body text",
+          "link text",
           "badge",
           "button text"
         ],
@@ -260,53 +299,14 @@
           {
             "source": "https://stripe.com/in",
             "method": "computed-style",
-            "selector": "div.footer-links-section > div.section-row.section-row-gap > div.footer-links-block > a.hds-link.footer-links-block__item",
-            "detail": "color of link \"Pricing\""
-          },
-          {
-            "source": "https://stripe.com/in",
-            "method": "computed-style",
             "selector": "div.section-row.section-row-gap > section.section-row.section-row-gap > header.section-header.section-header--title-span-5 > p.hds-text.hds-text--lg",
             "detail": "text color"
-          }
-        ]
-      },
-      {
-        "hex": "#0a2540",
-        "role": "other",
-        "name": "--hds-color-core-neutral-900",
-        "score": 374.17,
-        "usage": [
-          "heading text",
-          "link text",
-          "body text",
-          "button text"
-        ],
-        "confidence": 0.97,
-        "evidence": [
-          {
-            "source": "https://stripe.com/in/pricing",
-            "method": "html",
-            "selector": "div > div.SiteHeader__logo > a > svg.UserLogo.variant--",
-            "detail": "logo fill"
           },
           {
-            "source": "https://stripe.com/in/pricing",
+            "source": "https://stripe.com/in/about",
             "method": "computed-style",
-            "selector": "div.ColumnLayout > section.Copy.variant--Hero > header > h1.Copy__title--wrapBalance",
-            "detail": "color of h1"
-          },
-          {
-            "source": "https://stripe.com/in/pricing",
-            "method": "computed-style",
-            "selector": "nav.SiteHeaderNav > ul.SiteHeaderNav__list > li.SiteHeaderNavItem.SiteHeaderNavItem--refreshed > button.SiteHeaderNavItem__link",
-            "detail": "color of button \"Products\""
-          },
-          {
-            "source": "https://stripe.com/in/pricing",
-            "method": "computed-style",
-            "selector": "nav.SiteHeaderNav > ul.SiteHeaderNav__list > li.SiteHeaderNavItem.SiteHeaderNavItem--refreshed > a.Link.SiteHeaderNavItem__link",
-            "detail": "color of link \"Pricing\""
+            "selector": "div > div > p.hds-text.hds-text--xl > a.hds-link.hds-link--secondary",
+            "detail": "color of link \"businesses\""
           }
         ]
       },
@@ -314,15 +314,21 @@
         "hex": "#e5edf5",
         "role": "other",
         "name": "--hds-color-core-brand-75",
-        "score": 180.08,
+        "score": 201.08,
         "usage": [
           "card background",
           "border",
-          "button outline",
+          "button background",
           "brand CSS variable"
         ],
         "confidence": 0.97,
         "evidence": [
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "div#customer-URBN > div > div > a.hds-button.customer-story-button",
+            "detail": "background-color of button \"Read the story\""
+          },
           {
             "source": "https://stripe.com/in",
             "method": "css-variable",
@@ -339,19 +345,51 @@
             "method": "computed-style",
             "selector": "div > div > button.modular-solutions-bento-card > div",
             "detail": "card background"
+          }
+        ]
+      },
+      {
+        "hex": "#635bff",
+        "role": "other",
+        "name": "--hds-color-core-brand-500",
+        "score": 122.7,
+        "usage": [
+          "button background",
+          "button text",
+          "brand CSS variable",
+          "link text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://stripe.com/in/pricing",
+            "method": "computed-style",
+            "selector": "div > nav > div > a.CtaButton.variant--Button",
+            "detail": "background-color of button \"Contact sales\""
           },
           {
             "source": "https://stripe.com/in",
+            "method": "css-variable",
+            "detail": "--hds-color-util-action-bg-soft: #665efd"
+          },
+          {
+            "source": "https://stripe.com/in/pricing",
             "method": "computed-style",
-            "selector": "div.book-of-the-week__text > div > div.hds-button-group > a.book-button",
-            "detail": "border-color of outline button"
+            "selector": "div > div > div > a.CtaButton.variant--Link",
+            "detail": "color of button \"Sign in\""
+          },
+          {
+            "source": "https://stripe.com/in/pricing",
+            "method": "computed-style",
+            "selector": "div.SessionsBanner > div.SessionsBanner__card > div > a.Link.SessionsBanner__link",
+            "detail": "color of link \"Register now\""
           }
         ]
       },
       {
         "hex": "#000000",
         "role": "other",
-        "score": 99.04,
+        "score": 94.54,
         "usage": [
           "button text",
           "body text",
@@ -387,77 +425,15 @@
         ]
       },
       {
-        "hex": "#727f96",
-        "role": "other",
-        "score": 95.32,
-        "usage": [
-          "link text",
-          "body text"
-        ],
-        "confidence": 0.59,
-        "evidence": [
-          {
-            "source": "https://stripe.com/in/pricing",
-            "method": "computed-style",
-            "selector": "li > ul > li > a.Link",
-            "detail": "color of link \"English\""
-          },
-          {
-            "source": "https://stripe.com/in/pricing",
-            "method": "computed-style",
-            "selector": "div.RowLayout > div.LegalFooterSection > div > p",
-            "detail": "text color"
-          }
-        ]
-      },
-      {
-        "hex": "#635bff",
-        "role": "other",
-        "name": "--hds-color-core-brand-500",
-        "score": 67.2,
-        "usage": [
-          "button text",
-          "link text",
-          "brand CSS variable",
-          "heading text"
-        ],
-        "confidence": 0.97,
-        "evidence": [
-          {
-            "source": "https://stripe.com/in",
-            "method": "css-variable",
-            "detail": "--hds-color-util-action-bg-soft: #665efd"
-          },
-          {
-            "source": "https://stripe.com/in/pricing",
-            "method": "computed-style",
-            "selector": "div > div > div > a.CtaButton.variant--Link",
-            "detail": "color of button \"Sign in\""
-          },
-          {
-            "source": "https://stripe.com/in/pricing",
-            "method": "computed-style",
-            "selector": "div.SessionsBanner > div.SessionsBanner__card > div > a.Link.SessionsBanner__link",
-            "detail": "color of link \"Register now\""
-          },
-          {
-            "source": "https://stripe.com/in/pricing",
-            "method": "computed-style",
-            "selector": "div.RowLayout > section.Copy.PricingProductsDisplay__copy > header > h2",
-            "detail": "color of h2"
-          }
-        ]
-      },
-      {
         "hex": "#64748d",
         "role": "other",
         "name": "--hds-color-action-icon-navigation-subdued",
-        "score": 53.22,
+        "score": 49.54,
         "usage": [
           "body text",
           "badge",
-          "link text",
-          "brand CSS variable"
+          "brand CSS variable",
+          "link text"
         ],
         "confidence": 0.97,
         "evidence": [
@@ -479,10 +455,10 @@
             "detail": "badge text"
           },
           {
-            "source": "https://stripe.com/in",
+            "source": "https://stripe.com/in/products",
             "method": "computed-style",
-            "selector": "div.newsletter-signup > form.hds-form.newsletter-signup__form > span.hds-text.hds-text--xxs > a.hds-link.hds-link--secondary",
-            "detail": "color of link \"unsubscribe\""
+            "selector": "section.hds-color-mode.section > div.section-container.faq-section-container > div.faq-section-header > h4.hds-heading.hds-heading--md",
+            "detail": "color of h4"
           }
         ]
       },
@@ -512,6 +488,42 @@
             "source": "https://stripe.com/in",
             "method": "css-variable",
             "detail": "--hds-color-action-bg-subduedHover: #b9b9f9"
+          }
+        ]
+      },
+      {
+        "hex": "#e8e9ff",
+        "role": "other",
+        "name": "--hds-color-core-brand-50",
+        "score": 43.66,
+        "usage": [
+          "button background",
+          "brand CSS variable",
+          "card background"
+        ],
+        "confidence": 0.74,
+        "evidence": [
+          {
+            "source": "https://stripe.com/in",
+            "method": "computed-style",
+            "selector": "section.section-row.section-row-gap > section.startups-carousel > div.carousel-nav.startups-carousel__nav > button.hds-ui-button.hds-ui-button--quiet",
+            "detail": "background-color of button \"\""
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "css-variable",
+            "detail": "--hds-color-action-bg-quiet: #e8e9ff"
+          },
+          {
+            "source": "https://stripe.com/in/products",
+            "method": "computed-style",
+            "selector": "div.compact-subscriptions-graphic > div > div > div",
+            "detail": "card background"
+          },
+          {
+            "source": "https://stripe.com/in",
+            "method": "css-variable",
+            "detail": "--hds-color-button-ui-bg: #e8e9ff"
           }
         ]
       },
@@ -596,11 +608,11 @@
         "aaa": true
       },
       {
-        "foreground": "#b51145",
+        "foreground": "#81b81a",
         "background": "#ffffff",
-        "ratio": 6.71,
-        "aa": true,
-        "aaLarge": true,
+        "ratio": 2.39,
+        "aa": false,
+        "aaLarge": false,
         "aaa": false
       }
     ],
@@ -1146,7 +1158,7 @@
           "kind": "self-hosted",
           "url": "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/media/Sohne.cb178166.woff2"
         },
-        "confidence": 0.94,
+        "confidence": 0.95,
         "evidence": [
           {
             "source": "https://stripe.com/in",
@@ -1393,7 +1405,7 @@
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 28,
+    "durationMs": 27,
     "partial": false,
     "skipped": [
       {

@@ -5,7 +5,7 @@
   "name": "Discord",
   "url": "https://discord.com/",
   "description": "Discord is great for playing games and chilling with friends, or even building a worldwide community. Customize your own space to talk, play, and hang out.",
-  "extractedAt": "2026-12-08T14:59:06.632Z",
+  "extractedAt": "2026-12-08T16:46:01.242Z",
   "contentHash": "de0a6bf316691c62571919a89a2229ae",
   "pages": [
     {
@@ -21,7 +21,7 @@
   ],
   "colors": {
     "roles": {
-      "primary": "#19175c",
+      "primary": "#5865f2",
       "secondary": null,
       "accent": null,
       "background": "#1a2081",
@@ -31,37 +31,39 @@
     },
     "palette": [
       {
-        "hex": "#19175c",
+        "hex": "#5865f2",
         "role": "primary",
-        "name": "--brand-gradient-blurple-dark",
-        "score": 12.58,
+        "name": "--brand-gradient-blurple",
+        "score": 26.79,
         "usage": [
+          "button background",
           "brand CSS variable",
-          "screenshot",
-          "card background"
+          "section background"
         ],
         "confidence": 0.86,
         "evidence": [
           {
             "source": "https://discord.com/",
-            "method": "css-variable",
-            "detail": "--brand-gradient-blurple-dark: hsl(241.739 calc(1*60%) 22.549%/1)"
+            "method": "computed-style",
+            "selector": "aside#landing-cta > div.ctaContainer-3mdKC4 > button.button-f2h6uQ.buttonBrand-dbZ-jl",
+            "detail": "background-color of button \"Open Discord in your browser\""
           },
           {
             "source": "https://discord.com/",
-            "method": "screenshot",
-            "detail": "3.4% of first viewport"
+            "method": "css-variable",
+            "detail": "--brand-gradient-blurple: hsl(234.935 calc(1*85.556%) 64.706%/1)"
           },
           {
             "source": "https://discord.com/company",
             "method": "computed-style",
-            "selector": "div.container-944px.is_2026 > div.relative > div.grid-logos.is-new-company > div.number-block.is_2026",
-            "detail": "card background"
+            "selector": "div.padding-global.is_2026 > div.company-hero-wr.is-new > div.company-hero-w.is-new > div.company-hero.is-new",
+            "detail": "section background"
           },
           {
-            "source": "https://discord.com/",
-            "method": "css-variable",
-            "detail": "--checkpoint-friends-gradient-end: hsl(259.481 calc(1*79.381%) 19.02%/1)"
+            "source": "https://discord.com/company",
+            "method": "computed-style",
+            "selector": "div.container-944px.is_2026 > div.max-width-720.is-center > a.relative-anim.w-inline-block > div.new-dark-button.download-new",
+            "detail": "card background"
           }
         ]
       },
@@ -98,11 +100,11 @@
         "hex": "#000000",
         "role": "surface",
         "name": "--black",
-        "score": 39.08,
+        "score": 35.18,
         "usage": [
           "section background",
-          "button text",
-          "body text"
+          "body text",
+          "button text"
         ],
         "confidence": 0.81,
         "evidence": [
@@ -135,15 +137,21 @@
         "hex": "#ffffff",
         "role": "text",
         "name": "--white",
-        "score": 268.77,
+        "score": 252.12,
         "usage": [
-          "link text",
           "heading text",
           "button text",
-          "body text"
+          "body text",
+          "button background"
         ],
         "confidence": 0.97,
         "evidence": [
+          {
+            "source": "https://discord.com/",
+            "method": "computed-style",
+            "selector": "a#login",
+            "detail": "background-color of button \"Log In\""
+          },
           {
             "source": "https://discord.com/company",
             "method": "computed-style",
@@ -161,12 +169,6 @@
             "method": "computed-style",
             "selector": "div#w-dropdown-toggle-0",
             "detail": "color of button \"Discover 3 of 9\""
-          },
-          {
-            "source": "https://discord.com/",
-            "method": "computed-style",
-            "selector": "div.nav_menu_wr > ul.nav_menu > li > a.nav_link",
-            "detail": "color of link \"Download 1 of 9\""
           }
         ]
       },
@@ -216,6 +218,41 @@
         ]
       },
       {
+        "hex": "#19175c",
+        "role": "other",
+        "name": "--brand-gradient-blurple-dark",
+        "score": 12.58,
+        "usage": [
+          "brand CSS variable",
+          "screenshot",
+          "card background"
+        ],
+        "confidence": 0.86,
+        "evidence": [
+          {
+            "source": "https://discord.com/",
+            "method": "css-variable",
+            "detail": "--brand-gradient-blurple-dark: hsl(241.739 calc(1*60%) 22.549%/1)"
+          },
+          {
+            "source": "https://discord.com/",
+            "method": "screenshot",
+            "detail": "3.4% of first viewport"
+          },
+          {
+            "source": "https://discord.com/company",
+            "method": "computed-style",
+            "selector": "div.container-944px.is_2026 > div.relative > div.grid-logos.is-new-company > div.number-block.is_2026",
+            "detail": "card background"
+          },
+          {
+            "source": "https://discord.com/",
+            "method": "css-variable",
+            "detail": "--checkpoint-friends-gradient-end: hsl(259.481 calc(1*79.381%) 19.02%/1)"
+          }
+        ]
+      },
+      {
         "hex": "#ca9ef9",
         "role": "other",
         "name": "--checkpoint-emojis-primary",
@@ -234,41 +271,6 @@
             "source": "https://discord.com/",
             "method": "css-variable",
             "detail": "--illo-purple-30: hsl(269.011 calc(1*88.35%) 79.804%/1)"
-          }
-        ]
-      },
-      {
-        "hex": "#5865f2",
-        "role": "other",
-        "name": "--brand-gradient-blurple",
-        "score": 10.79,
-        "usage": [
-          "brand CSS variable",
-          "section background"
-        ],
-        "confidence": 0.74,
-        "evidence": [
-          {
-            "source": "https://discord.com/",
-            "method": "css-variable",
-            "detail": "--brand-gradient-blurple: hsl(234.935 calc(1*85.556%) 64.706%/1)"
-          },
-          {
-            "source": "https://discord.com/company",
-            "method": "computed-style",
-            "selector": "div.padding-global.is_2026 > div.company-hero-wr.is-new > div.company-hero-w.is-new > div.company-hero.is-new",
-            "detail": "section background"
-          },
-          {
-            "source": "https://discord.com/company",
-            "method": "computed-style",
-            "selector": "div.container-944px.is_2026 > div.max-width-720.is-center > a.relative-anim.w-inline-block > div.new-dark-button.download-new",
-            "detail": "card background"
-          },
-          {
-            "source": "https://discord.com/",
-            "method": "css-variable",
-            "detail": "--blurple: #5865f2"
           }
         ]
       },
@@ -389,31 +391,24 @@
         ]
       },
       {
-        "hex": "#23272a",
+        "hex": "#002920",
         "role": "other",
-        "name": "--not-quite-black",
-        "score": 7.05,
+        "name": "--brand-gradient-green-dark",
+        "score": 6.6,
         "usage": [
-          "button text",
-          "screenshot"
+          "brand CSS variable"
         ],
-        "confidence": 0.69,
+        "confidence": 0.52,
         "evidence": [
           {
             "source": "https://discord.com/",
-            "method": "computed-style",
-            "selector": "aside#landing-cta > div.ctaContainer-3mdKC4 > a.button-f2h6uQ.buttonWhite-2sDOrf",
-            "detail": "color of button \"Download for Mac\""
-          },
-          {
-            "source": "https://discord.com/",
-            "method": "screenshot",
-            "detail": "4.3% of first viewport"
+            "method": "css-variable",
+            "detail": "--brand-gradient-green-dark: hsl(166.829 calc(1*100%) 8.039%/1)"
           },
           {
             "source": "https://discord.com/",
             "method": "css-variable",
-            "detail": "--not-quite-black: #23272a"
+            "detail": "--bg-gradient-forest-1: hsl(124.286 calc(1*25.926%) 10.588%/1)"
           }
         ]
       }
@@ -436,17 +431,17 @@
         "aaa": false
       },
       {
-        "foreground": "#19175c",
+        "foreground": "#5865f2",
         "background": "#1a2081",
-        "ratio": 1.19,
+        "ratio": 2.91,
         "aa": false,
         "aaLarge": false,
         "aaa": false
       },
       {
         "foreground": "#1a2081",
-        "background": "#19175c",
-        "ratio": 1.19,
+        "background": "#5865f2",
+        "ratio": 2.91,
         "aa": false,
         "aaLarge": false,
         "aaa": false
@@ -461,11 +456,11 @@
       },
       {
         "foreground": "#ffffff",
-        "background": "#19175c",
-        "ratio": 15.93,
+        "background": "#5865f2",
+        "ratio": 4.61,
         "aa": true,
         "aaLarge": true,
-        "aaa": true
+        "aaa": false
       }
     ],
     "cssVariables": [

@@ -5,7 +5,7 @@
   "name": "Supabase",
   "url": "https://supabase.com/",
   "description": "Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings. Start for free.",
-  "extractedAt": "2026-12-08T14:59:06.550Z",
+  "extractedAt": "2026-12-08T16:46:01.158Z",
   "contentHash": "e8fcb432285400f4a2afa76f40ff9f60",
   "pages": [
     {
@@ -31,18 +31,208 @@
   ],
   "colors": {
     "roles": {
-      "primary": "#3ecf8e",
+      "primary": "#0e7e4e",
       "secondary": null,
       "accent": null,
-      "background": "#fdfdfd",
+      "background": "#ffffff",
       "surface": null,
       "text": "#030303",
       "muted": "#696969"
     },
     "palette": [
       {
-        "hex": "#3ecf8e",
+        "hex": "#0e7e4e",
         "role": "primary",
+        "name": "--primary",
+        "score": 168.8,
+        "usage": [
+          "button background",
+          "brand CSS variable",
+          "link text",
+          "body text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "div.flex.items-center > div.flex.items-center > div.contents > a.relative.items-center",
+            "detail": "background-color of button \"Start your project\""
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "css-variable",
+            "detail": "--color-brand-1100: #2b825b"
+          },
+          {
+            "source": "https://supabase.com/pricing",
+            "method": "computed-style",
+            "selector": "tbody > tr.bg-surface-100 > td.p-3 > a.underline.text-primary",
+            "detail": "color of link \"Contact Us\""
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "span > figure.absolute.inset-0 > div.absolute.inset-0 > span.ml-1.text-primary",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "role": "background",
+        "name": "--primary-solid-foreground",
+        "score": 698.29,
+        "usage": [
+          "card background",
+          "button background",
+          "section background",
+          "screenshot"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "body",
+            "detail": "page background"
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "screenshot",
+            "detail": "89.7% of first viewport"
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "div.flex.items-center > div.flex.items-center > div.contents > a.relative.items-center",
+            "detail": "background-color of button \"Sign in\""
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "css-variable",
+            "detail": "--primary-solid-foreground: oklch(.99 .00275 157.5)"
+          }
+        ]
+      },
+      {
+        "hex": "#030303",
+        "role": "text",
+        "score": 940.36,
+        "usage": [
+          "body text",
+          "link text",
+          "heading text",
+          "button text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "div.section-container.relative > div.flex.flex-col > div.grid.grid-cols-1 > h1.text-foreground.text-4xl",
+            "detail": "color of h1"
+          },
+          {
+            "source": "https://supabase.com/pricing",
+            "method": "computed-style",
+            "selector": "div.text-center.mt-10 > div.flex.justify-center > a > button.relative.inline-flex",
+            "detail": "background-color of button \"Compare Plans\""
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "button#radix-_R_iqebstalb_-trigger-Product",
+            "detail": "color of button \"Product\""
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "div > div.relative.isolate > div.col-start-1.row-start-1 > a.group.inline-flex",
+            "detail": "color of link \"Supabase Storage: Versioning\""
+          }
+        ]
+      },
+      {
+        "hex": "#696969",
+        "role": "muted",
+        "name": "--code-token-comment",
+        "score": 185.56,
+        "usage": [
+          "body text",
+          "button text",
+          "link text",
+          "heading text"
+        ],
+        "confidence": 0.93,
+        "evidence": [
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "div > div.relative.isolate > button.relative.inline-flex",
+            "detail": "color of button \"\""
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "div.section-container.relative > div.flex.flex-col > div.grid.grid-cols-1 > p.text-foreground-lighter.text-balance",
+            "detail": "text color"
+          },
+          {
+            "source": "https://supabase.com/features",
+            "method": "computed-style",
+            "selector": "h2#feature-tag-filters",
+            "detail": "color of h2"
+          },
+          {
+            "source": "https://supabase.com/pricing",
+            "method": "computed-style",
+            "selector": "div.mx-auto.max-w-3xl > section.flex.justify-center > div.flex.flex-row > a.flex.items-center",
+            "detail": "color of link \"Ask ChatGPT\""
+          }
+        ]
+      },
+      {
+        "hex": "#464646",
+        "role": "other",
+        "score": 155.96,
+        "usage": [
+          "body text",
+          "button text",
+          "link text",
+          "heading text"
+        ],
+        "confidence": 0.93,
+        "evidence": [
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "div.section-container.relative > div.flex.items-center > div.flex.items-center > a.relative.items-center",
+            "detail": "color of link \"116K\""
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "button#user-settings-dropdown",
+            "detail": "color of button \"Toggle theme\""
+          },
+          {
+            "source": "https://supabase.com/pricing",
+            "method": "computed-style",
+            "selector": "div.relative.z-10 > div.mx-auto.max-w-7xl > div.mx-auto.max-w-3xl > p.p.text-lg",
+            "detail": "text color"
+          },
+          {
+            "source": "https://supabase.com/pricing",
+            "method": "computed-style",
+            "selector": "div.flex.flex-col > div.p-4.pb-0 > div.mb-2.flex > h3.text-foreground-light.text-lg",
+            "detail": "color of h3"
+          }
+        ]
+      },
+      {
+        "hex": "#3ecf8e",
+        "role": "other",
         "name": "--color-brand",
         "score": 50.7,
         "usage": [
@@ -75,194 +265,6 @@
             "method": "computed-style",
             "selector": "figure.absolute.inset-0 > div.absolute.will-change-transform > div.w-auto.h-auto > div.w-1\\.5.h-1\\.5",
             "detail": "card background"
-          }
-        ]
-      },
-      {
-        "hex": "#fdfdfd",
-        "role": "background",
-        "name": "--primary-solid-foreground",
-        "score": 496.87,
-        "usage": [
-          "card background",
-          "section background",
-          "button text",
-          "screenshot"
-        ],
-        "confidence": 0.97,
-        "evidence": [
-          {
-            "source": "https://supabase.com/",
-            "method": "computed-style",
-            "selector": "body",
-            "detail": "page background"
-          },
-          {
-            "source": "https://supabase.com/",
-            "method": "screenshot",
-            "detail": "89.7% of first viewport"
-          },
-          {
-            "source": "https://supabase.com/",
-            "method": "computed-style",
-            "selector": "div.flex.items-center > div.flex.items-center > div.contents > a.relative.items-center",
-            "detail": "color of button \"Start your project\""
-          },
-          {
-            "source": "https://supabase.com/",
-            "method": "css-variable",
-            "detail": "--primary-solid-foreground: oklch(.99 .00275 157.5)"
-          }
-        ]
-      },
-      {
-        "hex": "#030303",
-        "role": "text",
-        "score": 1196.36,
-        "usage": [
-          "link text",
-          "body text",
-          "heading text",
-          "button text"
-        ],
-        "confidence": 0.97,
-        "evidence": [
-          {
-            "source": "https://supabase.com/",
-            "method": "computed-style",
-            "selector": "div.section-container.relative > div.flex.flex-col > div.grid.grid-cols-1 > h1.text-foreground.text-4xl",
-            "detail": "color of h1"
-          },
-          {
-            "source": "https://supabase.com/",
-            "method": "computed-style",
-            "selector": "button#radix-_R_iqebstalb_-trigger-Product",
-            "detail": "color of button \"Product\""
-          },
-          {
-            "source": "https://supabase.com/",
-            "method": "computed-style",
-            "selector": "div > div.relative.isolate > div.col-start-1.row-start-1 > a.group.inline-flex",
-            "detail": "color of link \"Supabase Storage: Versioning\""
-          },
-          {
-            "source": "https://supabase.com/",
-            "method": "computed-style",
-            "selector": "div.section-container.relative > div.pt-12.flex > div.flex.gap-2 > button.py-1\\.5.px-3",
-            "detail": "border-color of outline button"
-          }
-        ]
-      },
-      {
-        "hex": "#696969",
-        "role": "muted",
-        "name": "--code-token-comment",
-        "score": 209.26,
-        "usage": [
-          "body text",
-          "link text",
-          "button text",
-          "heading text"
-        ],
-        "confidence": 0.93,
-        "evidence": [
-          {
-            "source": "https://supabase.com/",
-            "method": "computed-style",
-            "selector": "div > div.relative.isolate > button.relative.inline-flex",
-            "detail": "color of button \"\""
-          },
-          {
-            "source": "https://supabase.com/",
-            "method": "computed-style",
-            "selector": "div.section-container.relative > div.flex.flex-col > div.grid.grid-cols-1 > p.text-foreground-lighter.text-balance",
-            "detail": "text color"
-          },
-          {
-            "source": "https://supabase.com/features",
-            "method": "computed-style",
-            "selector": "h2#feature-tag-filters",
-            "detail": "color of h2"
-          },
-          {
-            "source": "https://supabase.com/",
-            "method": "computed-style",
-            "selector": "div.xl\\:grid.xl\\:grid-cols-7 > div.xl\\:col-span-2.flex > div.flex.space-x-5 > a.text-foreground-lighter.hover\\:text-foreground",
-            "detail": "color of link \"Twitter\""
-          }
-        ]
-      },
-      {
-        "hex": "#464646",
-        "role": "other",
-        "score": 157.46,
-        "usage": [
-          "body text",
-          "button text",
-          "link text",
-          "heading text"
-        ],
-        "confidence": 0.93,
-        "evidence": [
-          {
-            "source": "https://supabase.com/",
-            "method": "computed-style",
-            "selector": "div.section-container.relative > div.flex.items-center > div.flex.items-center > a.relative.items-center",
-            "detail": "color of link \"116K\""
-          },
-          {
-            "source": "https://supabase.com/",
-            "method": "computed-style",
-            "selector": "div.grid.grid-cols-1 > div.border.border-border > div.relative.h-\\[440px\\] > a.absolute.bottom-4",
-            "detail": "color of button \"Read docs for React\""
-          },
-          {
-            "source": "https://supabase.com/pricing",
-            "method": "computed-style",
-            "selector": "div.relative.z-10 > div.mx-auto.max-w-7xl > div.mx-auto.max-w-3xl > p.p.text-lg",
-            "detail": "text color"
-          },
-          {
-            "source": "https://supabase.com/pricing",
-            "method": "computed-style",
-            "selector": "div.flex.flex-col > div.p-4.pb-0 > div.mb-2.flex > h3.text-foreground-light.text-lg",
-            "detail": "color of h3"
-          }
-        ]
-      },
-      {
-        "hex": "#0e7e4e",
-        "role": "other",
-        "name": "--primary",
-        "score": 48.56,
-        "usage": [
-          "brand CSS variable",
-          "link text",
-          "body text"
-        ],
-        "confidence": 0.86,
-        "evidence": [
-          {
-            "source": "https://supabase.com/",
-            "method": "css-variable",
-            "detail": "--color-brand-1100: #2b825b"
-          },
-          {
-            "source": "https://supabase.com/",
-            "method": "computed-style",
-            "selector": "div.w-full.py-0\\! > div.section-container.relative > div.flex.flex-col > a.text-primary.hover\\:underline",
-            "detail": "color of link \"More on Security\""
-          },
-          {
-            "source": "https://supabase.com/",
-            "method": "computed-style",
-            "selector": "span > figure.absolute.inset-0 > div.absolute.inset-0 > span.ml-1.text-primary",
-            "detail": "text color"
-          },
-          {
-            "source": "https://supabase.com/",
-            "method": "css-variable",
-            "detail": "--ch-6: hsl(156.5deg 86.5% 26.1%)"
           }
         ]
       },
@@ -325,6 +327,36 @@
         ]
       },
       {
+        "hex": "#000000",
+        "role": "other",
+        "name": "--color-black",
+        "score": 18.68,
+        "usage": [
+          "button background",
+          "card background"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "div.py-24.flex > div.section-container.relative > div.hidden.lg\\:grid > div.text-left.flex",
+            "detail": "background-color of button \"Chatbase Scaled from zero to $10M ARR on\""
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "div.bg-surface-75.border > div.relative > div.flex.items-center > div.absolute.-left-1",
+            "detail": "card background"
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "css-variable",
+            "detail": "--color-black: #000"
+          }
+        ]
+      },
+      {
         "hex": "#122b20",
         "role": "other",
         "name": "--color-brand-1200",
@@ -370,83 +402,22 @@
         ]
       },
       {
-        "hex": "#15593b",
-        "role": "other",
-        "name": "--code-token-constant",
-        "score": 8.92,
-        "usage": [
-          "body text"
-        ],
-        "confidence": 0.47,
-        "evidence": [
-          {
-            "source": "https://supabase.com/",
-            "method": "computed-style",
-            "selector": "pre.shiki.supabase-light > code > span.line > span",
-            "detail": "text color"
-          },
-          {
-            "source": "https://supabase.com/",
-            "method": "css-variable",
-            "detail": "--code-token-constant: #15593b"
-          }
-        ]
-      },
-      {
-        "hex": "#000000",
-        "role": "other",
-        "name": "--color-black",
-        "score": 8.68,
-        "usage": [
-          "card background"
-        ],
-        "confidence": 0.57,
-        "evidence": [
-          {
-            "source": "https://supabase.com/",
-            "method": "computed-style",
-            "selector": "div.bg-surface-75.border > div.relative > div.flex.items-center > div.absolute.-left-1",
-            "detail": "card background"
-          },
-          {
-            "source": "https://supabase.com/",
-            "method": "css-variable",
-            "detail": "--color-black: #000"
-          }
-        ]
-      },
-      {
-        "hex": "#1c1c1c",
-        "role": "other",
-        "name": "--code-highlight-color",
-        "score": 8.15,
-        "usage": [
-          "theme-color meta"
-        ],
-        "confidence": 0.57,
-        "evidence": [
-          {
-            "source": "https://supabase.com/",
-            "method": "meta-tag",
-            "detail": "theme-color #1C1C1C"
-          },
-          {
-            "source": "https://supabase.com/",
-            "method": "css-variable",
-            "detail": "--code-highlight-color: #1c1c1c"
-          }
-        ]
-      },
-      {
-        "hex": "#16b674",
+        "hex": "#19ad6d",
         "role": "other",
         "name": "--color-brand-500",
-        "score": 5.45,
+        "score": 10.83,
         "usage": [
+          "button background",
           "brand CSS variable"
         ],
-        "confidence": 0.62,
+        "confidence": 0.74,
         "evidence": [
+          {
+            "source": "https://supabase.com/pricing",
+            "method": "computed-style",
+            "selector": "button#base-ui-_R_imf4lubstalbH1_",
+            "detail": "background-color of button \"\""
+          },
           {
             "source": "https://supabase.com/",
             "method": "css-variable",
@@ -458,48 +429,80 @@
             "detail": "--chart-1-fill: hsl(155.3deg 78.4% 40%)"
           }
         ]
+      },
+      {
+        "hex": "#0c0f24",
+        "role": "other",
+        "name": "--colors-slate-light-alpha-1000",
+        "score": 10.37,
+        "usage": [
+          "button background"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "div.py-24.flex > div.section-container.relative > div.hidden.lg\\:grid > div.text-left.flex",
+            "detail": "background-color of button \"eXp Realty Empowering 2,000+ employees t\""
+          },
+          {
+            "source": "https://supabase.com/",
+            "method": "css-variable",
+            "detail": "--colors-slate-light-alpha-1000: #00101b82"
+          }
+        ]
+      },
+      {
+        "hex": "#002533",
+        "role": "other",
+        "score": 10,
+        "usage": [
+          "button background"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://supabase.com/",
+            "method": "computed-style",
+            "selector": "div.py-24.flex > div.section-container.relative > div.hidden.lg\\:grid > div.text-left.flex",
+            "detail": "background-color of button \"Phoenix Energy Migrated critical infrast\""
+          }
+        ]
       }
     ],
     "contrast": [
       {
         "foreground": "#030303",
-        "background": "#fdfdfd",
-        "ratio": 20.28,
+        "background": "#ffffff",
+        "ratio": 20.62,
         "aa": true,
         "aaLarge": true,
         "aaa": true
       },
       {
         "foreground": "#696969",
-        "background": "#fdfdfd",
-        "ratio": 5.4,
+        "background": "#ffffff",
+        "ratio": 5.49,
         "aa": true,
         "aaLarge": true,
         "aaa": false
       },
       {
-        "foreground": "#3ecf8e",
-        "background": "#fdfdfd",
-        "ratio": 1.96,
-        "aa": false,
-        "aaLarge": false,
-        "aaa": false
-      },
-      {
-        "foreground": "#fdfdfd",
-        "background": "#3ecf8e",
-        "ratio": 1.96,
-        "aa": false,
-        "aaLarge": false,
-        "aaa": false
-      },
-      {
-        "foreground": "#030303",
-        "background": "#3ecf8e",
-        "ratio": 10.33,
+        "foreground": "#0e7e4e",
+        "background": "#ffffff",
+        "ratio": 5.11,
         "aa": true,
         "aaLarge": true,
-        "aaa": true
+        "aaa": false
+      },
+      {
+        "foreground": "#ffffff",
+        "background": "#0e7e4e",
+        "ratio": 5.11,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": false
       }
     ],
     "cssVariables": [
@@ -1045,7 +1048,7 @@
           "kind": "self-hosted",
           "url": "https://supabase.com/_next/static/media/ba9851c3c22cd980-s.woff2?dpl=dpl_2Bbzaqbj3hog1xH1X2KQg8xmC27d"
         },
-        "confidence": 0.75,
+        "confidence": 0.87,
         "evidence": [
           {
             "source": "https://supabase.com/",

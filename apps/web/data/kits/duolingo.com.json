@@ -5,7 +5,7 @@
   "name": "Duolingo",
   "url": "https://www.duolingo.com/",
   "description": "Free, fun, and effective courses in languages and more. Learn with quick, science-based lessons personalized to you.",
-  "extractedAt": "2026-12-08T14:59:06.570Z",
+  "extractedAt": "2026-12-08T16:46:01.178Z",
   "contentHash": "a8710371b2f71c510de1081131ee246d",
   "pages": [
     {
@@ -16,7 +16,7 @@
   ],
   "colors": {
     "roles": {
-      "primary": "#a5ed6e",
+      "primary": "#58cc02",
       "secondary": "#1cb0f6",
       "accent": "#100f3e",
       "background": "#ffffff",
@@ -26,19 +26,40 @@
     },
     "palette": [
       {
-        "hex": "#a5ed6e",
+        "hex": "#58cc02",
         "role": "primary",
-        "score": 134,
+        "score": 30.24,
         "usage": [
-          "link text"
+          "heading text",
+          "section background",
+          "card background",
+          "body text"
         ],
-        "confidence": 0.47,
+        "confidence": 0.71,
         "evidence": [
           {
             "source": "https://www.duolingo.com/",
             "method": "computed-style",
-            "selector": "div > ul > li > a",
-            "detail": "color of link \"Courses\""
+            "selector": "div#root > div.qO_UG > footer._1nNuk",
+            "detail": "footer background"
+          },
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "section > div._1fSpL > div._3qFL2 > h1._1FmL9",
+            "detail": "color of h1"
+          },
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "section > div._1fSpL > div.dPoY0 > div._1IFT9",
+            "detail": "card background"
+          },
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "div._2Yq-n > h2._3X-2C > span > span",
+            "detail": "text color"
           }
         ]
       },
@@ -179,40 +200,19 @@
         ]
       },
       {
-        "hex": "#58cc02",
+        "hex": "#a5ed6e",
         "role": "other",
-        "score": 30.24,
+        "score": 33.5,
         "usage": [
-          "heading text",
-          "section background",
-          "card background",
-          "body text"
+          "link text"
         ],
-        "confidence": 0.71,
+        "confidence": 0.47,
         "evidence": [
           {
             "source": "https://www.duolingo.com/",
             "method": "computed-style",
-            "selector": "div#root > div.qO_UG > footer._1nNuk",
-            "detail": "footer background"
-          },
-          {
-            "source": "https://www.duolingo.com/",
-            "method": "computed-style",
-            "selector": "section > div._1fSpL > div._3qFL2 > h1._1FmL9",
-            "detail": "color of h1"
-          },
-          {
-            "source": "https://www.duolingo.com/",
-            "method": "computed-style",
-            "selector": "section > div._1fSpL > div.dPoY0 > div._1IFT9",
-            "detail": "card background"
-          },
-          {
-            "source": "https://www.duolingo.com/",
-            "method": "computed-style",
-            "selector": "div._2Yq-n > h2._3X-2C > span > span",
-            "detail": "text color"
+            "selector": "div > ul > li > a",
+            "detail": "color of link \"Courses\""
           }
         ]
       },
@@ -317,17 +317,17 @@
         "aaa": false
       },
       {
-        "foreground": "#a5ed6e",
+        "foreground": "#58cc02",
         "background": "#ffffff",
-        "ratio": 1.41,
+        "ratio": 2.09,
         "aa": false,
         "aaLarge": false,
         "aaa": false
       },
       {
         "foreground": "#ffffff",
-        "background": "#a5ed6e",
-        "ratio": 1.41,
+        "background": "#58cc02",
+        "ratio": 2.09,
         "aa": false,
         "aaLarge": false,
         "aaa": false
@@ -350,11 +350,11 @@
       },
       {
         "foreground": "#3c3c3c",
-        "background": "#a5ed6e",
-        "ratio": 7.85,
+        "background": "#58cc02",
+        "ratio": 5.28,
         "aa": true,
         "aaLarge": true,
-        "aaa": true
+        "aaa": false
       }
     ],
     "cssVariables": []

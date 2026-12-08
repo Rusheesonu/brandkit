@@ -134,6 +134,8 @@ function pageVotes(page: PageSnapshot, pageWeight: number): Vote[] {
     return toHex(flatten(fg, c.alpha, bg));
   };
 
+  // Selectors are truncated to their last few steps, so locate the footer by position too.
+  const footerTop = Math.min(...page.elements.filter((e) => e.kind === "footer").map((e) => e.top));
   for (const el of page.elements) {
     const fold = el.aboveFold ? 1.6 : 1;
     const ev = (detail: string): Omit<Evidence, "source"> => ({ method: "computed-style", selector: el.selector, detail });
@@ -141,7 +143,11 @@ function pageVotes(page: PageSnapshot, pageWeight: number): Vote[] {
     const fg = solid(el, el.color);
     switch (el.kind) {
       case "button": {
-        if (bg && bg !== el.effectiveBackground) {
+        // effectiveBackground starts at the element itself (right for its label's contrast),
+        // so it can't tell a filled button from a bare one. A visible fill (translucent ones
+        // are already flattened by solid()) that isn't the page canvas is a filled button.
+        const filled = !!bg && bg !== page.rootBackground.toLowerCase();
+        if (filled) {
           add(bg, 10 * fold, "button-bg", ev(`background-color of button "${el.text.slice(0, 40)}"`));
           add(fg, 1.5 * fold, "button-text", ev(`color of button "${el.text.slice(0, 40)}"`));
         } else {
@@ -151,7 +157,8 @@ function pageVotes(page: PageSnapshot, pageWeight: number): Vote[] {
         break;
       }
       case "link":
-        add(fg, 2 * fold, "link", ev(`color of link "${el.text.slice(0, 40)}"`));
+        // A footer repeats dozens of links in one muted color; they aren't calls to action.
+        add(fg, (/footer/i.test(el.selector) || el.top >= footerTop ? 0.5 : 2) * fold, "link", ev(`color of link "${el.text.slice(0, 40)}"`));
         break;
       case "heading":
         add(fg, (el.level === 1 ? 5 : el.level === 2 ? 3 : 1.5) * fold, "heading", ev(`color of h${el.level}`));
@@ -350,6 +357,12 @@ function assignRoles(clusters: Cluster[], home: PageSnapshot): Colors["roles"] {
   let primaryC = chromatic[0]?.s && chromatic[0].s >= 4 ? chromatic[0].c : undefined;
   if (!primaryC && buttonFill && sig(buttonFill, "button-bg") >= 8) primaryC = buttonFill;
   if (!primaryC && chromatic[0] && chromatic[0].s >= 2) primaryC = chromatic[0].c;
+  // The site's own main button outranks a color it barely uses: when one fill clearly
+  // dominates the buttons (Notion's black, Letter's ink), that fill is the primary.
+  const fills = (c: Cluster | undefined) => (c ? sig(c, "button-bg") : 0);
+  // Pale gray and white fills are secondary-button styling, not a brand choice.
+  const bold = (c: Cluster) => chroma(c.hex) >= 0.045 || lightness(c.hex) < 0.35;
+  if (primaryC && buttonFill && primaryC !== buttonFill && bold(buttonFill) && fills(buttonFill) >= 24 && fills(buttonFill) >= 3 * Math.max(fills(primaryC), 4)) primaryC = buttonFill;
   // Nothing colorful and no filled buttons: the brand is its ink color.
   if (!primaryC) primaryC = textC;
   // Monochrome brands can share the primary with the text color; that's the truth for them.
@@ -451,3 +464,14 @@ function dedupeBy<T>(xs: T[], key: (x: T) => string): T[] {
 }
 
 const round = (n: number) => Math.round(n * 100) / 100;
+
+/** Why a primary was chosen: the chromatic candidates by brand score, with their signals. For debugging and evals. */
+export function explainPrimary(site: SiteSnapshot, n = 6) {
+  const votes: Vote[] = [];
+  for (const page of site.pages) votes.push(...pageVotes(page, page.kind === "home" ? 1 : 0.5));
+  return cluster(votes)
+    .filter((c) => chroma(c.hex) >= 0.045 || sig(c, "button-bg") > 0)
+    .map((c) => ({ hex: c.hex, brand: round(brandScore(c)), signals: Object.fromEntries([...c.signals].map(([k, v]) => [k, round(v)])) }))
+    .sort((a, b) => b.brand - a.brand)
+    .slice(0, n);
+}

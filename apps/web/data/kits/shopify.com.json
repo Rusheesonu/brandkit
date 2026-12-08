@@ -5,7 +5,7 @@
   "name": "Shopify",
   "url": "https://www.shopify.com/in",
   "description": "Try Shopify free. Build or grow your business fast with AI. Get more than ecommerce software with tools to manage every part of your business.",
-  "extractedAt": "2026-12-08T14:59:06.521Z",
+  "extractedAt": "2026-12-08T16:46:01.130Z",
   "contentHash": "e7c138eb83593c26973dc770047ba2f4",
   "pages": [
     {
@@ -26,7 +26,7 @@
   ],
   "colors": {
     "roles": {
-      "primary": "#000a1e",
+      "primary": "#5433eb",
       "secondary": null,
       "accent": null,
       "background": "#000000",
@@ -36,19 +36,24 @@
     },
     "palette": [
       {
-        "hex": "#000a1e",
+        "hex": "#5433eb",
         "role": "primary",
-        "name": "--color-blue-950",
-        "score": 24.37,
+        "score": 20.5,
         "usage": [
+          "button background",
           "section background",
-          "card background",
           "gradient"
         ],
         "confidence": 0.81,
         "evidence": [
           {
-            "source": "https://www.shopify.com/in",
+            "source": "https://www.shopify.com/in/shop",
+            "method": "computed-style",
+            "selector": "div.max-w-128 > div > div.flex.gap-y-sm > a.inline-block.self-center",
+            "detail": "background-color of button \"Get more customers\""
+          },
+          {
+            "source": "https://www.shopify.com/in/shop",
             "method": "computed-style",
             "selector": "main#main > section.grid.gap-y-2xl",
             "detail": "section background"
@@ -56,19 +61,8 @@
           {
             "source": "https://www.shopify.com/in",
             "method": "computed-style",
-            "selector": "main#main > div",
-            "detail": "card background"
-          },
-          {
-            "source": "https://www.shopify.com/in",
-            "method": "computed-style",
-            "selector": "main#main > section.grid.gap-y-2xl",
+            "selector": "div.container > div.flex.justify-start > div.absolute.w-full > a.grid.place-items-center",
             "detail": "background gradient stop"
-          },
-          {
-            "source": "https://www.shopify.com/in",
-            "method": "css-variable",
-            "detail": "--color-blue-950: #02061d"
           }
         ]
       },
@@ -76,12 +70,12 @@
         "hex": "#000000",
         "role": "background",
         "name": "--color-theme-bg-accent",
-        "score": 210.35,
+        "score": 212.05,
         "usage": [
           "body text",
           "section background",
-          "button text",
-          "brand CSS variable"
+          "brand CSS variable",
+          "button text"
         ],
         "confidence": 0.97,
         "evidence": [
@@ -92,10 +86,10 @@
             "detail": "page background"
           },
           {
-            "source": "https://www.shopify.com/in",
+            "source": "https://www.shopify.com/in/shop",
             "method": "computed-style",
             "selector": "nav.flex.w-full > ul.z-20.lg\\:gap-x-7 > li.leading-\\[0\\].sm\\:max-md\\:min-w-0 > a.inline-block.self-center",
-            "detail": "color of button \"Start for free\""
+            "detail": "background-color of button \"Start for free\""
           },
           {
             "source": "https://www.shopify.com/in",
@@ -152,7 +146,7 @@
         "hex": "#ffffff",
         "role": "text",
         "name": "--color-theme-content-cta-inverse",
-        "score": 368.53,
+        "score": 406.18,
         "usage": [
           "heading text",
           "body text",
@@ -161,6 +155,12 @@
         ],
         "confidence": 0.97,
         "evidence": [
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "nav.flex.w-full > ul.z-20.lg\\:gap-x-7 > li.leading-\\[0\\].sm\\:max-md\\:min-w-0 > a.inline-block.self-center",
+            "detail": "background-color of button \"Start for free\""
+          },
           {
             "source": "https://www.shopify.com/in/pricing",
             "method": "computed-style",
@@ -178,12 +178,6 @@
             "method": "computed-style",
             "selector": "ul#bk-nav-level1-items > li.font-\\[420\\].whitespace-nowrap > a.self-center.overflow-hidden",
             "detail": "color of button \"Fall ’26 Edition\""
-          },
-          {
-            "source": "https://www.shopify.com/in",
-            "method": "computed-style",
-            "selector": "ul#bk-nav-level1-items > li.font-\\[420\\].whitespace-nowrap > a.self-center.overflow-hidden",
-            "detail": "border-color of outline button"
           }
         ]
       },
@@ -191,24 +185,24 @@
         "hex": "#a1a1aa",
         "role": "muted",
         "name": "--color-shade-400",
-        "score": 148.4,
+        "score": 73.4,
         "usage": [
-          "link text",
-          "body text"
+          "body text",
+          "link text"
         ],
         "confidence": 0.69,
         "evidence": [
           {
             "source": "https://www.shopify.com/in",
             "method": "computed-style",
-            "selector": "li > ul.flex.flex-col > li > a.transition-colors.duration-200",
-            "detail": "color of link \"What is Shopify?\""
+            "selector": "ul.relative.flex > li.max-lg\\:w-1\\/2 > a.level3-link.gap-y-1 > p.text-sm.text-pretty",
+            "detail": "text color"
           },
           {
             "source": "https://www.shopify.com/in",
             "method": "computed-style",
-            "selector": "ul.relative.flex > li.max-lg\\:w-1\\/2 > a.level3-link.gap-y-1 > p.text-sm.text-pretty",
-            "detail": "text color"
+            "selector": "li > ul.flex.flex-col > li > a.transition-colors.duration-200",
+            "detail": "color of link \"What is Shopify?\""
           },
           {
             "source": "https://www.shopify.com/in",
@@ -221,15 +215,21 @@
         "hex": "#141a1a",
         "role": "other",
         "name": "--color-cool-gray-900",
-        "score": 66.98,
+        "score": 74.98,
         "usage": [
           "section background",
           "link text",
-          "body text",
-          "card background"
+          "button background",
+          "body text"
         ],
         "confidence": 0.93,
         "evidence": [
+          {
+            "source": "https://www.shopify.com/in/pricing",
+            "method": "computed-style",
+            "selector": "div.container > div.flex.flex-col > div.toggle.flex > button.group\\/toggle.relative",
+            "detail": "background-color of button \"\""
+          },
           {
             "source": "https://www.shopify.com/in",
             "method": "computed-style",
@@ -247,12 +247,43 @@
             "method": "computed-style",
             "selector": "div.relative.\\[grid-area\\:aside\\] > ul.relative.flex > li.max-lg\\:w-1\\/2 > a.level3-link.gap-y-1",
             "detail": "color of link \"Sidekick Your commerce-obsessed AI assis\""
+          }
+        ]
+      },
+      {
+        "hex": "#000a1e",
+        "role": "other",
+        "name": "--color-blue-950",
+        "score": 24.37,
+        "usage": [
+          "section background",
+          "card background",
+          "gradient"
+        ],
+        "confidence": 0.81,
+        "evidence": [
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "main#main > section.grid.gap-y-2xl",
+            "detail": "section background"
           },
           {
-            "source": "https://www.shopify.com/in/pricing",
+            "source": "https://www.shopify.com/in",
             "method": "computed-style",
-            "selector": "div.flex.gap-4 > div.card.flex-1 > div.relative.w-full > div.\\[backface-visibility\\:hidden\\].rounded-\\[16px\\]",
+            "selector": "main#main > div",
             "detail": "card background"
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "main#main > section.grid.gap-y-2xl",
+            "detail": "background gradient stop"
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "css-variable",
+            "detail": "--color-blue-950: #02061d"
           }
         ]
       },
@@ -447,36 +478,6 @@
             "detail": "--color-shade-500: #71717a"
           }
         ]
-      },
-      {
-        "hex": "#99b3ad",
-        "role": "other",
-        "name": "--color-teal-300",
-        "score": 7.82,
-        "usage": [
-          "link text",
-          "body text"
-        ],
-        "confidence": 0.59,
-        "evidence": [
-          {
-            "source": "https://www.shopify.com/in",
-            "method": "computed-style",
-            "selector": "div.col-span-4.xs\\:col-span-4 > div.pb-0 > p.richtext.text-body-base > a",
-            "detail": "color of link \"Shopify Checkout\""
-          },
-          {
-            "source": "https://www.shopify.com/in",
-            "method": "computed-style",
-            "selector": "div.container.grid > div.col-span-4.xs\\:col-span-4 > div.pb-0 > p.richtext.text-body-base",
-            "detail": "text color"
-          },
-          {
-            "source": "https://www.shopify.com/in",
-            "method": "css-variable",
-            "detail": "--color-teal-300: #81b1b6"
-          }
-        ]
       }
     ],
     "contrast": [
@@ -497,19 +498,19 @@
         "aaa": true
       },
       {
-        "foreground": "#000a1e",
+        "foreground": "#5433eb",
         "background": "#000000",
-        "ratio": 1.06,
+        "ratio": 3.05,
         "aa": false,
-        "aaLarge": false,
+        "aaLarge": true,
         "aaa": false
       },
       {
         "foreground": "#000000",
-        "background": "#000a1e",
-        "ratio": 1.06,
+        "background": "#5433eb",
+        "ratio": 3.05,
         "aa": false,
-        "aaLarge": false,
+        "aaLarge": true,
         "aaa": false
       },
       {
@@ -522,11 +523,11 @@
       },
       {
         "foreground": "#ffffff",
-        "background": "#000a1e",
-        "ratio": 19.77,
+        "background": "#5433eb",
+        "ratio": 6.88,
         "aa": true,
         "aaLarge": true,
-        "aaa": true
+        "aaa": false
       }
     ],
     "cssVariables": [
@@ -1313,7 +1314,7 @@
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 12,
+    "durationMs": 13,
     "partial": false,
     "skipped": [
       {

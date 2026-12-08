@@ -5,7 +5,7 @@
   "name": "Coinbase",
   "url": "https://www.coinbase.com/en-in",
   "description": "Coinbase India is a secure online platform for buying, selling, transferring, and storing cryptocurrency.",
-  "extractedAt": "2026-12-08T14:59:06.613Z",
+  "extractedAt": "2026-12-08T16:46:01.223Z",
   "contentHash": "c3824c0b587e6e00808470594f2461be",
   "pages": [
     {
@@ -33,13 +33,20 @@
       {
         "hex": "#0052ff",
         "role": "primary",
-        "score": 35.1,
+        "score": 75.1,
         "usage": [
+          "button background",
           "link text",
           "body text"
         ],
-        "confidence": 0.57,
+        "confidence": 0.69,
         "evidence": [
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "div.flex-ff5rfy6._2-_s3s3vx > div.kLcYPx > div.glYwpe > a.flex-ff5rfy6.fgInverse-f1sdlwjn",
+            "detail": "background-color of button \"Sign up\""
+          },
           {
             "source": "https://www.coinbase.com/en-in/about",
             "method": "computed-style",
@@ -62,11 +69,11 @@
       {
         "hex": "#ffffff",
         "role": "background",
-        "score": 339.72,
+        "score": 313.92,
         "usage": [
           "section background",
-          "button text",
           "body text",
+          "button text",
           "screenshot"
         ],
         "confidence": 0.97,
@@ -85,28 +92,35 @@
           {
             "source": "https://www.coinbase.com/en-in",
             "method": "computed-style",
-            "selector": "div.flex-ff5rfy6._2-_s3s3vx > div.kLcYPx > div.doPhVU > button.flex-ff5rfy6.fgInverse-f1sdlwjn",
-            "detail": "color of button \"󰝊\""
+            "selector": "main > div.CvcBS > section.flex-ff5rfy6.column-c1fk6aoh > div.flex-ff5rfy6.relative-rmdk4io",
+            "detail": "card background"
           },
           {
             "source": "https://www.coinbase.com/en-in",
             "method": "computed-style",
-            "selector": "main > div.CvcBS > section.flex-ff5rfy6.column-c1fk6aoh > div.flex-ff5rfy6.relative-rmdk4io",
-            "detail": "card background"
+            "selector": "div.flex-ff5rfy6._3-_1d2qff5 > div.flex-ff5rfy6._3-_1d2qff5 > div.inline-i1d5xt2g.fg-f1sorag4 > h2.cNzzFV.dzvjyM",
+            "detail": "color of h2"
           }
         ]
       },
       {
         "hex": "#eef0f3",
         "role": "surface",
-        "score": 78.14,
+        "score": 150.14,
         "usage": [
+          "button background",
           "section background",
           "screenshot",
           "card background"
         ],
-        "confidence": 0.81,
+        "confidence": 0.93,
         "evidence": [
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "div.flex-ff5rfy6._2-_s3s3vx > div.kLcYPx > div.doPhVU > button.flex-ff5rfy6.fgInverse-f1sdlwjn",
+            "detail": "background-color of button \"󰝊\""
+          },
           {
             "source": "https://www.coinbase.com/en-in",
             "method": "computed-style",
@@ -129,15 +143,21 @@
       {
         "hex": "#0a0b0d",
         "role": "text",
-        "score": 136.15,
+        "score": 211.65,
         "usage": [
+          "button background",
           "heading text",
           "body text",
-          "button text",
-          "card background"
+          "button text"
         ],
         "confidence": 0.97,
         "evidence": [
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "a#\\36 UVPIRm98N5gbkYXWyH1Jx",
+            "detail": "background-color of button \"See more assets\""
+          },
           {
             "source": "https://www.coinbase.com/en-in",
             "method": "computed-style",
@@ -155,19 +175,13 @@
             "method": "computed-style",
             "selector": "div.flex-ff5rfy6._3-_1d2qff5 > div.block-bvmbflj.width-ws51euf > div.coinbase.dark > div.flex-ff5rfy6.bg-bp7gg31",
             "detail": "card background"
-          },
-          {
-            "source": "https://www.coinbase.com/en-in",
-            "method": "computed-style",
-            "selector": "a#\\34 CxXjrMkEj5xGD1F1UB2c0",
-            "detail": "color of button \"Trade Options\""
           }
         ]
       },
       {
         "hex": "#5b616e",
         "role": "muted",
-        "score": 276.41,
+        "score": 100.91,
         "usage": [
           "link text",
           "body text"
@@ -177,14 +191,14 @@
           {
             "source": "https://www.coinbase.com/en-in",
             "method": "computed-style",
-            "selector": "div.flex-ff5rfy6.column-c1fk6aoh > div.flex-ff5rfy6._1-_4wf66 > div.flex-ff5rfy6 > a.jAlaFt",
-            "detail": "color of link \"About\""
-          },
-          {
-            "source": "https://www.coinbase.com/en-in",
-            "method": "computed-style",
             "selector": "div.flex-ff5rfy6._10-_1pqyx3q > div.flex-ff5rfy6._1-_4wf66 > div.inline-i1d5xt2g.fgMuted-fqraqpo > p.cNzzFV.gpNcsr",
             "detail": "text color"
+          },
+          {
+            "source": "https://www.coinbase.com/en-in/about",
+            "method": "computed-style",
+            "selector": "div.flex-ff5rfy6.column-c1fk6aoh > div.inline-i1d5xt2g.fgMuted-fqraqpo > p.cNzzFV.gpNcsr > a.dmTSem",
+            "detail": "color of link \"assets\""
           }
         ]
       },
@@ -280,6 +294,23 @@
             "source": "https://www.coinbase.com/en-in",
             "method": "screenshot",
             "detail": "4.0% of first viewport"
+          }
+        ]
+      },
+      {
+        "hex": "#282b31",
+        "role": "other",
+        "score": 10,
+        "usage": [
+          "button background"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "div.flex-ff5rfy6.relative-rmdk4io > div.tabContainerCss-tscl7hw > div.iiDdam > button.flex-ff5rfy6.fgInverse-f1sdlwjn",
+            "detail": "background-color of button \"Tradable\""
           }
         ]
       },

@@ -5,7 +5,7 @@
   "name": "Spotify",
   "url": "https://open.spotify.com/",
   "description": null,
-  "extractedAt": "2026-12-08T14:59:06.474Z",
+  "extractedAt": "2026-12-08T16:46:01.083Z",
   "contentHash": "ac703b3ceb450609143b5185805af775",
   "pages": [
     {
@@ -16,8 +16,8 @@
   ],
   "colors": {
     "roles": {
-      "primary": "#9e9eff",
-      "secondary": null,
+      "primary": "#1f1f1f",
+      "secondary": "#9e9eff",
       "accent": null,
       "background": "#121212",
       "surface": "#000000",
@@ -26,8 +26,38 @@
     },
     "palette": [
       {
-        "hex": "#9e9eff",
+        "hex": "#1f1f1f",
         "role": "primary",
+        "score": 34.46,
+        "usage": [
+          "button background",
+          "screenshot",
+          "section background"
+        ],
+        "confidence": 0.59,
+        "evidence": [
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "div#global-nav-bar > div > div > button.P_7PGd3ZjgKMrNC2UMrv.qxmESh112XlM9plvFzlP",
+            "detail": "background-color of button \"\""
+          },
+          {
+            "source": "https://open.spotify.com/",
+            "method": "screenshot",
+            "detail": "3.4% of first viewport"
+          },
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "div.vLMuzMWTawpLFrIvDa9A > div > div > section.EbBfzmYEum9xEhH6q866.jlbuNXVJRJWomniYWlgw",
+            "detail": "section background"
+          }
+        ]
+      },
+      {
+        "hex": "#9e9eff",
+        "role": "secondary",
         "score": 4.8,
         "usage": [
           "button text"
@@ -119,7 +149,7 @@
       {
         "hex": "#ffffff",
         "role": "text",
-        "score": 300.31,
+        "score": 293.41,
         "usage": [
           "button text",
           "link text",
@@ -137,8 +167,8 @@
           {
             "source": "https://open.spotify.com/",
             "method": "computed-style",
-            "selector": "div#global-nav-bar > div > div > button.P_7PGd3ZjgKMrNC2UMrv.qxmESh112XlM9plvFzlP",
-            "detail": "color of button \"\""
+            "selector": "div.yAneh8mS1FolwrgwEr9D > div.RHOh69QjN5IlX80Wm2yx > div.hIHJZaolJfnthomZgD4O > button.encore-text-body-small-bold.encore-internal-color-text-base",
+            "detail": "color of button \"English\""
           },
           {
             "source": "https://open.spotify.com/",
@@ -157,7 +187,7 @@
       {
         "hex": "#b3b3b3",
         "role": "muted",
-        "score": 377.41,
+        "score": 346.51,
         "usage": [
           "button text",
           "link text",
@@ -186,15 +216,21 @@
         ]
       },
       {
-        "hex": "#2a2a2a",
+        "hex": "#292929",
         "role": "other",
-        "score": 6.62,
+        "score": 34.99,
         "usage": [
-          "gradient",
-          "screenshot"
+          "button background",
+          "gradient"
         ],
         "confidence": 0.59,
         "evidence": [
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "div.top-section > div.social-container > div.social-link > a.encore-internal-color-text-base.social-link-button",
+            "detail": "background-color of button \"\""
+          },
           {
             "source": "https://open.spotify.com/",
             "method": "computed-style",
@@ -204,7 +240,7 @@
           {
             "source": "https://open.spotify.com/",
             "method": "screenshot",
-            "detail": "3.4% of first viewport"
+            "detail": "0.5% of first viewport"
           }
         ]
       },
@@ -337,28 +373,6 @@
             "detail": "0.5% of first viewport"
           }
         ]
-      },
-      {
-        "hex": "#777777",
-        "role": "other",
-        "score": 1.43,
-        "usage": [
-          "card background"
-        ],
-        "confidence": 0.47,
-        "evidence": [
-          {
-            "source": "https://open.spotify.com/",
-            "method": "computed-style",
-            "selector": "div.bqrd0cICXSoGyGkKQaJS > div.BkbPmoBnlSxePcoqz0m_.Card > div.tUMQUAjcqP9HiKrGGsPD > div.Xiae2jn2eol8jyVewKUD.tkaaEBl7rCDlFdPtFbTg",
-            "detail": "card background"
-          },
-          {
-            "source": "https://open.spotify.com/",
-            "method": "screenshot",
-            "detail": "0.5% of first viewport"
-          }
-        ]
       }
     ],
     "contrast": [
@@ -379,20 +393,20 @@
         "aaa": true
       },
       {
-        "foreground": "#9e9eff",
+        "foreground": "#1f1f1f",
         "background": "#121212",
-        "ratio": 7.84,
-        "aa": true,
-        "aaLarge": true,
-        "aaa": true
+        "ratio": 1.14,
+        "aa": false,
+        "aaLarge": false,
+        "aaa": false
       },
       {
         "foreground": "#121212",
-        "background": "#9e9eff",
-        "ratio": 7.84,
-        "aa": true,
-        "aaLarge": true,
-        "aaa": true
+        "background": "#1f1f1f",
+        "ratio": 1.14,
+        "aa": false,
+        "aaLarge": false,
+        "aaa": false
       },
       {
         "foreground": "#ffffff",
@@ -404,11 +418,11 @@
       },
       {
         "foreground": "#ffffff",
-        "background": "#9e9eff",
-        "ratio": 2.39,
-        "aa": false,
-        "aaLarge": false,
-        "aaa": false
+        "background": "#1f1f1f",
+        "ratio": 16.48,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
       }
     ],
     "cssVariables": []
@@ -676,7 +690,7 @@
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 3,
+    "durationMs": 4,
     "partial": false,
     "skipped": [
       {

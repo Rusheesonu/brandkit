@@ -9,6 +9,10 @@ import type { Evidence, Font, Typography } from "../schema.js";
 const GENERIC = new Set(["serif", "sans-serif", "monospace", "cursive", "fantasy", "system-ui", "ui-sans-serif", "ui-serif", "ui-monospace", "ui-rounded", "math", "emoji", "fangsong", "inherit", "initial"]);
 const SYSTEM = /^(-apple-system|blinkmacsystemfont|system-ui|segoe ui|roboto|helvetica neue|helvetica|arial|sf pro( display| text)?|\.sfnstext|ubuntu|cantarell|noto sans|oxygen|apple color emoji|segoe ui emoji|times new roman|times|georgia|courier new|courier|menlo|monaco|consolas|sfmono-regular|sf mono|liberation mono|lucida grande|verdana|tahoma)$/i;
 const MONO = /mono|code|courier|consol|menlo|monaco/i;
+/** The OS's UI font or the browser's default: what renders when a site didn't choose. */
+const UNCHOSEN = /^(-apple-system|blinkmacsystemfont|system-ui|segoe ui( variable( display| text)?)?|helvetica neue|helvetica|arial|times new roman|times|\.sfnstext)$/i;
+/** Script and emoji faces sit in stacks to cover other alphabets; they are never the brand face. */
+const LOCALE = /\b(arabic|hebrew|thai|devanagari|bengali|tamil|vietnamese|armenian|georgian|khmer|cjk|jp|kr|sc|tc|hk|emoji|symbols?)\b/i;
 
 /** "__Inter_d65c78" (next/font) -> "Inter"; strips quotes and fallback aliases. */
 export function cleanFamily(raw: string): string {
@@ -35,10 +39,15 @@ export function familyKey(f: string): string {
     .replace(/[^a-z0-9]/g, "");
 }
 
-function primaryFamily(stack: string, declared: Set<string>): string | null {
-  const fams = parseStack(stack);
-  // First family that's declared via @font-face, else the first non-generic one.
-  return fams.find((f) => declared.has(familyKey(f))) ?? fams.find((f) => !GENERIC.has(f.toLowerCase())) ?? fams[0] ?? null;
+function primaryFamily(stack: string, declared: Set<string>): { family: string; unchosen: boolean } | null {
+  const fams = parseStack(stack).filter((f) => !LOCALE.test(f));
+  const named = fams.filter((f) => !GENERIC.has(f.toLowerCase()));
+  // A stack that leads with the OS font renders the OS font, whatever is declared further down.
+  if (named[0] && UNCHOSEN.test(named[0])) return { family: named[0], unchosen: true };
+  if (!named.length && fams.some((f) => /^(system-ui|ui-sans-serif|sans-serif)$/i.test(f))) return { family: "system-ui", unchosen: true };
+  // Otherwise the first family declared via @font-face, else the first named one.
+  const family = named.find((f) => declared.has(familyKey(f))) ?? named[0] ?? fams[0];
+  return family ? { family, unchosen: UNCHOSEN.test(family) } : null;
 }
 
 interface Tally {
@@ -60,11 +69,13 @@ export function extractTypography(site: SiteSnapshot): Typography {
   );
 
   const tally = (role: keyof typeof byRole, el: ElementSample, page: string, w: number) => {
-    const family = primaryFamily(el.fontFamily, declared);
-    if (!family) return;
+    const picked = primaryFamily(el.fontFamily, declared);
+    if (!picked) return;
+    const { family } = picked;
     const key = familyKey(family);
     const t: Tally = byRole[role].get(key) ?? { family, stack: el.fontFamily, weight: 0, weights: new Map(), evidence: [] };
-    t.weight += w;
+    // Unstyled or OS-font text still counts, but a font the site chose outranks it.
+    t.weight += picked.unchosen ? w * 0.25 : w;
     t.weights.set(el.fontWeight, (t.weights.get(el.fontWeight) ?? 0) + w);
     if (t.evidence.length < 3 && !t.evidence.some((e) => e.selector === el.selector)) {
       t.evidence.push({ source: page, method: "computed-style", selector: el.selector, detail: `font-family: ${el.fontFamily.slice(0, 120)}` });
@@ -78,6 +89,8 @@ export function extractTypography(site: SiteSnapshot): Typography {
     if (el.kind === "heading") {
       if (el.level === 1 || el.fontSize >= 44) tally("display", el, page, el.aboveFold ? 3 : 1.5);
       tally("heading", el, page, el.level && el.level <= 3 ? 2 : 1);
+    } else if (isMono) {
+      // Code samples are the mono font's job, not evidence about the body font.
     } else if (el.kind === "text") {
       tally("body", el, page, Math.min(4, 0.3 + el.text.length / 80));
     } else if (el.kind === "link" || el.kind === "button") {

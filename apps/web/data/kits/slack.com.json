@@ -5,7 +5,7 @@
   "name": "Slack",
   "url": "https://slack.com/intl/en-in/",
   "description": "Boost productivity and save time with Slack‌ – ‌the AI work platform for managing projects, automating workflows and connecting teams securely. Start working smarter today.",
-  "extractedAt": "2026-12-08T14:59:06.508Z",
+  "extractedAt": "2026-12-08T16:46:01.117Z",
   "contentHash": "d683a6f8c4f02005c49d4f19e5908815",
   "pages": [
     {
@@ -31,7 +31,7 @@
   ],
   "colors": {
     "roles": {
-      "primary": "#481a54",
+      "primary": "#730394",
       "secondary": "#0b5cab",
       "accent": null,
       "background": "#ffffff",
@@ -41,34 +41,34 @@
     },
     "palette": [
       {
-        "hex": "#481a54",
+        "hex": "#730394",
         "role": "primary",
-        "name": "--article-theme-primary",
-        "score": 48,
+        "score": 184.02,
         "usage": [
-          "section background",
+          "button background",
           "button text",
-          "brand CSS variable",
+          "badge",
           "gradient"
         ],
-        "confidence": 0.97,
+        "confidence": 0.93,
         "evidence": [
           {
             "source": "https://slack.com/intl/en-in/",
             "method": "computed-style",
-            "selector": "main#main > section.o-section.o-section--feature",
-            "detail": "section background"
-          },
-          {
-            "source": "https://slack.com/intl/en-in/",
-            "method": "css-variable",
-            "detail": "--article-theme-primary: #481a54"
+            "selector": "div.c-nav__row.o-nav--primary > nav.c-nav__list.templates_layout > div.c-nav--signed-out > a.c-button.v--primary",
+            "detail": "background-color of button \"GET STARTED\""
           },
           {
             "source": "https://slack.com/intl/en-in/",
             "method": "computed-style",
-            "selector": "section.c-billboard.asset-text-carousel > div.o-content-container > div.c-billboard__icon.asset-text-carousel__text > button.c-billboard__icon-text",
-            "detail": "color of button \"Close deals\""
+            "selector": "div.c-nav__row.o-nav--primary > nav.c-nav__list.templates_layout > div.c-nav--signed-out > a.c-button.v--secondary",
+            "detail": "color of button \"REQUEST A DEMO\""
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "nav.c-switcher-nav > div.c-switcher-nav-item.asset-text-carousel__text > button > span.c-switcher-nav-item__new-badge",
+            "detail": "badge text"
           },
           {
             "source": "https://slack.com/intl/en-in/",
@@ -82,7 +82,7 @@
         "hex": "#0b5cab",
         "role": "secondary",
         "name": "--sidebar-highlight-color",
-        "score": 28.37,
+        "score": 24.62,
         "usage": [
           "link text"
         ],
@@ -105,7 +105,7 @@
         "hex": "#ffffff",
         "role": "background",
         "name": "--article-theme-secondary",
-        "score": 176.53,
+        "score": 156.13,
         "usage": [
           "section background",
           "button text",
@@ -128,14 +128,14 @@
           {
             "source": "https://slack.com/intl/en-in/",
             "method": "computed-style",
-            "selector": "div.c-nav__row.o-nav--primary > nav.c-nav__list.templates_layout > div.c-nav--signed-out > a.c-button.v--primary",
-            "detail": "color of button \"GET STARTED\""
+            "selector": "main#main > section.o-section.o-section--feature > div.o-content-container > h2.c-dark-ai-headline",
+            "detail": "color of h2"
           },
           {
             "source": "https://slack.com/intl/en-in/",
             "method": "computed-style",
-            "selector": "main#main > section.o-section.o-section--feature > div.o-content-container > h2.c-dark-ai-headline",
-            "detail": "color of h2"
+            "selector": "main#main > section.o-section.c-cta > div.o-content-container > a.c-button.v--secondary",
+            "detail": "color of button \"REQUEST A DEMO\""
           }
         ]
       },
@@ -173,7 +173,7 @@
         "hex": "#000000",
         "role": "text",
         "name": "--attachment-color",
-        "score": 422.64,
+        "score": 419.64,
         "usage": [
           "body text",
           "button text",
@@ -249,7 +249,7 @@
       {
         "hex": "#5c5c5c",
         "role": "other",
-        "score": 411.04,
+        "score": 133.54,
         "usage": [
           "link text",
           "button text",
@@ -267,12 +267,6 @@
           {
             "source": "https://slack.com/intl/en-in/",
             "method": "computed-style",
-            "selector": "li#link_watch_demo_exp_footer > a",
-            "detail": "color of link \"Watch demo\""
-          },
-          {
-            "source": "https://slack.com/intl/en-in/",
-            "method": "computed-style",
             "selector": "footer.c-nav.c-nav--expanded-footer > div > small.c-nav__legal-text",
             "detail": "text color"
           },
@@ -281,44 +275,50 @@
             "method": "computed-style",
             "selector": "div.o-block-grid.v--four > a.s-card.s-card--tall > header.s-card-copy > span.s-card-copy_eyebrow",
             "detail": "badge text"
-          }
-        ]
-      },
-      {
-        "hex": "#730394",
-        "role": "other",
-        "score": 48.02,
-        "usage": [
-          "button text",
-          "badge",
-          "gradient",
-          "body text"
-        ],
-        "confidence": 0.93,
-        "evidence": [
-          {
-            "source": "https://slack.com/intl/en-in/",
-            "method": "computed-style",
-            "selector": "div.c-nav__row.o-nav--primary > nav.c-nav__list.templates_layout > div.c-nav--signed-out > a.c-button.v--secondary",
-            "detail": "color of button \"REQUEST A DEMO\""
           },
           {
             "source": "https://slack.com/intl/en-in/",
             "method": "computed-style",
-            "selector": "nav.c-switcher-nav > div.c-switcher-nav-item.asset-text-carousel__text > button > span.c-switcher-nav-item__new-badge",
-            "detail": "badge text"
+            "selector": "li#link_watch_demo_exp_footer > a",
+            "detail": "color of link \"Watch demo\""
+          }
+        ]
+      },
+      {
+        "hex": "#481a54",
+        "role": "other",
+        "name": "--article-theme-primary",
+        "score": 48,
+        "usage": [
+          "section background",
+          "button text",
+          "brand CSS variable",
+          "gradient"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "main#main > section.o-section.o-section--feature",
+            "detail": "section background"
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "css-variable",
+            "detail": "--article-theme-primary: #481a54"
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "section.c-billboard.asset-text-carousel > div.o-content-container > div.c-billboard__icon.asset-text-carousel__text > button.c-billboard__icon-text",
+            "detail": "color of button \"Close deals\""
           },
           {
             "source": "https://slack.com/intl/en-in/",
             "method": "computed-style",
             "selector": "div > div > div > div",
             "detail": "background gradient stop"
-          },
-          {
-            "source": "https://slack.com/intl/en-in/pricing",
-            "method": "computed-style",
-            "selector": "div > div.u-margin-top--small.ai_feature > div.ai_feature > span.u-margin-bottom--flush",
-            "detail": "text color"
           }
         ]
       },
@@ -464,17 +464,17 @@
         "aaa": true
       },
       {
-        "foreground": "#481a54",
+        "foreground": "#730394",
         "background": "#ffffff",
-        "ratio": 13.54,
+        "ratio": 9.68,
         "aa": true,
         "aaLarge": true,
         "aaa": true
       },
       {
         "foreground": "#ffffff",
-        "background": "#481a54",
-        "ratio": 13.54,
+        "background": "#730394",
+        "ratio": 9.68,
         "aa": true,
         "aaLarge": true,
         "aaa": true
@@ -764,7 +764,7 @@
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 9,
+    "durationMs": 11,
     "partial": false,
     "skipped": [
       {
