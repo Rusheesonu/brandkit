@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /**
  * brandkit-mcp: the MCP server entry point for Claude Desktop, Cursor and friends.
+ * In client configs use `npx -y brandkit mcp`: the npm name "brandkit-mcp" belongs to another project.
  *   brandkit-mcp              stdio
  *   brandkit-mcp --http 3333  Streamable HTTP at http://localhost:3333/mcp
  */

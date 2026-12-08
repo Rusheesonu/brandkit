@@ -34,7 +34,7 @@ program
   .option("-o, --out <dir>", "output directory", ".")
   .option("--no-card", "skip the brand card image")
   .option("--no-llm", "deterministic only: no model calls for voice and visual style")
-  .option("--max-usd <n>", "cap on model spend for this run", "0.50")
+  .option("--max-usd <n>", "cap on model spend for this run (or BRANDKIT_MAX_USD)", process.env.BRANDKIT_MAX_USD ?? "0.50")
   .option("--timeout <s>", "wall-clock budget in seconds; returns partial results", "120")
   .option("--pages <n>", "pages to read, including the homepage", "4")
   .option("--fetcher <name>", "playwright | firecrawl", "playwright")
@@ -68,7 +68,7 @@ program
         cardPath = path.join(o.out, "brand-card.png");
         await writeFile(cardPath, await renderCard(kit));
       }
-      printSummary(kit);
+      printSummary(kit, o.llm === false);
       console.log(`\n  ${bold("Wrote")} ${jsonPath}${cardPath ? ` and ${cardPath}` : ""} ${dim(`in ${((Date.now() - t0) / 1000).toFixed(1)}s`)}`);
     } catch (err) {
       console.error(`\n  brandkit: ${err instanceof Error ? err.message : String(err)}`);
@@ -127,7 +127,7 @@ async function requireKit(domain: string): Promise<BrandKit> {
   return kit;
 }
 
-function printSummary(kit: BrandKit) {
+function printSummary(kit: BrandKit, llmOff = false) {
   const r = kit.colors.roles;
   console.log(`\n  ${bold(kit.name)} ${dim(kit.url)}\n`);
   for (const [role, hex] of Object.entries(r)) if (hex) console.log(`  ${swatch(hex)} ${role.padEnd(11)} ${hex}`);
@@ -139,7 +139,8 @@ function printSummary(kit: BrandKit) {
   console.log(`  ${"voice".padEnd(16)} ${v.traits.length ? v.traits.map((t) => t.trait).join(", ") : dim(`${v.sentenceStyle.avgWords} words/sentence, grade ${v.sentenceStyle.readingGrade}, ${v.sentenceStyle.person} person`)}`);
   const c = kit.meta.cost;
   console.log(`\n  ${dim(`${kit.pages.length} pages · ${(kit.meta.durationMs / 1000).toFixed(1)}s · ${c.modelCalls} model calls · $${c.usd.toFixed(4)}${c.cached ? " (cached)" : ""}`)}`);
-  for (const s of kit.meta.skipped) console.log(`  ${dim(`skipped ${s.section}: ${s.reason}`)}`);
+  if (llmOff) console.log(`  ${dim("voice and visual measured in code (--no-llm)")}`);
+  else for (const s of kit.meta.skipped) console.log(`  ${dim(`skipped ${s.section}: ${s.reason}`)}`);
   for (const w of kit.meta.warnings) console.log(`  ${dim(`note: ${w}`)}`);
 }
 

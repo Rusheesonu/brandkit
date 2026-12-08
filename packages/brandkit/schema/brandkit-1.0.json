@@ -1,0 +1,1649 @@
+{
+  "$id": "https://raw.githubusercontent.com/Rusheesonu/brandkit/main/packages/brandkit/schema/brandkit-1.0.json",
+  "title": "BrandKit",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "schemaVersion": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "domain": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string",
+      "description": "Brand name, from og:site_name, the title, or the domain"
+    },
+    "url": {
+      "type": "string"
+    },
+    "description": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "extractedAt": {
+      "type": "string",
+      "description": "ISO timestamp"
+    },
+    "contentHash": {
+      "type": "string",
+      "description": "Hash of the fetched pages; the cache key for model calls"
+    },
+    "pages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "url",
+          "title",
+          "kind"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "colors": {
+      "type": "object",
+      "properties": {
+        "roles": {
+          "type": "object",
+          "properties": {
+            "primary": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^#[0-9a-f]{6}$",
+                  "description": "Lowercase 6-digit hex color"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "secondary": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^#[0-9a-f]{6}$",
+                  "description": "Lowercase 6-digit hex color"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "accent": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^#[0-9a-f]{6}$",
+                  "description": "Lowercase 6-digit hex color"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "background": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^#[0-9a-f]{6}$",
+                  "description": "Lowercase 6-digit hex color"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "surface": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^#[0-9a-f]{6}$",
+                  "description": "Lowercase 6-digit hex color"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "text": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^#[0-9a-f]{6}$",
+                  "description": "Lowercase 6-digit hex color"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "muted": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^#[0-9a-f]{6}$",
+                  "description": "Lowercase 6-digit hex color"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "primary",
+            "secondary",
+            "accent",
+            "background",
+            "surface",
+            "text",
+            "muted"
+          ],
+          "additionalProperties": false
+        },
+        "palette": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "hex": {
+                "type": "string",
+                "pattern": "^#[0-9a-f]{6}$",
+                "description": "Lowercase 6-digit hex color"
+              },
+              "role": {
+                "type": "string",
+                "enum": [
+                  "primary",
+                  "secondary",
+                  "accent",
+                  "background",
+                  "surface",
+                  "text",
+                  "muted",
+                  "border",
+                  "other"
+                ]
+              },
+              "name": {
+                "description": "CSS variable name when the brand defines one, e.g. --color-primary",
+                "type": "string"
+              },
+              "score": {
+                "type": "number",
+                "description": "Relative prominence on the site (weighted area x frequency); higher is more prominent"
+              },
+              "usage": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "Where the color is used, e.g. 'button background', 'link text'"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1,
+                "description": "0 = guess, 1 = certain"
+              },
+              "evidence": {
+                "maxItems": 5,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "source": {
+                      "type": "string",
+                      "description": "Page URL the evidence came from"
+                    },
+                    "method": {
+                      "type": "string",
+                      "enum": [
+                        "computed-style",
+                        "css-variable",
+                        "stylesheet",
+                        "screenshot",
+                        "html",
+                        "meta-tag",
+                        "manifest",
+                        "llm",
+                        "vision"
+                      ]
+                    },
+                    "selector": {
+                      "description": "CSS selector of the element, when the evidence is an element",
+                      "type": "string"
+                    },
+                    "quote": {
+                      "description": "Verbatim text from the page, when the evidence is copy",
+                      "type": "string"
+                    },
+                    "detail": {
+                      "description": "Anything else worth knowing, e.g. the CSS property",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "source",
+                    "method"
+                  ],
+                  "additionalProperties": false,
+                  "description": "Where a value came from, so every field can be audited"
+                }
+              }
+            },
+            "required": [
+              "hex",
+              "role",
+              "score",
+              "usage",
+              "confidence",
+              "evidence"
+            ],
+            "additionalProperties": false
+          },
+          "description": "Distinct brand colors, most prominent first"
+        },
+        "contrast": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "foreground": {
+                "type": "string",
+                "pattern": "^#[0-9a-f]{6}$",
+                "description": "Lowercase 6-digit hex color"
+              },
+              "background": {
+                "type": "string",
+                "pattern": "^#[0-9a-f]{6}$",
+                "description": "Lowercase 6-digit hex color"
+              },
+              "ratio": {
+                "type": "number"
+              },
+              "aa": {
+                "type": "boolean",
+                "description": "WCAG AA for normal text (>= 4.5)"
+              },
+              "aaLarge": {
+                "type": "boolean",
+                "description": "WCAG AA for large text and UI (>= 3)"
+              },
+              "aaa": {
+                "type": "boolean",
+                "description": "WCAG AAA for normal text (>= 7)"
+              }
+            },
+            "required": [
+              "foreground",
+              "background",
+              "ratio",
+              "aa",
+              "aaLarge",
+              "aaa"
+            ],
+            "additionalProperties": false
+          },
+          "description": "WCAG contrast for the role pairs that matter"
+        },
+        "cssVariables": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "value": {
+                "type": "string",
+                "pattern": "^#[0-9a-f]{6}$",
+                "description": "Lowercase 6-digit hex color"
+              }
+            },
+            "required": [
+              "name",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          "description": "Color custom properties declared on :root"
+        }
+      },
+      "required": [
+        "roles",
+        "palette",
+        "contrast",
+        "cssVariables"
+      ],
+      "additionalProperties": false
+    },
+    "typography": {
+      "type": "object",
+      "properties": {
+        "fonts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "family": {
+                "type": "string"
+              },
+              "role": {
+                "type": "string",
+                "enum": [
+                  "heading",
+                  "body",
+                  "mono",
+                  "display"
+                ]
+              },
+              "weights": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "description": "Weights seen in use, ascending"
+              },
+              "fallbacks": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "source": {
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "type": "string",
+                    "enum": [
+                      "google-fonts",
+                      "adobe-fonts",
+                      "self-hosted",
+                      "system",
+                      "unknown"
+                    ]
+                  },
+                  "url": {
+                    "description": "Stylesheet or font file URL",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "kind"
+                ],
+                "additionalProperties": false
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1,
+                "description": "0 = guess, 1 = certain"
+              },
+              "evidence": {
+                "maxItems": 5,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "source": {
+                      "type": "string",
+                      "description": "Page URL the evidence came from"
+                    },
+                    "method": {
+                      "type": "string",
+                      "enum": [
+                        "computed-style",
+                        "css-variable",
+                        "stylesheet",
+                        "screenshot",
+                        "html",
+                        "meta-tag",
+                        "manifest",
+                        "llm",
+                        "vision"
+                      ]
+                    },
+                    "selector": {
+                      "description": "CSS selector of the element, when the evidence is an element",
+                      "type": "string"
+                    },
+                    "quote": {
+                      "description": "Verbatim text from the page, when the evidence is copy",
+                      "type": "string"
+                    },
+                    "detail": {
+                      "description": "Anything else worth knowing, e.g. the CSS property",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "source",
+                    "method"
+                  ],
+                  "additionalProperties": false,
+                  "description": "Where a value came from, so every field can be audited"
+                }
+              }
+            },
+            "required": [
+              "family",
+              "role",
+              "weights",
+              "fallbacks",
+              "source",
+              "confidence",
+              "evidence"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "scale": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "px": {
+                "type": "number"
+              },
+              "role": {
+                "type": "string"
+              },
+              "sample": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "px",
+              "role"
+            ],
+            "additionalProperties": false
+          },
+          "description": "Font sizes in use, largest first, with the element role they belong to"
+        },
+        "lineHeight": {
+          "description": "Body line-height as a unitless ratio",
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "letterSpacing": {
+          "type": "object",
+          "properties": {
+            "heading": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "body": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "heading",
+            "body"
+          ],
+          "additionalProperties": false
+        },
+        "textTransform": {
+          "type": "object",
+          "properties": {
+            "heading": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "button": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "heading",
+            "button"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "fonts",
+        "scale",
+        "lineHeight",
+        "letterSpacing",
+        "textTransform"
+      ],
+      "additionalProperties": false
+    },
+    "logo": {
+      "type": "object",
+      "properties": {
+        "primary": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "logo",
+                    "wordmark",
+                    "symbol",
+                    "favicon",
+                    "apple-touch-icon",
+                    "og-image",
+                    "manifest-icon"
+                  ]
+                },
+                "url": {
+                  "description": "Absolute URL, or null when the logo only exists as inline SVG",
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "format": {
+                  "type": "string",
+                  "enum": [
+                    "svg",
+                    "png",
+                    "jpg",
+                    "webp",
+                    "ico",
+                    "gif",
+                    "avif",
+                    "unknown"
+                  ]
+                },
+                "svg": {
+                  "description": "Inline SVG markup, sanitized",
+                  "type": "string"
+                },
+                "width": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "height": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "variant": {
+                  "type": "string",
+                  "enum": [
+                    "light",
+                    "dark",
+                    "unknown"
+                  ],
+                  "description": "light = for light backgrounds (dark ink)"
+                },
+                "confidence": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1,
+                  "description": "0 = guess, 1 = certain"
+                },
+                "evidence": {
+                  "maxItems": 3,
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "source": {
+                        "type": "string",
+                        "description": "Page URL the evidence came from"
+                      },
+                      "method": {
+                        "type": "string",
+                        "enum": [
+                          "computed-style",
+                          "css-variable",
+                          "stylesheet",
+                          "screenshot",
+                          "html",
+                          "meta-tag",
+                          "manifest",
+                          "llm",
+                          "vision"
+                        ]
+                      },
+                      "selector": {
+                        "description": "CSS selector of the element, when the evidence is an element",
+                        "type": "string"
+                      },
+                      "quote": {
+                        "description": "Verbatim text from the page, when the evidence is copy",
+                        "type": "string"
+                      },
+                      "detail": {
+                        "description": "Anything else worth knowing, e.g. the CSS property",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "source",
+                      "method"
+                    ],
+                    "additionalProperties": false,
+                    "description": "Where a value came from, so every field can be audited"
+                  }
+                }
+              },
+              "required": [
+                "kind",
+                "url",
+                "format",
+                "width",
+                "height",
+                "variant",
+                "confidence",
+                "evidence"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "variants": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "logo",
+                  "wordmark",
+                  "symbol",
+                  "favicon",
+                  "apple-touch-icon",
+                  "og-image",
+                  "manifest-icon"
+                ]
+              },
+              "url": {
+                "description": "Absolute URL, or null when the logo only exists as inline SVG",
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "format": {
+                "type": "string",
+                "enum": [
+                  "svg",
+                  "png",
+                  "jpg",
+                  "webp",
+                  "ico",
+                  "gif",
+                  "avif",
+                  "unknown"
+                ]
+              },
+              "svg": {
+                "description": "Inline SVG markup, sanitized",
+                "type": "string"
+              },
+              "width": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "height": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "variant": {
+                "type": "string",
+                "enum": [
+                  "light",
+                  "dark",
+                  "unknown"
+                ],
+                "description": "light = for light backgrounds (dark ink)"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1,
+                "description": "0 = guess, 1 = certain"
+              },
+              "evidence": {
+                "maxItems": 3,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "source": {
+                      "type": "string",
+                      "description": "Page URL the evidence came from"
+                    },
+                    "method": {
+                      "type": "string",
+                      "enum": [
+                        "computed-style",
+                        "css-variable",
+                        "stylesheet",
+                        "screenshot",
+                        "html",
+                        "meta-tag",
+                        "manifest",
+                        "llm",
+                        "vision"
+                      ]
+                    },
+                    "selector": {
+                      "description": "CSS selector of the element, when the evidence is an element",
+                      "type": "string"
+                    },
+                    "quote": {
+                      "description": "Verbatim text from the page, when the evidence is copy",
+                      "type": "string"
+                    },
+                    "detail": {
+                      "description": "Anything else worth knowing, e.g. the CSS property",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "source",
+                    "method"
+                  ],
+                  "additionalProperties": false,
+                  "description": "Where a value came from, so every field can be audited"
+                }
+              }
+            },
+            "required": [
+              "kind",
+              "url",
+              "format",
+              "width",
+              "height",
+              "variant",
+              "confidence",
+              "evidence"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "favicon": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "logo",
+                    "wordmark",
+                    "symbol",
+                    "favicon",
+                    "apple-touch-icon",
+                    "og-image",
+                    "manifest-icon"
+                  ]
+                },
+                "url": {
+                  "description": "Absolute URL, or null when the logo only exists as inline SVG",
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "format": {
+                  "type": "string",
+                  "enum": [
+                    "svg",
+                    "png",
+                    "jpg",
+                    "webp",
+                    "ico",
+                    "gif",
+                    "avif",
+                    "unknown"
+                  ]
+                },
+                "svg": {
+                  "description": "Inline SVG markup, sanitized",
+                  "type": "string"
+                },
+                "width": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "height": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "variant": {
+                  "type": "string",
+                  "enum": [
+                    "light",
+                    "dark",
+                    "unknown"
+                  ],
+                  "description": "light = for light backgrounds (dark ink)"
+                },
+                "confidence": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1,
+                  "description": "0 = guess, 1 = certain"
+                },
+                "evidence": {
+                  "maxItems": 3,
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "source": {
+                        "type": "string",
+                        "description": "Page URL the evidence came from"
+                      },
+                      "method": {
+                        "type": "string",
+                        "enum": [
+                          "computed-style",
+                          "css-variable",
+                          "stylesheet",
+                          "screenshot",
+                          "html",
+                          "meta-tag",
+                          "manifest",
+                          "llm",
+                          "vision"
+                        ]
+                      },
+                      "selector": {
+                        "description": "CSS selector of the element, when the evidence is an element",
+                        "type": "string"
+                      },
+                      "quote": {
+                        "description": "Verbatim text from the page, when the evidence is copy",
+                        "type": "string"
+                      },
+                      "detail": {
+                        "description": "Anything else worth knowing, e.g. the CSS property",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "source",
+                      "method"
+                    ],
+                    "additionalProperties": false,
+                    "description": "Where a value came from, so every field can be audited"
+                  }
+                }
+              },
+              "required": [
+                "kind",
+                "url",
+                "format",
+                "width",
+                "height",
+                "variant",
+                "confidence",
+                "evidence"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "appleTouchIcon": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "logo",
+                    "wordmark",
+                    "symbol",
+                    "favicon",
+                    "apple-touch-icon",
+                    "og-image",
+                    "manifest-icon"
+                  ]
+                },
+                "url": {
+                  "description": "Absolute URL, or null when the logo only exists as inline SVG",
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "format": {
+                  "type": "string",
+                  "enum": [
+                    "svg",
+                    "png",
+                    "jpg",
+                    "webp",
+                    "ico",
+                    "gif",
+                    "avif",
+                    "unknown"
+                  ]
+                },
+                "svg": {
+                  "description": "Inline SVG markup, sanitized",
+                  "type": "string"
+                },
+                "width": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "height": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "variant": {
+                  "type": "string",
+                  "enum": [
+                    "light",
+                    "dark",
+                    "unknown"
+                  ],
+                  "description": "light = for light backgrounds (dark ink)"
+                },
+                "confidence": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1,
+                  "description": "0 = guess, 1 = certain"
+                },
+                "evidence": {
+                  "maxItems": 3,
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "source": {
+                        "type": "string",
+                        "description": "Page URL the evidence came from"
+                      },
+                      "method": {
+                        "type": "string",
+                        "enum": [
+                          "computed-style",
+                          "css-variable",
+                          "stylesheet",
+                          "screenshot",
+                          "html",
+                          "meta-tag",
+                          "manifest",
+                          "llm",
+                          "vision"
+                        ]
+                      },
+                      "selector": {
+                        "description": "CSS selector of the element, when the evidence is an element",
+                        "type": "string"
+                      },
+                      "quote": {
+                        "description": "Verbatim text from the page, when the evidence is copy",
+                        "type": "string"
+                      },
+                      "detail": {
+                        "description": "Anything else worth knowing, e.g. the CSS property",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "source",
+                      "method"
+                    ],
+                    "additionalProperties": false,
+                    "description": "Where a value came from, so every field can be audited"
+                  }
+                }
+              },
+              "required": [
+                "kind",
+                "url",
+                "format",
+                "width",
+                "height",
+                "variant",
+                "confidence",
+                "evidence"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "ogImage": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "logo",
+                    "wordmark",
+                    "symbol",
+                    "favicon",
+                    "apple-touch-icon",
+                    "og-image",
+                    "manifest-icon"
+                  ]
+                },
+                "url": {
+                  "description": "Absolute URL, or null when the logo only exists as inline SVG",
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "format": {
+                  "type": "string",
+                  "enum": [
+                    "svg",
+                    "png",
+                    "jpg",
+                    "webp",
+                    "ico",
+                    "gif",
+                    "avif",
+                    "unknown"
+                  ]
+                },
+                "svg": {
+                  "description": "Inline SVG markup, sanitized",
+                  "type": "string"
+                },
+                "width": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "height": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "variant": {
+                  "type": "string",
+                  "enum": [
+                    "light",
+                    "dark",
+                    "unknown"
+                  ],
+                  "description": "light = for light backgrounds (dark ink)"
+                },
+                "confidence": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1,
+                  "description": "0 = guess, 1 = certain"
+                },
+                "evidence": {
+                  "maxItems": 3,
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "source": {
+                        "type": "string",
+                        "description": "Page URL the evidence came from"
+                      },
+                      "method": {
+                        "type": "string",
+                        "enum": [
+                          "computed-style",
+                          "css-variable",
+                          "stylesheet",
+                          "screenshot",
+                          "html",
+                          "meta-tag",
+                          "manifest",
+                          "llm",
+                          "vision"
+                        ]
+                      },
+                      "selector": {
+                        "description": "CSS selector of the element, when the evidence is an element",
+                        "type": "string"
+                      },
+                      "quote": {
+                        "description": "Verbatim text from the page, when the evidence is copy",
+                        "type": "string"
+                      },
+                      "detail": {
+                        "description": "Anything else worth knowing, e.g. the CSS property",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "source",
+                      "method"
+                    ],
+                    "additionalProperties": false,
+                    "description": "Where a value came from, so every field can be audited"
+                  }
+                }
+              },
+              "required": [
+                "kind",
+                "url",
+                "format",
+                "width",
+                "height",
+                "variant",
+                "confidence",
+                "evidence"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "primary",
+        "variants",
+        "favicon",
+        "appleTouchIcon",
+        "ogImage"
+      ],
+      "additionalProperties": false
+    },
+    "voice": {
+      "type": "object",
+      "properties": {
+        "source": {
+          "type": "string",
+          "enum": [
+            "llm",
+            "heuristic"
+          ],
+          "description": "heuristic = measured in code only, no model judgment"
+        },
+        "summary": {
+          "description": "One sentence on how the brand sounds",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "traits": {
+          "maxItems": 6,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "trait": {
+                "type": "string"
+              },
+              "description": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "trait",
+              "description"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "do": {
+          "maxItems": 8,
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "dont": {
+          "maxItems": 8,
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "vocabulary": {
+          "type": "object",
+          "properties": {
+            "prefer": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Words and phrases the brand reaches for"
+            },
+            "avoid": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Words that would sound off-brand"
+            }
+          },
+          "required": [
+            "prefer",
+            "avoid"
+          ],
+          "additionalProperties": false
+        },
+        "sentenceStyle": {
+          "type": "object",
+          "properties": {
+            "avgWords": {
+              "type": "number",
+              "description": "Measured average words per sentence in site copy"
+            },
+            "person": {
+              "type": "string",
+              "enum": [
+                "first-plural",
+                "second",
+                "third",
+                "mixed"
+              ],
+              "description": "Measured from pronoun counts"
+            },
+            "readingGrade": {
+              "type": "number",
+              "description": "Flesch-Kincaid grade of site copy, measured in code"
+            },
+            "headlineCase": {
+              "type": "string",
+              "enum": [
+                "sentence",
+                "title",
+                "upper",
+                "mixed"
+              ]
+            },
+            "notes": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "avgWords",
+            "person",
+            "readingGrade",
+            "headlineCase",
+            "notes"
+          ],
+          "additionalProperties": false
+        },
+        "examples": {
+          "maxItems": 3,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "quote": {
+                "type": "string"
+              },
+              "source": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "quote",
+              "source"
+            ],
+            "additionalProperties": false
+          },
+          "description": "Real lines from the site, verified to appear verbatim"
+        },
+        "rewrite": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "generic": {
+                  "type": "string"
+                },
+                "onBrand": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "generic",
+                "onBrand"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "0 = guess, 1 = certain"
+        }
+      },
+      "required": [
+        "source",
+        "summary",
+        "traits",
+        "do",
+        "dont",
+        "vocabulary",
+        "sentenceStyle",
+        "examples",
+        "rewrite",
+        "confidence"
+      ],
+      "additionalProperties": false
+    },
+    "visual": {
+      "type": "object",
+      "properties": {
+        "source": {
+          "type": "string",
+          "enum": [
+            "vision",
+            "heuristic"
+          ]
+        },
+        "imagery": {
+          "description": "Photography, illustration, 3D, product UI, abstract...",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "density": {
+          "type": "string",
+          "enum": [
+            "airy",
+            "balanced",
+            "dense"
+          ]
+        },
+        "cornerRadius": {
+          "type": "object",
+          "properties": {
+            "px": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "style": {
+              "type": "string",
+              "enum": [
+                "sharp",
+                "soft",
+                "rounded",
+                "pill"
+              ]
+            }
+          },
+          "required": [
+            "px",
+            "style"
+          ],
+          "additionalProperties": false
+        },
+        "shadows": {
+          "type": "string",
+          "enum": [
+            "none",
+            "subtle",
+            "pronounced"
+          ]
+        },
+        "gradients": {
+          "type": "boolean"
+        },
+        "iconography": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "motifs": {
+          "maxItems": 5,
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "0 = guess, 1 = certain"
+        },
+        "evidence": {
+          "maxItems": 5,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "source": {
+                "type": "string",
+                "description": "Page URL the evidence came from"
+              },
+              "method": {
+                "type": "string",
+                "enum": [
+                  "computed-style",
+                  "css-variable",
+                  "stylesheet",
+                  "screenshot",
+                  "html",
+                  "meta-tag",
+                  "manifest",
+                  "llm",
+                  "vision"
+                ]
+              },
+              "selector": {
+                "description": "CSS selector of the element, when the evidence is an element",
+                "type": "string"
+              },
+              "quote": {
+                "description": "Verbatim text from the page, when the evidence is copy",
+                "type": "string"
+              },
+              "detail": {
+                "description": "Anything else worth knowing, e.g. the CSS property",
+                "type": "string"
+              }
+            },
+            "required": [
+              "source",
+              "method"
+            ],
+            "additionalProperties": false,
+            "description": "Where a value came from, so every field can be audited"
+          }
+        }
+      },
+      "required": [
+        "source",
+        "imagery",
+        "density",
+        "cornerRadius",
+        "shadows",
+        "gradients",
+        "iconography",
+        "motifs",
+        "confidence",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    "meta": {
+      "type": "object",
+      "properties": {
+        "generator": {
+          "type": "string"
+        },
+        "fetcher": {
+          "type": "string"
+        },
+        "durationMs": {
+          "type": "number"
+        },
+        "partial": {
+          "type": "boolean",
+          "description": "True when a timeout, budget cap or error skipped a section"
+        },
+        "skipped": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "section": {
+                "type": "string",
+                "enum": [
+                  "colors",
+                  "typography",
+                  "logo",
+                  "voice",
+                  "visual"
+                ]
+              },
+              "reason": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "section",
+              "reason"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "cost": {
+          "type": "object",
+          "properties": {
+            "usd": {
+              "type": "number"
+            },
+            "inputTokens": {
+              "type": "number"
+            },
+            "outputTokens": {
+              "type": "number"
+            },
+            "modelCalls": {
+              "type": "number"
+            },
+            "cached": {
+              "type": "boolean",
+              "description": "True when model outputs came from cache"
+            }
+          },
+          "required": [
+            "usd",
+            "inputTokens",
+            "outputTokens",
+            "modelCalls",
+            "cached"
+          ],
+          "additionalProperties": false
+        },
+        "model": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "generator",
+        "fetcher",
+        "durationMs",
+        "partial",
+        "skipped",
+        "warnings",
+        "cost",
+        "model"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "domain",
+    "name",
+    "url",
+    "description",
+    "extractedAt",
+    "contentHash",
+    "pages",
+    "colors",
+    "typography",
+    "logo",
+    "voice",
+    "visual",
+    "meta"
+  ],
+  "additionalProperties": false
+}

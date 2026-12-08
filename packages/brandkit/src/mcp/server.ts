@@ -72,7 +72,7 @@ export function createBrandkitServer(deps: ServerDeps = {}): McpServer {
           fetcher: getFetcher(),
           provider,
           cache,
-          maxUsd: deps.maxUsd ?? 0.5,
+          maxUsd: deps.maxUsd ?? Number(process.env.BRANDKIT_MAX_USD ?? 0.5),
           maxPages: pages,
           onProgress: (message) => {
             if (token !== undefined) {
