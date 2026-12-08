@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Autumn — Autumn Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Manrope:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#fff;font-family:Inter,sans-serif;color:#111;height:900px;overflow:hidden}
+.wrap{width:1310px;margin:0 auto;border-left:1px solid #E5E5E5;border-right:1px solid #E5E5E5;height:900px;position:relative}
+.plus{position:absolute;width:11px;height:11px;color:#BDBDBD;font-size:14px;line-height:11px;text-align:center}
+nav{height:56px;border-bottom:1px solid #E5E5E5;display:flex;align-items:center;padding:0 32px;gap:40px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:500;font-size:17px}
+.links{display:flex;gap:28px;font-size:14px;color:#4A4A4A}
+.right{margin-left:auto;display:flex;gap:20px;align-items:center;font-size:14px;color:#4A4A4A}
+.btn{height:40px;border-radius:6px;background:#7C3AED;color:#fff;display:inline-flex;align-items:center;font-size:15px;font-weight:500}
+.btn span{padding:0 16px}
+.btn i{font-style:normal;border-left:1px solid rgba(255,255,255,.35);padding:0 14px;height:100%;display:flex;align-items:center}
+.ghost{height:36px;border:1px solid #E5E5E5;border-radius:6px;padding:0 14px;display:flex;align-items:center;color:#111}
+.hero{display:flex;height:560px;border-bottom:1px solid #E5E5E5}
+.copy{width:620px;padding:96px 32px 0 48px;border-right:1px solid #E5E5E5}
+.tag{display:inline-flex;gap:8px;align-items:center;font-size:13px;color:#4A4A4A;border:1px solid #E5E5E5;border-radius:999px;padding:5px 12px 5px 6px;margin-bottom:32px}
+.tag b{background:#F1E9FE;color:#7C3AED;font-weight:500;border-radius:999px;padding:2px 8px;font-size:12px}
+h1{font-family:Manrope,sans-serif;font-weight:400;font-size:78px;line-height:1.02;letter-spacing:-.03em}
+h1 em{font-style:normal;color:#8A8A8A;display:block}
+p{font-size:18px;line-height:28px;color:#4A4A4A;margin:28px 0 36px;max-width:470px}
+.ctas{display:flex;gap:24px;align-items:center}
+.ctas a{font-size:15px;color:#111;text-decoration:none}
+.vis{flex:1;padding:56px 0 0 48px;position:relative;overflow:hidden}
+.card{width:600px;border:1px solid #E5E5E5;border-radius:10px;background:#fff;font-size:14px;box-shadow:0 1px 0 #E5E5E5}
+.ch{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid #E5E5E5;font-weight:500}
+.ch small{margin-left:auto;color:#8A8A8A;font-weight:400}
+.msg{padding:16px}
+.q{background:#F7F7F7;border-radius:8px;padding:10px 14px;margin-left:auto;width:fit-content;max-width:420px;color:#111}
+.a{margin-top:16px;color:#4A4A4A;line-height:22px}
+.step{display:flex;gap:10px;align-items:center;font-size:13px;color:#4A4A4A;padding:6px 0;font-family:ui-monospace,monospace}
+.ok{width:14px;height:14px;border-radius:50%;border:1.5px solid #111;display:inline-block}
+.diff{border:1px solid #E5E5E5;border-radius:8px;margin-top:12px;font-family:ui-monospace,monospace;font-size:12.5px}
+.diff div{padding:7px 12px;border-bottom:1px solid #E5E5E5}
+.diff div:last-child{border:0}
+.act{display:flex;gap:8px;justify-content:flex-end;padding:12px 16px;border-top:1px solid #E5E5E5}
+.sm{height:32px;padding:0 14px;border-radius:6px;border:1px solid #E5E5E5;display:flex;align-items:center;font-size:13px}
+.sm.k{background:#111;color:#fff;border-color:#111}
+.logos{display:grid;grid-template-columns:repeat(6,1fr);height:120px}
+.logos div{border-right:1px solid #E5E5E5;display:flex;align-items:center;justify-content:center;color:#BDBDBD;font-weight:500;font-size:18px;letter-spacing:-.01em}
+.logos div:first-child{color:#8A8A8A;font-size:15px;font-weight:400;justify-content:flex-start;padding-left:48px}
+.logos div:last-child{border:0}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="plus" style="left:-6px;top:51px">+</div><div class="plus" style="right:-6px;top:51px">+</div>
+<div class="plus" style="left:-6px;top:611px">+</div><div class="plus" style="right:-6px;top:611px">+</div>
+<nav>
+ <div class="logo"><svg width="20" height="20" viewBox="0 0 20 20"><rect width="20" height="20" rx="3" fill="#111"/><path d="M6 14 C7 8 10 6 14 5 C13 9 11 12 6 14Z" fill="#fff"/></svg>Autumn</div>
+ <div class="links"><span>Product</span><span>Pricing</span><span>Docs</span><span>Customers</span><span>Changelog</span></div>
+ <div class="right"><span>Sign in</span><span class="ghost">Get a demo</span></div>
+</nav>
+<section class="hero">
+ <div class="copy">
+  <div class="tag"><b>New</b>Autumn Assistant is live →</div>
+  <h1>Ask your billing.<em>It does the work.</em></h1>
+  <p>Autumn Assistant answers questions about plans, usage and invoices, then drafts the change. Nothing ships until someone clicks Approve.</p>
+  <div class="ctas"><span class="btn"><span>Try Assistant free</span><i>→</i></span><a href="#">Read the docs →</a></div>
+ </div>
+ <div class="vis">
+  <svg style="position:absolute;right:0;bottom:0" width="760" height="220">
+   <defs><pattern id="d" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#BDBDBD"/></pattern>
+   <pattern id="v" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#7C3AED"/></pattern>
+   <pattern id="l" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#C4A5F5"/></pattern></defs>
+   <path d="M0 220 L0 170 C200 150 300 110 450 100 C600 90 680 50 760 30 L760 220Z" fill="url(#d)" opacity=".5"/>
+   <path d="M0 220 L0 190 C200 175 320 140 470 128 C610 118 690 80 760 64 L760 220Z" fill="url(#l)"/>
+   <path d="M0 220 L0 208 C220 200 340 178 480 168 C620 158 700 130 760 116 L760 220Z" fill="url(#v)"/>
+  </svg>
+  <div class="card" style="position:relative">
+   <div class="ch"><svg width="16" height="16" fill="none" stroke="#111" stroke-width="1.5"><path d="M8 2v3M8 11v3M2 8h3M11 8h3"/></svg>Assistant<small>acme-prod</small></div>
+   <div class="msg">
+    <div class="q">Which Pro customers hit their AI credit limit this week? Give them 500 extra.</div>
+    <div class="a">
+     <div class="step"><span class="ok"></span>Queried usage events · 14 customers</div>
+     <div class="step"><span class="ok"></span>Drafted balance grant · 7,000 credits</div>
+     <div class="diff">
+      <div>plan: <b>pro</b> · feature: ai_credits</div>
+      <div style="color:#7C3AED">+ grant 500 credits × 14 customers</div>
+      <div style="color:#8A8A8A">expires: end of billing period</div>
+     </div>
+    </div>
+   </div>
+   <div class="act"><span class="sm">Review list</span><span class="sm k">Approve</span></div>
+  </div>
+ </div>
+</section>
+<div class="logos"><div>Trusted by fast-growing AI teams</div><div>Lumen</div><div>Northwind</div><div>Parcel</div><div>Vector</div><div>Halcyon</div></div>
+</div>
+</body>
+</html>

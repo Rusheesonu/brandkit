@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Stripe | Introducing Stripe Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"Sohne","Inter",-apple-system,"Segoe UI",sans-serif;background:#fff;color:#0a2540;width:1440px;height:900px;overflow:hidden;position:relative;-webkit-font-smoothing:antialiased}
+.wave{position:absolute;top:0;left:0;width:100%;height:640px;transform:skewY(-12deg);transform-origin:0;overflow:hidden;
+background:radial-gradient(at 15% 30%,#ffb26b 0,transparent 45%),radial-gradient(at 45% 20%,#ff5eaa 0,transparent 45%),radial-gradient(at 75% 35%,#a960ee 0,transparent 50%),radial-gradient(at 95% 10%,#90e0ff 0,transparent 45%),radial-gradient(at 60% 80%,#635bff 0,transparent 55%),#ffcb57}
+.wave-mask{position:absolute;top:0;left:0;width:700px;height:900px;background:linear-gradient(90deg,#fff 70%,rgba(255,255,255,0))}
+nav{position:relative;z-index:3;display:flex;align-items:center;width:1080px;margin:0 auto;padding-top:22px;height:80px}
+.logo{font-weight:700;font-size:28px;letter-spacing:-1.2px;color:#0a2540;margin-right:44px}
+.links a{color:#0a2540;font-size:15px;font-weight:500;margin-right:30px;text-decoration:none}
+.right{margin-left:auto;display:flex;gap:14px;align-items:center}
+.pill{padding:8px 16px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none}
+.pill.dark{background:#0a2540;color:#fff}
+.pill.light{color:#0a2540;background:rgba(255,255,255,.55)}
+main{position:relative;z-index:3;width:1080px;margin:0 auto;display:flex;padding-top:70px}
+.copy{width:560px}
+.badge{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:600;color:#635bff;margin-bottom:26px}
+.badge span{background:#635bff;color:#fff;padding:3px 9px;border-radius:999px;font-size:12px}
+h1{font-size:84px;line-height:1.02;letter-spacing:-3px;font-weight:600;color:#0a2540;margin-bottom:28px}
+h1 em{font-style:normal;background:linear-gradient(90deg,#635bff,#c35bff);-webkit-background-clip:text;color:transparent}
+p.sub{font-size:19px;line-height:1.6;color:#425466;max-width:500px;margin-bottom:34px}
+.ctas{display:flex;gap:16px;align-items:center}
+.btn{background:#635bff;color:#fff;padding:12px 22px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none}
+.link{color:#635bff;font-weight:600;font-size:16px;text-decoration:none}
+.card{margin-left:auto;margin-top:10px;width:440px;background:#fff;border-radius:14px;box-shadow:0 50px 100px -20px rgba(50,50,93,.3),0 30px 60px -30px rgba(0,0,0,.35);overflow:hidden}
+.ch{display:flex;align-items:center;gap:10px;padding:16px 20px;border-bottom:1px solid #e6ebf1;font-weight:600;font-size:14px}
+.dot{width:22px;height:22px;border-radius:7px;background:linear-gradient(135deg,#635bff,#ff5eaa)}
+.body{padding:20px;display:flex;flex-direction:column;gap:14px;font-size:14px;line-height:1.5}
+.q{align-self:flex-end;background:#f6f9fc;padding:10px 14px;border-radius:12px 12px 2px 12px;max-width:80%;color:#0a2540}
+.a{color:#425466}
+.a b{color:#0a2540}
+.stat{display:flex;gap:10px}
+.s{flex:1;border:1px solid #e6ebf1;border-radius:8px;padding:10px 12px}
+.s small{color:#8898aa;font-size:12px;display:block}
+.s strong{font-size:20px;color:#0a2540}
+.s .up{color:#09825d;font-size:12px;font-weight:600}
+.bars{display:flex;align-items:flex-end;gap:6px;height:56px}
+.bars i{flex:1;background:#d6d9ff;border-radius:3px 3px 0 0}
+.bars i:last-child{background:#635bff}
+.action{display:flex;justify-content:space-between;align-items:center;background:#f6f9fc;border-radius:8px;padding:10px 12px;font-size:13px}
+.action a{background:#0a2540;color:#fff;padding:5px 12px;border-radius:999px;text-decoration:none;font-weight:600;font-size:12px}
+.input{margin:0 20px 20px;border:1px solid #e6ebf1;border-radius:8px;padding:11px 14px;color:#8898aa;font-size:14px}
+.logos{position:absolute;bottom:56px;left:180px;display:flex;gap:70px;font-weight:700;font-size:22px;color:#0a2540;opacity:.5;letter-spacing:-.5px;z-index:3}
+</style>
+</head>
+<body>
+<div class="wave"></div>
+<div class="wave-mask"></div>
+<nav>
+<div class="logo">stripe</div>
+<div class="links"><a>Products</a><a>Solutions</a><a>Developers</a><a>Resources</a><a>Pricing</a></div>
+<div class="right"><a class="pill light">Sign in ›</a><a class="pill dark">Contact sales ›</a></div>
+</nav>
+<main>
+<div class="copy">
+<div class="badge"><span>New</span>Introducing Stripe Assistant ›</div>
+<h1>Ask your business <em>anything.</em></h1>
+<p class="sub">Stripe Assistant is AI built directly into your Dashboard. Get instant answers grounded in your payments data—then let it do the work, from issuing refunds to drafting reports.</p>
+<div class="ctas"><a class="btn">Try Stripe Assistant ›</a><a class="link">Read the announcement ›</a></div>
+</div>
+<div class="card">
+<div class="ch"><div class="dot"></div>Assistant</div>
+<div class="body">
+<div class="q">Why did revenue spike last week?</div>
+<div class="a"><b>Gross volume rose 18%</b>, driven mostly by annual plan upgrades in Germany after your price change on Monday.</div>
+<div class="stat">
+<div class="s"><small>Gross volume</small><strong>€482.6K</strong> <span class="up">+18%</span></div>
+<div class="s"><small>New annual plans</small><strong>1,204</strong> <span class="up">+31%</span></div>
+</div>
+<div class="bars"><i style="height:38%"></i><i style="height:45%"></i><i style="height:40%"></i><i style="height:52%"></i><i style="height:48%"></i><i style="height:60%"></i><i style="height:96%"></i></div>
+<div class="action">12 failed payments can be retried <a>Retry all</a></div>
+</div>
+<div class="input">Ask Assistant…</div>
+</div>
+</main>
+<div class="logos"><span>OpenAI</span><span>amazon</span><span>Google</span><span>shopify</span><span>Marriott</span><span>Ford</span></div>
+</body>
+</html>

@@ -57,7 +57,12 @@ export class PlaywrightFetcher implements Fetcher {
   private async getBrowser(): Promise<Browser> {
     if (!this.browser) {
       const { chromium } = await import("playwright");
-      this.browser = await chromium.launch({ headless: this.opts.headless ?? true });
+      this.browser = await chromium.launch({ headless: this.opts.headless ?? true }).catch((err: unknown) => {
+        // First run on a new machine: Playwright is installed but its browser isn't.
+        if (err instanceof Error && /Executable doesn't exist|playwright install/i.test(err.message))
+          throw new Error("brandkit renders pages in Chromium, which isn't installed yet. Run once: npx playwright install chromium", { cause: err });
+        throw err;
+      });
     }
     return this.browser;
   }

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Spotify – Web Player</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#000;color:#fff;font-family:"SpotifyMixUI","Circular Std","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:14px}
+.top{height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 24px}
+.pill{border-radius:9999px}
+.search{display:flex;align-items:center;gap:12px;width:474px;height:48px;background:#1f1f1f;padding:0 16px;color:#b3b3b3}
+.home{width:48px;height:48px;background:#1f1f1f;display:grid;place-items:center}
+.btn{border:0;font:700 14px/1 inherit;font-family:inherit;cursor:pointer}
+.primary{background:#9e9eff;color:#121212;padding:16px 32px;font-size:16px}
+.white{background:#fff;color:#121212;padding:14px 32px;font-size:16px}
+.ghost{background:none;color:#b3b3b3;padding:14px 16px;font-size:16px}
+.outline{background:none;color:#fff;border:1px solid #7c7c7c;padding:16px 32px;font-size:16px}
+.wrap{display:flex;gap:8px;padding:0 8px;height:764px}
+.side{width:420px;background:#121212;border-radius:8px;padding:16px}
+.side h3{font-size:16px;display:flex;justify-content:space-between;padding:8px}
+.card{background:#1f1f1f;border-radius:8px;padding:16px 20px;margin-top:16px}
+.card b{font-size:16px;display:block;margin-bottom:8px}
+.card p{color:#fff;margin-bottom:20px}
+.card .btn{background:#fff;color:#000;padding:9px 16px}
+.main{flex:1;border-radius:8px;overflow:hidden;position:relative;background:linear-gradient(160deg,#3b3b8f 0%,#24245a 35%,#121212 70%)}
+.hero{padding:72px 64px 0;display:flex;justify-content:space-between;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:8px;background:rgba(0,0,0,.35);padding:6px 12px;font-size:12px;font-weight:700;letter-spacing:.04em}
+.dot{width:8px;height:8px;border-radius:50%;background:#9e9eff}
+h1{font-family:"SpotifyMixUITitle","SpotifyMixUI","Circular Std",Helvetica,Arial,sans-serif;font-weight:700;font-size:80px;line-height:1;letter-spacing:-.04em;margin:24px 0 20px;max-width:560px}
+.sub{font-size:18px;color:#d6d6ff;max-width:460px;line-height:1.45}
+.ctas{display:flex;gap:12px;margin-top:32px;align-items:center}
+.small{color:#b3b3b3;font-size:12px;margin-top:16px}
+.chat{width:400px;background:rgba(18,18,18,.85);border-radius:16px;padding:20px;box-shadow:0 16px 48px rgba(0,0,0,.5)}
+.q{background:#9e9eff;color:#121212;padding:10px 16px;border-radius:18px 18px 4px 18px;margin-left:auto;width:fit-content;max-width:280px;font-weight:700}
+.a{color:#fff;margin:14px 0 10px;line-height:1.4}
+.row{display:flex;align-items:center;gap:12px;padding:8px;border-radius:6px}
+.row:hover{background:#2a2a2a}
+.art{width:44px;height:44px;border-radius:4px}
+.row b{display:block;font-size:14px}
+.row span{color:#b3b3b3;font-size:12px}
+.input{margin-top:14px;display:flex;justify-content:space-between;align-items:center;background:#2a2a2a;padding:12px 16px;color:#b3b3b3}
+.send{width:28px;height:28px;border-radius:50%;background:#9e9eff;display:grid;place-items:center}
+.shelf{padding:56px 64px 0}
+.shelf h2{font-size:24px;display:flex;justify-content:space-between}
+.shelf h2 span{font-size:14px;color:#b3b3b3}
+.chips{display:flex;gap:8px;margin-top:16px}
+.chip{background:#2a2a2a;padding:10px 16px;border-radius:9999px;font-weight:700}
+.bar{position:absolute;bottom:0;left:0;right:0}
+.foot{height:72px;margin:0 8px;display:flex;align-items:center;justify-content:space-between;padding:0 16px 0 20px;background:linear-gradient(90deg,#9e9eff,#5b5bd6);border-radius:8px;color:#121212}
+.foot b{font-size:14px;display:block}
+</style>
+</head>
+<body>
+<div class="top">
+  <svg width="32" height="32" viewBox="0 0 32 32" aria-label="Spotify"><circle cx="16" cy="16" r="16" fill="#fff"/><path d="M8 12.5c5.5-1.6 11.5-1 16 1.6M9 16.6c4.6-1.3 9.6-.8 13.4 1.4M10 20.4c3.6-1 7.6-.6 10.6 1.1" stroke="#000" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>
+  <div style="display:flex;gap:8px;align-items:center">
+    <div class="home pill"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 3 3 10v11h6v-6h6v6h6V10z" fill="#fff"/></svg></div>
+    <div class="search pill"><svg width="22" height="22" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" stroke="#b3b3b3" stroke-width="2" fill="none"/><path d="m15.5 15.5 5 5" stroke="#b3b3b3" stroke-width="2"/></svg>What do you want to play?</div>
+  </div>
+  <div style="display:flex;align-items:center">
+    <button class="btn ghost">Premium</button><button class="btn ghost">Support</button><button class="btn ghost">Download</button>
+    <span style="width:1px;height:28px;background:#fff;margin:0 16px"></span>
+    <button class="btn ghost">Install App</button><button class="btn ghost">Sign up</button>
+    <button class="btn white pill">Log in</button>
+  </div>
+</div>
+
+<div class="wrap">
+  <aside class="side">
+    <h3>Your Library <span>+</span></h3>
+    <div class="card"><b>Create your first playlist</b><p>It's easy. We'll help you.</p><button class="btn pill">Create playlist</button></div>
+    <div class="card"><b>Let's find some podcasts to follow</b><p>We'll keep you updated on new episodes.</p><button class="btn pill">Browse podcasts</button></div>
+    <div class="card"><b>Try Spotify Assistant</b><p>Ask for music. Get it in seconds.</p><button class="btn pill">Ask something</button></div>
+  </aside>
+
+  <main class="main">
+    <section class="hero">
+      <div>
+        <span class="tag pill"><span class="dot"></span>NEW · SPOTIFY ASSISTANT</span>
+        <h1>Just ask. Then press play.</h1>
+        <p class="sub">Spotify Assistant answers your questions and gets things done. Build a playlist. Find that song. Catch up on a podcast.</p>
+        <div class="ctas">
+          <button class="btn primary pill">Try Assistant free</button>
+          <button class="btn outline pill">See how it works</button>
+        </div>
+        <p class="small">Free on Spotify. Premium gets more requests.</p>
+      </div>
+
+      <div class="chat">
+        <div class="q">Make me a playlist for a rainy Sunday.</div>
+        <p class="a">Done. 32 songs, 1 hr 58 min. Here's how it starts.</p>
+        <div class="row"><div class="art" style="background:linear-gradient(135deg,#9e9eff,#3b3b8f)"></div><div><b>Slow Light</b><span>Song · Harbor Lane</span></div></div>
+        <div class="row"><div class="art" style="background:linear-gradient(135deg,#f0a,#5b2a86)"></div><div><b>Window Weather</b><span>Song · June Okafor</span></div></div>
+        <div class="row"><div class="art" style="background:linear-gradient(135deg,#ffb36b,#a0522d)"></div><div><b>Tea and Static</b><span>Song · The Quiet Hours</span></div></div>
+        <div class="input pill">Ask Spotify Assistant<span class="send"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 1l9 5-9 5z" fill="#121212"/></svg></span></div>
+      </div>
+    </section>
+
+    <section class="shelf">
+      <h2>Try asking <span>Show all</span></h2>
+      <div class="chips">
+        <span class="chip">What's this song from the trailer?</span>
+        <span class="chip">Podcasts for a 20-minute walk</span>
+        <span class="chip">Add more like this to my playlist</span>
+        <span class="chip">Who's touring near me?</span>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div class="foot">
+  <div><b>Preview of Spotify</b>Sign up to get unlimited songs and podcasts with occasional ads. No credit card needed.</div>
+  <button class="btn white pill">Sign up free</button>
+</div>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Duolingo Assistant — Duolingo</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#fff;color:#3c3c3c;font-family:"duolingo-sans","Nunito",sans-serif;font-size:17px;line-height:1.41}
+h1,.wordmark,.btn{font-family:"feather","Nunito",sans-serif}
+nav{height:88px;display:flex;align-items:center;justify-content:space-between;padding:0 120px;border-bottom:2px solid #e5e5e5}
+.wordmark{font-size:34px;font-weight:900;color:#58a700;letter-spacing:-1px}
+.lang{font-size:14px;font-weight:700;color:#777;text-transform:uppercase;letter-spacing:.5px}
+.hero{display:flex;align-items:center;gap:80px;padding:56px 120px 0;height:812px}
+.left{flex:1;display:flex;justify-content:center}
+.right{width:520px}
+.tag{display:inline-block;background:#ddf4ff;color:#1899d6;font-weight:800;font-size:14px;text-transform:uppercase;letter-spacing:1px;padding:8px 16px;border-radius:12px;margin-bottom:24px}
+h1{font-size:64px;font-weight:800;line-height:1.08;color:#3c3c3c;margin-bottom:20px;letter-spacing:-1px}
+h1 span{color:#58a700}
+p.sub{font-size:19px;color:#777;margin-bottom:36px;max-width:480px}
+.btn{display:block;text-align:center;font-weight:800;font-size:15px;letter-spacing:.8px;text-transform:uppercase;padding:15px;border-radius:12px;text-decoration:none;width:340px}
+.primary{background:#a5ed6e;color:#3c3c3c;border-bottom:4px solid #79c13f;margin-bottom:14px}
+.ghost{background:#fff;color:#1cb0f6;border:2px solid #e5e5e5;border-bottom-width:4px}
+.stage{position:relative;width:600px;height:600px}
+.blob{position:absolute;inset:40px;background:#ddf4ff;border-radius:50%}
+.bubble{position:absolute;background:#fff;border:2px solid #e5e5e5;border-bottom-width:4px;border-radius:16px;padding:14px 18px;font-weight:700;font-size:16px;max-width:280px}
+.b1{top:60px;left:10px}
+.b2{top:150px;right:0;background:#1cb0f6;color:#fff;border-color:#1899d6}
+.b3{bottom:70px;left:0;background:#100f3e;color:#fff;border-color:#000}
+.chip{display:inline-block;background:#a5ed6e;color:#3c3c3c;border-radius:8px;padding:2px 8px;font-size:13px;margin-top:6px}
+</style>
+</head>
+<body>
+<nav>
+  <div class="wordmark">duolingo</div>
+  <div class="lang">site language: english ⌄</div>
+</nav>
+<section class="hero">
+  <div class="left">
+    <div class="stage">
+      <div class="blob"></div>
+      <!-- original mascot: "Chirp", a friendly speech-bubble buddy -->
+      <svg style="position:absolute;left:150px;top:170px" width="300" height="320" viewBox="0 0 300 320">
+        <ellipse cx="150" cy="305" rx="95" ry="12" fill="#bfe6fa"/>
+        <path d="M40 60 Q40 20 80 20 H220 Q260 20 260 60 V200 Q260 240 220 240 H140 L95 285 L105 240 H80 Q40 240 40 200Z" fill="#a5ed6e" stroke="#79c13f" stroke-width="6"/>
+        <circle cx="110" cy="120" r="30" fill="#fff"/><circle cx="190" cy="120" r="30" fill="#fff"/>
+        <circle cx="116" cy="124" r="14" fill="#100f3e"/><circle cx="196" cy="124" r="14" fill="#100f3e"/>
+        <circle cx="121" cy="118" r="5" fill="#fff"/><circle cx="201" cy="118" r="5" fill="#fff"/>
+        <path d="M125 180 Q150 205 175 180" stroke="#3c3c3c" stroke-width="7" fill="none" stroke-linecap="round"/>
+        <path d="M150 20 V0" stroke="#79c13f" stroke-width="6"/><circle cx="150" cy="0" r="10" fill="#1cb0f6" transform="translate(0,6)"/>
+        <path d="M262 70 l8 -16 l8 16 l16 8 l-16 8 l-8 16 l-8 -16 l-16 -8z" fill="#ffc800"/>
+      </svg>
+      <div class="bubble b1">Why is it "la mano" if it ends in -o? 🤔</div>
+      <div class="bubble b2">Great question! It's a famous exception — here's a trick to remember it.</div>
+      <div class="bubble b3">Make me a 5-minute review of today's mistakes<br><span class="chip">✓ Done! 12 XP up for grabs</span></div>
+    </div>
+  </div>
+  <div class="right">
+    <div class="tag">✨ New: Duolingo Assistant</div>
+    <h1>ask anything. <span>get it done.</span></h1>
+    <p class="sub">Meet Duolingo Assistant, the AI helper built right into Duolingo! It answers your questions, explains your mistakes, and builds practice at just the right level and pace, anytime and anywhere.</p>
+    <a class="btn primary" href="#">TRY THE ASSISTANT</a>
+    <a class="btn ghost" href="#">SEE HOW IT WORKS</a>
+  </div>
+</section>
+</body>
+</html>

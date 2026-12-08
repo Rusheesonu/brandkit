@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Letter Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Ibarra+Real+Nova&family=DM+Sans:wght@400;500;600&family=DM+Mono&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"DM Sans",sans-serif;font-size:15px;line-height:1.6;color:#201e1f;background:#fff;width:1440px;height:900px;overflow:hidden}
+nav{display:flex;align-items:center;justify-content:space-between;padding:26px 80px}
+.logo{font-family:"Ibarra Real Nova",serif;font-size:28px;display:flex;align-items:center;gap:10px}
+.links{display:flex;gap:34px;color:#7e7c7d;font-weight:500}
+.btn{display:inline-block;padding:12px 20px;border-radius:8px;font-weight:600;text-decoration:none;color:#201e1f}
+.p{background:#a9c0ff}.s{background:#f7f7f7;border:1px solid #e8e8e8}
+.hero{display:grid;grid-template-columns:1fr 600px;gap:64px;padding:70px 80px 0;align-items:center}
+.pill{display:inline-flex;gap:8px;align-items:center;font-family:"DM Mono",monospace;font-size:13px;background:#f7f7f7;border-radius:8px;padding:6px 12px;margin-bottom:28px}
+.dot{width:8px;height:8px;border-radius:50%;background:#4ade80}
+h1{font-family:"Ibarra Real Nova",serif;font-weight:400;font-size:59px;line-height:1.08;margin-bottom:24px}
+.sub{font-size:18px;color:#4a4849;max-width:520px;margin-bottom:36px}
+.ctas{display:flex;gap:12px;margin-bottom:28px}
+.note{font-family:"DM Mono",monospace;font-size:13px;color:#7e7c7d}
+.card{background:#f7f7f7;border-radius:8px;padding:28px;box-shadow:0 10px 30px rgba(32,30,31,.06)}
+.msg{background:#fff;border-radius:8px;padding:14px 16px;margin-bottom:14px;border:1px solid #ececec}
+.you{background:#a9c0ff;border:none;margin-left:120px}
+.lbl{font-family:"DM Mono",monospace;font-size:12px;color:#7e7c7d;margin-bottom:4px}
+.mono{font-family:"DM Mono",monospace;font-size:13px}
+.ev{display:flex;justify-content:space-between;border-top:1px solid #eee;padding-top:8px;margin-top:8px;font-family:"DM Mono",monospace;font-size:12px;color:#7e7c7d}
+.pr{display:flex;align-items:center;gap:10px;font-family:"DM Mono",monospace;font-size:13px}
+.g{color:#16a34a}
+</style></head><body>
+<nav>
+<div class="logo"><svg width="26" height="20" viewBox="0 0 26 20"><rect x="1" y="1" width="24" height="18" rx="3" fill="none" stroke="#201e1f" stroke-width="2"/><path d="M2 3l11 8 11-8" fill="none" stroke="#201e1f" stroke-width="2"/></svg>Letter</div>
+<div class="links"><span>Product</span><span>Assistant</span><span>Pricing</span><span>Docs</span><span>Changelog</span></div>
+<div style="display:flex;gap:10px"><a class="btn s" href="#">Sign in</a><a class="btn p" href="#">Connect your site</a></div>
+</nav>
+<section class="hero">
+<div>
+<div class="pill"><span class="dot"></span>New: Letter Assistant</div>
+<h1>Ask Letter. It answers, then does the work.</h1>
+<p class="sub">Letter Assistant is built into Letter. Ask about your site in plain words. It answers with evidence from your own data. Every change ships as a pull request.</p>
+<div class="ctas"><a class="btn p" href="#">Try Letter Assistant</a><a class="btn s" href="#">Read the changelog</a></div>
+<p class="note">Nothing lands until you say.</p>
+</div>
+<div class="card">
+<div class="msg you"><div class="lbl">you</div>Which pages did ChatGPT miss this week?</div>
+<div class="msg"><div class="lbl">letter assistant</div>ChatGPT asked 1,284 times. 3 pages got no answer: /pricing, /docs/limits, /security.
+<div class="ev"><span>counted from your own data</span><span>7 days</span></div></div>
+<div class="msg you"><div class="lbl">you</div>Fix them.</div>
+<div class="msg"><div class="lbl">letter assistant</div>Done. I opened a pull request with verified facts for all 3.
+<div class="ev" style="color:#201e1f"><span class="pr"><svg width="14" height="14" viewBox="0 0 14 14"><circle cx="3" cy="3" r="2" fill="none" stroke="#16a34a" stroke-width="1.5"/><circle cx="3" cy="11" r="2" fill="none" stroke="#16a34a" stroke-width="1.5"/><circle cx="11" cy="11" r="2" fill="none" stroke="#16a34a" stroke-width="1.5"/><path d="M3 5v4M11 9V5H7" fill="none" stroke="#16a34a" stroke-width="1.5"/></svg>#412 · 3 files · live preview</span><span class="g">checks passed</span></div></div>
+</div>
+</div>
+</section>
+</body></html>

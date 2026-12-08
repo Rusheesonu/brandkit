@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tailwind CSS Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;color:#030712;background:#fff;height:900px;overflow:hidden}
+.mono{font-family:'IBM Plex Mono',monospace}
+.page{position:relative;height:900px;background:repeating-linear-gradient(135deg,#F3F4F6 0 1px,transparent 1px 10px)}
+.wrap{position:relative;margin:0 auto;width:1200px;height:100%;background:#fff;border-left:1px solid #E5E7EB;border-right:1px solid #E5E7EB}
+header{height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 32px;border-bottom:1px solid #E5E7EB;background:#fff;position:relative;z-index:2}
+.logo{display:flex;align-items:center;gap:10px;font-weight:600;font-size:19px;letter-spacing:-.02em}
+.pill{background:#F3F4F6;border-radius:99px;font-size:12px;padding:3px 9px;font-weight:500;color:#374151}
+nav{display:flex;align-items:center;gap:28px;font-size:14px;font-weight:500}
+.search{border:1px solid #E5E7EB;border-radius:99px;padding:6px 12px;color:#6B7280;display:flex;gap:30px;font-size:13px}
+.row{border-bottom:1px solid #E5E7EB;padding:0 48px;position:relative}
+.ann{font-size:12px;color:#D1D5DB;padding:10px 48px 6px}
+h1{font-size:92px;font-weight:500;letter-spacing:-.05em;line-height:1;padding:6px 0 14px;text-wrap:balance}
+.lead{font-size:18px;font-weight:500;max-width:560px;padding:20px 0;line-height:1.6}
+code{color:#0284C7;font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:16px}
+.cta{display:flex;gap:14px;padding:22px 0;align-items:center}
+.btn{background:#030712;color:#fff;border-radius:99px;padding:11px 20px;font-size:14px;font-weight:600}
+.out{border:1px solid #E5E7EB;border-radius:99px;padding:10px 18px;font-size:14px;color:#6B7280;width:340px;display:flex;justify-content:space-between}
+.editor{position:absolute;right:40px;top:150px;width:440px;background:#030712;border-radius:14px;box-shadow:0 30px 60px -20px rgba(3,7,18,.4);font-size:13px;line-height:1.75;color:#E5E7EB;overflow:hidden;z-index:3}
+.bar{display:flex;gap:6px;padding:12px 14px;border-bottom:1px solid #1F2937}
+.bar i{width:11px;height:11px;border-radius:50%;background:#374151;display:block}
+.msg{padding:14px 18px;border-bottom:1px solid #1F2937}
+.you{color:#9CA3AF}
+.t{color:#F472B6}.v{color:#7DD3FC}.k{color:#38BDF8}
+</style>
+</head>
+<body><div class="page"><div class="wrap">
+<header>
+<div class="logo"><svg width="34" height="21" viewBox="0 0 54 33"><path fill="#38BDF8" d="M27 0c-7.2 0-11.7 3.6-13.5 10.8 2.7-3.6 5.85-4.95 9.45-4.05 2.05.51 3.52 2 5.14 3.65C30.73 13.09 33.8 16.2 40.5 16.2c7.2 0 11.7-3.6 13.5-10.8-2.7 3.6-5.85 4.95-9.45 4.05-2.05-.51-3.52-2-5.14-3.65C36.77 3.11 33.7 0 27 0zM13.5 16.2C6.3 16.2 1.8 19.8 0 27c2.7-3.6 5.85-4.95 9.45-4.05 2.05.51 3.52 2 5.14 3.65 2.64 2.68 5.71 5.8 12.41 5.8 7.2 0 11.7-3.6 13.5-10.8-2.7 3.6-5.85 4.95-9.45 4.05-2.05-.51-3.52-2-5.14-3.65C23.27 19.31 20.2 16.2 13.5 16.2z"/></svg>tailwindcss<span class="pill mono">v4.3</span></div>
+<nav><span class="search">Quick search… <span>⌘K</span></span><span>Docs</span><span>Blog</span><span>Showcase</span><span>Plus</span>
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.6"><path d="M9 19c-4 1.5-4-2-6-2.5m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></nav>
+</header>
+<div style="height:64px;border-bottom:1px solid #E5E7EB"></div>
+<div class="ann mono" style="border-bottom:1px solid #F3F4F6">NEW · TAILWIND CSS ASSISTANT</div>
+<div class="row" style="padding-right:520px"><h1>Ask it why your div won't center.</h1></div>
+<div class="ann mono">text-lg font-medium text-gray-950</div>
+<div class="row" style="border-top:1px solid #E5E7EB"><p class="lead">An AI assistant built right into Tailwind CSS. It answers questions, writes the markup, and finally tells you to just use <code>grid place-items-center</code>.</p></div>
+<div class="row"><div class="cta"><span class="btn">Try the Assistant</span><span class="out">Ask anything… <span class="mono">⌘I</span></span></div></div>
+<div class="editor mono">
+<div class="bar"><i style="background:#F87171"></i><i style="background:#FBBF24"></i><i style="background:#34D399"></i></div>
+<div class="msg"><span class="you">you ›</span> make this card look less like 2009</div>
+<div class="msg"><span class="k">assistant ›</span> Dropped the gradient bevel. You're welcome.<br><br>
+<span class="t">&lt;div</span> class=<span class="v">"rounded-2xl bg-white p-6<br>&nbsp;&nbsp;shadow-sm ring-1 ring-gray-950/5"</span><span class="t">&gt;</span><br>
+&nbsp;&nbsp;<span class="t">&lt;h3</span> class=<span class="v">"text-lg font-semibold"</span><span class="t">&gt;</span>…<span class="t">&lt;/h3&gt;</span><br>
+<span class="t">&lt;/div&gt;</span></div>
+<div class="msg" style="border:0;color:#6B7280">Applied to 3 files · 0 custom CSS written</div>
+</div>
+</div></div></body>
+</html>

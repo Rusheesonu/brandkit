@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Airbnb – Meet Airbnb Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Airbnb Cereal","Inter",-apple-system,sans-serif;color:#222;background:#fff;width:1440px;height:900px;overflow:hidden}
+header{height:80px;display:flex;align-items:center;justify-content:space-between;padding:0 80px;border-bottom:1px solid #ebebeb}
+.logo{display:flex;align-items:center;gap:6px;color:#FF385C;font-weight:800;font-size:22px;letter-spacing:-.5px}
+.nav{display:flex;gap:28px;font-size:15px;font-weight:500;color:#717171}
+.nav b{color:#222;font-weight:600;border-bottom:2px solid #222;padding-bottom:6px}
+.right{display:flex;align-items:center;gap:16px;font-size:14px;font-weight:600}
+.pill{display:flex;align-items:center;gap:10px;border:1px solid #ddd;border-radius:24px;padding:6px 6px 6px 14px}
+.av{width:30px;height:30px;border-radius:50%;background:#717171}
+main{display:grid;grid-template-columns:1fr 1fr;gap:60px;padding:64px 80px 0;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:8px;background:#fff0f3;color:#E31C5F;font-weight:600;font-size:14px;padding:8px 14px;border-radius:20px}
+h1{font-size:64px;line-height:1.05;letter-spacing:-2px;font-weight:700;margin:24px 0 20px}
+h1 span{color:#FF385C}
+p.sub{font-size:20px;line-height:1.5;color:#6a6a6a;max-width:520px}
+.cta{display:flex;gap:16px;margin-top:36px;align-items:center}
+.btn{background:linear-gradient(90deg,#E61E4D,#E31C5F,#D70466);color:#fff;font-weight:600;font-size:17px;padding:16px 28px;border-radius:10px;text-decoration:none}
+.link{color:#222;font-weight:600;font-size:16px;text-decoration:underline}
+.note{margin-top:28px;font-size:13px;color:#717171}
+.card{background:#fff;border-radius:24px;box-shadow:0 6px 30px rgba(0,0,0,.12);padding:28px;position:relative}
+.bg{position:absolute;inset:-30px -30px auto auto;width:300px;height:300px;border-radius:50%;background:radial-gradient(#ffe1e8,transparent 70%);z-index:-1}
+.ch{display:flex;align-items:center;gap:12px;padding-bottom:16px;border-bottom:1px solid #ebebeb;font-weight:600}
+.ai{width:36px;height:36px;border-radius:50%;background:#FF385C;display:grid;place-items:center}
+.msg{margin-top:16px;font-size:15px;line-height:1.45;max-width:85%;padding:12px 16px;border-radius:18px}
+.u{background:#222;color:#fff;margin-left:auto;border-bottom-right-radius:4px}
+.a{background:#f7f7f7;border-bottom-left-radius:4px}
+.stays{display:flex;gap:12px;margin-top:12px}
+.stay{flex:1;font-size:13px}
+.img{height:110px;border-radius:12px;margin-bottom:8px}
+.done{margin-top:14px;display:flex;align-items:center;gap:8px;font-size:14px;color:#008A05;font-weight:600}
+.input{margin-top:18px;border:1px solid #ddd;border-radius:30px;padding:12px 12px 12px 20px;display:flex;justify-content:space-between;align-items:center;color:#717171;font-size:15px}
+.send{width:36px;height:36px;border-radius:50%;background:#FF385C}
+</style>
+</head>
+<body>
+<header>
+<div class="logo"><svg width="30" height="32" viewBox="0 0 32 32" fill="#FF385C"><path d="M16 2c-2 0-3.2 1.3-4.3 3.5L4 21c-1.8 3.8.6 8 4.6 8 2.5 0 4.6-1.6 7.4-4.6 2.8 3 4.9 4.6 7.4 4.6 4 0 6.4-4.2 4.6-8L20.3 5.5C19.2 3.3 18 2 16 2zm0 21c-2-2.5-3.3-4.6-3.3-6.3a3.3 3.3 0 016.6 0c0 1.7-1.3 3.8-3.3 6.3z"/></svg>airbnb</div>
+<nav class="nav"><span>Homes</span><span>Experiences</span><span>Services</span><b>Assistant</b></nav>
+<div class="right"><span>Become a host</span><div class="pill">☰<div class="av"></div></div></div>
+</header>
+<main>
+<section>
+<span class="tag">✦ New · Airbnb Assistant</span>
+<h1>Ask anything.<br>We'll take it <span>from here.</span></h1>
+<p class="sub">Airbnb Assistant answers your questions, finds the right stay, and handles the details — from changing dates to messaging your host — so you can get back to planning the fun part.</p>
+<div class="cta"><a class="btn" href="#">Try Airbnb Assistant</a><a class="link" href="#">See how it works</a></div>
+<p class="note">Available now in the Airbnb app and on airbnb.co.in. In English and Hindi.</p>
+</section>
+<section style="position:relative">
+<div class="bg"></div>
+<div class="card">
+<div class="ch"><div class="ai"><svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg></div>Airbnb Assistant</div>
+<div class="msg u">Find a quiet villa in Goa for 4 over Diwali, with a pool, under ₹15,000 a night.</div>
+<div class="msg a">Here are 2 Guest favourites near Assagao, both with private pools and free cancellation.
+<div class="stays">
+<div class="stay"><div class="img" style="background:linear-gradient(135deg,#7fc8a9,#2e8b7a)"></div><b>Villa in Assagao</b><br>★ 4.96 · ₹12,400 night</div>
+<div class="stay"><div class="img" style="background:linear-gradient(135deg,#f6c28b,#e07a5f)"></div><b>Home in Siolim</b><br>★ 4.91 · ₹13,900 night</div>
+</div></div>
+<div class="msg u">Book the first one and ask the host about early check-in.</div>
+<div class="done">✓ Reserved · Message sent to host Priya</div>
+<div class="input">Ask Airbnb Assistant…<div class="send"></div></div>
+</div>
+</section>
+</main>
+</body>
+</html>

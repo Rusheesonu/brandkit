@@ -1,0 +1,10 @@
+[
+  {
+    "winner": "A",
+    "reason": "A keeps the terse, technical, matter-of-fact product-log tone of the real lines (e.g., 'ENG-2138 is unassigned and blocks ENG-2141. The open PR has failing checks since yesterday.'), while B adds softer marketing phrasing like 'so your team can stay in flow.'"
+  },
+  {
+    "winner": "B",
+    "reason": "B's short, clipped declaratives ('Then it takes action.', 'Two issues.') and its terse, technical agent-style output fit Linear's spare engineering voice, while A uses softer marketing phrasing like 'so your team can stay in flow.'"
+  }
+]

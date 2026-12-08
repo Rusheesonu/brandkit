@@ -1,0 +1,13 @@
+{
+  "turns": 2,
+  "toolCalls": [
+    {
+      "name": "brand_prompt",
+      "args": {
+        "domain": "firecrawl.dev"
+      }
+    }
+  ],
+  "contextChars": 2605,
+  "usd": 0.067692
+}

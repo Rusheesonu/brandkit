@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Discord: Meet Discord Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;font-family:Inter,"gg sans","Helvetica Neue",Arial,sans-serif;color:#fff;background:#0b0d2e}
+.hero{position:relative;width:1440px;height:900px;overflow:hidden;
+background:radial-gradient(900px 600px at 80% 40%,#3b3fc9 0%,transparent 60%),radial-gradient(700px 500px at 10% 100%,#1f2a9e 0%,transparent 60%),linear-gradient(180deg,#0b0d2e,#14178a 140%)}
+.stars span{position:absolute;width:3px;height:3px;background:#fff;border-radius:50%;opacity:.6}
+nav{position:relative;z-index:3;display:flex;align-items:center;justify-content:space-between;padding:28px 80px}
+.logo{font-family:"Archivo Black",sans-serif;font-size:26px;letter-spacing:-.5px;display:flex;align-items:center;gap:10px}
+.logo i{width:34px;height:34px;border-radius:12px;background:#5865F2;display:inline-block;position:relative}
+.logo i:before,.logo i:after{content:"";position:absolute;top:13px;width:6px;height:8px;background:#fff;border-radius:50%}
+.logo i:before{left:9px}.logo i:after{right:9px}
+.links{display:flex;gap:38px;font-weight:600;font-size:16px}
+.links a{color:#fff;text-decoration:none}
+.login{background:#fff;color:#23272a;padding:11px 20px;border-radius:40px;font-weight:600;font-size:14px;text-decoration:none}
+.content{position:relative;z-index:2;display:flex;padding:70px 80px 0;gap:40px}
+.left{width:640px}
+.tag{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);padding:8px 16px;border-radius:40px;font-weight:700;font-size:14px;letter-spacing:.5px}
+.tag b{background:#5865F2;padding:2px 8px;border-radius:20px;font-size:12px}
+h1{font-family:"Archivo Black",sans-serif;font-size:76px;line-height:.98;text-transform:uppercase;margin:28px 0 26px;letter-spacing:-1px}
+h1 em{font-style:normal;color:#c9cdfb}
+p.sub{font-size:21px;line-height:1.5;color:#dfe1ff;max-width:560px}
+.ctas{display:flex;gap:18px;margin-top:40px}
+.btn{padding:18px 32px;border-radius:40px;font-weight:700;font-size:19px;text-decoration:none}
+.primary{background:#fff;color:#23272a;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.secondary{background:#161cbb;color:#fff;border:1px solid rgba(255,255,255,.15)}
+.note{margin-top:22px;font-size:14px;color:#a9adeb}
+.app{width:620px;height:520px;background:#313338;border-radius:18px;box-shadow:0 40px 80px rgba(0,0,0,.5);display:flex;overflow:hidden;transform:rotate(1.5deg);margin-top:10px}
+.side{width:72px;background:#1e1f22;padding:12px;display:flex;flex-direction:column;gap:10px;align-items:center}
+.side div{width:46px;height:46px;border-radius:50%;background:#313338}
+.side .on{background:#5865F2;border-radius:16px}
+.chan{width:170px;background:#2b2d31;padding:16px 10px;font-size:14px;color:#949ba4}
+.chan h4{color:#fff;font-size:15px;margin-bottom:16px;padding-left:6px}
+.chan div{padding:6px 8px;border-radius:5px;margin-bottom:2px}
+.chan .act{background:#404249;color:#fff}
+.chat{flex:1;padding:18px;display:flex;flex-direction:column;gap:18px;font-size:14px}
+.top{color:#fff;font-weight:700;border-bottom:1px solid #1f2023;padding-bottom:12px;margin:-4px -18px 0;padding-left:18px}
+.msg{display:flex;gap:12px}
+.av{width:38px;height:38px;border-radius:50%;flex-shrink:0}
+.name{font-weight:700;margin-bottom:3px}
+.name small{font-weight:500;color:#949ba4;font-size:11px;margin-left:6px}
+.bot{background:#5865F2;font-size:10px;padding:1px 5px;border-radius:4px;margin-left:5px;vertical-align:2px}
+.txt{color:#dbdee1;line-height:1.45}
+.at{background:rgba(88,101,242,.3);color:#c9cdfb;padding:0 3px;border-radius:3px}
+.card{margin-top:8px;background:#2b2d31;border-left:4px solid #5865F2;border-radius:4px;padding:10px 12px;color:#dbdee1;line-height:1.6}
+.input{margin-top:auto;background:#383a40;border-radius:8px;padding:12px 14px;color:#6d6f78}
+.mascot{position:absolute;right:70px;bottom:40px;z-index:3}
+</style>
+</head>
+<body>
+<div class="hero">
+ <div class="stars"><span style="top:120px;left:300px"></span><span style="top:200px;left:900px"></span><span style="top:600px;left:760px"></span><span style="top:780px;left:140px"></span><span style="top:90px;left:1200px"></span><span style="top:420px;left:60px"></span></div>
+ <nav>
+  <div class="logo"><i></i>Discord</div>
+  <div class="links"><a href="#">Download</a><a href="#">Nitro</a><a href="#">Discover</a><a href="#">Safety</a><a href="#">Quests</a><a href="#">Support</a><a href="#">Blog</a></div>
+  <a class="login" href="#">Open Discord</a>
+ </nav>
+ <div class="content">
+  <div class="left">
+   <span class="tag"><b>NEW</b> Discord Assistant is here</span>
+   <h1>Meet the server member who <em>actually</em> reads the docs</h1>
+   <p class="sub">Discord Assistant answers questions, catches you up on the 400 messages you missed, and handles the busywork, right inside your servers. Just @ it and get back to the fun part.</p>
+   <div class="ctas">
+    <a class="btn primary" href="#">Try Discord Assistant</a>
+    <a class="btn secondary" href="#">See how it works</a>
+   </div>
+   <div class="note">Free to try in any server. You control where it shows up.</div>
+  </div>
+  <div class="app">
+   <div class="side"><div class="on"></div><div></div><div></div><div></div><div></div></div>
+   <div class="chan"><h4>Late Night Raid Club</h4><div># announcements</div><div class="act"># general</div><div># strats</div><div># memes</div><div>🔊 Lobby</div></div>
+   <div class="chat">
+    <div class="top"># general</div>
+    <div class="msg"><div class="av" style="background:#eb459e"></div><div><div class="name">pixelmoth <small>Today at 9:41 PM</small></div><div class="txt"><span class="at">@Discord Assistant</span> I was gone all weekend. What did I miss, and when's the next raid?</div></div></div>
+    <div class="msg"><div class="av" style="background:#5865F2"></div><div><div class="name">Discord Assistant<span class="bot">APP</span> <small>Today at 9:41 PM</small></div><div class="txt">Welcome back! Here's the quick version:
+     <div class="card">• Raid moved to <b>Friday, 8 PM</b> (vote won 12–3)<br>• New strat doc pinned in #strats<br>• Someone named the guild cat "Sir Loaf"</div></div><div class="txt" style="margin-top:8px">Want me to add Friday to your calendar? 🗓️</div></div></div>
+    <div class="input">Message #general</div>
+   </div>
+  </div>
+ </div>
+ <svg class="mascot" width="130" height="130" viewBox="0 0 130 130">
+  <ellipse cx="65" cy="122" rx="38" ry="6" fill="#000" opacity=".25"/>
+  <path d="M25 70 Q25 25 65 25 Q105 25 105 70 L105 100 Q95 92 85 100 Q75 108 65 100 Q55 92 45 100 Q35 108 25 100Z" fill="#fff"/>
+  <circle cx="52" cy="62" r="7" fill="#23272a"/><circle cx="78" cy="62" r="7" fill="#23272a"/>
+  <circle cx="54" cy="60" r="2" fill="#fff"/><circle cx="80" cy="60" r="2" fill="#fff"/>
+  <path d="M58 76 Q65 82 72 76" stroke="#23272a" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M65 25 L65 12" stroke="#fff" stroke-width="4"/><circle cx="65" cy="10" r="6" fill="#fee75c"/>
+ </svg>
+</div>
+</body>
+</html>

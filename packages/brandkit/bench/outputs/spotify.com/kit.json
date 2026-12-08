@@ -1,0 +1,758 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Rusheesonu/brandkit/main/packages/brandkit/schema/brandkit-1.0.json",
+  "schemaVersion": "1.0",
+  "domain": "open.spotify.com",
+  "name": "Spotify",
+  "url": "https://open.spotify.com/",
+  "description": null,
+  "extractedAt": "2026-12-08T16:21:33.993Z",
+  "contentHash": "ac703b3ceb450609143b5185805af775",
+  "pages": [
+    {
+      "url": "https://open.spotify.com/",
+      "title": "Spotify - Web Player: Listen to Music, Podcasts, and Audiobooks Online",
+      "kind": "home"
+    }
+  ],
+  "colors": {
+    "roles": {
+      "primary": "#9e9eff",
+      "secondary": null,
+      "accent": null,
+      "background": "#121212",
+      "surface": "#000000",
+      "text": "#ffffff",
+      "muted": "#b3b3b3"
+    },
+    "palette": [
+      {
+        "hex": "#9e9eff",
+        "role": "primary",
+        "score": 4.8,
+        "usage": [
+          "button text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "div > section.EbBfzmYEum9xEhH6q866.jlbuNXVJRJWomniYWlgw > div > a.encore-text-body-small-bold",
+            "detail": "color of button \"Browse podcasts\""
+          }
+        ]
+      },
+      {
+        "hex": "#121212",
+        "role": "background",
+        "score": 91.4,
+        "usage": [
+          "section background",
+          "screenshot",
+          "card background",
+          "header background"
+        ],
+        "confidence": 0.93,
+        "evidence": [
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "body",
+            "detail": "page background"
+          },
+          {
+            "source": "https://open.spotify.com/",
+            "method": "screenshot",
+            "detail": "42.0% of first viewport"
+          },
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "div#Desktop_LeftSidebar_Id > nav.BRNnyWqRD_oqVmH2UTfX > div.yAneh8mS1FolwrgwEr9D",
+            "detail": "card background"
+          },
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "main > div > footer.encore-dark-theme.encore-layout-themes > nav.footer",
+            "detail": "nav background"
+          }
+        ]
+      },
+      {
+        "hex": "#000000",
+        "role": "surface",
+        "score": 27.44,
+        "usage": [
+          "section background",
+          "card background",
+          "screenshot",
+          "gradient"
+        ],
+        "confidence": 0.83,
+        "evidence": [
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "div#main > div.Root.global-nav > div.PbMBx95owTmQYYdfnp3j",
+            "detail": "section background"
+          },
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "div#Desktop_LeftSidebar_Id",
+            "detail": "card background"
+          },
+          {
+            "source": "https://open.spotify.com/",
+            "method": "screenshot",
+            "detail": "7.6% of first viewport"
+          },
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "div > main > div > div",
+            "detail": "background gradient stop"
+          }
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "role": "text",
+        "score": 300.31,
+        "usage": [
+          "button text",
+          "link text",
+          "body text",
+          "heading text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "header.vIW_oVjcfW2KzDpj5qHV > div > div > h1.encore-text-body-medium-bold.encore-internal-color-text-base",
+            "detail": "color of h1"
+          },
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "div#global-nav-bar > div > div > button.P_7PGd3ZjgKMrNC2UMrv.qxmESh112XlM9plvFzlP",
+            "detail": "color of button \"\""
+          },
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "div#global-nav-bar > div > a",
+            "detail": "color of link \"Spotify\""
+          },
+          {
+            "source": "https://open.spotify.com/",
+            "method": "html",
+            "selector": "div#global-nav-bar > div > a > svg",
+            "detail": "logo fill"
+          }
+        ]
+      },
+      {
+        "hex": "#b3b3b3",
+        "role": "muted",
+        "score": 377.41,
+        "usage": [
+          "button text",
+          "link text",
+          "body text"
+        ],
+        "confidence": 0.71,
+        "evidence": [
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "div > form > div > button.dtqolIvjTNVaeTIrR7sK",
+            "detail": "color of button \"\""
+          },
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "div.JkTnEq3wbKPr_TOvuPVW > ul.bottom-links-list > li.bottom-link-container > a.encore-text-marginal.bottom-link",
+            "detail": "color of link \"Legal\""
+          },
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "div > div > div.encore-text-body-small > span",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#2a2a2a",
+        "role": "other",
+        "score": 6.62,
+        "usage": [
+          "gradient",
+          "screenshot"
+        ],
+        "confidence": 0.59,
+        "evidence": [
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "form > div > div.CcxhaSX4EOlYeP9zrYHt > span.qCSin011vTK88olcvOZt",
+            "detail": "background gradient stop"
+          },
+          {
+            "source": "https://open.spotify.com/",
+            "method": "screenshot",
+            "detail": "3.4% of first viewport"
+          }
+        ]
+      },
+      {
+        "hex": "#535353",
+        "role": "other",
+        "score": 5.6,
+        "usage": [
+          "card background",
+          "screenshot"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "div > main > div > div",
+            "detail": "card background"
+          },
+          {
+            "source": "https://open.spotify.com/",
+            "method": "screenshot",
+            "detail": "0.6% of first viewport"
+          }
+        ]
+      },
+      {
+        "hex": "#7c7c7c",
+        "role": "other",
+        "score": 4.8,
+        "usage": [
+          "button outline"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "div.yAneh8mS1FolwrgwEr9D > div.RHOh69QjN5IlX80Wm2yx > div.hIHJZaolJfnthomZgD4O > button.encore-text-body-small-bold.encore-internal-color-text-base",
+            "detail": "border-color of outline button"
+          }
+        ]
+      },
+      {
+        "hex": "#4f7f77",
+        "role": "other",
+        "score": 4.02,
+        "usage": [
+          "card background"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "div.bqrd0cICXSoGyGkKQaJS > div.BkbPmoBnlSxePcoqz0m_.Card > div.tUMQUAjcqP9HiKrGGsPD > div.Xiae2jn2eol8jyVewKUD",
+            "detail": "card background"
+          }
+        ]
+      },
+      {
+        "hex": "#501810",
+        "role": "other",
+        "score": 2.47,
+        "usage": [
+          "card background"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "div.bqrd0cICXSoGyGkKQaJS > div.BkbPmoBnlSxePcoqz0m_.Card > div.tUMQUAjcqP9HiKrGGsPD > div.Xiae2jn2eol8jyVewKUD",
+            "detail": "card background"
+          }
+        ]
+      },
+      {
+        "hex": "#0080af",
+        "role": "other",
+        "score": 2.01,
+        "usage": [
+          "card background"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "div.bqrd0cICXSoGyGkKQaJS > div.BkbPmoBnlSxePcoqz0m_.Card > div.tUMQUAjcqP9HiKrGGsPD > div.Xiae2jn2eol8jyVewKUD.tkaaEBl7rCDlFdPtFbTg",
+            "detail": "card background"
+          }
+        ]
+      },
+      {
+        "hex": "#8d7252",
+        "role": "other",
+        "score": 2.01,
+        "usage": [
+          "card background"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "div.bqrd0cICXSoGyGkKQaJS > div.BkbPmoBnlSxePcoqz0m_.Card > div.tUMQUAjcqP9HiKrGGsPD > div.Xiae2jn2eol8jyVewKUD.tkaaEBl7rCDlFdPtFbTg",
+            "detail": "card background"
+          }
+        ]
+      },
+      {
+        "hex": "#383838",
+        "role": "other",
+        "score": 1.43,
+        "usage": [
+          "card background"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "div.bqrd0cICXSoGyGkKQaJS > div.BkbPmoBnlSxePcoqz0m_.Card > div.tUMQUAjcqP9HiKrGGsPD > div.Xiae2jn2eol8jyVewKUD",
+            "detail": "card background"
+          },
+          {
+            "source": "https://open.spotify.com/",
+            "method": "screenshot",
+            "detail": "0.5% of first viewport"
+          }
+        ]
+      },
+      {
+        "hex": "#777777",
+        "role": "other",
+        "score": 1.43,
+        "usage": [
+          "card background"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "div.bqrd0cICXSoGyGkKQaJS > div.BkbPmoBnlSxePcoqz0m_.Card > div.tUMQUAjcqP9HiKrGGsPD > div.Xiae2jn2eol8jyVewKUD.tkaaEBl7rCDlFdPtFbTg",
+            "detail": "card background"
+          },
+          {
+            "source": "https://open.spotify.com/",
+            "method": "screenshot",
+            "detail": "0.5% of first viewport"
+          }
+        ]
+      }
+    ],
+    "contrast": [
+      {
+        "foreground": "#ffffff",
+        "background": "#121212",
+        "ratio": 18.73,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#b3b3b3",
+        "background": "#121212",
+        "ratio": 8.93,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#9e9eff",
+        "background": "#121212",
+        "ratio": 7.84,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#121212",
+        "background": "#9e9eff",
+        "ratio": 7.84,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#ffffff",
+        "background": "#000000",
+        "ratio": 21,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#ffffff",
+        "background": "#9e9eff",
+        "ratio": 2.39,
+        "aa": false,
+        "aaLarge": false,
+        "aaa": false
+      }
+    ],
+    "cssVariables": []
+  },
+  "typography": {
+    "fonts": [
+      {
+        "family": "SpotifyMixUITitle",
+        "role": "heading",
+        "weights": [
+          700
+        ],
+        "fallbacks": [
+          "SpotifyMixUITitle-Arab",
+          "SpotifyMixUITitle-Cyrl",
+          "SpotifyMixUITitle-Grek",
+          "SpotifyMixUITitle-Hebr"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://encore.scdn.co/fonts/SpotifyMixUITitle-Extrabold-0c5c3edc175e50c855f03b34606885ef.woff2"
+        },
+        "confidence": 0.8,
+        "evidence": [
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "div > div > div > h2.encore-text-title-small.encore-internal-color-text-base",
+            "detail": "font-family: SpotifyMixUITitle, SpotifyMixUITitle-Arab, SpotifyMixUITitle-Cyrl, SpotifyMixUITitle-Grek, SpotifyMixUITitle-Hebr, Spoti"
+          }
+        ]
+      },
+      {
+        "family": "SpotifyMixUI",
+        "role": "body",
+        "weights": [
+          400,
+          700
+        ],
+        "fallbacks": [
+          "SpotifyMixUI-Arab",
+          "SpotifyMixUI-Cyrl",
+          "SpotifyMixUI-Grek",
+          "SpotifyMixUI-Hebr"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://encore.scdn.co/fonts/SpotifyMixUI-Bold-09c45a3a0ce9d2971e62cb26e97760fb.woff2"
+        },
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "div#global-nav-bar > div > a",
+            "detail": "font-family: SpotifyMixUI, SpotifyMixUI-Arab, SpotifyMixUI-Cyrl, SpotifyMixUI-Grek, SpotifyMixUI-Hebr, SpotifyMixUI-Thai, DevanagariF"
+          },
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "div#global-nav-bar > div > div > button.P_7PGd3ZjgKMrNC2UMrv.qxmESh112XlM9plvFzlP",
+            "detail": "font-family: SpotifyMixUI, SpotifyMixUI-Arab, SpotifyMixUI-Cyrl, SpotifyMixUI-Grek, SpotifyMixUI-Hebr, SpotifyMixUI-Thai, DevanagariF"
+          },
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "div > form > div > button.dtqolIvjTNVaeTIrR7sK",
+            "detail": "font-family: SpotifyMixUI, SpotifyMixUI-Arab, SpotifyMixUI-Cyrl, SpotifyMixUI-Grek, SpotifyMixUI-Hebr, SpotifyMixUI-Thai, DevanagariF"
+          }
+        ]
+      },
+      {
+        "family": "SpotifyMixUI",
+        "role": "display",
+        "weights": [
+          700
+        ],
+        "fallbacks": [
+          "SpotifyMixUI-Arab",
+          "SpotifyMixUI-Cyrl",
+          "SpotifyMixUI-Grek",
+          "SpotifyMixUI-Hebr"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://encore.scdn.co/fonts/SpotifyMixUI-Bold-09c45a3a0ce9d2971e62cb26e97760fb.woff2"
+        },
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "header.vIW_oVjcfW2KzDpj5qHV > div > div > h1.encore-text-body-medium-bold.encore-internal-color-text-base",
+            "detail": "font-family: SpotifyMixUI, SpotifyMixUI-Arab, SpotifyMixUI-Cyrl, SpotifyMixUI-Grek, SpotifyMixUI-Hebr, SpotifyMixUI-Thai, DevanagariF"
+          }
+        ]
+      },
+      {
+        "family": "SpotifyMixMono",
+        "role": "mono",
+        "weights": [
+          400
+        ],
+        "fallbacks": [],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://encore.scdn.co/fonts/SpotifyMixMono-Regular-134eeb986fc0f94a9f0acb9cedaeb584.woff2"
+        },
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "source": "https://open.spotifycdn.com/cdn/build/web-player/web-player.5013af30.css",
+            "method": "stylesheet",
+            "detail": "@font-face SpotifyMixMono"
+          }
+        ]
+      }
+    ],
+    "scale": [
+      {
+        "px": 24,
+        "role": "h2",
+        "sample": "Trending songs"
+      },
+      {
+        "px": 16,
+        "role": "h1",
+        "sample": "Your Library"
+      },
+      {
+        "px": 14,
+        "role": "body",
+        "sample": "Bintu Pabra, Manisha Sharma, Pranjal Dahiya"
+      },
+      {
+        "px": 12,
+        "role": "small"
+      }
+    ],
+    "lineHeight": null,
+    "letterSpacing": {
+      "heading": "normal",
+      "body": "normal"
+    },
+    "textTransform": {
+      "heading": "none",
+      "button": "none"
+    }
+  },
+  "logo": {
+    "primary": {
+      "kind": "symbol",
+      "url": null,
+      "format": "svg",
+      "svg": "<svg fill=\"#ffffff\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" viewBox=\"0 0 24 24\" class=\"e-101111-logo\" aria-label=\"Spotify\" aria-hidden=\"false\" height=\"32\" data-encore-id=\"logoSpotify\" style=\"--encore-logo-fill-color: var(--decorative-base);\"><title>Spotify</title><path d=\"M13.427.01C6.805-.253 1.224 4.902.961 11.524.698 18.147 5.853 23.728 12.476 23.99c6.622.263 12.203-4.892 12.466-11.514S20.049.272 13.427.01m5.066 17.579a.717.717 0 0 1-.977.268 14.4 14.4 0 0 0-5.138-1.747 14.4 14.4 0 0 0-5.42.263.717.717 0 0 1-.338-1.392c1.95-.474 3.955-.571 5.958-.29 2.003.282 3.903.928 5.647 1.92a.717.717 0 0 1 .268.978m1.577-3.15a.93.93 0 0 1-1.262.376 17.7 17.7 0 0 0-5.972-1.96 17.7 17.7 0 0 0-6.281.238.93.93 0 0 1-1.11-.71.93.93 0 0 1 .71-1.11 19.5 19.5 0 0 1 6.94-.262 19.5 19.5 0 0 1 6.599 2.165c.452.245.62.81.376 1.263m1.748-3.551a1.147 1.147 0 0 1-1.546.488 21.4 21.4 0 0 0-6.918-2.208 21.4 21.4 0 0 0-7.259.215 1.146 1.146 0 0 1-.456-2.246 23.7 23.7 0 0 1 8.034-.24 23.7 23.7 0 0 1 7.657 2.445c.561.292.78.984.488 1.546m13.612-.036-.832-.247c-1.67-.495-2.14-.681-2.14-1.353 0-.637.708-1.327 2.264-1.327 1.539 0 2.839.752 3.51 1.31.116.096.24.052.24-.098V6.935c0-.097-.027-.15-.098-.203-.83-.62-2.272-1.07-3.723-1.07-2.953 0-4.722 1.68-4.722 3.59 0 2.157 1.371 2.91 3.626 3.546l.973.274c1.689.478 1.998.902 1.998 1.556 0 1.097-.831 1.433-2.07 1.433-1.556 0-3.457-.911-4.35-2.025-.08-.098-.177-.053-.177.062v2.423c0 .097.01.141.08.22.743.814 2.52 1.53 4.59 1.53 2.546 0 4.456-1.485 4.456-3.784 0-1.787-1.052-2.865-3.625-3.635m10.107-1.76c-1.68 0-2.653 1.026-3.219 2.052V9.376c0-.08-.044-.124-.124-.124h-2.22c-.079 0-.123.044-.123.124V20.72c0 .08.044.124.124.124h2.22c.079 0 .123-.044.123-.124v-4.536c.566 1.025 1.521 2.034 3.237 2.034 2.264 0 3.89-1.955 3.89-4.581s-1.644-4.545-3.908-4.545m-.654 6.986c-1.185 0-2.211-1.167-2.618-2.458.407-1.362 1.344-2.405 2.618-2.405 1.211 0 2.051.92 2.051 2.423s-.84 2.44-2.051 2.44m40.633-6.826h-2.264c-.08 0-.115.017-.15.097l-2.282 5.483-2.29-5.483c-.035-.08-.07-.097-.15-.097h-3.661v-.584c0-.955.645-1.397 1.476-1.397.496 0 1.035.256 1.415.486.089.053.15-.008.115-.088l-.796-1.901a.26.26 0 0 0-.124-.133c-.389-.203-1.025-.38-1.644-.38-1.875 0-2.954 1.432-2.954 3.254v.743h-1.503c-.08 0-.124.044-.124.124v1.768c0 .08.044.124.124.124h1.503v6.668c0 .08.044.123.124.123h2.264c.08 0 .124-.044.124-.123v-6.668h1.936l2.812 6.11-1.512 3.325c-.044.098.009.142.097.142h2.414c.08 0 .116-.018.15-.097l4.997-11.355c.035-.08-.009-.141-.097-.141M54.964 9.04c-2.865 0-4.837 2.025-4.837 4.616 0 2.573 1.971 4.616 4.837 4.616 2.856 0 4.846-2.043 4.846-4.616 0-2.591-1.99-4.616-4.846-4.616m.008 7.065c-1.37 0-2.343-1.043-2.343-2.45 0-1.405.973-2.449 2.343-2.449 1.362 0 2.335 1.043 2.335 2.45 0 1.406-.973 2.45-2.335 2.45m33.541-6.334a1.24 1.24 0 0 0-.483-.471 1.4 1.4 0 0 0-.693-.17q-.384 0-.693.17a1.24 1.24 0 0 0-.484.471q-.174.302-.174.681 0 .375.174.677.175.3.484.471t.693.17.693-.17.483-.471.175-.676q0-.38-.175-.682m-.211 1.247a1 1 0 0 1-.394.39 1.15 1.15 0 0 1-.571.14 1.16 1.16 0 0 1-.576-.14 1 1 0 0 1-.391-.39 1.14 1.14 0 0 1-.14-.566q0-.316.14-.562t.391-.388.576-.14q.32 0 .57.14.253.141.395.39t.142.565q0 .312-.142.56m-19.835-5.78c-.85 0-1.468.6-1.468 1.396s.619 1.397 1.468 1.397c.866 0 1.485-.6 1.485-1.397 0-.796-.619-1.397-1.485-1.397m19.329 5.19a.31.31 0 0 0 .134-.262q0-.168-.132-.266-.132-.099-.381-.099h-.588v1.229h.284v-.489h.154l.374.489h.35l-.41-.518a.5.5 0 0 0 .215-.084m-.424-.109h-.26v-.3h.27q.12 0 .184.036a.12.12 0 0 1 .065.116.12.12 0 0 1-.067.111.4.4 0 0 1-.192.037M69.607 9.252h-2.263c-.08 0-.124.044-.124.124v8.56c0 .08.044.123.124.123h2.263c.08 0 .124-.044.124-.123v-8.56c0-.08-.044-.124-.124-.124m-3.333 6.605a2.1 2.1 0 0 1-1.053.257c-.725 0-1.185-.425-1.185-1.362v-3.484h2.211c.08 0 .124-.044.124-.124V9.376c0-.08-.044-.124-.124-.124h-2.21V6.944c0-.097-.063-.15-.15-.08l-3.954 3.113c-.053.044-.07.088-.07.16v1.007c0 .08.044.124.123.124h1.539v3.855c0 2.087 1.203 3.06 2.918 3.06.743 0 1.46-.194 1.884-.442.062-.035.07-.07.07-.133v-1.68c0-.088-.044-.115-.123-.07\" transform=\"translate(-0.95,0)\"></path></svg>",
+      "width": 32,
+      "height": 32,
+      "variant": "dark",
+      "confidence": 0.97,
+      "evidence": [
+        {
+          "source": "https://open.spotify.com/",
+          "method": "html",
+          "selector": "div#global-nav-bar > div > a > svg",
+          "detail": "Chosen because it links to the homepage, sits in the header, is named logo, is 16px from the top"
+        }
+      ]
+    },
+    "variants": [],
+    "favicon": {
+      "kind": "favicon",
+      "url": "https://open.spotifycdn.com/cdn/images/favicon32.b64ecc03.png",
+      "format": "png",
+      "width": 32,
+      "height": 32,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://open.spotify.com/",
+          "method": "meta-tag",
+          "detail": "<link rel=\"icon\">"
+        }
+      ]
+    },
+    "appleTouchIcon": {
+      "kind": "manifest-icon",
+      "url": "https://open.spotifycdn.com/cdn/images/icons/Spotify_1024.31b25879.png",
+      "format": "png",
+      "width": 1024,
+      "height": 1024,
+      "variant": "unknown",
+      "confidence": 0.85,
+      "evidence": [
+        {
+          "source": "https://open.spotify.com/",
+          "method": "manifest",
+          "detail": "web app manifest icon"
+        }
+      ]
+    },
+    "ogImage": null
+  },
+  "voice": {
+    "source": "llm",
+    "summary": "Spotify's web player speaks in short, plain, friendly prompts that get out of the way so the music catalog does the talking.",
+    "traits": [
+      {
+        "trait": "Minimal",
+        "description": "Copy is mostly two-word buttons like \"Sign up free\" and \"Show all\" and leaves the screen to song and artist names."
+      },
+      {
+        "trait": "Reassuring",
+        "description": "It answers worries upfront with lines like \"No credit card needed.\""
+      },
+      {
+        "trait": "Plainspoken",
+        "description": "Everyday verbs (get, sign up, log in, download) at a fifth-grade reading level, with no jargon."
+      },
+      {
+        "trait": "Honest about trade-offs",
+        "description": "It names the catch directly: \"unlimited songs and podcasts with occasional ads.\""
+      },
+      {
+        "trait": "Content-first",
+        "description": "Artists, tracks and soundtracks carry the personality, and brand copy stays neutral and functional."
+      }
+    ],
+    "do": [
+      "Lead with a verb in buttons and CTAs (Sign up, Download, Show all)",
+      "Keep sentences under eight words when possible",
+      "Name the concrete benefit: songs, podcasts, free",
+      "Remove friction with a short reassurance line after the offer",
+      "Use sentence case for every heading and button",
+      "Let artist and track names speak without added adjectives"
+    ],
+    "dont": [
+      "Don't use corporate words like solutions or leverage",
+      "Don't stack clauses or write long paragraphs",
+      "Don't hide limitations such as ads",
+      "Don't use exclamation points or hype",
+      "Don't use title case on buttons",
+      "Don't describe music with flowery marketing language"
+    ],
+    "vocabulary": {
+      "prefer": [
+        "Sign up free",
+        "unlimited",
+        "songs and podcasts",
+        "No credit card needed",
+        "Show all",
+        "Get",
+        "Preview",
+        "occasional",
+        "Install App",
+        "Premium"
+      ],
+      "avoid": [
+        "solutions",
+        "leverage",
+        "empower",
+        "synergy",
+        "world-class",
+        "seamless",
+        "revolutionary",
+        "utilize"
+      ]
+    },
+    "sentenceStyle": {
+      "avgWords": 5.6,
+      "person": "third",
+      "readingGrade": 5.2,
+      "headlineCase": "sentence",
+      "notes": "Short declarative sentences and verb-first fragments, often two to six words. Full stops end the sentences, and short follow-up fragments like \"No credit card needed.\" deliver reassurance quickly."
+    },
+    "examples": [
+      {
+        "quote": "Sign up to get unlimited songs and podcasts with occasional ads. No credit card needed.",
+        "source": "https://open.spotify.com/"
+      },
+      {
+        "quote": "Sign up free",
+        "source": "https://open.spotify.com/"
+      },
+      {
+        "quote": "Show all",
+        "source": "https://open.spotify.com/"
+      }
+    ],
+    "rewrite": {
+      "generic": "We offer a wide range of solutions to help your business grow and succeed.",
+      "onBrand": "Get the tools your business needs to grow. Start free."
+    },
+    "confidence": 0.7000000000000001
+  },
+  "visual": {
+    "source": "heuristic",
+    "imagery": null,
+    "density": "dense",
+    "cornerRadius": {
+      "px": 9999,
+      "style": "pill"
+    },
+    "shadows": "subtle",
+    "gradients": true,
+    "iconography": null,
+    "motifs": [],
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "source": "https://open.spotify.com/",
+        "method": "computed-style",
+        "selector": "div > form > div > button.dtqolIvjTNVaeTIrR7sK",
+        "detail": "border-radius: 9999px"
+      },
+      {
+        "source": "https://open.spotify.com/",
+        "method": "computed-style",
+        "selector": "div.bqrd0cICXSoGyGkKQaJS > div.BkbPmoBnlSxePcoqz0m_.Card > div.tUMQUAjcqP9HiKrGGsPD > div.Xiae2jn2eol8jyVewKUD",
+        "detail": "box-shadow: rgba(0, 0, 0, 0.5) 0px 8px 24px 0px"
+      }
+    ]
+  },
+  "meta": {
+    "generator": "brandkit@0.1.0",
+    "fetcher": "playwright",
+    "durationMs": 9251,
+    "partial": false,
+    "skipped": [
+      {
+        "section": "visual",
+        "reason": "no screenshot (fetcher does not render pages)"
+      }
+    ],
+    "warnings": [
+      "voice: dropped 2 example quote(s) the model returned that do not appear verbatim on the site"
+    ],
+    "cost": {
+      "usd": 0.0253,
+      "inputTokens": 2457,
+      "outputTokens": 772,
+      "modelCalls": 1,
+      "cached": false
+    },
+    "model": "claude-opus-5-5"
+  }
+}

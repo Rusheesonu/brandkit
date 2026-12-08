@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<title>Airbnb Assistant</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Circular,-apple-system,"Helvetica Neue",Helvetica,Arial,sans-serif;color:#222;background:#fff;width:1440px;height:900px;overflow:hidden}
+header{background:#F7F7F7;border-bottom:1px solid #DDD;padding:0 48px 24px}
+.row{display:flex;align-items:center;justify-content:space-between;height:88px}
+.logo{display:flex;align-items:center;gap:6px;color:#FF385C;font-weight:700;font-size:24px;letter-spacing:-.5px;width:260px}
+.tabs{display:flex;gap:32px}
+.tab{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:500;color:#6A6A6A;padding-bottom:10px;border-bottom:2px solid transparent}
+.tab.on{color:#222;border-color:#222}
+.ico{width:36px;height:36px;border-radius:50%}
+.right{display:flex;align-items:center;gap:12px;width:260px;justify-content:flex-end;font-size:14px;font-weight:500}
+.circ{width:40px;height:40px;border-radius:50%;background:#EBEBEB;display:flex;align-items:center;justify-content:center}
+.search{margin:4px auto 0;width:850px;height:66px;background:#fff;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.12);display:flex;align-items:center;padding:0 8px 0 32px}
+.f{flex:1;padding:0 20px;border-left:1px solid #DDD}
+.f:first-child{border:0;padding-left:0}
+.f b{display:block;font-size:12px;font-weight:600}
+.f span{font-size:14px;color:#6A6A6A}
+.go{width:48px;height:48px;border-radius:50%;background:#FF385C;display:flex;align-items:center;justify-content:center}
+main{display:flex;padding:56px 48px 0;gap:64px;align-items:center}
+.copy{flex:1;padding-left:40px}
+.badge{display:inline-block;font-size:12px;font-weight:600;background:#fff;border:1px solid #DDD;border-radius:999px;padding:6px 12px;margin-bottom:24px}
+h1{font-size:56px;line-height:1.08;font-weight:600;letter-spacing:-1.5px;margin-bottom:20px}
+p.sub{font-size:18px;line-height:1.5;color:#6A6A6A;max-width:480px;margin-bottom:32px}
+.cta{display:inline-block;background:#FF385C;color:#fff;font-weight:600;font-size:16px;padding:16px 28px;border-radius:999px;text-decoration:none}
+.sec{margin-left:20px;font-size:15px;font-weight:600;color:#222;text-decoration:underline}
+.note{margin-top:20px;font-size:13px;color:#6A6A6A}
+.chat{width:560px;background:#fff;border-radius:24px;box-shadow:0 6px 20px rgba(0,0,0,.14);padding:24px;margin-right:40px}
+.ch{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;padding-bottom:16px;border-bottom:1px solid #DDD;margin-bottom:16px}
+.me{margin-left:auto;background:#222;color:#fff;border-radius:18px 18px 4px 18px;padding:12px 16px;font-size:14px;max-width:360px;width:fit-content;margin-bottom:14px}
+.ai{background:#F7F7F7;border-radius:18px 18px 18px 4px;padding:14px 16px;font-size:14px;line-height:1.5;margin-bottom:12px}
+.card{display:flex;gap:12px;background:#fff;border-radius:16px;padding:10px;margin-top:10px;align-items:center}
+.ph{width:64px;height:64px;border-radius:12px;flex:none}
+.card b{font-size:14px;font-weight:500;display:block}
+.card small{font-size:13px;color:#6A6A6A}
+.input{display:flex;align-items:center;border:1px solid #DDD;border-radius:999px;padding:8px 8px 8px 18px;font-size:14px;color:#6A6A6A;margin-top:8px}
+.input .go{width:36px;height:36px;margin-left:auto}
+</style>
+</head>
+<body>
+<header>
+<div class="row">
+<div class="logo"><svg width="30" height="32" viewBox="0 0 32 32" fill="none" stroke="#FF385C" stroke-width="2.6" stroke-linejoin="round"><path d="M16 4c-2 0-3 1.5-4.5 4.5L5 22c-1.8 4 1 7 4 6.5 2.5-.4 4.5-2.5 7-5.5 2.5 3 4.5 5.1 7 5.5 3 .5 5.8-2.5 4-6.5L20.5 8.5C19 5.5 18 4 16 4z"/><path d="M16 23c-2.5-3-4-5.5-4-7.5a4 4 0 0 1 8 0c0 2-1.5 4.5-4 7.5z"/></svg>airbnb</div>
+<nav class="tabs">
+<div class="tab on"><svg class="ico" viewBox="0 0 36 36"><defs><linearGradient id="h" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb199"/><stop offset="1" stop-color="#e2654a"/></linearGradient></defs><path d="M6 18 18 7l12 11v11H6z" fill="url(#h)"/><rect x="15" y="21" width="6" height="8" fill="#7a3b2a"/></svg>Homes</div>
+<div class="tab"><svg class="ico" viewBox="0 0 36 36"><circle cx="18" cy="14" r="10" fill="#ff8a65"/><path d="M12 22h12l-3 6h-6z" fill="#a1887f"/></svg>Experiences</div>
+<div class="tab"><svg class="ico" viewBox="0 0 36 36"><path d="M5 26a13 13 0 0 1 26 0z" fill="#b0bec5"/><rect x="3" y="26" width="30" height="3" rx="1.5" fill="#78909c"/></svg>Services</div>
+<div class="tab"><svg class="ico" viewBox="0 0 36 36"><defs><radialGradient id="s" cx=".35" cy=".3"><stop offset="0" stop-color="#ffd1dc"/><stop offset="1" stop-color="#FF385C"/></radialGradient></defs><circle cx="18" cy="18" r="12" fill="url(#s)"/><path d="M18 11l1.8 5.2L25 18l-5.2 1.8L18 25l-1.8-5.2L11 18l5.2-1.8z" fill="#fff"/></svg>Assistant</div>
+</nav>
+<div class="right">Become a host<div class="circ"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#222" stroke-width="1.6"><circle cx="8" cy="8" r="7"/><path d="M1 8h14M8 1c3 3 3 11 0 14M8 1c-3 3-3 11 0 14"/></svg></div><div class="circ"><svg width="16" height="16" viewBox="0 0 16 16" stroke="#222" stroke-width="2"><path d="M2 4h12M2 8h12M2 12h12"/></svg></div></div>
+</div>
+<div class="search">
+<div class="f"><b>Where</b><span>Search destinations</span></div>
+<div class="f"><b>Check in</b><span>Add dates</span></div>
+<div class="f"><b>Check out</b><span>Add dates</span></div>
+<div class="f"><b>Who</b><span>Add guests</span></div>
+<div class="go"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2.4"><circle cx="7" cy="7" r="5"/><path d="m11 11 4 4"/></svg></div>
+</div>
+</header>
+<main>
+<div class="copy">
+<span class="badge">New · Airbnb Assistant</span>
+<h1>Ask anything.<br>We’ll take care of the rest.</h1>
+<p class="sub">Airbnb Assistant answers your questions and gets things done, from finding the right stay to changing your booking, so you can focus on the trip.</p>
+<a class="cta" href="#">Try Airbnb Assistant</a><a class="sec" href="#">How it works</a>
+<p class="note">Available now in the Airbnb app and on airbnb.co.in</p>
+</div>
+<div class="chat">
+<div class="ch"><svg width="28" height="28" viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" fill="#FF385C"/><path d="M18 9l2.2 6.8L27 18l-6.8 2.2L18 27l-2.2-6.8L9 18l6.8-2.2z" fill="#fff"/></svg>Airbnb Assistant</div>
+<div class="me">Find a quiet home in Goa for 4 of us, 12–15 Dec, under ₹10,000 a night</div>
+<div class="ai">Here are two guest favourites near Assagao with a pool and fast Wi‑Fi. Prices include all fees.
+<div class="card"><div class="ph" style="background:linear-gradient(135deg,#f6d6a8,#c98a5a)"></div><div><b>Villa in Assagao</b><small>₹28,400 for 3 nights · ★ 4.97</small></div></div>
+<div class="card"><div class="ph" style="background:linear-gradient(135deg,#bfe0d6,#6aa79a)"></div><div><b>Cottage in Siolim</b><small>₹24,150 for 3 nights · ★ 4.92</small></div></div>
+</div>
+<div class="me">Book the villa and ask the host about early check-in</div>
+<div class="input">Ask Airbnb Assistant<div class="go"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2.4"><path d="M8 13V3M3 8l5-5 5 5"/></svg></div></div>
+</div>
+</main>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Dropbox Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#f7f5f2;color:#1e1919;font-family:"Atlas Grotesk Web",Inter,Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5}
+nav{height:72px;display:flex;align-items:center;padding:0 40px;background:#fff;border-bottom:1px solid #e6e1d8}
+.logo{display:flex;align-items:center;gap:10px;font-weight:500;font-size:22px;letter-spacing:-.3px}
+.links{display:flex;gap:28px;margin-left:48px;font-size:15px}
+.right{margin-left:auto;display:flex;gap:24px;align-items:center;font-size:15px}
+.btn{display:inline-block;padding:14px 22px;font-weight:500;text-decoration:none;font-size:16px}
+.pri{background:#0061fe;color:#f7f5f2}
+.sec{border:1px solid #1e1919;color:#1e1919}
+.hero{display:grid;grid-template-columns:600px 1fr;gap:64px;padding:72px 40px 0 80px;height:828px}
+.tag{display:inline-block;background:#dff29f;padding:6px 12px;font-size:14px;font-weight:500;margin-bottom:28px}
+h1{font-family:"Sharp Grotesk","Space Grotesk",sans-serif;font-weight:500;font-size:84px;line-height:.98;letter-spacing:-2.5px;margin-bottom:28px}
+.sub{font-size:20px;color:#1e1919;max-width:520px;margin-bottom:40px}
+.ctas{display:flex;gap:12px;margin-bottom:28px}
+.note{font-size:14px;color:#70695e}
+.panel{background:#0061fe;padding:48px;height:640px;position:relative}
+.win{background:#fff;height:100%;padding:28px;display:flex;flex-direction:column;gap:16px}
+.bar{display:flex;align-items:center;gap:10px;font-weight:500;padding-bottom:16px;border-bottom:1px solid #e6e1d8}
+.q{align-self:flex-end;background:#f7f5f2;padding:14px 18px;max-width:80%}
+.a{border-left:3px solid #cd2f7b;padding:4px 0 4px 16px;max-width:90%}
+.file{display:flex;gap:12px;align-items:center;border:1px solid #e6e1d8;padding:12px 14px;font-size:14px}
+.ico{width:28px;height:34px;background:#dff29f;flex:none}
+.input{margin-top:auto;border:1px solid #1e1919;padding:14px 16px;color:#70695e;display:flex;justify-content:space-between}
+.chip{display:flex;gap:8px;flex-wrap:wrap}
+.chip span{border:1px solid #e6e1d8;padding:6px 10px;font-size:13px}
+</style></head><body>
+<nav>
+<div class="logo"><svg width="32" height="28" viewBox="0 0 43 40"><path fill="#0061fe" d="M12.5 0 0 8.1l12.5 8.1L25 8.1zm18 0L18 8.1l12.5 8.1L43 8.1zM0 24.3l12.5 8.1L25 24.3l-12.5-8.1zm30.5-8.1L18 24.3l12.5 8.1L43 24.3zM12.5 35.1 25 43.2l12.5-8.1L25 27z" transform="scale(.93)"/></svg>Dropbox</div>
+<div class="links"><span>Products</span><span>Solutions</span><span>Enterprise</span><span>Pricing</span></div>
+<div class="right"><span>Contact sales</span><span>Log in</span><a class="btn pri" href="#" style="padding:10px 18px">Get started</a></div>
+</nav>
+<section class="hero">
+<div>
+<span class="tag">New: Dropbox Assistant</span>
+<h1>Ask your files. Get work done.</h1>
+<p class="sub">Dropbox Assistant finds answers, summarizes docs, and drafts next steps from the files you already keep in Dropbox—all without switching tools.</p>
+<div class="ctas"><a class="btn pri" href="#">Try Dropbox Assistant</a><a class="btn sec" href="#">See how it works</a></div>
+<p class="note">Included with Dropbox Business plans. Your files stay private and are never used to train AI models.</p>
+</div>
+<div class="panel"><div class="win">
+<div class="bar"><svg width="20" height="20" viewBox="0 0 20 20"><path fill="#cd2f7b" d="M10 0l2.5 7.5L20 10l-7.5 2.5L10 20l-2.5-7.5L0 10l7.5-2.5z"/></svg>Dropbox Assistant</div>
+<div class="q">What did we agree on budget in the Q3 campaign review?</div>
+<div class="a">The team approved $48K for Q3, with 60% going to video. Final sign-off is due Friday from Priya.</div>
+<div class="file"><div class="ico"></div><div><b style="font-weight:500">Q3 Campaign Review.pdf</b><br><span style="color:#70695e">Marketing / Planning · edited 2 days ago</span></div></div>
+<div class="file"><div class="ico" style="background:#f7f5f2;border:1px solid #e6e1d8"></div><div><b style="font-weight:500">Budget_v4.xlsx</b><br><span style="color:#70695e">Finance · shared with you</span></div></div>
+<div class="chip"><span>Summarize the review</span><span>Draft a follow-up email</span><span>Request signature</span></div>
+<div class="input">Ask about any file, folder, or project<span style="color:#0061fe">→</span></div>
+</div></div>
+</section>
+</body></html>

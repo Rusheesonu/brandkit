@@ -1,0 +1,898 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Rusheesonu/brandkit/main/packages/brandkit/schema/brandkit-1.0.json",
+  "schemaVersion": "1.0",
+  "domain": "letter.dev",
+  "name": "Letter",
+  "url": "https://letter.dev/",
+  "description": "Letter lets AI agents ask your website directly, answers with evidence from your own data, and ships every other change as a pull request.",
+  "extractedAt": "2026-12-08T16:16:38.856Z",
+  "contentHash": "a0d44fd8c2d8c71d11ee31d7b9bfa7b2",
+  "pages": [
+    {
+      "url": "https://letter.dev/",
+      "title": "Websites for the agentic internet · Letter",
+      "kind": "home"
+    },
+    {
+      "url": "https://letter.dev/about",
+      "title": "About · Letter",
+      "kind": "about"
+    },
+    {
+      "url": "https://letter.dev/pricing",
+      "title": "Pricing · Letter",
+      "kind": "pricing"
+    }
+  ],
+  "colors": {
+    "roles": {
+      "primary": "#a9c0ff",
+      "secondary": "#4ade80",
+      "accent": null,
+      "background": "#ffffff",
+      "surface": "#f7f7f7",
+      "text": "#201e1f",
+      "muted": "#7e7c7d"
+    },
+    "palette": [
+      {
+        "hex": "#a9c0ff",
+        "role": "primary",
+        "score": 7.41,
+        "usage": [
+          "link text",
+          "body text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "ul.reel_steps__I_Tau > li > span > a",
+            "detail": "color of link \"#218\""
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "div > div > div > span",
+            "detail": "text color"
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "screenshot",
+            "detail": "0.6% of first viewport"
+          }
+        ]
+      },
+      {
+        "hex": "#4ade80",
+        "role": "secondary",
+        "score": 10.5,
+        "usage": [
+          "badge"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "div > div > div > span",
+            "detail": "badge text"
+          }
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "role": "background",
+        "name": "--paper",
+        "score": 158.57,
+        "usage": [
+          "section background",
+          "screenshot",
+          "button text",
+          "card background"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "body",
+            "detail": "page background"
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "screenshot",
+            "detail": "62.0% of first viewport"
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "main > section > header",
+            "detail": "header background"
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "section > nav > div.launch_topRight__3ivO_ > a",
+            "detail": "color of button \"Sign in\""
+          }
+        ]
+      },
+      {
+        "hex": "#f7f7f7",
+        "role": "surface",
+        "name": "--chip-bg",
+        "score": 38.71,
+        "usage": [
+          "body text",
+          "section background",
+          "button text",
+          "badge"
+        ],
+        "confidence": 0.93,
+        "evidence": [
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "div > div > div > div",
+            "detail": "section background"
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "div > div > div > button",
+            "detail": "color of button \"Queries\""
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "div > div > div > p",
+            "detail": "badge background"
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "section > div.repo-context_stage__2U_W1 > div > div",
+            "detail": "card background"
+          }
+        ]
+      },
+      {
+        "hex": "#201e1f",
+        "role": "text",
+        "name": "--ink",
+        "score": 231.58,
+        "usage": [
+          "heading text",
+          "body text",
+          "button text",
+          "link text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "main > section > div.launch_heroCenter___Q1z_ > h1",
+            "detail": "color of h1"
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "div.launch_heroCenter___Q1z_ > div > span > button.launch_ghost___HduD",
+            "detail": "color of button \"Install via agent\""
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "section#agentsite > p > a",
+            "detail": "color of link \"Set up your Agent Site →\""
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "div.launch_heroCenter___Q1z_ > div > div > p",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#7e7c7d",
+        "role": "muted",
+        "score": 135.04,
+        "usage": [
+          "link text",
+          "body text",
+          "button text",
+          "badge"
+        ],
+        "confidence": 0.93,
+        "evidence": [
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "main > section > div.launch_heroCenter___Q1z_ > a",
+            "detail": "color of button \"Introducing Agentsite: websites for agen\""
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "footer > div > p > a",
+            "detail": "color of link \"agents.letter.dev\""
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "main > section > p",
+            "detail": "text color"
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "div.stage_slot__zVuj_ > div > div > p.stage_label__K_qNS",
+            "detail": "badge text"
+          }
+        ]
+      },
+      {
+        "hex": "#a3a3a3",
+        "role": "other",
+        "score": 31.21,
+        "usage": [
+          "body text",
+          "button text"
+        ],
+        "confidence": 0.59,
+        "evidence": [
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "div > div > div > button",
+            "detail": "color of button \"Agent Site\""
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "div > div.evidence_ask___4RNp > div > small",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#1a1a1a",
+        "role": "other",
+        "score": 26.4,
+        "usage": [
+          "section background",
+          "card background",
+          "badge",
+          "body text"
+        ],
+        "confidence": 0.83,
+        "evidence": [
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "section#agentsite > div.agent-app_stage___bBP7 > div",
+            "detail": "section background"
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "div > div > div.stage_slot__zVuj_ > div",
+            "detail": "card background"
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "div > div > div > p",
+            "detail": "badge text"
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "div > div > div > div",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#f3f1ec",
+        "role": "other",
+        "name": "--night-ink",
+        "score": 21.98,
+        "usage": [
+          "body text",
+          "badge",
+          "card background"
+        ],
+        "confidence": 0.81,
+        "evidence": [
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "div > div > div > p",
+            "detail": "badge background"
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "div > div > ol > li",
+            "detail": "text color"
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "div > div > div > div",
+            "detail": "card background"
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "screenshot",
+            "detail": "0.6% of first viewport"
+          }
+        ]
+      },
+      {
+        "hex": "#1f2328",
+        "role": "other",
+        "score": 15.72,
+        "usage": [
+          "body text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "div > div > pre > span",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#d1d2d3",
+        "role": "other",
+        "score": 7.41,
+        "usage": [
+          "body text",
+          "screenshot"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "div > div > div > p",
+            "detail": "text color"
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "screenshot",
+            "detail": "0.5% of first viewport"
+          }
+        ]
+      },
+      {
+        "hex": "#0a3069",
+        "role": "other",
+        "score": 6.54,
+        "usage": [
+          "body text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "pre > span > code > span",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#ee724a",
+        "role": "other",
+        "name": "--accent",
+        "score": 6.53,
+        "usage": [
+          "brand CSS variable"
+        ],
+        "confidence": 0.62,
+        "evidence": [
+          {
+            "source": "https://letter.dev/",
+            "method": "css-variable",
+            "detail": "--accent: #EE724A"
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "screenshot",
+            "detail": "0.6% of first viewport"
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "css-variable",
+            "detail": "--press: #EE724A"
+          }
+        ]
+      },
+      {
+        "hex": "#91908e",
+        "role": "other",
+        "score": 5.97,
+        "usage": [
+          "body text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "div > div > div > p",
+            "detail": "text color"
+          }
+        ]
+      }
+    ],
+    "contrast": [
+      {
+        "foreground": "#201e1f",
+        "background": "#ffffff",
+        "ratio": 16.58,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#7e7c7d",
+        "background": "#ffffff",
+        "ratio": 4.15,
+        "aa": false,
+        "aaLarge": true,
+        "aaa": false
+      },
+      {
+        "foreground": "#a9c0ff",
+        "background": "#ffffff",
+        "ratio": 1.8,
+        "aa": false,
+        "aaLarge": false,
+        "aaa": false
+      },
+      {
+        "foreground": "#ffffff",
+        "background": "#a9c0ff",
+        "ratio": 1.8,
+        "aa": false,
+        "aaLarge": false,
+        "aaa": false
+      },
+      {
+        "foreground": "#201e1f",
+        "background": "#f7f7f7",
+        "ratio": 15.47,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#201e1f",
+        "background": "#a9c0ff",
+        "ratio": 9.21,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      }
+    ],
+    "cssVariables": [
+      {
+        "name": "--ink",
+        "value": "#201e1f"
+      },
+      {
+        "name": "--paper",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--muted",
+        "value": "#211d1f"
+      },
+      {
+        "name": "--chip-bg",
+        "value": "#faf9f7"
+      },
+      {
+        "name": "--night",
+        "value": "#201e1f"
+      },
+      {
+        "name": "--night-2",
+        "value": "#181717"
+      },
+      {
+        "name": "--night-card",
+        "value": "#282627"
+      },
+      {
+        "name": "--night-ink",
+        "value": "#f3f1ec"
+      },
+      {
+        "name": "--night-muted",
+        "value": "#f2f0ed"
+      },
+      {
+        "name": "--press",
+        "value": "#ee724a"
+      },
+      {
+        "name": "--accent",
+        "value": "#ee724a"
+      }
+    ]
+  },
+  "typography": {
+    "fonts": [
+      {
+        "family": "Ibarra Real Nova",
+        "role": "heading",
+        "weights": [
+          400
+        ],
+        "fallbacks": [
+          "Georgia",
+          "serif"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://letter.dev/_next/static/media/b585d78f6acc1f11-s.woff2"
+        },
+        "confidence": 0.8,
+        "evidence": [
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "main > section > div.launch_heroCenter___Q1z_ > h1",
+            "detail": "font-family: \"Ibarra Real Nova\", \"Ibarra Real Nova Fallback\", Georgia, serif"
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "section#agentsite > h2",
+            "detail": "font-family: \"Ibarra Real Nova\", \"Ibarra Real Nova Fallback\", Georgia, serif"
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "section#evidence > h2",
+            "detail": "font-family: \"Ibarra Real Nova\", \"Ibarra Real Nova Fallback\", Georgia, serif"
+          }
+        ]
+      },
+      {
+        "family": "DM Sans",
+        "role": "body",
+        "weights": [
+          400,
+          500,
+          600
+        ],
+        "fallbacks": [
+          "system-ui",
+          "sans-serif"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://letter.dev/_next/static/media/7ab938503e4547a1-s.woff2"
+        },
+        "confidence": 0.82,
+        "evidence": [
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "section > nav > div.launch_topRight__3ivO_ > a",
+            "detail": "font-family: \"DM Sans\", \"DM Sans Fallback\", system-ui, sans-serif"
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "main > section > div.launch_heroCenter___Q1z_ > a",
+            "detail": "font-family: \"DM Sans\", \"DM Sans Fallback\", system-ui, sans-serif"
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "section > div.launch_heroCenter___Q1z_ > div > a.launch_demo___2sqD",
+            "detail": "font-family: \"DM Sans\", \"DM Sans Fallback\", system-ui, sans-serif"
+          }
+        ]
+      },
+      {
+        "family": "DM Mono",
+        "role": "mono",
+        "weights": [
+          400
+        ],
+        "fallbacks": [
+          "ui-monospace",
+          "SFMono-Regular",
+          "Menlo",
+          "monospace"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://letter.dev/_next/static/media/8d0a1832fd3be0c8-s.woff2"
+        },
+        "confidence": 0.81,
+        "evidence": [
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "div.launch_heroCenter___Q1z_ > div > div > p",
+            "detail": "font-family: \"DM Mono\", \"DM Mono Fallback\", ui-monospace, SFMono-Regular, Menlo, monospace"
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "div > div > ul.reel_steps__I_Tau > li",
+            "detail": "font-family: \"DM Mono\", \"DM Mono Fallback\", ui-monospace, SFMono-Regular, Menlo, monospace"
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "ul.reel_steps__I_Tau > li > span > a",
+            "detail": "font-family: \"DM Mono\", \"DM Mono Fallback\", ui-monospace, SFMono-Regular, Menlo, monospace"
+          }
+        ]
+      }
+    ],
+    "scale": [
+      {
+        "px": 59,
+        "role": "h1",
+        "sample": "Build self-growing websites that agents trust."
+      },
+      {
+        "px": 42,
+        "role": "h2",
+        "sample": "Agents won’t take your word for it. Give them evidence."
+      },
+      {
+        "px": 20,
+        "role": "h3",
+        "sample": "Agentic Experience"
+      },
+      {
+        "px": 15,
+        "role": "body",
+        "sample": "Letterpress-1 ChatGPT sees your homepage as blank. Do you wa"
+      },
+      {
+        "px": 13,
+        "role": "small"
+      }
+    ],
+    "lineHeight": 1.6,
+    "letterSpacing": {
+      "heading": "-1.044px",
+      "body": "normal"
+    },
+    "textTransform": {
+      "heading": "none",
+      "button": "none"
+    }
+  },
+  "logo": {
+    "primary": {
+      "kind": "wordmark",
+      "url": "https://letter.dev/letter-logo.svg",
+      "format": "svg",
+      "width": 87,
+      "height": 28,
+      "variant": "light",
+      "confidence": 0.97,
+      "evidence": [
+        {
+          "source": "https://letter.dev/",
+          "method": "html",
+          "selector": "header > div > a > img",
+          "detail": "Chosen because it links to the homepage, sits in the header, is -44px from the top"
+        }
+      ]
+    },
+    "variants": [],
+    "favicon": {
+      "kind": "favicon",
+      "url": "https://letter.dev/icon.png?1e34766733ebeaa2",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://letter.dev/",
+          "method": "meta-tag",
+          "detail": "<link rel=\"icon\">"
+        }
+      ]
+    },
+    "appleTouchIcon": {
+      "kind": "apple-touch-icon",
+      "url": "https://letter.dev/apple-icon.png?f39672694163e28a",
+      "format": "png",
+      "width": 180,
+      "height": 180,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://letter.dev/",
+          "method": "meta-tag",
+          "detail": "<link rel=\"apple-touch-icon\">"
+        }
+      ]
+    },
+    "ogImage": {
+      "kind": "og-image",
+      "url": "https://letter.dev/opengraph-image.png?968490e1542f4859",
+      "format": "png",
+      "width": 1200,
+      "height": 630,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://letter.dev/",
+          "method": "meta-tag",
+          "detail": "og:image meta"
+        }
+      ]
+    }
+  },
+  "voice": {
+    "source": "llm",
+    "summary": "Letter speaks like a precise, plainspoken engineer: short declarative sentences that state exactly what the product does, backed by real numbers, product names and terminal-style detail, with the agentic internet as the stakes.",
+    "traits": [
+      {
+        "trait": "Literal and mechanical",
+        "description": "Describes features as concrete actions (\"opens the pull request\", \"answers from the pages and data you allow\") rather than benefits or adjectives."
+      },
+      {
+        "trait": "Evidence-obsessed",
+        "description": "Leans on counted figures, prices and token math (\"About 433 pull requests\", \"model's cost plus 20%\") and frames proof over claims as the core idea."
+      },
+      {
+        "trait": "Developer-native",
+        "description": "Drops in ⌘L, npm commands, AGENTS.md, MCP and CLI transcripts as if the reader already lives in a repo."
+      },
+      {
+        "trait": "Calmly confident",
+        "description": "Makes bold claims flatly, without hype words: \"Most teams pay for a tool per job. Letter does all of them.\""
+      },
+      {
+        "trait": "Control-reassuring",
+        "description": "Repeatedly reminds you that nothing ships without you: \"Nothing lands until you say.\""
+      }
+    ],
+    "do": [
+      "Name the exact action Letter takes, using verbs like answers, counts, opens, merges, posts.",
+      "Back claims with a specific number, price or time range.",
+      "Use a short two-beat structure: a tension sentence, then \"Letter does X.\"",
+      "Refer to pull requests, previews and repos to show the reader stays in control.",
+      "Name real tools and agents (ChatGPT, Claude, Slack, Semrush) instead of vague categories.",
+      "Write in plain words a grade-schooler could follow, even about technical things."
+    ],
+    "dont": [
+      "Don't use marketing superlatives like revolutionary or seamless.",
+      "Don't promise outcomes without saying how they're counted.",
+      "Don't write long compound sentences stacked with clauses.",
+      "Don't hide pricing or limits behind vague language.",
+      "Don't call agents bots or users; they're agents, and they have their own needs.",
+      "Don't use exclamation points outside of rare announcements."
+    ],
+    "vocabulary": {
+      "prefer": [
+        "agents trust",
+        "pull request",
+        "evidence",
+        "counted from your own data",
+        "verified facts",
+        "the agentic internet",
+        "live preview",
+        "in plain words",
+        "Nothing lands until you say",
+        "your own site"
+      ],
+      "avoid": [
+        "solutions",
+        "leverage",
+        "seamless",
+        "cutting-edge",
+        "empower",
+        "synergy",
+        "best-in-class",
+        "unlock"
+      ]
+    },
+    "sentenceStyle": {
+      "avgWords": 8.3,
+      "person": "second",
+      "readingGrade": 3.9,
+      "headlineCase": "sentence",
+      "notes": "Short, sentence-case declaratives, often paired: a problem statement then a flat answer starting with \"Letter.\" Periods do the work; commas build tidy lists, colons introduce specifics, and headings sometimes end with a period (\"Why.\")."
+    },
+    "examples": [
+      {
+        "quote": "Agents won’t take your word for it. Give them evidence.",
+        "source": "https://letter.dev/"
+      },
+      {
+        "quote": "Most teams pay for a tool per job. Letter does all of them.",
+        "source": "https://letter.dev/"
+      },
+      {
+        "quote": "Nothing lands until you say: a preview, a pull request, or merged once its checks pass.",
+        "source": "https://letter.dev/about"
+      }
+    ],
+    "rewrite": {
+      "generic": "We offer a wide range of solutions to help your business grow and succeed.",
+      "onBrand": "Most teams buy a tool per job. Letter does them all, and ships each change as a pull request."
+    },
+    "confidence": 0.7000000000000001
+  },
+  "visual": {
+    "source": "heuristic",
+    "imagery": null,
+    "density": "balanced",
+    "cornerRadius": {
+      "px": 8,
+      "style": "soft"
+    },
+    "shadows": "subtle",
+    "gradients": false,
+    "iconography": null,
+    "motifs": [],
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "source": "https://letter.dev/",
+        "method": "computed-style",
+        "selector": "section > nav > div.launch_topRight__3ivO_ > a",
+        "detail": "border-radius: 8px"
+      },
+      {
+        "source": "https://letter.dev/",
+        "method": "computed-style",
+        "selector": "main > section > div.launch_heroCenter___Q1z_ > a",
+        "detail": "box-shadow: rgba(32, 30, 31, 0.1) 0px 0px 0px 1px inset"
+      }
+    ]
+  },
+  "meta": {
+    "generator": "brandkit@0.1.0",
+    "fetcher": "playwright",
+    "durationMs": 15630,
+    "partial": false,
+    "skipped": [
+      {
+        "section": "visual",
+        "reason": "no screenshot (fetcher does not render pages)"
+      }
+    ],
+    "warnings": [
+      "voice: dropped 2 example quote(s) the model returned that do not appear verbatim on the site"
+    ],
+    "cost": {
+      "usd": 0.0446,
+      "inputTokens": 5933,
+      "outputTokens": 1042,
+      "modelCalls": 1,
+      "cached": false
+    },
+    "model": "claude-opus-5-5"
+  }
+}

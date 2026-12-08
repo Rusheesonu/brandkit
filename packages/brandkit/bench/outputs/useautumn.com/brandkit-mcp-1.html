@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Autumn Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500&family=Inter:wght@400;500&family=Geist+Mono:wght@300;400&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#fff;color:#101010;font-family:Inter,sans-serif;font-size:15px;line-height:1.6}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 64px;border-bottom:1px solid #e8e8e8}
+.logo{font-family:'Host Grotesk';font-size:22px;font-weight:500;display:flex;align-items:center;gap:10px}
+.links{display:flex;gap:32px;color:#5c5c5c;font-size:14px}
+.btn{display:inline-block;padding:12px 20px;font-size:14px;font-weight:500;text-decoration:none;border:1px solid #101010}
+.p{background:#8838ff;color:#fff;border-color:#8838ff}
+.s{color:#101010;background:#fff}
+main{display:grid;grid-template-columns:600px 1fr;gap:64px;padding:88px 64px 0}
+.tag{font-family:'Geist Mono',monospace;font-size:13px;color:#8838ff;border:1px solid #8838ff;display:inline-block;padding:4px 10px;margin-bottom:28px}
+h1{font-family:'Host Grotesk';font-weight:400;font-size:80px;line-height:1.02;letter-spacing:-2px;margin-bottom:28px}
+h1 span{color:#8838ff}
+.sub{font-size:18px;color:#5c5c5c;max-width:520px;margin-bottom:36px}
+.cta{display:flex;gap:12px;align-items:center}
+.note{font-family:'Geist Mono',monospace;font-size:12px;color:#5c5c5c;margin-top:24px}
+.panel{background:#f5f5f5;border:1px solid #e3e3e3;height:600px;display:flex;flex-direction:column}
+.bar{display:flex;justify-content:space-between;padding:14px 20px;border-bottom:1px solid #e3e3e3;font-family:'Geist Mono',monospace;font-size:12px;color:#5c5c5c}
+.chat{padding:24px;display:flex;flex-direction:column;gap:16px;flex:1}
+.u{align-self:flex-end;background:#101010;color:#fff;padding:12px 16px;max-width:420px;font-size:14px}
+.a{background:#fff;border:1px solid #e3e3e3;padding:16px;font-size:14px;max-width:560px}
+.a b{font-weight:500}
+code,.mono{font-family:'Geist Mono',monospace;font-size:12.5px}
+code{background:#f0e7ff;color:#6a1fd6;padding:1px 5px}
+table{width:100%;border-collapse:collapse;margin-top:10px}
+td{border-top:1px solid #eee;padding:6px 0;font-family:'Geist Mono',monospace;font-size:12px}
+td:last-child{text-align:right}
+.act{display:flex;gap:8px;margin-top:12px}
+.act span{font-size:12px;padding:6px 10px;border:1px solid #101010}
+.act .go{background:#8838ff;color:#fff;border-color:#8838ff}
+.input{margin:0 24px 24px;background:#fff;border:1px solid #d8d8d8;padding:14px 16px;color:#9a9a9a;font-size:14px;display:flex;justify-content:space-between}
+</style></head><body>
+<nav>
+<div class="logo"><svg width="22" height="22" viewBox="0 0 22 22"><rect width="22" height="22" fill="#8838ff"/><path d="M6 16 11 5l5 11h-3l-2-5-2 5z" fill="#fff"/></svg>autumn</div>
+<div class="links"><span>Docs</span><span>Pricing</span><span>Changelog</span><span>GitHub</span></div>
+<div style="display:flex;gap:10px"><a class="btn s">Sign in</a><a class="btn p">Start free</a></div>
+</nav>
+<main>
+<section>
+<div class="tag">NEW → Autumn Assistant</div>
+<h1>Ask your billing. <span>It answers.</span></h1>
+<p class="sub">An assistant built into Autumn. It reads your plans, credits and usage in real time. Then it does the work: change a plan, grant credits, migrate customers.</p>
+<div class="cta"><a class="btn p">Try Assistant</a><a class="btn s">Read the docs →</a></div>
+<p class="note">Every change shows a diff first. Nothing ships without your approval.</p>
+</section>
+<section class="panel">
+<div class="bar"><span>autumn / assistant</span><span>prod · live data</span></div>
+<div class="chat">
+<div class="u">Which customers hit their <span class="mono">ai_messages</span> quota this week?</div>
+<div class="a"><b>14 customers.</b> All on <code>pro</code>. Median overage: 2,310 messages.
+<table><tr><td>acme.dev</td><td>12,480 / 10,000</td></tr><tr><td>lumen.ai</td><td>11,902 / 10,000</td></tr><tr><td>+12 more</td><td>→</td></tr></table></div>
+<div class="u">Give them 2,500 credits each. Expire in 30 days.</div>
+<div class="a">Draft ready: <code>+2,500 credits</code> × 14 customers, expires <code>2027-01-07</code>. No Stripe charge.
+<div class="act"><span class="go">Apply change</span><span>View diff</span></div></div>
+</div>
+<div class="input"><span>Ask about plans, usage, credits…</span><span class="mono">⌘K</span></div>
+</section>
+</main>
+</body></html>

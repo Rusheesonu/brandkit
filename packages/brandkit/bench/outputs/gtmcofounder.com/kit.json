@@ -1,0 +1,928 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Rusheesonu/brandkit/main/packages/brandkit/schema/brandkit-1.0.json",
+  "schemaVersion": "1.0",
+  "domain": "gtmcofounder.com",
+  "name": "The GTM Co-Founder",
+  "url": "https://gtmcofounder.com/",
+  "description": "Free, MIT-licensed agent skills for developer tool and AI product go-to-market. Answer five questions, get your market researched and a prioritized roadmap.",
+  "extractedAt": "2026-12-08T16:33:56.393Z",
+  "contentHash": "c59ee9df54e8e7e29ec0b6bad43449b6",
+  "pages": [
+    {
+      "url": "https://gtmcofounder.com/",
+      "title": "GTM Co-Founder: open-source GTM skills for dev tools and AI",
+      "kind": "home"
+    },
+    {
+      "url": "https://gtmcofounder.com/pricing",
+      "title": "GTM Co-Founder pricing: free and MIT licensed",
+      "kind": "pricing"
+    }
+  ],
+  "colors": {
+    "roles": {
+      "primary": "#000080",
+      "secondary": "#008080",
+      "accent": "#ffff00",
+      "background": "#ffffff",
+      "surface": "#c0c0c0",
+      "text": "#000000",
+      "muted": "#020618"
+    },
+    "palette": [
+      {
+        "hex": "#000080",
+        "role": "primary",
+        "score": 38.4,
+        "usage": [
+          "link text",
+          "button text",
+          "badge"
+        ],
+        "confidence": 0.81,
+        "evidence": [
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "computed-style",
+            "selector": "div > div > nav > button",
+            "detail": "color of button \"Cookie settings\""
+          },
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "computed-style",
+            "selector": "div > div > nav > a",
+            "detail": "color of link \"Guides\""
+          },
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "computed-style",
+            "selector": "div > div > div > p",
+            "detail": "badge text"
+          }
+        ]
+      },
+      {
+        "hex": "#008080",
+        "role": "secondary",
+        "score": 19.2,
+        "usage": [
+          "section background"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "computed-style",
+            "selector": "div",
+            "detail": "section background"
+          }
+        ]
+      },
+      {
+        "hex": "#ffff00",
+        "role": "accent",
+        "score": 3.2,
+        "usage": [
+          "badge"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "computed-style",
+            "selector": "div > div > div > span",
+            "detail": "badge background"
+          }
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "role": "background",
+        "name": "--color-background",
+        "score": 193.46,
+        "usage": [
+          "button outline",
+          "link text",
+          "section background",
+          "button text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "computed-style",
+            "selector": "body",
+            "detail": "page background"
+          },
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "computed-style",
+            "selector": "div > nav > button",
+            "detail": "color of button \"🧢 I ❤ GTM Caps\""
+          },
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "computed-style",
+            "selector": "div > div > div > button",
+            "detail": "border-color of outline button"
+          },
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "computed-style",
+            "selector": "div > nav > a",
+            "detail": "color of link \"▪ The GTM Co-Founder\""
+          }
+        ]
+      },
+      {
+        "hex": "#c0c0c0",
+        "role": "surface",
+        "score": 25.65,
+        "usage": [
+          "card background",
+          "screenshot"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "screenshot",
+            "detail": "23.6% of first viewport"
+          },
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "computed-style",
+            "selector": "div > div",
+            "detail": "card background"
+          }
+        ]
+      },
+      {
+        "hex": "#000000",
+        "role": "text",
+        "name": "--color-black",
+        "score": 152.84,
+        "usage": [
+          "button text",
+          "heading text",
+          "body text",
+          "button outline"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "computed-style",
+            "selector": "div > div > div > h1",
+            "detail": "color of h1"
+          },
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "computed-style",
+            "selector": "div > div > div > button",
+            "detail": "color of button \"_\""
+          },
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "computed-style",
+            "selector": "div > div > div > div",
+            "detail": "border-color of outline button"
+          },
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "computed-style",
+            "selector": "div > div > div > p",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#020618",
+        "role": "muted",
+        "name": "--color-foreground",
+        "score": 3.79,
+        "usage": [
+          "body text"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "computed-style",
+            "selector": "div > div > p",
+            "detail": "text color"
+          },
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "css-variable",
+            "detail": "--color-foreground: oklch(12.9% .042 264.695)"
+          }
+        ]
+      },
+      {
+        "hex": "#0f172b",
+        "role": "other",
+        "name": "--primary",
+        "score": 21.23,
+        "usage": [
+          "brand CSS variable"
+        ],
+        "confidence": 0.62,
+        "evidence": [
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "css-variable",
+            "detail": "--primary: oklch(20.8% .042 265.755)"
+          },
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "css-variable",
+            "detail": "--secondary-foreground: oklch(20.8% .042 265.755)"
+          }
+        ]
+      },
+      {
+        "hex": "#808080",
+        "role": "other",
+        "score": 14.68,
+        "usage": [
+          "button text",
+          "button outline"
+        ],
+        "confidence": 0.59,
+        "evidence": [
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "computed-style",
+            "selector": "div > div.gtm-install > div.gtm-install-tabs > button.gtm-install-tab.is-active",
+            "detail": "border-color of outline button"
+          },
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "computed-style",
+            "selector": "div > div.gtm-install > div.gtm-install-tabs > button.gtm-install-tab",
+            "detail": "color of button \"Claude Code\""
+          },
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "screenshot",
+            "detail": "0.7% of first viewport"
+          }
+        ]
+      },
+      {
+        "hex": "#f1f5f9",
+        "role": "other",
+        "name": "--accent",
+        "score": 9.74,
+        "usage": [
+          "brand CSS variable"
+        ],
+        "confidence": 0.62,
+        "evidence": [
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "css-variable",
+            "detail": "--accent: oklch(96.8% .007 247.896)"
+          },
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "screenshot",
+            "detail": "0.7% of first viewport"
+          },
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "css-variable",
+            "detail": "--secondary: oklch(96.8% .007 247.896)"
+          }
+        ]
+      },
+      {
+        "hex": "#4a4a4a",
+        "role": "other",
+        "score": 5.78,
+        "usage": [
+          "button outline",
+          "border"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "computed-style",
+            "selector": "div > div.gtm-install > div.gtm-install-box > button.gtm-install-copy",
+            "detail": "border-color of outline button"
+          },
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "computed-style",
+            "selector": "div > div > div.gtm-install > div.gtm-install-box",
+            "detail": "card border"
+          },
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "screenshot",
+            "detail": "0.5% of first viewport"
+          }
+        ]
+      },
+      {
+        "hex": "#9fd8b3",
+        "role": "other",
+        "score": 4.8,
+        "usage": [
+          "button text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "computed-style",
+            "selector": "div > div.gtm-install > div.gtm-install-box > button.gtm-install-copy",
+            "detail": "color of button \"⧉ Copy\""
+          }
+        ]
+      },
+      {
+        "hex": "#a9d2f4",
+        "role": "other",
+        "score": 4.79,
+        "usage": [
+          "screenshot"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "screenshot",
+            "detail": "32.3% of first viewport"
+          }
+        ]
+      },
+      {
+        "hex": "#404040",
+        "role": "other",
+        "score": 1.59,
+        "usage": [
+          "body text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "computed-style",
+            "selector": "div > div > div > p",
+            "detail": "text color"
+          }
+        ]
+      }
+    ],
+    "contrast": [
+      {
+        "foreground": "#000000",
+        "background": "#ffffff",
+        "ratio": 21,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#020618",
+        "background": "#ffffff",
+        "ratio": 20.16,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#000080",
+        "background": "#ffffff",
+        "ratio": 16.01,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#ffffff",
+        "background": "#000080",
+        "ratio": 16.01,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#000000",
+        "background": "#c0c0c0",
+        "ratio": 11.54,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#ffff00",
+        "background": "#ffffff",
+        "ratio": 1.07,
+        "aa": false,
+        "aaLarge": false,
+        "aaa": false
+      }
+    ],
+    "cssVariables": [
+      {
+        "name": "--color-black",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-background",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--color-foreground",
+        "value": "#020618"
+      },
+      {
+        "name": "--color-border",
+        "value": "#e2e8f0"
+      },
+      {
+        "name": "--background",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--foreground",
+        "value": "#020618"
+      },
+      {
+        "name": "--card",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--card-foreground",
+        "value": "#020618"
+      },
+      {
+        "name": "--popover",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--popover-foreground",
+        "value": "#020618"
+      },
+      {
+        "name": "--primary",
+        "value": "#0f172b"
+      },
+      {
+        "name": "--primary-foreground",
+        "value": "#f8fafc"
+      },
+      {
+        "name": "--secondary",
+        "value": "#f1f5f9"
+      },
+      {
+        "name": "--secondary-foreground",
+        "value": "#0f172b"
+      },
+      {
+        "name": "--muted",
+        "value": "#f1f5f9"
+      },
+      {
+        "name": "--muted-foreground",
+        "value": "#62748e"
+      },
+      {
+        "name": "--accent",
+        "value": "#f1f5f9"
+      },
+      {
+        "name": "--accent-foreground",
+        "value": "#0f172b"
+      },
+      {
+        "name": "--destructive",
+        "value": "#e7000b"
+      },
+      {
+        "name": "--destructive-foreground",
+        "value": "#f8fafc"
+      },
+      {
+        "name": "--border",
+        "value": "#e2e8f0"
+      },
+      {
+        "name": "--input",
+        "value": "#e2e8f0"
+      },
+      {
+        "name": "--ring",
+        "value": "#90a1b9"
+      },
+      {
+        "name": "--chart-1",
+        "value": "#f54a00"
+      },
+      {
+        "name": "--chart-2",
+        "value": "#009689"
+      },
+      {
+        "name": "--chart-3",
+        "value": "#104e64"
+      },
+      {
+        "name": "--chart-4",
+        "value": "#ffb900"
+      },
+      {
+        "name": "--chart-5",
+        "value": "#fe9a00"
+      },
+      {
+        "name": "--sidebar",
+        "value": "#f8fafc"
+      },
+      {
+        "name": "--sidebar-foreground",
+        "value": "#020618"
+      },
+      {
+        "name": "--sidebar-primary",
+        "value": "#0f172b"
+      },
+      {
+        "name": "--sidebar-primary-foreground",
+        "value": "#f8fafc"
+      },
+      {
+        "name": "--sidebar-accent",
+        "value": "#f1f5f9"
+      },
+      {
+        "name": "--sidebar-accent-foreground",
+        "value": "#0f172b"
+      },
+      {
+        "name": "--sidebar-border",
+        "value": "#e2e8f0"
+      },
+      {
+        "name": "--sidebar-ring",
+        "value": "#90a1b9"
+      }
+    ]
+  },
+  "typography": {
+    "fonts": [
+      {
+        "family": "MS Sans Serif",
+        "role": "heading",
+        "weights": [
+          400,
+          700
+        ],
+        "fallbacks": [
+          "Tahoma",
+          "sans-serif"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://gtmcofounder.com/assets/ms_sans_serif-Du8rjN1q.woff2"
+        },
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "computed-style",
+            "selector": "div > div > div > h1",
+            "detail": "font-family: \"MS Sans Serif\", Tahoma, sans-serif"
+          },
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "computed-style",
+            "selector": "div > div > section > h2",
+            "detail": "font-family: \"MS Sans Serif\", Tahoma, sans-serif"
+          },
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "computed-style",
+            "selector": "div > div > div > h2",
+            "detail": "font-family: \"MS Sans Serif\", Tahoma, sans-serif"
+          }
+        ]
+      },
+      {
+        "family": "MS Sans Serif",
+        "role": "body",
+        "weights": [
+          400,
+          700
+        ],
+        "fallbacks": [
+          "Tahoma",
+          "sans-serif"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://gtmcofounder.com/assets/ms_sans_serif-Du8rjN1q.woff2"
+        },
+        "confidence": 0.9,
+        "evidence": [
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "computed-style",
+            "selector": "div > nav > a",
+            "detail": "font-family: \"MS Sans Serif\", Tahoma, sans-serif"
+          },
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "computed-style",
+            "selector": "div > nav > button",
+            "detail": "font-family: \"MS Sans Serif\", Tahoma, sans-serif"
+          },
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "computed-style",
+            "selector": "div > div > div > span",
+            "detail": "font-family: \"MS Sans Serif\", Tahoma, sans-serif"
+          }
+        ]
+      },
+      {
+        "family": "Consolas",
+        "role": "mono",
+        "weights": [
+          400,
+          700
+        ],
+        "fallbacks": [
+          "Courier New",
+          "Lucida Console",
+          "monospace"
+        ],
+        "source": {
+          "kind": "system"
+        },
+        "confidence": 0.85,
+        "evidence": [
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "computed-style",
+            "selector": "div > div.gtm-install > div.gtm-install-tabs > button.gtm-install-tab.is-active",
+            "detail": "font-family: Consolas, \"Courier New\", \"Lucida Console\", monospace"
+          },
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "computed-style",
+            "selector": "div > div.gtm-install > div.gtm-install-tabs > button.gtm-install-tab",
+            "detail": "font-family: Consolas, \"Courier New\", \"Lucida Console\", monospace"
+          },
+          {
+            "source": "https://gtmcofounder.com/",
+            "method": "computed-style",
+            "selector": "div > div.gtm-install > div.gtm-install-box > button.gtm-install-copy",
+            "detail": "font-family: Consolas, \"Courier New\", \"Lucida Console\", monospace"
+          }
+        ]
+      }
+    ],
+    "scale": [
+      {
+        "px": 17,
+        "role": "h1",
+        "sample": "Your GTM co-founder for developer tools and AI products."
+      },
+      {
+        "px": 13,
+        "role": "h2",
+        "sample": "WHAT IS GTM CO-FOUNDER?"
+      },
+      {
+        "px": 11,
+        "role": "small"
+      }
+    ],
+    "lineHeight": 1.5,
+    "letterSpacing": {
+      "heading": "0.5px",
+      "body": "normal"
+    },
+    "textTransform": {
+      "heading": "uppercase",
+      "button": "none"
+    }
+  },
+  "logo": {
+    "primary": {
+      "kind": "symbol",
+      "url": null,
+      "format": "svg",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 26 22\" width=\"30\" height=\"26\" aria-hidden=\"true\" style=\"display:block\"><path d=\"M1 2h8l2 3h13v15H1z\" fill=\"#e8a93a\" stroke=\"#000\" stroke-width=\"1\" shape-rendering=\"crispEdges\"></path><path d=\"M1 8h24v12H1z\" fill=\"#f8cf6a\" stroke=\"#000\" stroke-width=\"1\" shape-rendering=\"crispEdges\"></path><path d=\"M2 9h22M3 10h20\" stroke=\"#fff0bd\" stroke-width=\"1\" shape-rendering=\"crispEdges\"></path><path d=\"M2 19h22\" stroke=\"#b07f24\" stroke-width=\"1\" shape-rendering=\"crispEdges\"></path></svg>",
+      "width": 30,
+      "height": 26,
+      "variant": "light",
+      "confidence": 0.52,
+      "evidence": [
+        {
+          "source": "https://gtmcofounder.com/",
+          "method": "html",
+          "selector": "nav > a > span > svg",
+          "detail": "Chosen because it sits in the header"
+        }
+      ]
+    },
+    "variants": [],
+    "favicon": {
+      "kind": "favicon",
+      "url": "https://gtmcofounder.com/favicon.svg",
+      "format": "svg",
+      "width": null,
+      "height": null,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://gtmcofounder.com/",
+          "method": "meta-tag",
+          "detail": "<link rel=\"icon\">"
+        }
+      ]
+    },
+    "appleTouchIcon": {
+      "kind": "apple-touch-icon",
+      "url": "https://gtmcofounder.com/apple-touch-icon.png",
+      "format": "png",
+      "width": 180,
+      "height": 180,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://gtmcofounder.com/",
+          "method": "meta-tag",
+          "detail": "<link rel=\"apple-touch-icon\">"
+        }
+      ]
+    },
+    "ogImage": {
+      "kind": "og-image",
+      "url": "https://gtmcofounder.com/__l5e/assets-v1/cec5cbcf-a8fd-4f89-9e66-2e25baba1306/og-home.jpg",
+      "format": "jpg",
+      "width": null,
+      "height": null,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://gtmcofounder.com/",
+          "method": "meta-tag",
+          "detail": "og:image meta"
+        }
+      ]
+    }
+  },
+  "voice": {
+    "source": "llm",
+    "summary": "A plainspoken, founder-to-founder voice that explains an open-source GTM toolkit in direct, concrete terms, stripping away SaaS hype with lists of what it is and what it isn't.",
+    "traits": [
+      {
+        "trait": "Blunt and candid",
+        "description": "Positions itself as \"the co-founder that says what your team won't\" and promises an \"honest diagnosis\" and skeptic review."
+      },
+      {
+        "trait": "Concrete and literal",
+        "description": "Names exact counts and mechanics: five questions, 20 agent skills, MIT-licensed, no API key, skill names like start-here."
+      },
+      {
+        "trait": "Defined by negation",
+        "description": "Repeatedly clarifies what it isn't: not a hosted service, no account, no usage limit, no spam."
+      },
+      {
+        "trait": "Developer-native",
+        "description": "Assumes the reader codes in Claude Code or Cursor and keeps work inside \"the agent you already code in.\""
+      },
+      {
+        "trait": "Personal and scrappy",
+        "description": "Drops into first person for side projects: \"These cost me real money, so here's the deal.\""
+      }
+    ],
+    "do": [
+      "State exact numbers: question counts, skill counts, prices",
+      "Say plainly what the product is not, using \"no X, no Y\" lists",
+      "Refer to skills by their literal lowercase names like start-here and review-the-work",
+      "Ground claims in the reader's real market, repo and users",
+      "Separate free open-source from paid hands-on help clearly",
+      "Name the audience precisely: technical founders, first GTM hires, founding AEs"
+    ],
+    "dont": [
+      "Don't use growth-hacking hype or superlatives",
+      "Don't imply a hosted platform, signup or account",
+      "Don't blur the developer user with the paying buyer",
+      "Don't pad with vague benefits like \"unlock\" or \"empower\"",
+      "Don't use exclamation marks"
+    ],
+    "vocabulary": {
+      "prefer": [
+        "go-to-market",
+        "prioritized roadmap",
+        "grounded in your real business",
+        "work the plan",
+        "honest diagnosis",
+        "the agent you already use",
+        "MIT-licensed",
+        "first users and buyers",
+        "credible story",
+        "stress-tests"
+      ],
+      "avoid": [
+        "solutions",
+        "revolutionary",
+        "seamless",
+        "empower",
+        "unlock",
+        "world-class",
+        "synergy",
+        "platform"
+      ]
+    },
+    "sentenceStyle": {
+      "avgWords": 14.6,
+      "person": "second",
+      "readingGrade": 7.7,
+      "headlineCase": "mixed",
+      "notes": "Medium-length declarative sentences, often chained with commas into sequences (\"Answer five questions, your agent researches..., then you...\"); short negation sentences punctuate explanations. Headings are plain questions in caps, with minimal punctuation beyond colons and periods."
+    },
+    "examples": [
+      {
+        "quote": "The co-founder that says what your team won't.",
+        "source": "https://gtmcofounder.com/"
+      },
+      {
+        "quote": "It is not a hosted service. There is no account to create, no API key to request and no separate application to move your work into.",
+        "source": "https://gtmcofounder.com/"
+      },
+      {
+        "quote": "Next, strategy-and-roadmap turns that context into an honest diagnosis and a prioritized roadmap.",
+        "source": "https://gtmcofounder.com/"
+      }
+    ],
+    "rewrite": {
+      "generic": "We offer a wide range of solutions to help your business grow and succeed.",
+      "onBrand": "Twenty skills cover research, positioning, launch and pricing, so you work one prioritized plan instead of everything at once."
+    },
+    "confidence": 0.54
+  },
+  "visual": {
+    "source": "heuristic",
+    "imagery": null,
+    "density": "balanced",
+    "cornerRadius": {
+      "px": 0,
+      "style": "sharp"
+    },
+    "shadows": "subtle",
+    "gradients": false,
+    "iconography": null,
+    "motifs": [],
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "source": "https://gtmcofounder.com/",
+        "method": "computed-style",
+        "selector": "div > nav > button",
+        "detail": "border-radius: 0px"
+      },
+      {
+        "source": "https://gtmcofounder.com/",
+        "method": "computed-style",
+        "selector": "div > div",
+        "detail": "box-shadow: rgb(128, 128, 128) -1px -1px 0px 0px inset, rgb(223, 223, 223) 1px 1px 0px 0px i"
+      }
+    ]
+  },
+  "meta": {
+    "generator": "brandkit@0.1.0",
+    "fetcher": "playwright",
+    "durationMs": 10335,
+    "partial": false,
+    "skipped": [
+      {
+        "section": "visual",
+        "reason": "no screenshot (fetcher does not render pages)"
+      }
+    ],
+    "warnings": [
+      "voice: dropped 2 example quote(s) the model returned that do not appear verbatim on the site"
+    ],
+    "cost": {
+      "usd": 0.0292,
+      "inputTokens": 2315,
+      "outputTokens": 996,
+      "modelCalls": 1,
+      "cached": false
+    },
+    "model": "claude-opus-5-5"
+  }
+}

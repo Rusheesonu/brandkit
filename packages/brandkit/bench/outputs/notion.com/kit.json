@@ -1,0 +1,1345 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Rusheesonu/brandkit/main/packages/brandkit/schema/brandkit-1.0.json",
+  "schemaVersion": "1.0",
+  "domain": "notion.com",
+  "name": "Notion",
+  "url": "https://www.notion.com/",
+  "description": "Notion is where your company’s knowledge and context lives so your team and agents can get more done, faster.",
+  "extractedAt": "2026-12-08T16:19:42.322Z",
+  "contentHash": "de8f305a4440be42628d6648038154e9",
+  "pages": [
+    {
+      "url": "https://www.notion.com/",
+      "title": "A shared brain for your team and agents | Notion",
+      "kind": "home"
+    },
+    {
+      "url": "https://www.notion.com/about",
+      "title": "Why we built Notion – About",
+      "kind": "about"
+    },
+    {
+      "url": "https://www.notion.com/pricing",
+      "title": "Notion Pricing Plans: Free, Plus, Business, & Enterprise.",
+      "kind": "pricing"
+    },
+    {
+      "url": "https://www.notion.com/product",
+      "title": "A shared brain for your team and agents | Notion",
+      "kind": "product"
+    }
+  ],
+  "colors": {
+    "roles": {
+      "primary": "#097fe8",
+      "secondary": null,
+      "accent": null,
+      "background": "#ffffff",
+      "surface": "#f9f8f7",
+      "text": "#191919",
+      "muted": "#5f5e59"
+    },
+    "palette": [
+      {
+        "hex": "#097fe8",
+        "role": "primary",
+        "name": "--tatami-color-blue-500",
+        "score": 4.33,
+        "usage": [
+          "badge",
+          "link text"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://www.notion.com/about",
+            "method": "computed-style",
+            "selector": "div.flex.justify-start > div > div.flex.flex-col > span.nNDRDq_bannerBadge",
+            "detail": "badge background"
+          },
+          {
+            "source": "https://www.notion.com/about",
+            "method": "computed-style",
+            "selector": "div.flex.justify-start > div > div.flex.flex-col > a",
+            "detail": "color of link \"Learn more\""
+          },
+          {
+            "source": "https://www.notion.com/",
+            "method": "css-variable",
+            "detail": "--tatami-color-blue-500: #097fe8"
+          }
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "role": "background",
+        "name": "--tatami-color-white",
+        "score": 275.82,
+        "usage": [
+          "section background",
+          "header background",
+          "card background",
+          "button text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "body",
+            "detail": "page background"
+          },
+          {
+            "source": "https://www.notion.com/",
+            "method": "screenshot",
+            "detail": "61.4% of first viewport"
+          },
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "div > div.thoEPa_theme > header.hYLoNa_sectionBackground",
+            "detail": "header background"
+          },
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "div._5TkrBW_content > div.self-center.inline-full > div.flex.flex-row > a.HFeN3a_button.HFeN3a_medium",
+            "detail": "color of button \"Get Notion free\""
+          }
+        ]
+      },
+      {
+        "hex": "#f9f8f7",
+        "role": "surface",
+        "name": "--tatami-color-gray-200",
+        "score": 90.38,
+        "usage": [
+          "header background",
+          "card background",
+          "screenshot",
+          "section background"
+        ],
+        "confidence": 0.93,
+        "evidence": [
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "div.grid.h-full > div.col-start-1.row-start-2 > div.ppgYka_sidebarEntrance > nav.GzpegG_root.flex",
+            "detail": "nav background"
+          },
+          {
+            "source": "https://www.notion.com/pricing",
+            "method": "computed-style",
+            "selector": "main.e_tYXa_layout > section.hCkUHG_pricingControlsNeue > div.hCkUHG_pricingGroupsRow.hCkUHG_independentFeatures > div.surface.rOcwtW_headerAlignedGroup",
+            "detail": "section background"
+          },
+          {
+            "source": "https://www.notion.com/",
+            "method": "screenshot",
+            "detail": "6.0% of first viewport"
+          },
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "div._43Sj-W_frame > div._43Sj-W_agentsArtworkFrame._43Sj-W_agentsArtworkPaused > div._43Sj-W_agentsArtwork > div._43Sj-W_agentsClientPreview",
+            "detail": "card background"
+          }
+        ]
+      },
+      {
+        "hex": "#191919",
+        "role": "text",
+        "name": "--tatami-color-artwork-notetaker-charcoal",
+        "score": 386.59,
+        "usage": [
+          "body text",
+          "button text",
+          "heading text",
+          "link text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://www.notion.com/about",
+            "method": "computed-style",
+            "selector": "section.QiWDZW_marginL > div > div.QiWDZW_marginL > h2.IaNXXW_title.IaNXXW_titleSizeXl",
+            "detail": "color of h2"
+          },
+          {
+            "source": "https://www.notion.com/pricing",
+            "method": "computed-style",
+            "selector": "div.hCkUHG_planFeatures > ul._0hN6GW_planFeatures > li._0hN6GW_planFeature > div.Z_q1ma_tooltipTarget",
+            "detail": "color of button \"Trial of Notion AI\""
+          },
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "section.e_tYXa_layout.MTkR5a_sectionLayout > div.qxO-qq_viewport > ul.flex.flex-row > li.qxO-qq_slide",
+            "detail": "text color"
+          },
+          {
+            "source": "https://www.notion.com/about",
+            "method": "computed-style",
+            "selector": "div.QiWDZW_marginM > div > p > a.KEwpqq_inlineLink.KEwpqq_colorInherit",
+            "detail": "color of link \"Learn more here\""
+          }
+        ]
+      },
+      {
+        "hex": "#5f5e59",
+        "role": "muted",
+        "name": "--tatami-color-gray-600",
+        "score": 462.72,
+        "usage": [
+          "button text",
+          "body text"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "li > ul > li.dtrOlW_wrapper._1rE8Ha_itemContent > div.dtrOlW_overlay",
+            "detail": "color of button \"\""
+          },
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "div > div.GzpegG_listContent > ul > li",
+            "detail": "text color"
+          },
+          {
+            "source": "https://www.notion.com/",
+            "method": "css-variable",
+            "detail": "--tatami-color-gray-600: #615d59"
+          }
+        ]
+      },
+      {
+        "hex": "#000000",
+        "role": "other",
+        "name": "--tatami-color-black",
+        "score": 329.3,
+        "usage": [
+          "link text",
+          "heading text",
+          "button text",
+          "body text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "h1#dollywood-hero-heading",
+            "detail": "color of h1"
+          },
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "div.e_tYXa_layout > ul.QYbyBq_navigationMenu > li.QYbyBq_item > button.QYbyBq_menuControl",
+            "detail": "color of button \"Resources\""
+          },
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "div.flex.justify-start > div > div.flex.flex-col > span.nNDRDq_bannerBadge",
+            "detail": "badge background"
+          },
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "div.flex.justify-start > div > div.flex.flex-col > a",
+            "detail": "color of link \"Learn more\""
+          }
+        ]
+      },
+      {
+        "hex": "#7d7a75",
+        "role": "other",
+        "score": 129.11,
+        "usage": [
+          "button text",
+          "body text"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "div.grid.h-full > div.col-span-full.row-start-1 > div.flex.h-full > button.flex.size-28",
+            "detail": "color of button \"\""
+          },
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "div.contents > div.flex.h-36 > div.flex.h-full > span.min-w-0.truncate",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#2c2c2b",
+        "role": "other",
+        "score": 84.92,
+        "usage": [
+          "body text",
+          "button text",
+          "heading text"
+        ],
+        "confidence": 0.81,
+        "evidence": [
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "div.col-span-full.row-start-1 > div.flex.min-w-0 > div.flex.h-full > button.flex.h-full",
+            "detail": "color of button \"Scaling your ambitions\""
+          },
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "div.overflow-hidden.bg-base > div.flex.min-w-0 > div.ppgYka_documentContent > h2.m-0.text-\\[40px\\]\\/\\[48px\\]",
+            "detail": "color of h2"
+          },
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "div.flex.min-w-0 > div.ppgYka_documentContent > div.ppgYka_rewrite > p.m-0.text-page-body",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#a19e99",
+        "role": "other",
+        "name": "--tatami-color-gray-400",
+        "score": 81.63,
+        "usage": [
+          "button text",
+          "body text"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "div.grid.h-full > div.col-span-full.row-start-1 > div.flex.shrink-0 > button.flex.size-28",
+            "detail": "color of button \"\""
+          },
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "ul > li > div.wSwdVW_groupLabel.wSwdVW_groupLabelMd > span.wSwdVW_groupLabelText",
+            "detail": "text color"
+          },
+          {
+            "source": "https://www.notion.com/",
+            "method": "css-variable",
+            "detail": "--tatami-color-gray-400: #a39e98"
+          }
+        ]
+      },
+      {
+        "hex": "#383836",
+        "role": "other",
+        "score": 40.5,
+        "usage": [
+          "button text"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "div.ppgYka_appContent.ppgYka_contentPush > header.flex.h-44 > div.ms-auto.flex > button.yLQnsW_root.yLQnsW_touch-icons",
+            "detail": "color of button \"Share\""
+          }
+        ]
+      },
+      {
+        "hex": "#757575",
+        "role": "other",
+        "name": "--tatami-color-gray-500",
+        "score": 38.39,
+        "usage": [
+          "body text",
+          "button text",
+          "badge",
+          "link text"
+        ],
+        "confidence": 0.93,
+        "evidence": [
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "div.e_tYXa_layout > div.lgnKUW_grid.U-iC1W_grid > div.U-iC1W_legal.cwVo7a_legal > button",
+            "detail": "color of button \"Cookie settings\""
+          },
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "section.e_tYXa_layout.MTkR5a_sectionLayout > div.flex.flex-col > div.flex.flex-col > p.MTkR5a_description",
+            "detail": "text color"
+          },
+          {
+            "source": "https://www.notion.com/pricing",
+            "method": "computed-style",
+            "selector": "article.ZMoceq_faqWrap > footer.ZMoceq_cta > p > a.KEwpqq_inlineLink.KEwpqq_colorInherit",
+            "detail": "color of link \"help center\""
+          },
+          {
+            "source": "https://www.notion.com/pricing",
+            "method": "computed-style",
+            "selector": "div.Z_q1ma_tooltipTarget > span._0hN6GW_planFeatureRow > span > span._0hN6GW_featureBadge._0hN6GW_betaBadge",
+            "detail": "badge text"
+          }
+        ]
+      },
+      {
+        "hex": "#b3b3b3",
+        "role": "other",
+        "score": 15.81,
+        "usage": [
+          "body text",
+          "button text"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "div.flex.flex-col > section.e_tYXa_layout.MTkR5a_sectionLayout > div.flex.flex-row > button.flex.items-center",
+            "detail": "color of button \"\""
+          },
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "div.flex.flex-col > div.flex.flex-col > div.ppgYka_chatTurn > p._35VW-a_progressLine",
+            "detail": "text color"
+          },
+          {
+            "source": "https://www.notion.com/",
+            "method": "screenshot",
+            "detail": "0.5% of first viewport"
+          }
+        ]
+      },
+      {
+        "hex": "#f5f3f2",
+        "role": "other",
+        "name": "--tatami-color-red-100",
+        "score": 5.22,
+        "usage": [
+          "card background"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "div.overflow-hidden.bg-base > div.ppgYka_coverSlot.ppgYka_coverReveal > div.min-w-0 > div.min-h-px.w-full",
+            "detail": "card background"
+          },
+          {
+            "source": "https://www.notion.com/",
+            "method": "css-variable",
+            "detail": "--tatami-color-red-100: #fef3f1"
+          }
+        ]
+      },
+      {
+        "hex": "#6f6e69",
+        "role": "other",
+        "score": 4.6,
+        "usage": [
+          "body text"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "div._2OOSdq_source._2OOSdq_sourceDone > div._2OOSdq_sourceText > div._2OOSdq_status > span",
+            "detail": "text color"
+          }
+        ]
+      }
+    ],
+    "contrast": [
+      {
+        "foreground": "#191919",
+        "background": "#ffffff",
+        "ratio": 17.58,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#5f5e59",
+        "background": "#ffffff",
+        "ratio": 6.5,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": false
+      },
+      {
+        "foreground": "#097fe8",
+        "background": "#ffffff",
+        "ratio": 4.03,
+        "aa": false,
+        "aaLarge": true,
+        "aaa": false
+      },
+      {
+        "foreground": "#ffffff",
+        "background": "#097fe8",
+        "ratio": 4.03,
+        "aa": false,
+        "aaLarge": true,
+        "aaa": false
+      },
+      {
+        "foreground": "#191919",
+        "background": "#f9f8f7",
+        "ratio": 16.58,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#191919",
+        "background": "#097fe8",
+        "ratio": 4.36,
+        "aa": false,
+        "aaLarge": true,
+        "aaa": false
+      }
+    ],
+    "cssVariables": [
+      {
+        "name": "--tatami-color-artwork-notetaker-charcoal",
+        "value": "#1b1616"
+      },
+      {
+        "name": "--tatami-color-artwork-notetaker-blue",
+        "value": "#2383e2"
+      },
+      {
+        "name": "--tatami-color-gray-100",
+        "value": "#f9f9f8"
+      },
+      {
+        "name": "--tatami-color-gray-200",
+        "value": "#f6f5f4"
+      },
+      {
+        "name": "--tatami-color-gray-300",
+        "value": "#dfdcd9"
+      },
+      {
+        "name": "--tatami-color-gray-400",
+        "value": "#a39e98"
+      },
+      {
+        "name": "--tatami-color-gray-500",
+        "value": "#78736f"
+      },
+      {
+        "name": "--tatami-color-gray-600",
+        "value": "#615d59"
+      },
+      {
+        "name": "--tatami-color-gray-700",
+        "value": "#494744"
+      },
+      {
+        "name": "--tatami-color-gray-800",
+        "value": "#31302e"
+      },
+      {
+        "name": "--tatami-color-gray-900",
+        "value": "#191918"
+      },
+      {
+        "name": "--tatami-color-red-100",
+        "value": "#fef3f1"
+      },
+      {
+        "name": "--tatami-color-red-200",
+        "value": "#fdd3cd"
+      },
+      {
+        "name": "--tatami-color-red-300",
+        "value": "#ff8b7c"
+      },
+      {
+        "name": "--tatami-color-red-400",
+        "value": "#f77463"
+      },
+      {
+        "name": "--tatami-color-red-500",
+        "value": "#f64932"
+      },
+      {
+        "name": "--tatami-color-red-600",
+        "value": "#e32d14"
+      },
+      {
+        "name": "--tatami-color-red-700",
+        "value": "#b01601"
+      },
+      {
+        "name": "--tatami-color-red-800",
+        "value": "#6f0d00"
+      },
+      {
+        "name": "--tatami-color-red-900",
+        "value": "#4f0900"
+      },
+      {
+        "name": "--tatami-color-orange-100",
+        "value": "#fff5ed"
+      },
+      {
+        "name": "--tatami-color-orange-200",
+        "value": "#ffdec4"
+      },
+      {
+        "name": "--tatami-color-orange-300",
+        "value": "#ffad71"
+      },
+      {
+        "name": "--tatami-color-orange-400",
+        "value": "#ff8a33"
+      },
+      {
+        "name": "--tatami-color-orange-500",
+        "value": "#ff6d00"
+      },
+      {
+        "name": "--tatami-color-orange-600",
+        "value": "#dd5b00"
+      },
+      {
+        "name": "--tatami-color-orange-700",
+        "value": "#ab4a00"
+      },
+      {
+        "name": "--tatami-color-orange-800",
+        "value": "#793400"
+      },
+      {
+        "name": "--tatami-color-orange-900",
+        "value": "#532200"
+      },
+      {
+        "name": "--tatami-color-yellow-100",
+        "value": "#fff5e0"
+      },
+      {
+        "name": "--tatami-color-yellow-200",
+        "value": "#ffe4af"
+      },
+      {
+        "name": "--tatami-color-yellow-300",
+        "value": "#ffd786"
+      },
+      {
+        "name": "--tatami-color-yellow-400",
+        "value": "#ffc95e"
+      },
+      {
+        "name": "--tatami-color-yellow-500",
+        "value": "#ffb110"
+      },
+      {
+        "name": "--tatami-color-yellow-600",
+        "value": "#e89d01"
+      },
+      {
+        "name": "--tatami-color-yellow-700",
+        "value": "#c78600"
+      },
+      {
+        "name": "--tatami-color-yellow-800",
+        "value": "#a16c00"
+      },
+      {
+        "name": "--tatami-color-yellow-900",
+        "value": "#704b00"
+      },
+      {
+        "name": "--tatami-color-teal-100",
+        "value": "#f2fafa"
+      },
+      {
+        "name": "--tatami-color-teal-200",
+        "value": "#bde6e4"
+      },
+      {
+        "name": "--tatami-color-teal-300",
+        "value": "#83cbc9"
+      },
+      {
+        "name": "--tatami-color-teal-400",
+        "value": "#2a9d99"
+      },
+      {
+        "name": "--tatami-color-teal-500",
+        "value": "#27918d"
+      },
+      {
+        "name": "--tatami-color-teal-600",
+        "value": "#0a7b77"
+      },
+      {
+        "name": "--tatami-color-teal-700",
+        "value": "#126764"
+      },
+      {
+        "name": "--tatami-color-teal-800",
+        "value": "#0a4d4b"
+      },
+      {
+        "name": "--tatami-color-teal-900",
+        "value": "#042b29"
+      },
+      {
+        "name": "--tatami-color-blue-100",
+        "value": "#f2f9ff"
+      },
+      {
+        "name": "--tatami-color-blue-200",
+        "value": "#e6f3fe"
+      },
+      {
+        "name": "--tatami-color-blue-300",
+        "value": "#93cdfe"
+      },
+      {
+        "name": "--tatami-color-blue-400",
+        "value": "#62aef0"
+      },
+      {
+        "name": "--tatami-color-blue-500",
+        "value": "#097fe8"
+      },
+      {
+        "name": "--tatami-color-blue-600",
+        "value": "#0075de"
+      },
+      {
+        "name": "--tatami-color-blue-700",
+        "value": "#005bab"
+      },
+      {
+        "name": "--tatami-color-blue-800",
+        "value": "#00396b"
+      },
+      {
+        "name": "--tatami-color-blue-900",
+        "value": "#002a4f"
+      },
+      {
+        "name": "--tatami-color-purple-100",
+        "value": "#f8f5fc"
+      },
+      {
+        "name": "--tatami-color-purple-200",
+        "value": "#eadbfa"
+      },
+      {
+        "name": "--tatami-color-purple-300",
+        "value": "#d6b6f6"
+      },
+      {
+        "name": "--tatami-color-purple-400",
+        "value": "#ad6ded"
+      },
+      {
+        "name": "--tatami-color-purple-500",
+        "value": "#9849e8"
+      },
+      {
+        "name": "--tatami-color-purple-600",
+        "value": "#7237ae"
+      },
+      {
+        "name": "--tatami-color-purple-700",
+        "value": "#562983"
+      },
+      {
+        "name": "--tatami-color-purple-800",
+        "value": "#391c57"
+      },
+      {
+        "name": "--tatami-color-purple-900",
+        "value": "#1c0e2c"
+      },
+      {
+        "name": "--tatami-color-green-100",
+        "value": "#f0faf2"
+      },
+      {
+        "name": "--tatami-color-green-200",
+        "value": "#d0f4d8"
+      },
+      {
+        "name": "--tatami-color-green-300",
+        "value": "#abe5b8"
+      },
+      {
+        "name": "--tatami-color-green-400",
+        "value": "#68ce7e"
+      },
+      {
+        "name": "--tatami-color-green-500",
+        "value": "#1aae39"
+      },
+      {
+        "name": "--tatami-color-green-600",
+        "value": "#14832b"
+      },
+      {
+        "name": "--tatami-color-green-700",
+        "value": "#0f6220"
+      },
+      {
+        "name": "--tatami-color-green-800",
+        "value": "#0a4216"
+      },
+      {
+        "name": "--tatami-color-green-900",
+        "value": "#05210b"
+      },
+      {
+        "name": "--tatami-color-pink-100",
+        "value": "#fff5fc"
+      },
+      {
+        "name": "--tatami-color-pink-200",
+        "value": "#ffcdf1"
+      },
+      {
+        "name": "--tatami-color-pink-300",
+        "value": "#ffb5eb"
+      },
+      {
+        "name": "--tatami-color-pink-400",
+        "value": "#ff83dd"
+      },
+      {
+        "name": "--tatami-color-pink-500",
+        "value": "#ff64c8"
+      },
+      {
+        "name": "--tatami-color-pink-600",
+        "value": "#d13f9d"
+      },
+      {
+        "name": "--tatami-color-pink-700",
+        "value": "#9d2472"
+      },
+      {
+        "name": "--tatami-color-pink-800",
+        "value": "#6c1b4f"
+      },
+      {
+        "name": "--tatami-color-pink-900",
+        "value": "#481034"
+      },
+      {
+        "name": "--tatami-color-brown-100",
+        "value": "#fcf8f5"
+      },
+      {
+        "name": "--tatami-color-brown-200",
+        "value": "#ebd5c5"
+      },
+      {
+        "name": "--tatami-color-brown-300",
+        "value": "#d9b79f"
+      },
+      {
+        "name": "--tatami-color-brown-400",
+        "value": "#b18164"
+      },
+      {
+        "name": "--tatami-color-brown-500",
+        "value": "#9c7054"
+      },
+      {
+        "name": "--tatami-color-brown-600",
+        "value": "#885d3d"
+      },
+      {
+        "name": "--tatami-color-brown-700",
+        "value": "#744d2d"
+      },
+      {
+        "name": "--tatami-color-brown-800",
+        "value": "#654124"
+      },
+      {
+        "name": "--tatami-color-brown-900",
+        "value": "#523410"
+      },
+      {
+        "name": "--tatami-color-black",
+        "value": "#000000"
+      },
+      {
+        "name": "--tatami-color-white",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--tatami-color-alpha-black-500",
+        "value": "#000000"
+      },
+      {
+        "name": "--tatami-color-alpha-black-600",
+        "value": "#000000"
+      },
+      {
+        "name": "--tatami-color-alpha-black-700",
+        "value": "#000000"
+      },
+      {
+        "name": "--tatami-color-alpha-black-800",
+        "value": "#000000"
+      },
+      {
+        "name": "--tatami-color-alpha-black-900",
+        "value": "#000000"
+      },
+      {
+        "name": "--tatami-color-alpha-white-600",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--tatami-color-alpha-white-700",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--tatami-color-alpha-white-800",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--tatami-color-alpha-white-900",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--tatami-color-campaigns-agents-launch-blue-200",
+        "value": "#2537b1"
+      },
+      {
+        "name": "--tatami-color-campaigns-agents-launch-blue-300",
+        "value": "#607df6"
+      },
+      {
+        "name": "--tatami-color-campaigns-agents-launch-blue-400",
+        "value": "#455dd3"
+      },
+      {
+        "name": "--tatami-color-campaigns-agents-launch-blue-500",
+        "value": "#394ea3"
+      },
+      {
+        "name": "--tatami-color-campaigns-agents-launch-blue-600",
+        "value": "#213183"
+      },
+      {
+        "name": "--tatami-color-campaigns-agents-launch-blue-900",
+        "value": "#02093a"
+      },
+      {
+        "name": "--tatami-color-campaigns-agents-launch-yellow",
+        "value": "#fefcd5"
+      },
+      {
+        "name": "--tatami-color-campaigns-dev-platform-dos-blue",
+        "value": "#1313ba"
+      },
+      {
+        "name": "--tatami-color-campaigns-dev-platform-dos-black",
+        "value": "#0a0a5d"
+      },
+      {
+        "name": "--tatami-color-campaigns-dev-platform-dos-neon",
+        "value": "#6666fd"
+      },
+      {
+        "name": "--tatami-color-campaigns-dev-platform-dos-slate",
+        "value": "#7171a8"
+      },
+      {
+        "name": "--tatami-color-campaigns-dev-platform-dos-lavender",
+        "value": "#cbcbef"
+      },
+      {
+        "name": "--tatami-color-campaigns-dev-platform-dos-gray",
+        "value": "#f6f6fc"
+      },
+      {
+        "name": "--tatami-color-campaigns-dev-platform-dos-white",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--tatami-color-campaigns-dev-platform-dos-alpha-blue",
+        "value": "#1414bb"
+      },
+      {
+        "name": "--tatami-color-campaigns-dev-platform-dos-alpha-white",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--text-color-medium",
+        "value": "#000000"
+      }
+    ]
+  },
+  "typography": {
+    "fonts": [
+      {
+        "family": "Die Grotesk",
+        "role": "heading",
+        "weights": [
+          420,
+          500,
+          700
+        ],
+        "fallbacks": [
+          "Inter",
+          "-apple-system",
+          "system-ui",
+          "Segoe UI"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://www.notion.com/front-static/fonts/DieGrotesk-Var.woff2"
+        },
+        "confidence": 0.87,
+        "evidence": [
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "h1#dollywood-hero-heading",
+            "detail": "font-family: \"Die Grotesk\", Inter, -apple-system, \"system-ui\", \"Segoe UI\", Helvetica, \"Apple Color Emoji\", Arial, sans-serif, \"Segoe "
+          },
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "h2#dollywood-agents-heading",
+            "detail": "font-family: \"Die Grotesk\", Inter, -apple-system, \"system-ui\", \"Segoe UI\", Helvetica, \"Apple Color Emoji\", Arial, sans-serif, \"Segoe "
+          },
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "section.e_tYXa_layout.MTkR5a_sectionLayout > div.flex.flex-col > div.flex.flex-col > h3.MTkR5a_featureHeading",
+            "detail": "font-family: \"Die Grotesk\", Inter, -apple-system, \"system-ui\", \"Segoe UI\", Helvetica, \"Apple Color Emoji\", Arial, sans-serif, \"Segoe "
+          }
+        ]
+      },
+      {
+        "family": "Noto Sans Arabic",
+        "role": "body",
+        "weights": [
+          450,
+          550
+        ],
+        "fallbacks": [
+          "system-ui",
+          "ui-sans-serif",
+          "-apple-system",
+          "blinkmacsystemfont"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://www.notion.com/front-static/fonts/noto-sans-arabic.woff2"
+        },
+        "confidence": 0.71,
+        "evidence": [
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "div.grid.h-full > div.col-span-full.row-start-1 > div.flex.h-full > button.flex.size-28",
+            "detail": "font-family: system-ui, ui-sans-serif, -apple-system, blinkmacsystemfont, \"Segoe UI Variable Display\", \"Segoe UI\", helvetica, \"Apple "
+          },
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "div.col-span-full.row-start-1 > div.flex.h-full > div.ms-auto.flex > button.flex.size-28",
+            "detail": "font-family: system-ui, ui-sans-serif, -apple-system, blinkmacsystemfont, \"Segoe UI Variable Display\", \"Segoe UI\", helvetica, \"Apple "
+          },
+          {
+            "source": "https://www.notion.com/",
+            "method": "computed-style",
+            "selector": "div.grid.h-full > div.col-span-full.row-start-1 > div.flex.shrink-0 > button.flex.size-28",
+            "detail": "font-family: system-ui, ui-sans-serif, -apple-system, blinkmacsystemfont, \"Segoe UI Variable Display\", \"Segoe UI\", helvetica, \"Apple "
+          }
+        ]
+      },
+      {
+        "family": "iA Writer Mono",
+        "role": "mono",
+        "weights": [
+          400
+        ],
+        "fallbacks": [],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://www.notion.com/_next/static/media/iAWriterMonoS-Regular.1tzvrla_jnz37.woff2"
+        },
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "source": "https://www.notion.com/_next/static/chunks/35zggpogj3-1b.css",
+            "method": "stylesheet",
+            "detail": "@font-face iA Writer Mono"
+          }
+        ]
+      }
+    ],
+    "scale": [
+      {
+        "px": 80,
+        "role": "h1",
+        "sample": "A shared brain for your team and agents."
+      },
+      {
+        "px": 54,
+        "role": "h2",
+        "sample": "Notion knows what your agents don’t."
+      },
+      {
+        "px": 16,
+        "role": "h3",
+        "sample": "Bring all your context together"
+      },
+      {
+        "px": 14,
+        "role": "small"
+      }
+    ],
+    "lineHeight": 1.5,
+    "letterSpacing": {
+      "heading": "normal",
+      "body": "normal"
+    },
+    "textTransform": {
+      "heading": "none",
+      "button": "none"
+    }
+  },
+  "logo": {
+    "primary": {
+      "kind": "symbol",
+      "url": null,
+      "format": "svg",
+      "svg": "<svg width=\"32\" height=\"33\" viewBox=\"0 0 269 278\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"hYLoNa_logo\" aria-hidden=\"true\"><path d=\"M0 195.562V37.6075C0 21.9574 11.4247 10.1162 26.7734 9.02059L26.835 9.01571L26.8975 9.0118L172.678 0.126059L172.764 0.121176L172.849 0.11727C178.569 -0.14986 183.688 -0.0302013 188.904 1.21493C193.814 2.3869 198.131 4.39303 202.666 6.94637L203.576 7.46395L203.64 7.50106L203.702 7.53817L251.581 35.837C256.31 38.6005 260.913 42.0977 264.133 47.2628C267.457 52.5958 268.5 58.3943 268.5 64.2657V237.516C268.5 253.756 256.485 265.853 240.874 266.929L240.826 266.932L65.0566 277.627L65.0557 277.626C59.0433 278.03 52.9527 277.447 47.2236 274.546C41.4466 271.621 37.4021 267.034 34.2402 261.974L34.2305 261.958L6.25684 217.042L6.25781 217.041C4.22421 213.882 2.45074 210.664 1.3418 206.854C0.216748 202.987 0 199.285 0 195.562Z\" fill=\"#fff\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M228.526 70.0172C233.295 69.8513 236.755 72.98 236.755 77.7487L236.589 227.474C236.755 232.243 233.135 235.863 228.36 236.195L70.9033 245.739C66.1283 246.071 62.6748 242.776 62.6748 238.007V88.4479C62.6748 83.6728 66.1283 80.0528 70.9033 79.7272L228.526 70.0172Z\" fill=\"#fff\"></path><path d=\"M175.049 28.2297C178.502 27.8978 179.984 28.3952 182.62 29.8762L216.678 48.9641C217.827 49.7876 217.667 51.1026 216.02 51.1028L68.1074 60.1487C64.9794 60.3147 63.3386 59.8228 60.8682 57.844L39.1504 39.2541C37.8353 38.1051 38.3272 36.4583 40.2998 36.4583L175.049 28.2297Z\" fill=\"#fff\"></path><path d=\"M256.5 64.2659C256.5 55.3796 253.372 50.7705 245.475 46.1678L197.597 17.8683C188.71 12.7613 183.935 11.6122 173.408 12.1038L27.6276 20.99C18.4157 21.6475 12 28.3952 12 37.6071V195.562C12 202.143 12.8235 205.105 16.4431 210.698L44.417 255.614C49.3517 263.511 54.7843 266.307 64.3281 265.65L240.049 254.957C249.593 254.299 256.5 247.226 256.5 237.516V64.2659ZM216.678 48.9639C217.827 49.7874 217.667 51.1025 216.02 51.1025L68.1073 60.1483C64.9793 60.3143 63.3386 59.8227 60.8681 57.8438L39.1504 39.2541C37.8353 38.105 38.3268 36.458 40.2994 36.458L175.049 28.2293C178.503 27.8973 179.984 28.3952 182.62 29.8763L216.678 48.9639ZM62.6747 88.4477C62.6747 83.6727 66.1283 80.053 70.9034 79.7275L228.526 70.0177C233.295 69.8517 236.755 72.9798 236.755 77.7485L236.589 227.474C236.755 232.243 233.135 235.863 228.36 236.195L70.9034 245.738C66.1283 246.07 62.6747 242.776 62.6747 238.008V88.4477ZM90.8145 216.29C90.6486 217.771 91.6381 218.595 93.1191 218.595L128.99 216.456C130.471 216.29 131.46 215.307 131.294 213.826L131.46 205.106C131.294 203.624 130.471 202.475 128.99 202.635L127.017 202.801C122.74 202.967 120.927 201.652 121.093 197.043V134.686L175.062 211.521C176.051 212.836 177.034 213.494 178.847 213.334L199.908 212.019C201.389 212.019 202.538 210.87 202.378 209.389L202.544 116.92C202.378 112.31 204.025 110.67 208.468 110.338H210.281C211.762 110.172 212.752 109.023 212.752 107.542V98.8214C212.918 97.3404 211.762 96.3509 210.281 96.5169L174.577 98.6555C173.096 98.8214 172.106 99.8046 172.106 101.286V110.006C172.106 111.487 173.255 112.476 174.577 112.476L176.715 112.31C180.992 112.144 182.639 113.46 182.639 118.069V168.577L134.927 103.258C133.612 101.611 132.788 101.286 130.975 101.286L92.3084 103.756C90.8273 103.756 89.8378 104.746 89.8378 106.227V115.438C90.0038 116.92 90.8273 118.069 92.3084 117.909L95.762 117.743C99.2157 117.577 101.188 120.048 101.188 123.501V198.198C101.354 202.807 99.7072 204.448 95.2641 204.614L93.1255 204.78C91.6444 204.946 90.655 206.095 90.655 207.576L90.8209 216.296L90.8145 216.29Z\" fill=\"#000000\"></path></svg>",
+      "width": 38,
+      "height": 39,
+      "variant": "light",
+      "confidence": 0.97,
+      "evidence": [
+        {
+          "source": "https://www.notion.com/",
+          "method": "html",
+          "selector": "ul.QYbyBq_navigationMenu > li.QYbyBq_item.QYbyBq_itemMobileVisible > a.QYbyBq_menuControl > svg.hYLoNa_logo",
+          "detail": "Chosen because it links to the homepage, sits in the header, is named logo, is 56px from the top"
+        }
+      ]
+    },
+    "variants": [],
+    "favicon": {
+      "kind": "favicon",
+      "url": "https://www.notion.com/front-static/shared/logos/block-sticker.svg",
+      "format": "svg",
+      "width": null,
+      "height": null,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://www.notion.com/",
+          "method": "meta-tag",
+          "detail": "<link rel=\"icon\">"
+        }
+      ]
+    },
+    "appleTouchIcon": {
+      "kind": "apple-touch-icon",
+      "url": "https://www.notion.com/front-static/logo-ios.png",
+      "format": "png",
+      "width": null,
+      "height": null,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://www.notion.com/",
+          "method": "meta-tag",
+          "detail": "<link rel=\"apple-touch-icon\">"
+        }
+      ]
+    },
+    "ogImage": {
+      "kind": "og-image",
+      "url": "https://www.notion.com/front-static/meta/homepage-dollywood.jpg",
+      "format": "jpg",
+      "width": null,
+      "height": null,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://www.notion.com/",
+          "method": "meta-tag",
+          "detail": "og:image meta"
+        }
+      ]
+    }
+  },
+  "voice": {
+    "source": "llm",
+    "summary": "Notion sounds like a smart, friendly colleague who explains big ideas about tools and AI in short, plain sentences, with a bit of warmth and nerdy history.",
+    "traits": [
+      {
+        "trait": "Plainspoken clarity",
+        "description": "Features are explained in one concrete line, like \"Publish a Notion page to the web\" or \"Restore your page to a previous version.\""
+      },
+      {
+        "trait": "Reader-centered and relatable",
+        "description": "The copy names everyday work pain directly: \"Never wonder where you saw that stat\" and \"fifteen tabs open.\""
+      },
+      {
+        "trait": "Confident but understated",
+        "description": "Big claims arrive in calm, short declaratives, such as \"Notion knows what your agents don't\" and \"One tool to run your company.\""
+      },
+      {
+        "trait": "Warm, curious personality",
+        "description": "The About page uses \"Hi there!\", parentheticals, history trivia, and skateboarding, which shows a human, idealistic streak."
+      },
+      {
+        "trait": "Context-and-knowledge framing",
+        "description": "The AI positioning keeps returning to shared context, knowledge, and doing the work once."
+      }
+    ],
+    "do": [
+      "Lead with a short, concrete benefit headline in sentence case",
+      "Name specific tools (Slack, GitHub, ChatGPT, Claude) instead of vague categories",
+      "Describe a real moment of friction, then resolve it in the next sentence",
+      "Use \"you\" and \"your team\" constantly",
+      "Keep feature descriptions to one verb-first line",
+      "Back up control or efficiency claims with specifics (e.g. \"up to 91% fewer tokens\")"
+    ],
+    "dont": [
+      "Don't stack adjectives or use superlative hype",
+      "Don't write long abstract value propositions without an example",
+      "Don't use Title Case headlines",
+      "Don't sound corporate or legalistic outside the security fine print",
+      "Don't overexplain AI; frame it as context and work getting done"
+    ],
+    "vocabulary": {
+      "prefer": [
+        "context",
+        "your team and agents",
+        "all in one place",
+        "workspace",
+        "knowledge",
+        "Do the work once",
+        "just a search away",
+        "folks",
+        "building blocks",
+        "Get Notion free"
+      ],
+      "avoid": [
+        "solutions",
+        "synergy",
+        "leverage",
+        "best-in-class",
+        "revolutionary",
+        "cutting-edge",
+        "empower",
+        "robust"
+      ]
+    },
+    "sentenceStyle": {
+      "avgWords": 13.8,
+      "person": "second",
+      "readingGrade": 8,
+      "headlineCase": "sentence",
+      "notes": "Headlines are short sentence-case declaratives that often end in a period. Body copy uses two or three brisk sentences, with occasional fragments, ellipses, em dashes, and curly-quoted asides for personality."
+    },
+    "examples": [
+      {
+        "quote": "A shared brain for your team and agents.",
+        "source": "https://www.notion.com/"
+      },
+      {
+        "quote": "Never wonder where you saw that stat. Your team’s knowledge is just a search away.",
+        "source": "https://www.notion.com/"
+      },
+      {
+        "quote": "Three customers asked for the same thing, in three different places. Now you’ll know.",
+        "source": "https://www.notion.com/"
+      }
+    ],
+    "rewrite": {
+      "generic": "We offer a wide range of solutions to help your business grow and succeed.",
+      "onBrand": "Docs, projects, and agents, all in one place. Everything your team needs to grow."
+    },
+    "confidence": 0.7000000000000001
+  },
+  "visual": {
+    "source": "heuristic",
+    "imagery": null,
+    "density": "dense",
+    "cornerRadius": {
+      "px": 6,
+      "style": "soft"
+    },
+    "shadows": "subtle",
+    "gradients": false,
+    "iconography": null,
+    "motifs": [],
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "source": "https://www.notion.com/",
+        "method": "computed-style",
+        "selector": "div.grid.h-full > div.col-span-full.row-start-1 > div.flex.h-full > button.flex.size-28",
+        "detail": "border-radius: 6px"
+      },
+      {
+        "source": "https://www.notion.com/",
+        "method": "computed-style",
+        "selector": "div.xZDADW_backdrop > div.tnZpBW_stage > div.tnZpBW_chat.tnZpBW_chatVisible > div._35VW-a_preview._35VW-a_stacked",
+        "detail": "box-shadow: rgba(0, 0, 0, 0.01) 0px 0.175px 1.041px 0px, rgba(0, 0, 0, 0.02) 0px 0.8px 2.925"
+      }
+    ]
+  },
+  "meta": {
+    "generator": "brandkit@0.1.0",
+    "fetcher": "playwright",
+    "durationMs": 10659,
+    "partial": false,
+    "skipped": [
+      {
+        "section": "visual",
+        "reason": "no screenshot (fetcher does not render pages)"
+      }
+    ],
+    "warnings": [
+      "voice: dropped 2 example quote(s) the model returned that do not appear verbatim on the site"
+    ],
+    "cost": {
+      "usd": 0.0434,
+      "inputTokens": 6031,
+      "outputTokens": 964,
+      "modelCalls": 1,
+      "cached": false
+    },
+    "model": "claude-opus-5-5"
+  }
+}

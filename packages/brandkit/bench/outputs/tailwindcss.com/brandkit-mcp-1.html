@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tailwind CSS Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#fff;color:#030712;font-family:Inter,sans-serif;
+background-image:linear-gradient(#0307120a 1px,transparent 1px),linear-gradient(90deg,#0307120a 1px,transparent 1px);background-size:48px 48px}
+.mono{font-family:"IBM Plex Mono",monospace}
+nav{height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;border-bottom:1px solid #0307120f;background:#fff}
+nav .links{display:flex;gap:32px;font-size:14px;font-weight:500;color:#030712}
+.wrap{display:grid;grid-template-columns:1fr 560px;gap:56px;padding:72px 48px 0;align-items:start}
+.pill{display:inline-flex;gap:8px;align-items:center;font-size:12px;border:1px solid #03071219;border-radius:999px;padding:4px 12px;background:#fff}
+.pill b{color:#0084d1;font-weight:600}
+h1{font-size:92px;line-height:1;letter-spacing:-0.045em;font-weight:500;margin:28px 0 28px}
+h1 span{color:#00bcff}
+p.lead{font-size:17px;line-height:2;color:#4a5565;max-width:620px}
+p.lead code{color:#030712;background:#cbfbf1;padding:1px 6px;border-radius:4px;font-size:15px}
+.ctas{display:flex;gap:16px;margin-top:36px;align-items:center}
+.btn{font-size:14px;font-weight:600;padding:12px 20px;border-radius:999px;text-decoration:none}
+.p{background:#030712;color:#fff}
+.s{border:1px solid #03071226;color:#030712;background:#fff}
+.note{font-size:12px;color:#4a5565;margin-top:20px}
+.card{background:#030712;border-radius:12px;padding:6px;margin-top:16px}
+.card .bar{display:flex;gap:6px;padding:10px 12px}
+.card .bar i{width:10px;height:10px;border-radius:50%;background:#ffffff26}
+.inner{background:#0b1220;border-radius:8px;padding:22px;font-size:13px;line-height:1.9;color:#cbd5e1;border:1px solid #ffffff12}
+.q{color:#fff;margin-bottom:14px}
+.q:before{content:"you › ";color:#64748b}
+.a:before{content:"assistant › ";color:#00bcff}
+.code{margin:12px 0;padding:14px;border-radius:6px;background:#ffffff0a;color:#e2e8f0}
+.k{color:#7dd3fc}.s1{color:#5eead4}
+.done{color:#5eead4}
+</style>
+</head>
+<body>
+<nav>
+<svg width="180" height="24" viewBox="0 0 180 24"><path fill="#00bcff" d="M18 4c-4.8 0-7.8 2.4-9 7.2 1.8-2.4 3.9-3.3 6.3-2.7 1.37.34 2.35 1.34 3.43 2.44C20.5 12.75 22.55 14.8 27 14.8c4.8 0 7.8-2.4 9-7.2-1.8 2.4-3.9 3.3-6.3 2.7-1.37-.34-2.35-1.34-3.43-2.44C24.5 6.05 22.45 4 18 4zM9 14.8c-4.8 0-7.8 2.4-9 7.2 1.8-2.4 3.9-3.3 6.3-2.7 1.37.34 2.35 1.34 3.43 2.44C11.5 23.55 13.55 25.6 18 25.6c4.8 0 7.8-2.4 9-7.2-1.8 2.4-3.9 3.3-6.3 2.7-1.37-.34-2.35-1.34-3.43-2.44C15.5 16.85 13.45 14.8 9 14.8z" transform="scale(.85)"/><text x="40" y="18" font-family="Inter" font-weight="600" font-size="17" fill="#030712">tailwindcss</text></svg>
+<div class="links"><span>Docs</span><span>Blog</span><span>Showcase</span><span>Plus</span><span style="color:#0084d1">Assistant</span></div>
+</nav>
+<div class="wrap">
+<div>
+<span class="pill mono"><b>New</b> Tailwind CSS Assistant is here →</span>
+<h1>Ask your CSS framework <span>for help.</span></h1>
+<p class="lead mono">An AI assistant built right into Tailwind that answers questions and does the work, directly in your markup. Ask it to center a div. Yes, it can do that. No need to open fourteen docs tabs ever again.</p>
+<div class="ctas">
+<a class="btn p" href="#">Try the Assistant</a>
+<a class="btn s mono" href="#">npx @tailwindcss/assistant</a>
+</div>
+<p class="note mono">Works with v4. Won't judge your class order. Mostly.</p>
+</div>
+<div class="card mono">
+<div class="bar"><i></i><i></i><i></i></div>
+<div class="inner">
+<div class="q">make this card stack on mobile and go side-by-side on md</div>
+<div class="a">Done. Swapped the flex row for a breakpoint:</div>
+<div class="code">&lt;div class="<span class="k">flex flex-col</span> <span class="s1">md:flex-row</span> gap-6"&gt;</div>
+<div class="q" style="margin-top:6px">also dark mode pls</div>
+<div class="a">Added <span class="s1">dark:bg-gray-950</span> and <span class="s1">dark:text-white</span> to 3 elements.</div>
+<div class="done" style="margin-top:12px">✓ 2 files changed. You're in business.</div>
+</div>
+</div>
+</div>
+</body>
+</html>

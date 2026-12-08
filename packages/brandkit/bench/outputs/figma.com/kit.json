@@ -1,0 +1,757 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Rusheesonu/brandkit/main/packages/brandkit/schema/brandkit-1.0.json",
+  "schemaVersion": "1.0",
+  "domain": "figma.com",
+  "name": "Figma",
+  "url": "https://www.figma.com/",
+  "description": "Figma is the canvas where design, code, and AI come together. From first idea to shipped product — go from concept to production with your whole team, in one place.",
+  "extractedAt": "2026-12-08T16:23:37.236Z",
+  "contentHash": "d782e56be71549304f8fcb7985d8e486",
+  "pages": [
+    {
+      "url": "https://www.figma.com/",
+      "title": "Figma: The collaborative canvas for design, code, and AI",
+      "kind": "home"
+    },
+    {
+      "url": "https://www.figma.com/pricing/",
+      "title": "Plans & Pricing | Figma",
+      "kind": "pricing"
+    },
+    {
+      "url": "https://www.figma.com/solutions/",
+      "title": "Figma Solutions - From Concept to Launch, All in One Place",
+      "kind": "product"
+    }
+  ],
+  "colors": {
+    "roles": {
+      "primary": "#000000",
+      "secondary": null,
+      "accent": null,
+      "background": "#ffffff",
+      "surface": "#f3ffe3",
+      "text": "#000000",
+      "muted": "#697485"
+    },
+    "palette": [
+      {
+        "hex": "#000000",
+        "role": "primary",
+        "name": "--fig-theme-fg",
+        "score": 674.48,
+        "usage": [
+          "body text",
+          "link text",
+          "button text",
+          "heading text"
+        ],
+        "confidence": 0.93,
+        "evidence": [
+          {
+            "source": "https://www.figma.com/",
+            "method": "computed-style",
+            "selector": "div#app > footer.fig-97erl1",
+            "detail": "footer background"
+          },
+          {
+            "source": "https://www.figma.com/",
+            "method": "computed-style",
+            "selector": "div.fig-1v9a9kt > div.fig-13wylk3 > div.fig-1u8qly9 > h1.fig-hd4un0",
+            "detail": "color of h1"
+          },
+          {
+            "source": "https://www.figma.com/",
+            "method": "computed-style",
+            "selector": "div#app > div.fig-1d61hkn > div.fig-bnx8r6 > button.fig-1xsbq6c",
+            "detail": "color of button \"Allow all cookies\""
+          },
+          {
+            "source": "https://www.figma.com/",
+            "method": "screenshot",
+            "detail": "8.2% of first viewport"
+          }
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "role": "background",
+        "name": "--global-statsig-overlay",
+        "score": 639.84,
+        "usage": [
+          "link text",
+          "section background",
+          "body text",
+          "button text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://www.figma.com/",
+            "method": "computed-style",
+            "selector": "body",
+            "detail": "page background"
+          },
+          {
+            "source": "https://www.figma.com/",
+            "method": "screenshot",
+            "detail": "72.9% of first viewport"
+          },
+          {
+            "source": "https://www.figma.com/",
+            "method": "computed-style",
+            "selector": "div#app > div.fig-15ew4fj > header.fig-suku18",
+            "detail": "header background"
+          },
+          {
+            "source": "https://www.figma.com/",
+            "method": "computed-style",
+            "selector": "div.fig-1d61hkn > div.fig-1iu0vhq > p > button.fig-1djhndo",
+            "detail": "color of button \"Cookies settings\""
+          }
+        ]
+      },
+      {
+        "hex": "#f3ffe3",
+        "role": "surface",
+        "score": 14.89,
+        "usage": [
+          "section background"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://www.figma.com/pricing/",
+            "method": "computed-style",
+            "selector": "main#main > section.fig-1zs54z",
+            "detail": "section background"
+          }
+        ]
+      },
+      {
+        "hex": "#697485",
+        "role": "muted",
+        "score": 15.22,
+        "usage": [
+          "body text",
+          "heading text"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://www.figma.com/solutions/",
+            "method": "computed-style",
+            "selector": "h2#\\35 e8ddabf60eb",
+            "detail": "color of h2"
+          },
+          {
+            "source": "https://www.figma.com/pricing/",
+            "method": "computed-style",
+            "selector": "div.fig-qq6tkq > div.fig-1f9g9tx > div.fig-1katt6z > p.fig-nmzve1",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#999999",
+        "role": "other",
+        "score": 22.5,
+        "usage": [
+          "heading text"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://www.figma.com/",
+            "method": "computed-style",
+            "selector": "h2#\\35 e8ddabf60eb",
+            "detail": "color of h2"
+          }
+        ]
+      },
+      {
+        "hex": "#595959",
+        "role": "other",
+        "score": 4.07,
+        "usage": [
+          "body text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://www.figma.com/pricing/",
+            "method": "computed-style",
+            "selector": "li.fig-hbwqrf > article.fig-1thsucp > div.fig-1mzuedx > p",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#00b6ff",
+        "role": "other",
+        "score": 3,
+        "usage": [
+          "logo (multi-color)"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://www.figma.com/",
+            "method": "html",
+            "selector": "a.fig-f05ys4 > span.fig-1e3q8tj > span.fig-1oe4117 > svg.fig-19djlqh",
+            "detail": "multi-color logo fill"
+          }
+        ]
+      },
+      {
+        "hex": "#24cb71",
+        "role": "other",
+        "score": 3,
+        "usage": [
+          "logo (multi-color)"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://www.figma.com/",
+            "method": "html",
+            "selector": "a.fig-f05ys4 > span.fig-1e3q8tj > span.fig-1oe4117 > svg.fig-19djlqh",
+            "detail": "multi-color logo fill"
+          }
+        ]
+      },
+      {
+        "hex": "#ff7237",
+        "role": "other",
+        "score": 3,
+        "usage": [
+          "logo (multi-color)"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://www.figma.com/",
+            "method": "html",
+            "selector": "a.fig-f05ys4 > span.fig-1e3q8tj > span.fig-1oe4117 > svg.fig-19djlqh",
+            "detail": "multi-color logo fill"
+          }
+        ]
+      },
+      {
+        "hex": "#ff3737",
+        "role": "other",
+        "score": 3,
+        "usage": [
+          "logo (multi-color)"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://www.figma.com/",
+            "method": "html",
+            "selector": "a.fig-f05ys4 > span.fig-1e3q8tj > span.fig-1oe4117 > svg.fig-19djlqh",
+            "detail": "multi-color logo fill"
+          }
+        ]
+      },
+      {
+        "hex": "#874fff",
+        "role": "other",
+        "score": 3,
+        "usage": [
+          "logo (multi-color)"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://www.figma.com/",
+            "method": "html",
+            "selector": "a.fig-f05ys4 > span.fig-1e3q8tj > span.fig-1oe4117 > svg.fig-19djlqh",
+            "detail": "multi-color logo fill"
+          }
+        ]
+      },
+      {
+        "hex": "#cb9fd2",
+        "role": "other",
+        "score": 2.66,
+        "usage": [
+          "section background"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://www.figma.com/solutions/",
+            "method": "computed-style",
+            "selector": "main#main > section.fig-gz60ri",
+            "detail": "section background"
+          }
+        ]
+      },
+      {
+        "hex": "#757575",
+        "role": "other",
+        "score": 2.35,
+        "usage": [
+          "body text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://www.figma.com/",
+            "method": "computed-style",
+            "selector": "div.fig-1cbxyr9 > figcaption.fig-1bfynk4 > div > p.fig-b35j3l",
+            "detail": "text color"
+          }
+        ]
+      }
+    ],
+    "contrast": [
+      {
+        "foreground": "#000000",
+        "background": "#ffffff",
+        "ratio": 21,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#697485",
+        "background": "#ffffff",
+        "ratio": 4.73,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": false
+      },
+      {
+        "foreground": "#ffffff",
+        "background": "#000000",
+        "ratio": 21,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#000000",
+        "background": "#f3ffe3",
+        "ratio": 20.22,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      }
+    ],
+    "cssVariables": [
+      {
+        "name": "--global-statsig-overlay",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--fig-theme-bg",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--fig-theme-fg",
+        "value": "#000000"
+      },
+      {
+        "name": "--fig-theme-btn-primary-bg",
+        "value": "#000000"
+      },
+      {
+        "name": "--fig-theme-btn-primary-fg",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--fig-theme-btn-secondary-fg",
+        "value": "#000000"
+      },
+      {
+        "name": "--fig-theme-btn-transparent-fg",
+        "value": "#000000"
+      },
+      {
+        "name": "--fig-theme-form-error-bg",
+        "value": "#972121"
+      },
+      {
+        "name": "--fig-theme-form-error-fg",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--fig-theme-badge-fg",
+        "value": "#000000"
+      }
+    ]
+  },
+  "typography": {
+    "fonts": [
+      {
+        "family": "figmaSans",
+        "role": "heading",
+        "weights": [
+          320,
+          400,
+          450,
+          520,
+          700
+        ],
+        "fallbacks": [
+          "SF Pro Display",
+          "system-ui",
+          "helvetica",
+          "sans-serif"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://www.figma.com/_netlify/_next/static/media/7c42ed55a7834032-s.p.woff2"
+        },
+        "confidence": 0.87,
+        "evidence": [
+          {
+            "source": "https://www.figma.com/",
+            "method": "computed-style",
+            "selector": "div.fig-1v9a9kt > div.fig-13wylk3 > div.fig-1u8qly9 > h1.fig-hd4un0",
+            "detail": "font-family: figmaSans, \"figmaSans Fallback\", \"SF Pro Display\", system-ui, helvetica, sans-serif"
+          },
+          {
+            "source": "https://www.figma.com/",
+            "method": "computed-style",
+            "selector": "div.fig-0 > div.fig-1fyd63o > div.fig-1u8qly9 > h2",
+            "detail": "font-family: figmaSans, \"figmaSans Fallback\", \"SF Pro Display\", system-ui, helvetica, sans-serif"
+          },
+          {
+            "source": "https://www.figma.com/",
+            "method": "computed-style",
+            "selector": "div.fig-avf436 > div.fig-13wylk3 > div.fig-1u8qly9 > h3.fig-vs9wyd",
+            "detail": "font-family: figmaSans, \"figmaSans Fallback\", \"SF Pro Display\", system-ui, helvetica, sans-serif"
+          }
+        ]
+      },
+      {
+        "family": "figmaSans",
+        "role": "body",
+        "weights": [
+          320,
+          330,
+          340,
+          360,
+          400,
+          450,
+          520,
+          580
+        ],
+        "fallbacks": [
+          "SF Pro Display",
+          "system-ui",
+          "helvetica",
+          "sans-serif"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://www.figma.com/_netlify/_next/static/media/7c42ed55a7834032-s.p.woff2"
+        },
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "source": "https://www.figma.com/",
+            "method": "computed-style",
+            "selector": "div#app > div.fig-1d61hkn > div.fig-1iu0vhq > p",
+            "detail": "font-family: figmaSans, \"figmaSans Fallback\", \"SF Pro Display\", system-ui, helvetica, sans-serif"
+          },
+          {
+            "source": "https://www.figma.com/",
+            "method": "computed-style",
+            "selector": "div.fig-1d61hkn > div.fig-1iu0vhq > p > button.fig-1djhndo",
+            "detail": "font-family: figmaSans, \"figmaSans Fallback\", \"SF Pro Display\", system-ui, helvetica, sans-serif"
+          },
+          {
+            "source": "https://www.figma.com/",
+            "method": "computed-style",
+            "selector": "div#app > div.fig-1d61hkn > div.fig-bnx8r6 > button.fig-1xsbq6c",
+            "detail": "font-family: figmaSans, \"figmaSans Fallback\", \"SF Pro Display\", system-ui, helvetica, sans-serif"
+          }
+        ]
+      },
+      {
+        "family": "figmaMono",
+        "role": "mono",
+        "weights": [
+          400
+        ],
+        "fallbacks": [
+          "SF Mono",
+          "menlo",
+          "monospace"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://www.figma.com/_netlify/_next/static/media/7c42ed55a7834032-s.p.woff2"
+        },
+        "confidence": 0.94,
+        "evidence": [
+          {
+            "source": "https://www.figma.com/",
+            "method": "computed-style",
+            "selector": "h2#\\35 e8ddabf60eb",
+            "detail": "font-family: figmaMono, \"figmaMono Fallback\", \"SF Mono\", menlo, monospace"
+          },
+          {
+            "source": "https://www.figma.com/",
+            "method": "computed-style",
+            "selector": "li > a.fig-1czkxn0 > div.fig-1ymitnt > span.fig-xpzy4n",
+            "detail": "font-family: figmaMono, \"figmaMono Fallback\", \"SF Mono\", menlo, monospace"
+          },
+          {
+            "source": "https://www.figma.com/",
+            "method": "computed-style",
+            "selector": "h2#e0cfc0ae9d68",
+            "detail": "font-family: figmaMono, \"figmaMono Fallback\", \"SF Mono\", menlo, monospace"
+          }
+        ]
+      }
+    ],
+    "scale": [
+      {
+        "px": 64,
+        "role": "h1",
+        "sample": "Build with the full-stack creative canvas"
+      },
+      {
+        "px": 30,
+        "role": "h2",
+        "sample": "Move fast in the right direction on an AI-native canvas."
+      },
+      {
+        "px": 18,
+        "role": "h4",
+        "sample": "Free"
+      },
+      {
+        "px": 16,
+        "role": "h3",
+        "sample": "Your built-in creative collaborator"
+      }
+    ],
+    "lineHeight": 1.4,
+    "letterSpacing": {
+      "heading": "0.48px",
+      "body": "normal"
+    },
+    "textTransform": {
+      "heading": "none",
+      "button": "none"
+    }
+  },
+  "logo": {
+    "primary": {
+      "kind": "logo",
+      "url": null,
+      "format": "svg",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"48\" fill=\"none\" viewBox=\"0 0 32.57142857142857 48\" aria-hidden=\"true\" class=\"fig-19djlqh\" style=\"width: 19px; height: 28px;\"><path fill=\"#00B6FF\" d=\"M16 23.059A7.06 7.06 0 0 1 23.06 16H24a8 8 0 1 1 0 16h-.941A7.06 7.06 0 0 1 16 24.941z\"></path><path fill=\"#24CB71\" d=\"M0 40a8 8 0 0 1 8-8h8v8a8 8 0 1 1-16 0\"></path><path fill=\"#FF7237\" d=\"M16 0v16h8a8 8 0 1 0 0-16z\"></path><path fill=\"#FF3737\" d=\"M0 8a8 8 0 0 0 8 8h8V0H8a8 8 0 0 0-8 8\"></path><path fill=\"#874FFF\" d=\"M0 24a8 8 0 0 0 8 8h8V16H8a8 8 0 0 0-8 8\"></path></svg>",
+      "width": 19,
+      "height": 28,
+      "variant": "light",
+      "confidence": 0.85,
+      "evidence": [
+        {
+          "source": "https://www.figma.com/",
+          "method": "html",
+          "selector": "a.fig-f05ys4 > span.fig-1e3q8tj > span.fig-1oe4117 > svg.fig-19djlqh",
+          "detail": "Chosen because it links to the homepage, sits in the header, is 25px from the top"
+        }
+      ]
+    },
+    "variants": [],
+    "favicon": {
+      "kind": "favicon",
+      "url": "https://static.figma.com/app/icon/2/favicon.svg",
+      "format": "svg",
+      "width": null,
+      "height": null,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://www.figma.com/",
+          "method": "meta-tag",
+          "detail": "<link rel=\"icon\">"
+        }
+      ]
+    },
+    "appleTouchIcon": {
+      "kind": "apple-touch-icon",
+      "url": "https://static.figma.com/app/icon/2/touch-180.png",
+      "format": "png",
+      "width": 180,
+      "height": 180,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://www.figma.com/",
+          "method": "meta-tag",
+          "detail": "<link rel=\"apple-touch-icon\">"
+        }
+      ]
+    },
+    "ogImage": {
+      "kind": "og-image",
+      "url": "https://cdn.sanity.io/images/599r6htc/regionalized/b08d37520f7d5ad8d6562975b5932dd2d9a862bb-1200x630.gif?w=1200&q=70&fit=max&auto=format",
+      "format": "gif",
+      "width": 1200,
+      "height": 630,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://www.figma.com/",
+          "method": "meta-tag",
+          "detail": "og:image meta"
+        }
+      ]
+    }
+  },
+  "voice": {
+    "source": "llm",
+    "summary": "Figma sounds like a confident, plainspoken maker's tool that talks to teams about moving ideas from first spark to shipped product, together, on one canvas.",
+    "traits": [
+      {
+        "trait": "Momentum-driven",
+        "description": "Headlines lean on motion verbs like build, move, go, ship, and start, framing the product as the path from idea to production."
+      },
+      {
+        "trait": "Collaborative by default",
+        "description": "\"Together,\" \"your whole team,\" and \"shared context\" recur, so the reader is always part of a team, never a solo user."
+      },
+      {
+        "trait": "Crisp and paired",
+        "description": "Short parallel fragments carry the claims, as in \"Powerfully expressive. Incredibly precise.\" and \"Start with design context. Build with consistency.\""
+      },
+      {
+        "trait": "Maker-fluent, not jargony",
+        "description": "It uses craft and dev shorthand like WIP, handoff, canvas, and production, but keeps sentences plain enough for anyone."
+      },
+      {
+        "trait": "Straight-talking helper",
+        "description": "FAQs answer with \"Yes!\" and direct second-person instructions rather than hedged corporate language."
+      }
+    ],
+    "do": [
+      "Lead with an action verb in headlines (Build, Move, Go, Start, Explore).",
+      "Pair two short claims in parallel fragments for emphasis.",
+      "End benefit lines with an outcome, such as \"so what you design is what gets shipped.\"",
+      "Use an em dash before a closing \"together\" or \"all in one place.\"",
+      "Address the reader as \"you\" and their \"team\" or \"org.\"",
+      "Write headlines in sentence case with no terminal flourish."
+    ],
+    "dont": [
+      "Don't use vague abstractions like \"solutions\" or \"success.\"",
+      "Don't stack adjectives. Pick one sharp one, like gorgeous or polished.",
+      "Don't write long compound sentences in marketing copy.",
+      "Don't hedge in FAQs. Answer first, then explain.",
+      "Don't use exclamation points outside quick \"Yes!\" answers.",
+      "Don't talk about Figma in the abstract without naming what the reader can make."
+    ],
+    "vocabulary": {
+      "prefer": [
+        "build",
+        "canvas",
+        "together",
+        "from WIP to ship",
+        "your whole team",
+        "move fast",
+        "all in one place",
+        "explore",
+        "in minutes",
+        "shared context"
+      ],
+      "avoid": [
+        "solutions",
+        "leverage",
+        "synergy",
+        "best-in-class",
+        "empower",
+        "seamless",
+        "cutting-edge",
+        "succeed"
+      ]
+    },
+    "sentenceStyle": {
+      "avgWords": 10.7,
+      "person": "second",
+      "readingGrade": 7.4,
+      "headlineCase": "sentence",
+      "notes": "Sentences are short, about 10 words, and often come in matched pairs or tricolons (\"Generate new ideas, refine, and align\"). Em dashes without spaces set up a closing payoff, and headlines use sentence case with periods only on fuller statements."
+    },
+    "examples": [
+      {
+        "quote": "Made so your whole team can go from WIP to ship, together.",
+        "source": "https://www.figma.com/"
+      },
+      {
+        "quote": "Powerfully expressive. Incredibly precise.",
+        "source": "https://www.figma.com/"
+      },
+      {
+        "quote": "Ideas no longer have to wait their turn",
+        "source": "https://www.figma.com/"
+      }
+    ],
+    "rewrite": {
+      "generic": "We offer a wide range of solutions to help your business grow and succeed.",
+      "onBrand": "Everything your team needs to build, from first idea to shipped product—all in one place."
+    },
+    "confidence": 0.7000000000000001
+  },
+  "visual": {
+    "source": "heuristic",
+    "imagery": null,
+    "density": "balanced",
+    "cornerRadius": {
+      "px": 0,
+      "style": "sharp"
+    },
+    "shadows": "none",
+    "gradients": false,
+    "iconography": null,
+    "motifs": [],
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "source": "https://www.figma.com/",
+        "method": "computed-style",
+        "selector": "div.fig-1d61hkn > div.fig-1iu0vhq > p > button.fig-1djhndo",
+        "detail": "border-radius: 0px"
+      },
+      {
+        "source": "https://www.figma.com/",
+        "method": "computed-style",
+        "selector": "div#app > div.fig-15ew4fj > header.fig-suku18 > div.fig-1rmlagr",
+        "detail": "box-shadow: oklch(0 0 none / 0.16) 0px 1px 0px 0px"
+      }
+    ]
+  },
+  "meta": {
+    "generator": "brandkit@0.1.0",
+    "fetcher": "playwright",
+    "durationMs": 11107,
+    "partial": false,
+    "skipped": [
+      {
+        "section": "visual",
+        "reason": "no screenshot (fetcher does not render pages)"
+      }
+    ],
+    "warnings": [
+      "voice: dropped 2 example quote(s) the model returned that do not appear verbatim on the site"
+    ],
+    "cost": {
+      "usd": 0.041,
+      "inputTokens": 5102,
+      "outputTokens": 1030,
+      "modelCalls": 1,
+      "cached": false
+    },
+    "model": "claude-opus-5-5"
+  }
+}

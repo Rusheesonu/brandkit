@@ -1,0 +1,13 @@
+{
+  "turns": 2,
+  "toolCalls": [
+    {
+      "name": "brand_prompt",
+      "args": {
+        "domain": "linear.app"
+      }
+    }
+  ],
+  "contextChars": 2584,
+  "usd": 0.086932
+}

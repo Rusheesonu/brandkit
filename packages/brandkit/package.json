@@ -43,7 +43,9 @@
     "gallery": "tsx scripts/build-gallery.ts",
     "bench": "tsx bench/run.ts",
     "bench:reference": "tsx bench/capture-reference.ts",
-    "bench:publish": "tsx scripts/publish-bench.ts"
+    "bench:publish": "tsx scripts/publish-bench.ts",
+    "prepack": "npm run build && node scripts/prepack.mjs",
+    "postpack": "rm -f README.md LICENSE"
   },
   "engines": {
     "node": ">=20"
@@ -62,5 +64,27 @@
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rusheesonu/brandkit.git",
+    "directory": "packages/brandkit"
+  },
+  "homepage": "https://rusheesonu.github.io/brandkit/",
+  "bugs": {
+    "url": "https://github.com/Rusheesonu/brandkit/issues"
+  },
+  "author": "Rushikesh Koochana",
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "mcp",
+    "brand",
+    "brand-kit",
+    "design-tokens",
+    "agents",
+    "claude",
+    "playwright"
+  ]
 }

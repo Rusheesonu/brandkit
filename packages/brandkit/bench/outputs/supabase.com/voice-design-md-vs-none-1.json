@@ -1,0 +1,10 @@
+[
+  {
+    "winner": "A",
+    "reason": "A's terse, parallel fragments ('Answers with context. Actions with review.', 'Grounded in your project.') and its 'Start your project' CTA plus Postgres framing match Supabase's punchy, feature-list rhythm more closely than B's chattier, more conversational phrasing."
+  },
+  {
+    "winner": "B",
+    "reason": "B echoes Supabase's terse, parallel fragments ('Answers with context. Actions with review.') and its explicit product-feature listing with full names like Row Level Security and Postgres, which sits closer to the real lines' rhythm and vocabulary."
+  }
+]

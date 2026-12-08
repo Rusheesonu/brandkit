@@ -1,0 +1,13 @@
+{
+  "turns": 2,
+  "toolCalls": [
+    {
+      "name": "brand_prompt",
+      "args": {
+        "domain": "supabase.com"
+      }
+    }
+  ],
+  "contextChars": 2405,
+  "usd": 0.062524
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "winner": "A",
+    "reason": "A stays terse and feature-list driven, with short declarative fragments like Supabase's own lines, while B adds more explanatory marketing prose and taglines that drift from the brand's clipped style."
+  },
+  {
+    "winner": "B",
+    "reason": "B is terser and closer to Supabase's clipped, feature-list cadence (\"Ask questions, write SQL, add RLS policies, deploy Edge Functions\"), while A adds wordier explanatory phrasing."
+  }
+]

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Rainbrand Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#fff;color:#0a0a0a;font-family:"rainbrandFont","Inter",system-ui,sans-serif;font-size:17px;line-height:1.53}
+nav{display:flex;align-items:center;justify-content:space-between;padding:28px 64px}
+.logo{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:500}
+.links{display:flex;gap:36px;color:#3b3b3b;font-size:15px}
+.btn{display:inline-block;padding:12px 22px;border-radius:20px;font-size:15px;font-weight:500;text-decoration:none}
+.dark{background:#0a0a0a;color:#fff}.light{border:1px solid #0a0a0a;color:#0a0a0a}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:64px;padding:72px 64px 0;align-items:center}
+.tag{font-family:"Geist Mono",monospace;font-size:12px;text-transform:uppercase;letter-spacing:.08em;background:#d9d9d9;border-radius:20px;padding:6px 14px;display:inline-block;margin-bottom:28px}
+h1{font-size:64px;font-weight:400;line-height:1.08;letter-spacing:-.02em;margin-bottom:24px}
+.sub{color:#3b3b3b;max-width:520px;margin-bottom:36px}
+.ctas{display:flex;gap:12px}
+.panel{background:#d9d9d9;border-radius:20px;padding:32px;height:520px;display:flex;flex-direction:column;gap:16px}
+.msg{background:#fff;border-radius:20px;padding:16px 20px;max-width:85%;font-size:15px}
+.me{align-self:flex-end;background:#0a0a0a;color:#fff}
+.mono{font-family:"Geist Mono",monospace;font-size:12px;color:#3b3b3b}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.chip{border:1px solid #0a0a0a;border-radius:20px;padding:4px 12px;font-size:12px;font-family:"Geist Mono",monospace}
+.input{margin-top:auto;background:#fff;border-radius:20px;padding:14px 20px;color:#3b3b3b;font-size:15px;display:flex;justify-content:space-between}
+</style></head><body>
+<nav>
+<div class="logo"><svg width="28" height="28" viewBox="0 0 28 28"><path d="M4 22a10 10 0 0 1 20 0" fill="none" stroke="#0a0a0a" stroke-width="3"/><path d="M9 22a5 5 0 0 1 10 0" fill="none" stroke="#0a0a0a" stroke-width="3"/></svg>Rainbrand</div>
+<div class="links"><span>Product</span><span>Assistant</span><span>Integrations</span><span>Pricing</span><span>Docs</span></div>
+<div class="ctas"><a class="btn light" href="#">Log in</a><a class="btn dark" href="#">Get started</a></div>
+</nav>
+<section class="hero">
+<div>
+<span class="tag">New · Rainbrand Assistant</span>
+<h1>Ask your brand. Then get the work done.</h1>
+<p class="sub">Rainbrand Assistant lives inside Rainbrand. It answers brand questions and makes on-brand decks, posts and landing pages, so nobody waits on design.</p>
+<div class="ctas"><a class="btn dark" href="#">Try Rainbrand Assistant</a><a class="btn light" href="#">See how it works</a></div>
+</div>
+<div class="panel">
+<div class="mono">RAINBRAND ASSISTANT · CONNECTED TO FIGMA, NOTION, YOUR DAM</div>
+<div class="msg me">Which logo goes on a dark slide?</div>
+<div class="msg">The white symbol. Keep 24px of clear space around it. It's from your Figma library, updated yesterday.</div>
+<div class="msg me">Make a launch deck for the Q3 release.</div>
+<div class="msg">Done. 12 slides, built from your current templates and voice rules.<div class="row"><span class="chip">Q3-launch.deck</span><span class="chip">Open in Figma</span></div></div>
+<div class="input"><span>Ask anything about your brand…</span><span class="mono">↵</span></div>
+</div>
+</section>
+</body></html>

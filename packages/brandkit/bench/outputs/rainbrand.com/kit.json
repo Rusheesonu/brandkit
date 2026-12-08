@@ -1,0 +1,1286 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Rusheesonu/brandkit/main/packages/brandkit/schema/brandkit-1.0.json",
+  "schemaVersion": "1.0",
+  "domain": "rainbrand.com",
+  "name": "Rainbrand",
+  "url": "https://www.rainbrand.com/",
+  "description": "Brand infrastructure for teams and their agents. We connect to the brand sources you already have, so there's nothing to migrate.",
+  "extractedAt": "2026-12-08T16:32:10.757Z",
+  "contentHash": "a7285271b377207d4f12cc520c26e520",
+  "pages": [
+    {
+      "url": "https://www.rainbrand.com/",
+      "title": "Rainbrand | Brand infrastructure for teams and their agents",
+      "kind": "home"
+    }
+  ],
+  "colors": {
+    "roles": {
+      "primary": "#0a0a0a",
+      "secondary": null,
+      "accent": null,
+      "background": "#ffffff",
+      "surface": "#d9d9d9",
+      "text": "#0a0a0a",
+      "muted": "#3b3b3b"
+    },
+    "palette": [
+      {
+        "hex": "#0a0a0a",
+        "role": "primary",
+        "name": "--color-primary",
+        "score": 192.39,
+        "usage": [
+          "body text",
+          "heading text",
+          "link text",
+          "section background"
+        ],
+        "confidence": 0.88,
+        "evidence": [
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "screenshot",
+            "detail": "27.8% of first viewport"
+          },
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "section#features > div.relative.isolate",
+            "detail": "section background"
+          },
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "form#apply > div.flex.flex-col > h2.text-\\[28px\\].leading-8",
+            "detail": "color of h2"
+          },
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "div.intercom-lightweight-app > div.intercom-launcher",
+            "detail": "color of button \"\""
+          }
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "role": "background",
+        "name": "--color-white",
+        "score": 101.37,
+        "usage": [
+          "section background",
+          "card background",
+          "heading text",
+          "button text"
+        ],
+        "confidence": 0.93,
+        "evidence": [
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "body",
+            "detail": "page background"
+          },
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "div.px-\\[14px\\].pt-12 > div.grid.gap-12 > div.relative.z-10 > h1.max-w-\\[720px\\].text-\\[44px\\]",
+            "detail": "color of h1"
+          },
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "screenshot",
+            "detail": "19.5% of first viewport"
+          },
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "div.px-\\[14px\\].pt-12 > div.grid.gap-12 > div.relative.max-w-\\[560px\\] > div.relative.rounded-rb-window",
+            "detail": "card background"
+          }
+        ]
+      },
+      {
+        "hex": "#d9d9d9",
+        "role": "surface",
+        "name": "--color-rb-grey",
+        "score": 46.78,
+        "usage": [
+          "section background",
+          "card background",
+          "screenshot",
+          "link text"
+        ],
+        "confidence": 0.83,
+        "evidence": [
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "div.yWKwOa_variable.rb-focus",
+            "detail": "section background"
+          },
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "screenshot",
+            "detail": "23.9% of first viewport"
+          },
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "div.px-\\[14px\\].pt-12 > div.grid.gap-12 > div.relative.z-10 > a.inline-flex.items-center",
+            "detail": "color of link \"BACKED BY Y COMBINATOR (OPENS IN A NEW T\""
+          },
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "div.relative.isolate > div.flex.flex-col > div.flex.flex-col > div.w-full.max-w-\\[560px\\]",
+            "detail": "card background"
+          }
+        ]
+      },
+      {
+        "hex": "#3b3b3b",
+        "role": "muted",
+        "name": "--primary-light",
+        "score": 22.96,
+        "usage": [
+          "body text",
+          "brand CSS variable",
+          "link text"
+        ],
+        "confidence": 0.76,
+        "evidence": [
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "css-variable",
+            "detail": "--primary-light: #3d3d3d"
+          },
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "div.flex.flex-col > div.flex.flex-wrap > p.text-\\[15px\\].leading-6 > a.inline-flex.items-center",
+            "detail": "color of link \"message Ray on X (@rincidium, opens in a\""
+          },
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "details#home-brand-infrastructure > div.cursor-pointer.overflow-hidden > p.max-w-\\[684px\\].pr-3\\.5",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#5c5c5c",
+        "role": "other",
+        "name": "--color-muted-foreground",
+        "score": 13.82,
+        "usage": [
+          "link text",
+          "body text",
+          "badge"
+        ],
+        "confidence": 0.71,
+        "evidence": [
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "div.\\@container.-mx-3 > div.-my-2.flex > figure.relative.flex > a.mt-auto.inline-flex",
+            "detail": "color of link \"GUILLERMO RAUCH ON X, APR 18, 2026 (OPEN\""
+          },
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "div > div > p > span",
+            "detail": "badge text"
+          },
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "figure.relative.flex > figcaption.flex.min-h-10 > span.flex.grow > span.text-sm.leading-5",
+            "detail": "text color"
+          },
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "css-variable",
+            "detail": "--color-muted-foreground: #5c5c5c"
+          }
+        ]
+      },
+      {
+        "hex": "#f4f4f4",
+        "role": "other",
+        "name": "--color-muted",
+        "score": 12.14,
+        "usage": [
+          "badge",
+          "card background"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "div > div > p > span",
+            "detail": "badge background"
+          },
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "div > div > div > div",
+            "detail": "card background"
+          },
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "css-variable",
+            "detail": "--color-muted: lab(96.172% 0 0)"
+          }
+        ]
+      },
+      {
+        "hex": "#eeeeee",
+        "role": "other",
+        "name": "--accent",
+        "score": 9.45,
+        "usage": [
+          "brand CSS variable"
+        ],
+        "confidence": 0.52,
+        "evidence": [
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "css-variable",
+            "detail": "--accent: lab(94.2% 0 0)"
+          },
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "css-variable",
+            "detail": "--primary-highlight: #ebebeb"
+          }
+        ]
+      },
+      {
+        "hex": "#9b9b9b",
+        "role": "other",
+        "score": 5.76,
+        "usage": [
+          "body text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "div.relative.isolate > div.flex.flex-col > div.flex.w-full > p.text-\\[15px\\].leading-\\[22px\\]",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#6c6c6c",
+        "role": "other",
+        "score": 4.63,
+        "usage": [
+          "link text",
+          "body text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "div.relative.rounded-rb-window > div.mt-10.flex > div.flex.gap-6 > a.hover\\:text-rb-black",
+            "detail": "color of link \"TERMS\""
+          },
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "div.mx-auto.max-w-\\[1360px\\] > div.relative.rounded-rb-window > div.mt-10.flex > span",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#000000",
+        "role": "other",
+        "name": "--primary-dark",
+        "score": 4.15,
+        "usage": [
+          "brand CSS variable"
+        ],
+        "confidence": 0.52,
+        "evidence": [
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "css-variable",
+            "detail": "--primary-dark: #000"
+          },
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "css-variable",
+            "detail": "--color-black: #000"
+          }
+        ]
+      },
+      {
+        "hex": "#d1d1d1",
+        "role": "other",
+        "name": "--input",
+        "score": 3.49,
+        "usage": [
+          "border"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "form#apply > div.flex.flex-col > label.flex.flex-col > input.w-full.rounded-lg",
+            "detail": "input border"
+          },
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "screenshot",
+            "detail": "0.5% of first viewport"
+          },
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "css-variable",
+            "detail": "--input: #d1d1d1"
+          }
+        ]
+      },
+      {
+        "hex": "#676767",
+        "role": "other",
+        "score": 2.02,
+        "usage": [
+          "body text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "div.relative.mx-auto > div.mx-auto.flex > ul.text-\\[28px\\].leading-\\[34px\\] > li",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#1e1a4d",
+        "role": "other",
+        "name": "--color-indigo-950",
+        "score": 1.35,
+        "usage": [
+          "screenshot"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "screenshot",
+            "detail": "0.8% of first viewport"
+          },
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "css-variable",
+            "detail": "--color-indigo-950: lab(12.4853% 14.9672 -31.3418)"
+          }
+        ]
+      }
+    ],
+    "contrast": [
+      {
+        "foreground": "#0a0a0a",
+        "background": "#ffffff",
+        "ratio": 19.8,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#3b3b3b",
+        "background": "#ffffff",
+        "ratio": 11.2,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#ffffff",
+        "background": "#0a0a0a",
+        "ratio": 19.8,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#0a0a0a",
+        "background": "#d9d9d9",
+        "ratio": 14.03,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      }
+    ],
+    "cssVariables": [
+      {
+        "name": "--color-red-50",
+        "value": "#fef2f2"
+      },
+      {
+        "name": "--color-red-100",
+        "value": "#ffe2e2"
+      },
+      {
+        "name": "--color-red-200",
+        "value": "#ffc9c9"
+      },
+      {
+        "name": "--color-red-300",
+        "value": "#ffa2a2"
+      },
+      {
+        "name": "--color-red-400",
+        "value": "#ff6467"
+      },
+      {
+        "name": "--color-red-500",
+        "value": "#fb2c36"
+      },
+      {
+        "name": "--color-red-600",
+        "value": "#e7000b"
+      },
+      {
+        "name": "--color-red-700",
+        "value": "#c10007"
+      },
+      {
+        "name": "--color-red-800",
+        "value": "#9f0712"
+      },
+      {
+        "name": "--color-red-900",
+        "value": "#82181a"
+      },
+      {
+        "name": "--color-orange-50",
+        "value": "#fff7ed"
+      },
+      {
+        "name": "--color-orange-100",
+        "value": "#ffedd4"
+      },
+      {
+        "name": "--color-orange-200",
+        "value": "#ffd6a7"
+      },
+      {
+        "name": "--color-orange-300",
+        "value": "#ffb86a"
+      },
+      {
+        "name": "--color-orange-600",
+        "value": "#f54a00"
+      },
+      {
+        "name": "--color-orange-700",
+        "value": "#ca3500"
+      },
+      {
+        "name": "--color-orange-800",
+        "value": "#9f2d00"
+      },
+      {
+        "name": "--color-amber-50",
+        "value": "#fffbeb"
+      },
+      {
+        "name": "--color-amber-100",
+        "value": "#fef3c6"
+      },
+      {
+        "name": "--color-amber-200",
+        "value": "#fee685"
+      },
+      {
+        "name": "--color-amber-300",
+        "value": "#ffd230"
+      },
+      {
+        "name": "--color-amber-400",
+        "value": "#ffb900"
+      },
+      {
+        "name": "--color-amber-500",
+        "value": "#fe9a00"
+      },
+      {
+        "name": "--color-amber-600",
+        "value": "#e17100"
+      },
+      {
+        "name": "--color-amber-700",
+        "value": "#bb4d00"
+      },
+      {
+        "name": "--color-amber-800",
+        "value": "#973c00"
+      },
+      {
+        "name": "--color-amber-900",
+        "value": "#7b3306"
+      },
+      {
+        "name": "--color-amber-950",
+        "value": "#461901"
+      },
+      {
+        "name": "--color-yellow-600",
+        "value": "#d08700"
+      },
+      {
+        "name": "--color-lime-200",
+        "value": "#d8f999"
+      },
+      {
+        "name": "--color-lime-700",
+        "value": "#497d00"
+      },
+      {
+        "name": "--color-green-50",
+        "value": "#f0fdf4"
+      },
+      {
+        "name": "--color-green-100",
+        "value": "#dbfce7"
+      },
+      {
+        "name": "--color-green-200",
+        "value": "#b9f8cf"
+      },
+      {
+        "name": "--color-green-400",
+        "value": "#05df72"
+      },
+      {
+        "name": "--color-green-500",
+        "value": "#00c950"
+      },
+      {
+        "name": "--color-green-600",
+        "value": "#00a63e"
+      },
+      {
+        "name": "--color-green-700",
+        "value": "#008236"
+      },
+      {
+        "name": "--color-green-800",
+        "value": "#016630"
+      },
+      {
+        "name": "--color-green-900",
+        "value": "#0d542b"
+      },
+      {
+        "name": "--color-emerald-100",
+        "value": "#d0fae5"
+      },
+      {
+        "name": "--color-emerald-200",
+        "value": "#a4f4cf"
+      },
+      {
+        "name": "--color-emerald-300",
+        "value": "#5ee9b5"
+      },
+      {
+        "name": "--color-emerald-400",
+        "value": "#00d492"
+      },
+      {
+        "name": "--color-emerald-500",
+        "value": "#00bc7d"
+      },
+      {
+        "name": "--color-emerald-600",
+        "value": "#009966"
+      },
+      {
+        "name": "--color-emerald-700",
+        "value": "#007a55"
+      },
+      {
+        "name": "--color-emerald-800",
+        "value": "#006045"
+      },
+      {
+        "name": "--color-teal-200",
+        "value": "#96f7e4"
+      },
+      {
+        "name": "--color-teal-700",
+        "value": "#00786f"
+      },
+      {
+        "name": "--color-cyan-200",
+        "value": "#a2f4fd"
+      },
+      {
+        "name": "--color-cyan-700",
+        "value": "#007595"
+      },
+      {
+        "name": "--color-sky-100",
+        "value": "#dff2fe"
+      },
+      {
+        "name": "--color-sky-600",
+        "value": "#0084d1"
+      },
+      {
+        "name": "--color-blue-50",
+        "value": "#eff6ff"
+      },
+      {
+        "name": "--color-blue-100",
+        "value": "#dbeafe"
+      },
+      {
+        "name": "--color-blue-200",
+        "value": "#bedbff"
+      },
+      {
+        "name": "--color-blue-500",
+        "value": "#2b7fff"
+      },
+      {
+        "name": "--color-blue-600",
+        "value": "#155dfc"
+      },
+      {
+        "name": "--color-blue-700",
+        "value": "#1447e6"
+      },
+      {
+        "name": "--color-blue-800",
+        "value": "#193cb8"
+      },
+      {
+        "name": "--color-blue-900",
+        "value": "#1c398e"
+      },
+      {
+        "name": "--color-indigo-50",
+        "value": "#eef2ff"
+      },
+      {
+        "name": "--color-indigo-200",
+        "value": "#c6d2ff"
+      },
+      {
+        "name": "--color-indigo-400",
+        "value": "#7c86ff"
+      },
+      {
+        "name": "--color-indigo-700",
+        "value": "#432dd7"
+      },
+      {
+        "name": "--color-indigo-900",
+        "value": "#312c85"
+      },
+      {
+        "name": "--color-indigo-950",
+        "value": "#1e1a4d"
+      },
+      {
+        "name": "--color-violet-100",
+        "value": "#ede9fe"
+      },
+      {
+        "name": "--color-violet-200",
+        "value": "#ddd6ff"
+      },
+      {
+        "name": "--color-violet-600",
+        "value": "#7f22fe"
+      },
+      {
+        "name": "--color-violet-700",
+        "value": "#7008e7"
+      },
+      {
+        "name": "--color-purple-50",
+        "value": "#faf5ff"
+      },
+      {
+        "name": "--color-purple-100",
+        "value": "#f3e8ff"
+      },
+      {
+        "name": "--color-purple-200",
+        "value": "#e9d4ff"
+      },
+      {
+        "name": "--color-purple-500",
+        "value": "#ad46ff"
+      },
+      {
+        "name": "--color-purple-600",
+        "value": "#9810fa"
+      },
+      {
+        "name": "--color-purple-700",
+        "value": "#8200db"
+      },
+      {
+        "name": "--color-purple-800",
+        "value": "#6e11b0"
+      },
+      {
+        "name": "--color-pink-200",
+        "value": "#fccee8"
+      },
+      {
+        "name": "--color-pink-500",
+        "value": "#f6339a"
+      },
+      {
+        "name": "--color-pink-700",
+        "value": "#c6005c"
+      },
+      {
+        "name": "--color-rose-100",
+        "value": "#ffe4e6"
+      },
+      {
+        "name": "--color-rose-600",
+        "value": "#ec003f"
+      },
+      {
+        "name": "--color-slate-100",
+        "value": "#f1f5f9"
+      },
+      {
+        "name": "--color-slate-200",
+        "value": "#e2e8f0"
+      },
+      {
+        "name": "--color-slate-600",
+        "value": "#45556c"
+      },
+      {
+        "name": "--color-slate-700",
+        "value": "#314158"
+      },
+      {
+        "name": "--color-gray-100",
+        "value": "#f3f4f6"
+      },
+      {
+        "name": "--color-gray-200",
+        "value": "#e5e7eb"
+      },
+      {
+        "name": "--color-gray-300",
+        "value": "#d1d5dc"
+      },
+      {
+        "name": "--color-gray-600",
+        "value": "#4a5565"
+      },
+      {
+        "name": "--color-gray-900",
+        "value": "#101828"
+      },
+      {
+        "name": "--color-zinc-100",
+        "value": "#f4f4f5"
+      },
+      {
+        "name": "--color-zinc-400",
+        "value": "#9f9fa9"
+      },
+      {
+        "name": "--color-zinc-800",
+        "value": "#27272a"
+      },
+      {
+        "name": "--color-zinc-900",
+        "value": "#18181b"
+      },
+      {
+        "name": "--color-neutral-50",
+        "value": "#fafafa"
+      },
+      {
+        "name": "--color-neutral-100",
+        "value": "#f5f5f5"
+      },
+      {
+        "name": "--color-neutral-200",
+        "value": "#e5e5e5"
+      },
+      {
+        "name": "--color-neutral-300",
+        "value": "#d4d4d4"
+      },
+      {
+        "name": "--color-neutral-400",
+        "value": "#a1a1a1"
+      },
+      {
+        "name": "--color-neutral-500",
+        "value": "#737373"
+      },
+      {
+        "name": "--color-neutral-600",
+        "value": "#525252"
+      },
+      {
+        "name": "--color-neutral-900",
+        "value": "#171717"
+      },
+      {
+        "name": "--color-black",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-white",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--color-rb-black",
+        "value": "#0a0a0a"
+      },
+      {
+        "name": "--color-rb-white",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--color-rb-grey",
+        "value": "#d9d9d9"
+      },
+      {
+        "name": "--color-foreground",
+        "value": "#0a0a0a"
+      },
+      {
+        "name": "--color-ring",
+        "value": "#0a0a0a"
+      },
+      {
+        "name": "--color-border",
+        "value": "#e5e5e5"
+      },
+      {
+        "name": "--color-warning",
+        "value": "#ff9100"
+      },
+      {
+        "name": "--color-muted-foreground",
+        "value": "#5c5c5c"
+      },
+      {
+        "name": "--color-muted",
+        "value": "#f4f4f4"
+      },
+      {
+        "name": "--color-primary",
+        "value": "#0a0a0a"
+      },
+      {
+        "name": "--background",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--foreground",
+        "value": "#0a0a0a"
+      },
+      {
+        "name": "--card",
+        "value": "#f8f8f8"
+      }
+    ]
+  },
+  "typography": {
+    "fonts": [
+      {
+        "family": "rainbrandFont",
+        "role": "heading",
+        "weights": [
+          400
+        ],
+        "fallbacks": [
+          "system-ui",
+          "sans-serif"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://www.rainbrand.com/_next/static/immutable/media/host_grotesk_latin_wght_normal-s.p.330og4cehcy0k.woff2"
+        },
+        "confidence": 0.9,
+        "evidence": [
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "div.px-\\[14px\\].pt-12 > div.grid.gap-12 > div.relative.z-10 > h1.max-w-\\[720px\\].text-\\[44px\\]",
+            "detail": "font-family: rainbrandFont, \"rainbrandFont Fallback\", system-ui, sans-serif"
+          },
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "form#apply > div.flex.flex-col > h2.text-\\[28px\\].leading-8",
+            "detail": "font-family: rainbrandFont, \"rainbrandFont Fallback\", system-ui, sans-serif"
+          },
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "div.relative.isolate > div.flex.flex-col > div.flex.w-full > h3.text-\\[28px\\].leading-9",
+            "detail": "font-family: rainbrandFont, \"rainbrandFont Fallback\", system-ui, sans-serif"
+          }
+        ]
+      },
+      {
+        "family": "rainbrandFont",
+        "role": "body",
+        "weights": [
+          400,
+          500
+        ],
+        "fallbacks": [
+          "system-ui",
+          "sans-serif"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://www.rainbrand.com/_next/static/immutable/media/host_grotesk_latin_wght_normal-s.p.330og4cehcy0k.woff2"
+        },
+        "confidence": 0.88,
+        "evidence": [
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "div.relative.h-\\(--rb-nav-h\\) > div.mx-auto.flex > div.flex.shrink-0 > a.inline-flex.shrink-0",
+            "detail": "font-family: rainbrandFont, \"rainbrandFont Fallback\", system-ui, sans-serif"
+          },
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "div.px-\\[14px\\].pt-12 > div.grid.gap-12 > div.relative.z-10 > p.max-w-\\[520px\\].text-lg",
+            "detail": "font-family: rainbrandFont, \"rainbrandFont Fallback\", system-ui, sans-serif"
+          },
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "div.relative.z-10 > div.flex.flex-col > ul.flex.flex-wrap > li",
+            "detail": "font-family: rainbrandFont, \"rainbrandFont Fallback\", system-ui, sans-serif"
+          }
+        ]
+      },
+      {
+        "family": "Geist Mono",
+        "role": "mono",
+        "weights": [
+          400
+        ],
+        "fallbacks": [
+          "ui-monospace",
+          "monospace"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://www.rainbrand.com/_next/static/immutable/media/b0c6b664fd57c2c6-s.27spqqad3wyeo.woff2"
+        },
+        "confidence": 0.92,
+        "evidence": [
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "div.px-\\[14px\\].pt-12 > div.grid.gap-12 > div.relative.z-10 > a.inline-flex.items-center",
+            "detail": "font-family: \"Geist Mono\", \"Geist Mono Fallback\", ui-monospace, monospace"
+          },
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "div.grid.gap-12 > div.relative.z-10 > div.flex.flex-col > p.rb-label.text-rb-grey\\/70",
+            "detail": "font-family: \"Geist Mono\", \"Geist Mono Fallback\", ui-monospace, monospace"
+          },
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "form#apply > div.flex.flex-col > label.flex.flex-col > span.rb-label",
+            "detail": "font-family: \"Geist Mono\", \"Geist Mono Fallback\", ui-monospace, monospace"
+          }
+        ]
+      }
+    ],
+    "scale": [
+      {
+        "px": 64,
+        "role": "h1",
+        "sample": "Brand infrastructure for teams and their agents."
+      },
+      {
+        "px": 36,
+        "role": "h2",
+        "sample": "Apply"
+      },
+      {
+        "px": 22,
+        "role": "h3",
+        "sample": "What is brand infrastructure?"
+      },
+      {
+        "px": 17,
+        "role": "body",
+        "sample": "We read every application and reply by email."
+      },
+      {
+        "px": 12,
+        "role": "small"
+      }
+    ],
+    "lineHeight": 1.53,
+    "letterSpacing": {
+      "heading": "normal",
+      "body": "normal"
+    },
+    "textTransform": {
+      "heading": "none",
+      "button": "none"
+    }
+  },
+  "logo": {
+    "primary": {
+      "kind": "symbol",
+      "url": null,
+      "format": "svg",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rainbrand\" viewBox=\"232.4 5588.6 85.8 65\" class=\"h-5 w-auto shrink-0\"><path d=\"M232.426 5642.55C232.426 5640.67 233.946 5639.15 235.82 5639.15H314.759C316.633 5639.15 318.153 5640.67 318.153 5642.55V5650.2C318.153 5652.08 316.633 5653.6 314.759 5653.6H235.82C233.946 5653.6 232.426 5652.08 232.426 5650.2V5642.55Z\" fill=\"#0a0a0a\"></path><path d=\"M291.898 5588.6C306.099 5588.6 315.566 5596.43 315.566 5608.13C315.566 5611.18 314.912 5613.94 313.74 5616.39C313.022 5617.9 313.212 5619.72 314.233 5621.03C316.737 5624.26 318.148 5628.25 318.148 5632.92C318.148 5634.35 316.992 5635.5 315.566 5635.5H302.179C300.304 5635.5 298.783 5633.98 298.783 5632.11V5631.63C298.783 5629.31 297.062 5627.76 294.48 5627.76H255.187C253.311 5627.76 251.791 5629.28 251.791 5631.15V5632.11C251.791 5633.98 250.271 5635.5 248.396 5635.5H235.821C233.946 5635.5 232.426 5633.98 232.426 5632.11V5591.99C232.426 5590.12 233.946 5588.6 235.821 5588.6H291.898ZM255.019 5606.24C253.236 5606.24 251.791 5607.69 251.791 5609.47C251.791 5611.25 253.236 5612.7 255.019 5612.7H291.898C294.48 5612.7 296.201 5611.41 296.201 5609.43C296.201 5607.53 294.48 5606.24 291.898 5606.24H255.019Z\" fill=\"#0a0a0a\"></path></svg>",
+      "width": null,
+      "height": null,
+      "variant": "light",
+      "confidence": 0.66,
+      "evidence": [
+        {
+          "source": "https://www.rainbrand.com/",
+          "method": "html",
+          "selector": "div.relative.isolate > div > div > svg.h-5.w-auto",
+          "detail": "Chosen because it sits in the header, is 0px from the top"
+        }
+      ]
+    },
+    "variants": [
+      {
+        "kind": "symbol",
+        "url": "https://www.rainbrand.com/_next/image?url=%2F_next%2Fstatic%2Fimmutable%2Fmedia%2Fy-combinator.1z6bmkzkn1zku.png&w=32&q=75",
+        "format": "unknown",
+        "width": 16,
+        "height": 16,
+        "variant": "dark",
+        "confidence": 0.63,
+        "evidence": [
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "html",
+            "selector": "div.grid.gap-12 > div.relative.z-10 > a.inline-flex.items-center > img.size-4.rounded-\\[3px\\]"
+          }
+        ]
+      }
+    ],
+    "favicon": {
+      "kind": "favicon",
+      "url": "https://www.rainbrand.com/icon.svg?icon.10tkhqglrmcxq.svg",
+      "format": "svg",
+      "width": null,
+      "height": null,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://www.rainbrand.com/",
+          "method": "meta-tag",
+          "detail": "<link rel=\"icon\">"
+        }
+      ]
+    },
+    "appleTouchIcon": {
+      "kind": "apple-touch-icon",
+      "url": "https://www.rainbrand.com/apple-icon.png?apple-icon.28f--bz8tj97l.png",
+      "format": "png",
+      "width": 180,
+      "height": 180,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://www.rainbrand.com/",
+          "method": "meta-tag",
+          "detail": "<link rel=\"apple-touch-icon\">"
+        }
+      ]
+    },
+    "ogImage": {
+      "kind": "og-image",
+      "url": "https://www.rainbrand.com/opengraph-image.jpg?opengraph-image.0amh_nc4voy51.jpg",
+      "format": "jpg",
+      "width": 2400,
+      "height": 1260,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://www.rainbrand.com/",
+          "method": "meta-tag",
+          "detail": "og:image meta"
+        }
+      ]
+    }
+  },
+  "voice": {
+    "source": "llm",
+    "summary": "Rainbrand speaks in short, plain, confident sentences that name the brand bottleneck bluntly and promise infrastructure that keeps every team and agent on-brand without waiting on design.",
+    "traits": [
+      {
+        "trait": "Plainspoken and blunt",
+        "description": "Answers start with \"No.\" or \"You can, and some teams have.\" and state the problem without softening: \"But brand is the bottleneck.\""
+      },
+      {
+        "trait": "Calmly confident",
+        "description": "Makes claims as flat facts with no hype words, like \"Rainbrand is software.\" and \"We'll build yours.\""
+      },
+      {
+        "trait": "Empathetic to messy reality",
+        "description": "Admits the reader's situation is normal: \"No, that's most teams.\" and \"They never do.\""
+      },
+      {
+        "trait": "Concrete and tool-literate",
+        "description": "Names real tools and artifacts (Figma, Notion, DAM, decks, landing pages, design.md) instead of abstractions."
+      },
+      {
+        "trait": "Teams-and-agents framing",
+        "description": "Always treats people and AI agents as co-workers drawing on the same current brand."
+      }
+    ],
+    "do": [
+      "Open FAQ-style answers with a one-word verdict, then explain in one or two short sentences",
+      "Name the specific tools and outputs: Figma, Notion, your DAM, decks, landing pages",
+      "Use \"so\" clauses to tie the mechanism to the payoff",
+      "Pair teams with agents when describing who benefits",
+      "Use contrast pairs like \"hours, not days\" or \"isn't building it, it's keeping it up to date\"",
+      "Write sentence-case headlines that end with a period"
+    ],
+    "dont": [
+      "Don't use hype adjectives or superlatives",
+      "Don't promise vague \"solutions\" or \"growth\"",
+      "Don't write long compound sentences stacked with clauses",
+      "Don't sound salesy or urgent, since the brand applies rather than pushes",
+      "Don't blame the reader's messy files or gaps"
+    ],
+    "vocabulary": {
+      "prefer": [
+        "brand infrastructure",
+        "on-brand",
+        "always current",
+        "stays in sync",
+        "teams and their agents",
+        "tools they already use",
+        "nobody waits on design",
+        "make more",
+        "bottleneck",
+        "keeps it current"
+      ],
+      "avoid": [
+        "solutions",
+        "leverage",
+        "seamless",
+        "revolutionary",
+        "cutting-edge",
+        "empower",
+        "synergy",
+        "best-in-class"
+      ]
+    },
+    "sentenceStyle": {
+      "avgWords": 12,
+      "person": "second",
+      "readingGrade": 5.7,
+      "headlineCase": "sentence",
+      "notes": "Short declaratives of 5 to 15 words, often in two-beat fragments like \"Your whole brand, connected.\" Headlines end with periods, contrasts use commas, and colons introduce lists."
+    },
+    "examples": [
+      {
+        "quote": "Brand infrastructure removes that bottleneck.",
+        "source": "https://www.rainbrand.com/"
+      },
+      {
+        "quote": "Nobody waits on design. People make it themselves instead of queuing requests or bending old templates.",
+        "source": "https://www.rainbrand.com/"
+      },
+      {
+        "quote": "Marketing ships in hours, not days.",
+        "source": "https://www.rainbrand.com/"
+      }
+    ],
+    "rewrite": {
+      "generic": "We offer a wide range of solutions to help your business grow and succeed.",
+      "onBrand": "Your brand stays current in every tool, so your whole team makes more, all on-brand."
+    },
+    "confidence": 0.6050000000000001
+  },
+  "visual": {
+    "source": "heuristic",
+    "imagery": null,
+    "density": "balanced",
+    "cornerRadius": {
+      "px": 20,
+      "style": "pill"
+    },
+    "shadows": "none",
+    "gradients": false,
+    "iconography": null,
+    "motifs": [],
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "source": "https://www.rainbrand.com/",
+        "method": "computed-style",
+        "selector": "div.px-\\[14px\\].pt-12 > div.grid.gap-12 > div.relative.max-w-\\[560px\\] > div.relative.rounded-rb-window",
+        "detail": "border-radius: 20px"
+      },
+      {
+        "source": "https://www.rainbrand.com/",
+        "method": "computed-style",
+        "selector": "div.intercom-lightweight-app > div.intercom-launcher",
+        "detail": "box-shadow: rgba(0, 0, 0, 0.06) 0px 1px 6px 0px, rgba(0, 0, 0, 0.16) 0px 2px 32px 0px"
+      }
+    ]
+  },
+  "meta": {
+    "generator": "brandkit@0.1.0",
+    "fetcher": "playwright",
+    "durationMs": 10608,
+    "partial": false,
+    "skipped": [
+      {
+        "section": "visual",
+        "reason": "no screenshot (fetcher does not render pages)"
+      }
+    ],
+    "warnings": [
+      "voice: dropped 2 example quote(s) the model returned that do not appear verbatim on the site"
+    ],
+    "cost": {
+      "usd": 0.0326,
+      "inputTokens": 3007,
+      "outputTokens": 1030,
+      "modelCalls": 1,
+      "cached": false
+    },
+    "model": "claude-opus-5-5"
+  }
+}

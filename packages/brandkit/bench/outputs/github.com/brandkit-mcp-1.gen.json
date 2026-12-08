@@ -1,0 +1,13 @@
+{
+  "turns": 2,
+  "toolCalls": [
+    {
+      "name": "brand_prompt",
+      "args": {
+        "domain": "github.com"
+      }
+    }
+  ],
+  "contextChars": 2702,
+  "usd": 0.06856
+}

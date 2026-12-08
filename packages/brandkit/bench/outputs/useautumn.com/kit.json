@@ -1,0 +1,922 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Rusheesonu/brandkit/main/packages/brandkit/schema/brandkit-1.0.json",
+  "schemaVersion": "1.0",
+  "domain": "useautumn.com",
+  "name": "Autumn",
+  "url": "https://useautumn.com/",
+  "description": "The drop-in billing layer for AI startups. Stop rebuilding usage limits, credit systems, and subscription logic.",
+  "extractedAt": "2026-12-08T16:32:29.520Z",
+  "contentHash": "401eedc63cb8470a51e147af1f7fbf7a",
+  "pages": [
+    {
+      "url": "https://useautumn.com/",
+      "title": "Billing Infrastructure for AI Startups | Autumn",
+      "kind": "home"
+    },
+    {
+      "url": "https://useautumn.com/pricing",
+      "title": "Pricing: Free, Pro and Scale plans | Autumn",
+      "kind": "pricing"
+    }
+  ],
+  "colors": {
+    "roles": {
+      "primary": "#8838ff",
+      "secondary": null,
+      "accent": null,
+      "background": "#ffffff",
+      "surface": "#f5f5f5",
+      "text": "#101010",
+      "muted": "#5c5c5c"
+    },
+    "palette": [
+      {
+        "hex": "#8838ff",
+        "role": "primary",
+        "name": "--color-surface-primary",
+        "score": 18.94,
+        "usage": [
+          "card background",
+          "section background"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div.-mt-6.min-h-\\[300px\\] > div.absolute.inset-0 > div.absolute.inset-0 > div",
+            "detail": "section background"
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div.absolute.top-0 > div.absolute.border-t > div.absolute.h-3\\.5 > div.absolute.inset-0",
+            "detail": "card background"
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "screenshot",
+            "detail": "0.4% of first viewport"
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "css-variable",
+            "detail": "--color-surface-primary: #7c3aed"
+          }
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "role": "background",
+        "name": "--color-white",
+        "score": 164.38,
+        "usage": [
+          "section background",
+          "screenshot",
+          "card background",
+          "button text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "body",
+            "detail": "page background"
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "screenshot",
+            "detail": "77.4% of first viewport"
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div.flex.items-center > div.nav-auth.hidden > div.flex > a.group.flex",
+            "detail": "color of button \"Start for free\""
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div.flex.w-\\[680px\\] > div.flex.gap-4 > div.flex.min-w-0 > div.section-in.section-card",
+            "detail": "card background"
+          }
+        ]
+      },
+      {
+        "hex": "#f5f5f5",
+        "role": "surface",
+        "score": 40.29,
+        "usage": [
+          "card background",
+          "section background",
+          "screenshot"
+        ],
+        "confidence": 0.81,
+        "evidence": [
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div.px-4.md\\:px-6 > div.section-slack.ai-native > div.mt-8.grid > div.h-\\[640px\\].overflow-hidden",
+            "detail": "card background"
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div.px-4.md\\:px-6 > div.flex.flex-col > div > div.flex.flex-col",
+            "detail": "section background"
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "screenshot",
+            "detail": "2.8% of first viewport"
+          }
+        ]
+      },
+      {
+        "hex": "#101010",
+        "role": "text",
+        "name": "--color-surface-950",
+        "score": 299.6,
+        "usage": [
+          "body text",
+          "heading text",
+          "button text",
+          "link text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div.border-x.border-\\[var\\(--h-line\\)\\] > div.relative.flex > div.relative.z-10 > h1.leading-\\[1\\.11\\].text-\\[var\\(--m-ink\\)\\]",
+            "detail": "color of h1"
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div.relative.flex > div.relative.z-10 > div.flex.pb-6 > button.group.relative",
+            "detail": "color of button \"Copy a prompt that asks your coding agen\""
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div.border-x.border-\\[var\\(--h-line\\)\\] > nav.flex.h-14 > div.flex.items-center > a.flex.items-center",
+            "detail": "color of link \"Autumn\""
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "html",
+            "selector": "nav.flex.h-14 > div.flex.items-center > a.flex.items-center > svg.h-5.w-auto",
+            "detail": "logo fill"
+          }
+        ]
+      },
+      {
+        "hex": "#5c5c5c",
+        "role": "muted",
+        "score": 196.98,
+        "usage": [
+          "body text",
+          "link text",
+          "button text",
+          "heading text"
+        ],
+        "confidence": 0.93,
+        "evidence": [
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div.-mt-6.min-h-\\[300px\\] > div.absolute.inset-0 > div.absolute.inset-0 > div",
+            "detail": "section background"
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div.flex.items-center > div.hidden.items-center > div.relative > button.text-\\[13px\\].leading-6",
+            "detail": "color of button \"Products\""
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "nav.flex.h-14 > div.flex.items-center > div.hidden.items-center > a.text-\\[13px\\].leading-6",
+            "detail": "color of link \"Docs\""
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div.border-x.border-\\[var\\(--h-line\\)\\] > div.relative.flex > div.relative.z-10 > p.max-w-\\[440px\\].pt-6",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#6b6b6b",
+        "role": "other",
+        "score": 37.75,
+        "usage": [
+          "body text",
+          "button text"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div.border-x.border-\\[var\\(--h-line\\)\\] > nav.flex.h-14 > div.flex.items-center > button.h-8.w-8",
+            "detail": "color of button \"\""
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div.flex.flex-col > div.flex.items-center > span.flex.min-w-0 > span.text-\\[13px\\].leading-5",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#ededed",
+        "role": "other",
+        "name": "--color-surface-100",
+        "score": 23.71,
+        "usage": [
+          "button outline",
+          "border",
+          "card background"
+        ],
+        "confidence": 0.81,
+        "evidence": [
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div.w-full.min-w-0 > section.flex.items-start > div.flex.min-w-0 > button.group.flex",
+            "detail": "border-color of outline button"
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div.flex.flex-col > div > div.flex.flex-col > div.relative.hidden",
+            "detail": "card background"
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div.mt-10 > div.flex.flex-col > div.overflow-hidden.rounded-\\[8px\\] > div.relative.border-b",
+            "detail": "card border"
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "screenshot",
+            "detail": "0.4% of first viewport"
+          }
+        ]
+      },
+      {
+        "hex": "#4a4a4a",
+        "role": "other",
+        "score": 18.59,
+        "usage": [
+          "body text"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div.flex.w-\\[680px\\] > div.section-in.flex > div.flex.min-w-0 > p.text-\\[15px\\].leading-6",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#8f8f8f",
+        "role": "other",
+        "score": 13.59,
+        "usage": [
+          "section background",
+          "body text"
+        ],
+        "confidence": 0.59,
+        "evidence": [
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div.-mt-6.min-h-\\[300px\\] > div.absolute.inset-0 > div.absolute.inset-0 > div",
+            "detail": "section background"
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "section.relative > div.mx-auto.w-full > div.border-x.border-\\[var\\(--h-line\\)\\] > div.flex.min-h-\\[60px\\]",
+            "detail": "text color"
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "screenshot",
+            "detail": "0.5% of first viewport"
+          }
+        ]
+      },
+      {
+        "hex": "#e3e3e3",
+        "role": "other",
+        "name": "--cfg-line",
+        "score": 13.02,
+        "usage": [
+          "card background",
+          "screenshot"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://useautumn.com/",
+            "method": "screenshot",
+            "detail": "2.9% of first viewport"
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div > div.relative > div.absolute.top-0 > div.absolute.h-8",
+            "detail": "card background"
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "css-variable",
+            "detail": "--cfg-line: #e6e6e6"
+          }
+        ]
+      },
+      {
+        "hex": "#cbadff",
+        "role": "other",
+        "name": "--color-purple-light-1",
+        "score": 9.59,
+        "usage": [
+          "section background",
+          "screenshot"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div.-mt-6.min-h-\\[300px\\] > div.absolute.inset-0 > div.absolute.inset-0 > div",
+            "detail": "section background"
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "screenshot",
+            "detail": "2.7% of first viewport"
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "css-variable",
+            "detail": "--color-purple-light-1: #d4b0ff"
+          }
+        ]
+      },
+      {
+        "hex": "#e6d9ff",
+        "role": "other",
+        "score": 9.52,
+        "usage": [
+          "section background",
+          "screenshot"
+        ],
+        "confidence": 0.59,
+        "evidence": [
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div.-mt-6.min-h-\\[300px\\] > div.absolute.inset-0 > div.absolute.inset-0 > div",
+            "detail": "section background"
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "screenshot",
+            "detail": "3.1% of first viewport"
+          }
+        ]
+      },
+      {
+        "hex": "#c9c9c9",
+        "role": "other",
+        "score": 9.4,
+        "usage": [
+          "section background",
+          "screenshot"
+        ],
+        "confidence": 0.59,
+        "evidence": [
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div.-mt-6.min-h-\\[300px\\] > div.absolute.inset-0 > div.absolute.inset-0 > div",
+            "detail": "section background"
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "screenshot",
+            "detail": "2.4% of first viewport"
+          }
+        ]
+      },
+      {
+        "hex": "#ababab",
+        "role": "other",
+        "score": 8.65,
+        "usage": [
+          "section background"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div.-mt-6.min-h-\\[300px\\] > div.absolute.inset-0 > div.absolute.inset-0 > div",
+            "detail": "section background"
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "screenshot",
+            "detail": "0.5% of first viewport"
+          }
+        ]
+      }
+    ],
+    "contrast": [
+      {
+        "foreground": "#101010",
+        "background": "#ffffff",
+        "ratio": 19.03,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#5c5c5c",
+        "background": "#ffffff",
+        "ratio": 6.69,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": false
+      },
+      {
+        "foreground": "#8838ff",
+        "background": "#ffffff",
+        "ratio": 5.18,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": false
+      },
+      {
+        "foreground": "#ffffff",
+        "background": "#8838ff",
+        "ratio": 5.18,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": false
+      },
+      {
+        "foreground": "#101010",
+        "background": "#f5f5f5",
+        "ratio": 17.45,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      }
+    ],
+    "cssVariables": [
+      {
+        "name": "--color-black",
+        "value": "#000000"
+      },
+      {
+        "name": "--color-white",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--color-surface-primary",
+        "value": "#7c3aed"
+      },
+      {
+        "name": "--color-surface-950",
+        "value": "#0f0f0f"
+      },
+      {
+        "name": "--color-surface-900",
+        "value": "#1c1c1c"
+      },
+      {
+        "name": "--color-surface-800",
+        "value": "#2c2c2c"
+      },
+      {
+        "name": "--color-surface-600",
+        "value": "#3f3f3f"
+      },
+      {
+        "name": "--color-surface-200",
+        "value": "#d1d1d1"
+      },
+      {
+        "name": "--color-surface-100",
+        "value": "#ececec"
+      },
+      {
+        "name": "--color-pink-dark",
+        "value": "#ec0267"
+      },
+      {
+        "name": "--color-pink-base",
+        "value": "#f60060"
+      },
+      {
+        "name": "--color-pink-light",
+        "value": "#f860c4"
+      },
+      {
+        "name": "--color-pink-light-1",
+        "value": "#fbc8e0"
+      },
+      {
+        "name": "--color-blue-dark",
+        "value": "#3f0cf3"
+      },
+      {
+        "name": "--color-blue-base",
+        "value": "#4040f0"
+      },
+      {
+        "name": "--color-blue-light",
+        "value": "#8080f5"
+      },
+      {
+        "name": "--color-blue-light-1",
+        "value": "#b8b8ff"
+      },
+      {
+        "name": "--color-purple-dark",
+        "value": "#6f0cf8"
+      },
+      {
+        "name": "--color-purple-base",
+        "value": "#8f3cf8"
+      },
+      {
+        "name": "--color-purple-light",
+        "value": "#b040f8"
+      },
+      {
+        "name": "--color-purple-light-1",
+        "value": "#d4b0ff"
+      },
+      {
+        "name": "--background",
+        "value": "#000000"
+      },
+      {
+        "name": "--foreground",
+        "value": "#171717"
+      },
+      {
+        "name": "--cfg-line",
+        "value": "#e6e6e6"
+      }
+    ]
+  },
+  "typography": {
+    "fonts": [
+      {
+        "family": "Host Grotesk",
+        "role": "heading",
+        "weights": [
+          400
+        ],
+        "fallbacks": [],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://useautumn.com/_next/static/media/0d4f81138b703b58-s.16pmxf.o_0v98.woff2?dpl=dpl_CdYBQuCEeTC7KDqNdp4TCxcriex4"
+        },
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div.border-x.border-\\[var\\(--h-line\\)\\] > div.relative.flex > div.relative.z-10 > h1.leading-\\[1\\.11\\].text-\\[var\\(--m-ink\\)\\]",
+            "detail": "font-family: \"Host Grotesk\", \"Host Grotesk Fallback\""
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div.px-4.md\\:px-6 > div > div.flex.w-full > h2.text-\\[36px\\].leading-\\[40px\\]",
+            "detail": "font-family: \"Host Grotesk\", \"Host Grotesk Fallback\""
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div.flex.w-full > div.grid.gap-\\[14px\\] > article.flex.flex-col > h3.px-2.pt-5",
+            "detail": "font-family: \"Host Grotesk\", \"Host Grotesk Fallback\""
+          }
+        ]
+      },
+      {
+        "family": "inter",
+        "role": "body",
+        "weights": [
+          400,
+          500
+        ],
+        "fallbacks": [
+          "system-ui",
+          "sans-serif"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://useautumn.com/_next/static/media/InterVariable-s.p.0uj3qojhvwx6p.woff2?dpl=dpl_CdYBQuCEeTC7KDqNdp4TCxcriex4"
+        },
+        "confidence": 0.85,
+        "evidence": [
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div.border-x.border-\\[var\\(--h-line\\)\\] > nav.flex.h-14 > div.flex.items-center > a.flex.items-center",
+            "detail": "font-family: inter, \"inter Fallback\", system-ui, sans-serif"
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div.flex.items-center > div.hidden.items-center > div.relative > button.text-\\[13px\\].leading-6",
+            "detail": "font-family: inter, \"inter Fallback\", system-ui, sans-serif"
+          },
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "nav.flex.h-14 > div.flex.items-center > div.hidden.items-center > a.text-\\[13px\\].leading-6",
+            "detail": "font-family: inter, \"inter Fallback\", system-ui, sans-serif"
+          }
+        ]
+      },
+      {
+        "family": "Geist Mono",
+        "role": "mono",
+        "weights": [
+          100
+        ],
+        "fallbacks": [],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://useautumn.com/_next/static/media/5ce348bf30bf5439-s.0zgw-jeven.3w.woff2?dpl=dpl_CdYBQuCEeTC7KDqNdp4TCxcriex4"
+        },
+        "confidence": 0.75,
+        "evidence": [
+          {
+            "source": "https://useautumn.com/_next/static/chunks/1865.ps~p9v7k.css?dpl=dpl_CdYBQuCEeTC7KDqNdp4TCxcriex4",
+            "method": "stylesheet",
+            "detail": "@font-face Geist Mono"
+          }
+        ]
+      }
+    ],
+    "scale": [
+      {
+        "px": 80,
+        "role": "h1",
+        "sample": "The real-time usage billing engine"
+      },
+      {
+        "px": 40,
+        "role": "h2",
+        "sample": "Frequently asked questions."
+      },
+      {
+        "px": 20,
+        "role": "h3",
+        "sample": "Bring your own agent. Same rules over MCP."
+      },
+      {
+        "px": 15,
+        "role": "body",
+        "sample": "Powering millions of customers for the fastest growing compa"
+      },
+      {
+        "px": 13,
+        "role": "small"
+      }
+    ],
+    "lineHeight": 1.6,
+    "letterSpacing": {
+      "heading": "-0.64px",
+      "body": "normal"
+    },
+    "textTransform": {
+      "heading": "none",
+      "button": "none"
+    }
+  },
+  "logo": {
+    "primary": {
+      "kind": "wordmark",
+      "url": null,
+      "format": "svg",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 114 28\" class=\"h-5 w-auto\" aria-hidden=\"true\"><path d=\"M28 28H0V0H28V28ZM10.714 9.069C9.777 11.211 8.841 13.353 7.904 15.495C8.638 16.447 9.372 17.398 10.106 18.35C12.283 15.537 14.46 12.724 16.637 9.912L9.271 22.951C12.916 20.752 16.561 18.553 20.207 16.353V4.85L10.714 9.069Z\" fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"var(--m-ink)\"></path><path d=\"M51.968 16.717C51.968 17.799 52.178 18.623 52.598 19.189C53.018 19.738 53.624 20.013 54.416 20.013C55.304 20.013 55.999 19.698 56.5 19.068C57.018 18.438 57.276 17.541 57.276 16.377V10.172H60.184V22.194H57.276V20.921C57.581 20.593 58.063 19.66 58.066 19.655L57.79 19.475C57.638 19.779 57.495 20.034 57.276 20.376C56.92 21.039 56.428 21.556 55.797 21.927C55.167 22.299 54.408 22.485 53.519 22.485C52.162 22.485 51.079 22.025 50.271 21.104C49.48 20.167 49.083 18.801 49.083 17.008V10.172H51.968V16.717Z\" fill=\"var(--m-ink)\"></path><path d=\"M72.654 16.717C72.654 17.799 72.863 18.623 73.283 19.189C73.703 19.738 74.31 20.013 75.102 20.013C75.99 20.013 76.685 19.698 77.186 19.068C77.703 18.438 77.961 17.541 77.961 16.377V10.172H80.87V22.194H77.961V20.921C78.266 20.593 78.747 19.663 78.751 19.655L78.475 19.475C78.323 19.779 78.18 20.034 77.961 20.376C77.606 21.039 77.114 21.556 76.483 21.927C75.853 22.299 75.093 22.485 74.205 22.485C72.847 22.485 71.765 22.025 70.957 21.104C70.165 20.167 69.769 18.801 69.769 17.008V10.172H72.654V16.717Z\" fill=\"var(--m-ink)\"></path><path d=\"M65.858 10.173H69.008V12.62H65.858V18.219C65.858 18.655 65.898 18.978 65.979 19.189C66.076 19.399 66.238 19.544 66.463 19.625C66.69 19.689 67.021 19.721 67.457 19.721H68.887V22.194H66.537C65.761 22.194 65.107 22.105 64.573 21.928C64.039 21.734 63.636 21.379 63.361 20.861C63.087 20.344 62.949 19.593 62.949 18.607V12.62H60.889V10.173H62.949V7.022H65.858V10.173Z\" fill=\"var(--m-ink)\"></path><path d=\"M49.048 22.194H46.022L44.644 18.263H38.037L36.658 22.194H33.657L39.755 5.515H42.948L49.048 22.194ZM41.178 9.307L38.831 15.999H43.85L41.503 9.307V8.336H41.178V9.307Z\" fill=\"var(--m-ink)\"></path><path d=\"M88.57 9.881C89.946 9.881 91.042 10.341 91.861 11.263C92.058 11.494 92.231 11.751 92.38 12.034C92.814 11.369 93.39 10.845 94.106 10.463C94.849 10.076 95.657 9.882 96.53 9.882C98.065 9.882 99.252 10.351 100.093 11.287C100.933 12.209 101.353 13.566 101.353 15.36V22.194H98.469V15.65C98.469 14.568 98.258 13.752 97.838 13.202C97.418 12.637 96.788 12.354 95.948 12.354C95.108 12.354 94.397 12.669 93.863 13.299C93.33 13.929 93.064 14.826 93.064 15.99V22.194H90.141V15.649C90.141 14.567 89.929 13.743 89.504 13.178C89.078 12.628 88.463 12.353 87.662 12.353C86.761 12.353 86.057 12.669 85.551 13.298C85.026 13.929 84.765 14.825 84.765 15.989V22.194H81.818V10.172H84.765V11.445C84.455 11.773 83.968 12.705 83.965 12.711L84.244 12.891C84.397 12.587 84.543 12.332 84.765 11.99C85.125 11.327 85.624 10.81 86.262 10.439C86.901 10.067 87.67 9.881 88.57 9.881Z\" fill=\"var(--m-ink)\"></path><path d=\"M109.109 9.881C110.529 9.881 111.662 10.341 112.506 11.263C113.334 12.199 113.748 13.566 113.748 15.358V22.194H110.731V15.649C110.731 14.567 110.512 13.743 110.072 13.178C109.633 12.628 108.999 12.353 108.171 12.353C107.242 12.353 106.515 12.669 105.991 13.298C105.45 13.929 105.18 14.825 105.18 15.989V22.194H102.139V10.172H105.181V11.445C104.861 11.773 104.357 12.706 104.354 12.711L104.643 12.891C104.802 12.587 104.952 12.332 105.181 11.99C105.552 11.327 106.068 10.81 106.727 10.439C107.386 10.067 108.18 9.881 109.109 9.881Z\" fill=\"var(--m-ink)\"></path></svg>",
+      "width": 81,
+      "height": 20,
+      "variant": "light",
+      "confidence": 0.91,
+      "evidence": [
+        {
+          "source": "https://useautumn.com/",
+          "method": "html",
+          "selector": "nav.flex.h-14 > div.flex.items-center > a.flex.items-center > svg.h-5.w-auto",
+          "detail": "Chosen because it links to the homepage, sits in the header, is 18px from the top"
+        }
+      ]
+    },
+    "variants": [],
+    "favicon": {
+      "kind": "favicon",
+      "url": "https://useautumn.com/icon-192.png",
+      "format": "png",
+      "width": 192,
+      "height": 192,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://useautumn.com/",
+          "method": "meta-tag",
+          "detail": "<link rel=\"icon\">"
+        }
+      ]
+    },
+    "appleTouchIcon": {
+      "kind": "apple-touch-icon",
+      "url": "https://useautumn.com/apple-touch-icon.png",
+      "format": "png",
+      "width": 180,
+      "height": 180,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://useautumn.com/",
+          "method": "meta-tag",
+          "detail": "<link rel=\"apple-touch-icon\">"
+        }
+      ]
+    },
+    "ogImage": {
+      "kind": "og-image",
+      "url": "https://useautumn.com/images/og-card.png",
+      "format": "png",
+      "width": 1200,
+      "height": 630,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://useautumn.com/",
+          "method": "meta-tag",
+          "detail": "og:image meta"
+        }
+      ]
+    }
+  },
+  "voice": {
+    "source": "llm",
+    "summary": "Autumn talks like a sharp billing engineer explaining their system to a peer: terse, concrete, numbers-first, and honest about tradeoffs like Stripe fees and fail-open behavior.",
+    "traits": [
+      {
+        "trait": "Compressed and spec-like",
+        "description": "Feature lines are fragments of three to six words, such as \"Seats under one payer.\" and \"Ramps and custom terms.\", that read like a changelog, not a pitch."
+      },
+      {
+        "trait": "Numbers over adjectives",
+        "description": "Claims are backed by figures like \"in under 50ms\", \"10,000+ events per second\" and \"$5 per 1M requests\" where other brands would say \"fast\" or \"scalable\"."
+      },
+      {
+        "trait": "Candid and reassuring",
+        "description": "FAQs answer with a plain \"Yes.\" and admit worst cases, like users getting \"temporary additional access\", with a dry aside such as \"touch wood!\"."
+      },
+      {
+        "trait": "Engineer-to-engineer",
+        "description": "The copy names real tools and calls (autumn.check(), webhooks, MCP, Stripe, Cursor) and assumes the reader builds software."
+      },
+      {
+        "trait": "Two-beat headlines",
+        "description": "Headlines pair a short claim with a short follow-up, as in \"Start simple. Change anything later.\" and \"Agents do the work. Your team signs off.\""
+      }
+    ],
+    "do": [
+      "Lead FAQ answers with a one-word verdict (\"Yes.\") and then explain the mechanism.",
+      "Quote exact numbers, latencies, limits and prices instead of qualitative claims.",
+      "Write feature descriptions as short fragments that say what the feature does.",
+      "Name competitors and integrations directly (Stripe, Orb, Metronome, RevenueCat).",
+      "State limitations and costs openly, such as fees that still apply or what happens when Autumn is down.",
+      "Pair headlines as two short sentences: a claim, then a payoff."
+    ],
+    "dont": [
+      "Don't use superlatives or hype like \"revolutionary\" or \"best-in-class\".",
+      "Don't hide caveats in fine print; say them in the body copy.",
+      "Don't write long sentences with stacked clauses in feature blurbs.",
+      "Don't speak vaguely about \"solutions\" when you can name the mechanic (credits, quotas, ledger).",
+      "Don't use exclamation marks except for a rare wry aside."
+    ],
+    "vocabulary": {
+      "prefer": [
+        "real-time",
+        "credits, quotas and entitlements",
+        "metered and enforced",
+        "in milliseconds",
+        "usage-based",
+        "Start free",
+        "without touching your code",
+        "migrate",
+        "sales-led",
+        "You're never locked in"
+      ],
+      "avoid": [
+        "solutions",
+        "cutting-edge",
+        "seamless",
+        "empower",
+        "world-class",
+        "synergy",
+        "unlock",
+        "journey"
+      ]
+    },
+    "sentenceStyle": {
+      "avgWords": 9.9,
+      "person": "second",
+      "readingGrade": 6.9,
+      "headlineCase": "sentence",
+      "notes": "Sentences are short and declarative, and headline pairs are split by periods. Lists use plain commas without the Oxford comma, and the copy leans on colons, arrows (→) and inline code for precision."
+    },
+    "examples": [
+      {
+        "quote": "Credits, quotas and entitlements, metered and enforced in milliseconds.",
+        "source": "https://useautumn.com/"
+      },
+      {
+        "quote": "Change a plan, then migrate who you want.",
+        "source": "https://useautumn.com/"
+      },
+      {
+        "quote": "Flexible as you grow. Start simple. Change anything later.",
+        "source": "https://useautumn.com/"
+      }
+    ],
+    "rewrite": {
+      "generic": "We offer a wide range of solutions to help your business grow and succeed.",
+      "onBrand": "Credits, seats, tiers or usage. Launch any pricing model, then change it as you grow."
+    },
+    "confidence": 0.7000000000000001
+  },
+  "visual": {
+    "source": "heuristic",
+    "imagery": null,
+    "density": "balanced",
+    "cornerRadius": {
+      "px": 0,
+      "style": "sharp"
+    },
+    "shadows": "none",
+    "gradients": false,
+    "iconography": null,
+    "motifs": [],
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "source": "https://useautumn.com/",
+        "method": "computed-style",
+        "selector": "div.flex.items-center > div.hidden.items-center > div.relative > button.text-\\[13px\\].leading-6",
+        "detail": "border-radius: 0px"
+      }
+    ]
+  },
+  "meta": {
+    "generator": "brandkit@0.1.0",
+    "fetcher": "playwright",
+    "durationMs": 11541,
+    "partial": false,
+    "skipped": [
+      {
+        "section": "visual",
+        "reason": "no screenshot (fetcher does not render pages)"
+      }
+    ],
+    "warnings": [
+      "voice: dropped 2 example quote(s) the model returned that do not appear verbatim on the site"
+    ],
+    "cost": {
+      "usd": 0.0395,
+      "inputTokens": 4285,
+      "outputTokens": 1118,
+      "modelCalls": 1,
+      "cached": false
+    },
+    "model": "claude-opus-5-5"
+  }
+}

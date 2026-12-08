@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Notion Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,-apple-system,"Segoe UI",Helvetica,sans-serif;color:#191919;background:#fff;width:1440px;height:900px;overflow:hidden}
+.bar{height:40px;background:#F6F5F4;display:flex;align-items:center;justify-content:center;gap:10px;font-size:14px}
+.new{background:#000;color:#fff;border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600}
+.bar a{color:#191919;text-decoration:none;font-weight:500}
+header{height:68px;display:flex;align-items:center;justify-content:space-between;padding:0 94px;position:relative}
+nav{display:flex;gap:28px;font-size:15px;font-weight:500}
+.logo{position:absolute;left:50%;transform:translateX(-50%)}
+.right{display:flex;gap:24px;align-items:center;font-size:15px;font-weight:500}
+.pill{border-radius:99px;height:44px;padding:0 24px;display:inline-flex;align-items:center;font-weight:600;font-size:16px;text-decoration:none}
+.gray{background:#F6F5F4;color:#000}
+.black{background:#000;color:#fff}
+.sm{height:36px;padding:0 16px;font-size:15px}
+.hero{text-align:center;padding-top:72px}
+h1{font-size:80px;font-weight:700;letter-spacing:-.03em;line-height:1.05}
+.lead{font-size:20px;letter-spacing:-.01em;color:#191919;margin:28px auto 36px;max-width:620px;line-height:1.45}
+.ctas{display:flex;gap:12px;justify-content:center}
+.stage{margin:56px auto 0;width:1100px;height:400px;border-radius:16px;background:linear-gradient(135deg,#3e5a3a,#6f8a4f 45%,#a9b97a 70%,#c8442e);position:relative;overflow:hidden}
+.win{position:absolute;left:90px;right:90px;top:48px;bottom:-20px;background:#fff;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.25);display:flex;text-align:left}
+.side{width:220px;background:#F6F5F4;padding:18px 12px;font-size:13px;color:#6B6B6B;border-radius:12px 0 0 0}
+.side div{padding:5px 8px;border-radius:6px}
+.side .sel{background:#EFEEEC;color:#191919;font-weight:500}
+.main{flex:1;padding:28px 40px;font-size:14px}
+.q{background:#F6F5F4;border-radius:10px;padding:10px 14px;display:inline-block;margin-bottom:16px}
+.a{line-height:1.6;color:#191919;max-width:520px}
+.a b{font-weight:600}
+.chip{display:inline-block;border:1px solid #E6E5E3;border-radius:6px;padding:2px 8px;margin:10px 6px 0 0;font-size:13px;color:#2383E2}
+.input{margin-top:22px;border:1px solid #E6E5E3;border-radius:10px;padding:12px 14px;color:#6B6B6B}
+</style>
+</head>
+<body>
+<div class="bar"><span class="new">New</span> Meet Notion Assistant. <a href="#">Learn more →</a></div>
+<header>
+<nav><span>Product</span><span>AI</span><span>Solutions</span><span>Resources</span><span>Pricing</span></nav>
+<svg class="logo" width="36" height="36" viewBox="0 0 36 36"><rect x="3" y="3" width="30" height="30" rx="6" fill="#fff" stroke="#000" stroke-width="2.5"/><path d="M12 11v14M12 11l12 14M24 11v14" stroke="#000" stroke-width="3" fill="none" stroke-linejoin="round"/></svg>
+<div class="right"><span>Request a demo</span><span>Log in</span><a class="pill gray sm" href="#">Try Notion</a></div>
+</header>
+<section class="hero">
+<h1>Ask anything.<br>Get it done.</h1>
+<p class="lead">Notion Assistant knows your docs, projects, and notes. Stop searching for answers and start finishing the work.</p>
+<div class="ctas"><a class="pill black" href="#">Get Notion free</a><a class="pill gray" href="#">Request a demo</a></div>
+<div class="stage"><div class="win">
+<div class="side"><div class="sel">✦ Notion Assistant</div><div>🏠 Home</div><div>📘 Q3 roadmap</div><div>📝 Meeting notes</div><div>🎯 Launch plan</div></div>
+<div class="main">
+<div class="q">What did we decide about the launch date?</div>
+<div class="a">You moved launch to <b>October 14</b> to finish onboarding. I drafted the updated timeline and tagged the owners.
+<div><span class="chip">📝 Weekly sync · Sep 3</span><span class="chip">🎯 Launch plan</span></div></div>
+<div class="input">Ask Assistant or tell it what to do…</div>
+</div></div></div>
+</section>
+</body>
+</html>

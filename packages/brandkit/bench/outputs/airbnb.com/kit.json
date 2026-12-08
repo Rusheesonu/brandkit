@@ -1,0 +1,1205 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Rusheesonu/brandkit/main/packages/brandkit/schema/brandkit-1.0.json",
+  "schemaVersion": "1.0",
+  "domain": "airbnb.co.in",
+  "name": "Airbnb",
+  "url": "https://www.airbnb.co.in/?locale=en",
+  "description": "Get an Airbnb for every kind of trip → 7 million holiday rentals → 2 million Guest Favourites → 220+ countries and regions worldwide",
+  "extractedAt": "2026-12-08T16:21:22.649Z",
+  "contentHash": "67b717c19eb046fdf8d2ba9b3b17db62",
+  "pages": [
+    {
+      "url": "https://www.airbnb.co.in/?locale=en",
+      "title": "Airbnb | Holiday rentals, cabins, beach houses & more",
+      "kind": "home"
+    }
+  ],
+  "colors": {
+    "roles": {
+      "primary": "#ff385c",
+      "secondary": null,
+      "accent": null,
+      "background": "#ffffff",
+      "surface": "#dddddd",
+      "text": "#222222",
+      "muted": "#6c6c6c"
+    },
+    "palette": [
+      {
+        "hex": "#ff385c",
+        "role": "primary",
+        "name": "--palette-rausch",
+        "score": 22.6,
+        "usage": [
+          "logo"
+        ],
+        "confidence": 0.52,
+        "evidence": [
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "html",
+            "selector": "div.atm_1wn1q82_1dgapyx.atm_wq_kb7nvz > a.atm_kd_glywfm.atm_h_1h6ojuz > div.atm_9s_glywfm.dir > svg",
+            "detail": "logo fill"
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "css-variable",
+            "detail": "--palette-rausch: #FF385C"
+          }
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "role": "background",
+        "name": "--palette-bg-on-banner-action",
+        "score": 82.37,
+        "usage": [
+          "brand CSS variable",
+          "section background",
+          "button text",
+          "card background"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "computed-style",
+            "selector": "body",
+            "detail": "page background"
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "css-variable",
+            "detail": "--palette-text-on-brand: #FFFFFF"
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "computed-style",
+            "selector": "div.atm_9s_1txwivl.atm_ar_1bp4okc > div.atm_am_ggq5uc.atm_3f_glywfm_jo46a5 > div.czec8r4.atm_9s_1txwivl > button.atm_npmupv_14b5rvc_10saat9.atm_4s4swg_18xq13z_10saat9",
+            "detail": "color of button \"Got it\""
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "meta-tag",
+            "detail": "theme-color #ffffff"
+          }
+        ]
+      },
+      {
+        "hex": "#dddddd",
+        "role": "surface",
+        "name": "--palette-deco",
+        "score": 47.48,
+        "usage": [
+          "card background"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "computed-style",
+            "selector": "div.atm_p9_glywfm.atm_9s_glywfm_14pyf7n > div.atm_5j_11dmcbn.atm_70_87waog > div.atm_9s_1txwivl.atm_am_kyuy1d > div.atm_2d_u9nox8.atm_5j_z0zltz",
+            "detail": "card background"
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "css-variable",
+            "detail": "--palette-deco: #DDDDDD"
+          }
+        ]
+      },
+      {
+        "hex": "#222222",
+        "role": "text",
+        "name": "--palette-text-on-banner-action",
+        "score": 471.06,
+        "usage": [
+          "button text",
+          "body text",
+          "link text",
+          "heading text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "computed-style",
+            "selector": "div > div.cwxaa06.atm_mk_stnw88 > div.fwvguhx.atm_9s_11p5wf0 > div.fhzfs0e.atm_mk_h2mmj6",
+            "detail": "color of button \"When Add dates\""
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "computed-style",
+            "selector": "a.atm_npmupv_14b5rvc_10saat9.atm_4s4swg_18xq13z_10saat9 > span.atm_9s_1bgihbq.dir > div.atm_9s_11p5wf0.atm_h_1h6ojuz > h2.atm_h3_idpfg4.atm_gq_idpfg4",
+            "detail": "color of h2"
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "css-variable",
+            "detail": "--palette-text-on-banner-action: #222222"
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "computed-style",
+            "selector": "a#search-block-tab-ALL",
+            "detail": "color of link \"All All\""
+          }
+        ]
+      },
+      {
+        "hex": "#6c6c6c",
+        "role": "muted",
+        "name": "--palette-bg-tertiary-hover",
+        "score": 245.66,
+        "usage": [
+          "body text",
+          "link text",
+          "button text",
+          "screenshot"
+        ],
+        "confidence": 0.83,
+        "evidence": [
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "computed-style",
+            "selector": "div.atm_mk_h2mmj6.dir > div.atm_l1_1wugsn5.atm_mk_h2mmj6 > div.atm_9s_1txwivl.atm_vv_1q9ccgz > button.atm_bx_nm7nsd.atm_c8_1h3mmnw",
+            "detail": "color of button \"Arts & culture\""
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "computed-style",
+            "selector": "div.atm_lo_1vi7ecw.atm_1g7blql_cs5v99 > ul.atm_9s_11p5wf0.atm_84_ftgil2 > li > a.atm_bx_nm7nsd.atm_c8_1h3mmnw",
+            "detail": "color of link \"Wilmington House rentals\""
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "computed-style",
+            "selector": "a.atm_npmupv_14b5rvc_10saat9.atm_4s4swg_18xq13z_10saat9 > span.atm_9s_1bgihbq.dir > div.atm_9s_11p5wf0.atm_h_1h6ojuz > div.atm_d2_cl4p2s.atm_7l_xeyu1p",
+            "detail": "text color"
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "screenshot",
+            "detail": "1.0% of first viewport"
+          }
+        ]
+      },
+      {
+        "hex": "#c1c1c1",
+        "role": "other",
+        "name": "--palette-bg-beige-secondary-hover",
+        "score": 53.01,
+        "usage": [
+          "body text",
+          "button text"
+        ],
+        "confidence": 0.59,
+        "evidence": [
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "computed-style",
+            "selector": "div.atm_h3_1tcgj5g.dir > div.atm_9s_1txwivl.atm_fc_1yb4nlp > div.atm_9s_1txwivl.atm_h_1h6ojuz > button.atm_npmupv_14b5rvc_10saat9.atm_4s4swg_18xq13z_10saat9",
+            "detail": "color of button \"_\""
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "computed-style",
+            "selector": "div.atm_9s_1txwivl.atm_am_kyuy1d > div.atm_9s_11p5wf0.atm_cx_1o2pdg6 > div.atm_7l_xeyu1p.atm_c8_18p4cis > span.atm_7l_1792fnm.atm_cs_8n312b",
+            "detail": "text color"
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "css-variable",
+            "detail": "--palette-bg-beige-secondary-hover: #C1C1C1"
+          }
+        ]
+      },
+      {
+        "hex": "#f8f8f8",
+        "role": "other",
+        "name": "--palette-text-beige-primary",
+        "score": 38.11,
+        "usage": [
+          "card background",
+          "section background",
+          "brand CSS variable"
+        ],
+        "confidence": 0.76,
+        "evidence": [
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "computed-style",
+            "selector": "div.atm_lcucu6_exct8b.dir > div.atm_1wn1q82_ihi0qx.dir > div.atm_9s_1txwivl_vmtskl.atm_92_1yyfdc7_vmtskl > footer.atm_mk_h2mmj6.atm_26_1qgma6g",
+            "detail": "footer background"
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "css-variable",
+            "detail": "--palette-text-beige-primary: #F7F6F2"
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "computed-style",
+            "selector": "div.atm_9s_11p5wf0.atm_dy_1d5hmr4 > div.atm_9s_11p5wf0.atm_d2_pute4x > div.tsdpl5w.atm_fg_1y6m0gg > div.atm_2a_usvi9m.atm_5j_1ah56o2",
+            "detail": "card background"
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "css-variable",
+            "detail": "--palette-faint: #F7F7F7"
+          }
+        ]
+      },
+      {
+        "hex": "#eeeeee",
+        "role": "other",
+        "name": "--palette-bebe",
+        "score": 29.6,
+        "usage": [
+          "border"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "computed-style",
+            "selector": "div.atm_9s_11p5wf0.atm_dy_1d5hmr4 > div.atm_9s_11p5wf0.atm_d2_pute4x > div.tsdpl5w.atm_fg_1y6m0gg > div.atm_2a_usvi9m.atm_5j_1ah56o2",
+            "detail": "card border"
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "css-variable",
+            "detail": "--palette-bebe: #EBEBEB"
+          }
+        ]
+      },
+      {
+        "hex": "#da1249",
+        "role": "other",
+        "name": "--palette-text-brand-selected",
+        "score": 25.58,
+        "usage": [
+          "brand CSS variable",
+          "card background"
+        ],
+        "confidence": 0.52,
+        "evidence": [
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "css-variable",
+            "detail": "--palette-text-brand-selected: #DA1249"
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "computed-style",
+            "selector": "div.cwxaa06.atm_mk_stnw88 > div.smjxy64.atm_mk_stnw88 > button.atm_1s_glywfm.atm_26_1j28jx2 > div.atm_2d_jrfymf.atm_7l_oouaqw",
+            "detail": "card background"
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "css-variable",
+            "detail": "--palette-bg-tertiary-core: #DA1249"
+          }
+        ]
+      },
+      {
+        "hex": "#000000",
+        "role": "other",
+        "name": "--palette-black",
+        "score": 17.45,
+        "usage": [
+          "section background",
+          "logo"
+        ],
+        "confidence": 0.64,
+        "evidence": [
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "computed-style",
+            "selector": "div > div > div.dir > div.atm_wq_z68epy.atm_mk_1n9t6rb",
+            "detail": "section background"
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "html",
+            "selector": "div.atm_1wn1q82_1dgapyx.atm_wq_kb7nvz > a.atm_kd_glywfm.atm_h_1h6ojuz > div.atm_9s_glywfm.dir > svg",
+            "detail": "logo fill"
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "css-variable",
+            "detail": "--palette-black: #000000"
+          }
+        ]
+      },
+      {
+        "hex": "#f4f2ec",
+        "role": "other",
+        "name": "--palette-bg-fill-disabled",
+        "score": 10.53,
+        "usage": [
+          "card background",
+          "screenshot"
+        ],
+        "confidence": 0.59,
+        "evidence": [
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "screenshot",
+            "detail": "7.8% of first viewport"
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "computed-style",
+            "selector": "div.rzqlnu.atm_9s_1bgihbq > div.rzqlnu.atm_9s_1bgihbq > div.atm_ks_zryt35.atm_kd_glywfm_pfnrn2 > div.atm_9s_1txwivl.atm_ar_1bp4okc",
+            "detail": "card background"
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "css-variable",
+            "detail": "--palette-bg-fill-disabled: #F4F2EC"
+          }
+        ]
+      },
+      {
+        "hex": "#999999",
+        "role": "other",
+        "score": 7.66,
+        "usage": [
+          "screenshot"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "screenshot",
+            "detail": "45.5% of first viewport"
+          }
+        ]
+      },
+      {
+        "hex": "#fbeff8",
+        "role": "other",
+        "name": "--palette-bg-brand-secondary",
+        "score": 6.3,
+        "usage": [
+          "brand CSS variable"
+        ],
+        "confidence": 0.52,
+        "evidence": [
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "css-variable",
+            "detail": "--palette-bg-brand-secondary: #FBEFF8"
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "css-variable",
+            "detail": "--palette-magenta200: #FBEFF8"
+          }
+        ]
+      },
+      {
+        "hex": "#d80669",
+        "role": "other",
+        "name": "--palette-icon-brand",
+        "score": 6,
+        "usage": [
+          "brand CSS variable"
+        ],
+        "confidence": 0.52,
+        "evidence": [
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "css-variable",
+            "detail": "--palette-icon-brand: #D80669"
+          }
+        ]
+      }
+    ],
+    "contrast": [
+      {
+        "foreground": "#222222",
+        "background": "#ffffff",
+        "ratio": 15.91,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#6c6c6c",
+        "background": "#ffffff",
+        "ratio": 5.25,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": false
+      },
+      {
+        "foreground": "#ff385c",
+        "background": "#ffffff",
+        "ratio": 3.52,
+        "aa": false,
+        "aaLarge": true,
+        "aaa": false
+      },
+      {
+        "foreground": "#ffffff",
+        "background": "#ff385c",
+        "ratio": 3.52,
+        "aa": false,
+        "aaLarge": true,
+        "aaa": false
+      },
+      {
+        "foreground": "#222222",
+        "background": "#dddddd",
+        "ratio": 11.71,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#222222",
+        "background": "#ff385c",
+        "ratio": 4.52,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": false
+      }
+    ],
+    "cssVariables": [
+      {
+        "name": "--material-backgrounds-regular-background-color",
+        "value": "#f9f9f9"
+      },
+      {
+        "name": "--material-backgrounds-thick-background-color",
+        "value": "#f0f0f0"
+      },
+      {
+        "name": "--material-backgrounds-extra-thick-background-color",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--palette-black",
+        "value": "#000000"
+      },
+      {
+        "name": "--palette-hof",
+        "value": "#222222"
+      },
+      {
+        "name": "--palette-foggy",
+        "value": "#6a6a6a"
+      },
+      {
+        "name": "--palette-bobo",
+        "value": "#b0b0b0"
+      },
+      {
+        "name": "--palette-deco",
+        "value": "#dddddd"
+      },
+      {
+        "name": "--palette-bebe",
+        "value": "#ebebeb"
+      },
+      {
+        "name": "--palette-faint",
+        "value": "#f7f7f7"
+      },
+      {
+        "name": "--palette-white",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--palette-arches",
+        "value": "#c13515"
+      },
+      {
+        "name": "--palette-arches2",
+        "value": "#b32505"
+      },
+      {
+        "name": "--palette-arches12",
+        "value": "#fff8f6"
+      },
+      {
+        "name": "--palette-ondo",
+        "value": "#e07912"
+      },
+      {
+        "name": "--palette-spruce",
+        "value": "#008a05"
+      },
+      {
+        "name": "--palette-rausch",
+        "value": "#ff385c"
+      },
+      {
+        "name": "--palette-product-rausch",
+        "value": "#e00b41"
+      },
+      {
+        "name": "--palette-plus",
+        "value": "#92174d"
+      },
+      {
+        "name": "--palette-luxe",
+        "value": "#222222"
+      },
+      {
+        "name": "--palette-bg-primary",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--palette-bg-primary-disabled",
+        "value": "#f2f2f2"
+      },
+      {
+        "name": "--palette-bg-primary-hover",
+        "value": "#f7f7f7"
+      },
+      {
+        "name": "--palette-bg-primary-selected",
+        "value": "#f7f7f7"
+      },
+      {
+        "name": "--palette-bg-primary-error",
+        "value": "#fff5f3"
+      },
+      {
+        "name": "--palette-bg-primary-core",
+        "value": "#ff385c"
+      },
+      {
+        "name": "--palette-bg-primary-luxe",
+        "value": "#222222"
+      },
+      {
+        "name": "--palette-bg-primary-plus",
+        "value": "#92174d"
+      },
+      {
+        "name": "--palette-bg-primary-inverse",
+        "value": "#222222"
+      },
+      {
+        "name": "--palette-bg-primary-inverse-hover",
+        "value": "#3f3f3f"
+      },
+      {
+        "name": "--palette-bg-primary-inverse-disabled",
+        "value": "#dddddd"
+      },
+      {
+        "name": "--palette-bg-primary-inverse-error",
+        "value": "#c13515"
+      },
+      {
+        "name": "--palette-bg-primary-inverse-error-hover",
+        "value": "#a3150f"
+      },
+      {
+        "name": "--palette-bg-secondary",
+        "value": "#f7f7f7"
+      },
+      {
+        "name": "--palette-bg-tertiary-legacy",
+        "value": "#8c8c8c"
+      },
+      {
+        "name": "--palette-bg-tertiary",
+        "value": "#ebebeb"
+      },
+      {
+        "name": "--palette-bg-tertiary-hover",
+        "value": "#6c6c6c"
+      },
+      {
+        "name": "--palette-bg-tertiary-disabled",
+        "value": "#ebebeb"
+      },
+      {
+        "name": "--palette-bg-fill-disabled",
+        "value": "#f4f2ec"
+      },
+      {
+        "name": "--palette-bg-tertiary-core",
+        "value": "#da1249"
+      },
+      {
+        "name": "--palette-bg-quaternary",
+        "value": "#f2f2f2"
+      },
+      {
+        "name": "--palette-bg-quaternary-hover",
+        "value": "#ebebeb"
+      },
+      {
+        "name": "--palette-bg-loading",
+        "value": "#ebebeb"
+      },
+      {
+        "name": "--palette-bg-surface-elevated",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--palette-bg-interactive",
+        "value": "#f2f2f2"
+      },
+      {
+        "name": "--palette-bg-brand-secondary",
+        "value": "#fbeff8"
+      },
+      {
+        "name": "--palette-bg-invalid-filled-hover",
+        "value": "#a3150f"
+      },
+      {
+        "name": "--palette-bg-primary-invalid",
+        "value": "#fff5f3"
+      },
+      {
+        "name": "--palette-bg-invalid-filled",
+        "value": "#d7251c"
+      },
+      {
+        "name": "--palette-bg-primary-inverse-invalid-hover",
+        "value": "#772320"
+      },
+      {
+        "name": "--palette-bg-tertiary-selected",
+        "value": "#3f3f3f"
+      },
+      {
+        "name": "--palette-bg-success",
+        "value": "#e6f6e9"
+      },
+      {
+        "name": "--palette-bg-input-disabled",
+        "value": "#f2f2f2"
+      },
+      {
+        "name": "--palette-bg-quaternary-selected",
+        "value": "#ebebeb"
+      },
+      {
+        "name": "--palette-bg-invalid-tint-secondary",
+        "value": "#ffe6e2"
+      },
+      {
+        "name": "--palette-bg-success-secondary",
+        "value": "#dcf1e1"
+      },
+      {
+        "name": "--palette-bg-primary-inverse-selected",
+        "value": "#000000"
+      },
+      {
+        "name": "--palette-bg-primary-inverse-screens",
+        "value": "#000000"
+      },
+      {
+        "name": "--palette-bg-beige-primary",
+        "value": "#232221"
+      },
+      {
+        "name": "--palette-bg-beige-secondary",
+        "value": "#dfdcd6"
+      },
+      {
+        "name": "--palette-bg-beige-disabled",
+        "value": "#f4f2ec"
+      },
+      {
+        "name": "--palette-bg-beige-secondary-hover",
+        "value": "#c1c1c1"
+      },
+      {
+        "name": "--palette-bg-link",
+        "value": "#0d4daa"
+      },
+      {
+        "name": "--palette-bg-cursor",
+        "value": "#000000"
+      },
+      {
+        "name": "--palette-bg-scrollbar-handle",
+        "value": "#8c8c8c"
+      },
+      {
+        "name": "--palette-bg-scrollbar-handle-active",
+        "value": "#6c6c6c"
+      },
+      {
+        "name": "--palette-bg-placeholder",
+        "value": "#f0f8ff"
+      },
+      {
+        "name": "--palette-bg-progress-active",
+        "value": "#222222"
+      },
+      {
+        "name": "--palette-bg-progress-inactive",
+        "value": "#dddddd"
+      },
+      {
+        "name": "--palette-bg-slider-track-inactive",
+        "value": "#c1c1c1"
+      },
+      {
+        "name": "--palette-bg-slider-track-active",
+        "value": "#222222"
+      },
+      {
+        "name": "--palette-bg-slider-track-disabled",
+        "value": "#dddddd"
+      },
+      {
+        "name": "--palette-bg-primary-invalid-hover",
+        "value": "#ffefec"
+      },
+      {
+        "name": "--palette-bg-default",
+        "value": "#8c8c8c"
+      },
+      {
+        "name": "--palette-bg-discount",
+        "value": "#e6f6e9"
+      },
+      {
+        "name": "--palette-bg-default-disabled",
+        "value": "#8c8c8c"
+      },
+      {
+        "name": "--palette-bg-ai-badge",
+        "value": "#fbfbfb"
+      },
+      {
+        "name": "--palette-bg-beige-primary-hover",
+        "value": "#413f3d"
+      },
+      {
+        "name": "--palette-bg-beige-primary-pressed",
+        "value": "#413f3d"
+      },
+      {
+        "name": "--palette-bg-beige-secondary-pressed",
+        "value": "#c5c1bb"
+      },
+      {
+        "name": "--palette-bg-beige-secondary-loading",
+        "value": "#dfdcd6"
+      },
+      {
+        "name": "--palette-bg-quaternary-pressed",
+        "value": "#ebebeb"
+      },
+      {
+        "name": "--palette-bg-search-explore",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--palette-bg-surface-beige",
+        "value": "#f4f2ec"
+      },
+      {
+        "name": "--palette-bg-primary-inverse-invalid",
+        "value": "#d7251c"
+      },
+      {
+        "name": "--palette-bg-divider",
+        "value": "#ebebeb"
+      },
+      {
+        "name": "--palette-bg-stepper-disabled",
+        "value": "#f2f2f2"
+      },
+      {
+        "name": "--palette-bg-interactive-selected",
+        "value": "#222222"
+      },
+      {
+        "name": "--palette-bg-quaternary-disabled",
+        "value": "#f7f7f7"
+      },
+      {
+        "name": "--palette-bg-on-banner-action",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--palette-bg-dataviz-progress-green",
+        "value": "#dcf1e1"
+      },
+      {
+        "name": "--palette-bg-dataviz-progress-red",
+        "value": "#ffe6e2"
+      },
+      {
+        "name": "--palette-bg-chart-brand",
+        "value": "#fae6f5"
+      },
+      {
+        "name": "--palette-bg-handle",
+        "value": "#8c8c8c"
+      },
+      {
+        "name": "--palette-bg-input",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--palette-bg-secondary-disabled",
+        "value": "#f7f7f7"
+      },
+      {
+        "name": "--palette-bg-slider-handle-primary",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--palette-bg-handle-home-indicator",
+        "value": "#000000"
+      },
+      {
+        "name": "--palette-bg-tooltip-button",
+        "value": "#222222"
+      },
+      {
+        "name": "--palette-bg-handle-hover",
+        "value": "#222222"
+      },
+      {
+        "name": "--palette-bg-avatar-scheme-blue",
+        "value": "#ddedfe"
+      },
+      {
+        "name": "--palette-bg-avatar-scheme-green",
+        "value": "#dcf1e1"
+      },
+      {
+        "name": "--palette-bg-avatar-scheme-magenta",
+        "value": "#fae6f5"
+      },
+      {
+        "name": "--palette-bg-avatar-scheme-orange",
+        "value": "#fde8d4"
+      },
+      {
+        "name": "--palette-bg-avatar-scheme-purple",
+        "value": "#ece9fe"
+      },
+      {
+        "name": "--palette-bg-avatar-scheme-rausch",
+        "value": "#fee5e7"
+      },
+      {
+        "name": "--palette-bg-pagination-on-media",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--palette-text-primary",
+        "value": "#222222"
+      },
+      {
+        "name": "--palette-text-primary-disabled",
+        "value": "#c1c1c1"
+      },
+      {
+        "name": "--palette-text-primary-hover",
+        "value": "#000000"
+      },
+      {
+        "name": "--palette-text-primary-error",
+        "value": "#c13515"
+      },
+      {
+        "name": "--palette-text-primary-error-hover",
+        "value": "#a3150f"
+      },
+      {
+        "name": "--palette-text-primary-inverse",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--palette-text-secondary",
+        "value": "#6c6c6c"
+      },
+      {
+        "name": "--palette-text-secondary-disabled",
+        "value": "#dddddd"
+      },
+      {
+        "name": "--palette-text-fill-disabled",
+        "value": "#c1c1c1"
+      },
+      {
+        "name": "--palette-text-secondary-error",
+        "value": "#c13515"
+      },
+      {
+        "name": "--palette-text-secondary-error-hover",
+        "value": "#a3150f"
+      },
+      {
+        "name": "--palette-text-legal",
+        "value": "#0d4daa"
+      },
+      {
+        "name": "--palette-text-link-disabled",
+        "value": "#c1c1c1"
+      }
+    ]
+  },
+  "typography": {
+    "fonts": [
+      {
+        "family": "Airbnb Cereal VF",
+        "role": "heading",
+        "weights": [
+          400,
+          500
+        ],
+        "fallbacks": [
+          "Circular",
+          "-apple-system",
+          "system-ui",
+          "Roboto"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://a0.muscache.com/airbnb/static/airbnb-dls-web/build/fonts/cereal-variable/AirbnbCerealVF_W_Wght.8816d9e5c3b6a860636193e36b6ac4e4.woff2"
+        },
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "computed-style",
+            "selector": "a.atm_npmupv_14b5rvc_10saat9.atm_4s4swg_18xq13z_10saat9 > span.atm_9s_1bgihbq.dir > div.atm_9s_11p5wf0.atm_h_1h6ojuz > h2.atm_h3_idpfg4.atm_gq_idpfg4",
+            "detail": "font-family: \"Airbnb Cereal VF\", Circular, -apple-system, \"system-ui\", Roboto, \"Helvetica Neue\", sans-serif"
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "computed-style",
+            "selector": "div.atm_26_1qgma6g.atm_15z7bj2_1qgma6g > div.atm_lb_fyhuej.ceute8g > div > h2.hifxi0b.atm_c8_21sjza",
+            "detail": "font-family: \"Airbnb Cereal VF\", Circular, -apple-system, \"system-ui\", Roboto, \"Helvetica Neue\", sans-serif"
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "computed-style",
+            "selector": "div.catz2vx.atm_gw_1wugsn5 > div.atm_vy_1osqo2v.atm_9s_11p5wf0 > section.atm_67_a8wdgf.atm_lb_1tcgj5g > h3.trsc28b.atm_gi_idpfg4",
+            "detail": "font-family: \"Airbnb Cereal VF\", Circular, -apple-system, \"system-ui\", Roboto, \"Helvetica Neue\", sans-serif"
+          }
+        ]
+      },
+      {
+        "family": "Airbnb Cereal VF",
+        "role": "body",
+        "weights": [
+          400,
+          500,
+          600,
+          700
+        ],
+        "fallbacks": [
+          "Circular",
+          "-apple-system",
+          "system-ui",
+          "Roboto"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://a0.muscache.com/airbnb/static/airbnb-dls-web/build/fonts/cereal-variable/AirbnbCerealVF_W_Wght.8816d9e5c3b6a860636193e36b6ac4e4.woff2"
+        },
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "computed-style",
+            "selector": "a#search-block-tab-ALL",
+            "detail": "font-family: \"Airbnb Cereal VF\", Circular, -apple-system, \"system-ui\", Roboto, \"Helvetica Neue\", sans-serif"
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "computed-style",
+            "selector": "a#search-block-tab-STAYS",
+            "detail": "font-family: \"Airbnb Cereal VF\", Circular, -apple-system, \"system-ui\", Roboto, \"Helvetica Neue\", sans-serif"
+          },
+          {
+            "source": "https://www.airbnb.co.in/?locale=en",
+            "method": "computed-style",
+            "selector": "a#search-block-tab-EXPERIENCES",
+            "detail": "font-family: \"Airbnb Cereal VF\", Circular, -apple-system, \"system-ui\", Roboto, \"Helvetica Neue\", sans-serif"
+          }
+        ]
+      }
+    ],
+    "scale": [
+      {
+        "px": 22,
+        "role": "body",
+        "sample": "ow you’ll see one price for your trip, all fees included."
+      },
+      {
+        "px": 14,
+        "role": "h2",
+        "sample": "Guest favourite homes in Hyderabad"
+      },
+      {
+        "px": 12,
+        "role": "small"
+      }
+    ],
+    "lineHeight": 1.18,
+    "letterSpacing": {
+      "heading": "normal",
+      "body": "-0.44px"
+    },
+    "textTransform": {
+      "heading": "none",
+      "button": "none"
+    }
+  },
+  "logo": {
+    "primary": {
+      "kind": "wordmark",
+      "url": null,
+      "format": "svg",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"102\" height=\"32\" viewBox=\"0 0 3490 1080\" style=\"display:block\"><path d=\"M1494.71 456.953C1458.28 412.178 1408.46 389.892 1349.68 389.892C1233.51 389.892 1146.18 481.906 1146.18 605.892C1146.18 729.877 1233.51 821.892 1349.68 821.892C1408.46 821.892 1458.28 799.605 1494.71 754.83L1500.95 810.195H1589.84V401.588H1500.95L1494.71 456.953ZM1369.18 736.895C1295.33 736.895 1242.08 683.41 1242.08 605.892C1242.08 528.373 1295.33 474.888 1369.18 474.888C1443.02 474.888 1495.49 529.153 1495.49 605.892C1495.49 682.63 1443.8 736.895 1369.18 736.895ZM1656.11 810.195H1750.46V401.588H1656.11V810.195ZM948.912 666.715C875.618 506.859 795.308 344.664 713.438 184.809C698.623 155.177 670.554 98.2527 645.603 67.8412C609.736 24.1733 556.715 0.779785 502.915 0.779785C449.115 0.779785 396.094 24.1733 360.227 67.8412C335.277 98.2527 307.207 155.177 292.392 184.809C210.522 344.664 130.212 506.859 56.9187 666.715C47.5621 687.769 24.9504 737.675 16.3736 760.289C6.2373 787.581 0.779297 817.213 0.779297 846.845C0.779297 975.509 101.362 1079.22 235.473 1079.22C346.193 1079.22 434.3 1008.26 502.915 934.18C571.53 1008.26 659.638 1079.22 770.357 1079.22C904.468 1079.22 1005.83 975.509 1005.83 846.845C1005.83 817.213 999.593 787.581 989.457 760.289C980.88 737.675 958.268 687.769 948.912 666.715ZM502.915 810.195C447.555 738.455 396.094 649.56 396.094 577.819C396.094 506.079 446.776 470.209 502.915 470.209C559.055 470.209 610.516 508.419 610.516 577.819C610.516 647.22 558.275 738.455 502.915 810.195ZM770.357 998.902C688.362 998.902 618.032 941.557 555.741 872.656C619.966 792.541 690.826 679.121 690.826 577.819C690.826 458.513 598.04 389.892 502.915 389.892C407.79 389.892 315.784 458.513 315.784 577.819C315.784 679.098 386.145 792.478 450.144 872.593C387.845 941.526 317.491 998.902 235.473 998.902C146.586 998.902 81.0898 931.061 81.0898 846.845C81.0898 826.57 84.2087 807.856 91.2261 788.361C98.2436 770.426 120.855 720.52 130.212 701.025C203.505 541.17 282.256 380.534 364.126 220.679C378.941 191.047 403.891 141.921 422.605 119.307C442.877 94.3538 470.947 81.0975 502.915 81.0975C534.883 81.0975 562.953 94.3538 583.226 119.307C601.939 141.921 626.89 191.047 641.704 220.679C723.574 380.534 802.325 541.17 875.618 701.025C884.975 720.52 907.587 770.426 914.604 788.361C921.622 807.856 925.52 826.57 925.52 846.845C925.52 931.061 859.244 998.902 770.357 998.902ZM3285.71 389.892C3226.91 389.892 3175.97 413.098 3139.91 456.953V226.917H3045.56V810.195H3134.45L3140.69 754.83C3177.12 799.605 3226.94 821.892 3285.71 821.892C3401.89 821.892 3489.22 729.877 3489.22 605.892C3489.22 481.906 3401.89 389.892 3285.71 389.892ZM3266.22 736.895C3191.6 736.895 3139.91 682.63 3139.91 605.892C3139.91 529.153 3191.6 474.888 3266.22 474.888C3340.85 474.888 3393.32 528.373 3393.32 605.892C3393.32 683.41 3340.07 736.895 3266.22 736.895ZM2827.24 389.892C2766.15 389.892 2723.56 418.182 2699.37 456.953L2693.13 401.588H2604.24V810.195H2698.59V573.921C2698.59 516.217 2741.47 474.888 2800.73 474.888C2856.87 474.888 2888.84 513.097 2888.84 578.599V810.195H2983.19V566.903C2983.19 457.733 2923.15 389.892 2827.24 389.892ZM1911.86 460.072L1905.62 401.588H1816.73V810.195H1911.08V604.332C1911.08 532.592 1954.74 486.585 2027.26 486.585C2042.85 486.585 2058.44 488.144 2070.92 492.043V401.588C2059.22 396.91 2044.41 395.35 2028.04 395.35C1978.58 395.35 1936.66 421.177 1911.86 460.072ZM2353.96 389.892C2295.15 389.892 2244.21 413.098 2208.15 456.953V226.917H2113.8V810.195H2202.69L2208.93 754.83C2245.36 799.605 2295.18 821.892 2353.96 821.892C2470.13 821.892 2557.46 729.877 2557.46 605.892C2557.46 481.906 2470.13 389.892 2353.96 389.892ZM2334.46 736.895C2259.84 736.895 2208.15 682.63 2208.15 605.892C2208.15 529.153 2259.84 474.888 2334.46 474.888C2409.09 474.888 2461.56 528.373 2461.56 605.892C2461.56 683.41 2408.31 736.895 2334.46 736.895ZM1703.28 226.917C1669.48 226.917 1642.08 254.326 1642.08 288.13C1642.08 321.934 1669.48 349.343 1703.28 349.343C1737.09 349.343 1764.49 321.934 1764.49 288.13C1764.49 254.326 1737.09 226.917 1703.28 226.917Z\" fill=\"#ff385c\"></path></svg>",
+      "width": 102,
+      "height": 32,
+      "variant": "light",
+      "confidence": 0.91,
+      "evidence": [
+        {
+          "source": "https://www.airbnb.co.in/?locale=en",
+          "method": "html",
+          "selector": "div.atm_1wn1q82_1dgapyx.atm_wq_kb7nvz > a.atm_kd_glywfm.atm_h_1h6ojuz > div.atm_9s_glywfm.dir > svg",
+          "detail": "Chosen because it links to the homepage, sits in the header, is 32px from the top"
+        }
+      ]
+    },
+    "variants": [],
+    "favicon": {
+      "kind": "favicon",
+      "url": "https://a0.muscache.com/im/pictures/AirbnbPlatformAssets/AirbnbPlatformAssets-Favicons/original/d1fcc0b3-865f-485a-b28b-43ca0bf7c891.png?im_w=240",
+      "format": "png",
+      "width": 192,
+      "height": 192,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://www.airbnb.co.in/?locale=en",
+          "method": "meta-tag",
+          "detail": "<link rel=\"icon\">"
+        }
+      ]
+    },
+    "appleTouchIcon": {
+      "kind": "apple-touch-icon",
+      "url": "https://a0.muscache.com/airbnb/static/icons/apple-touch-icon-180x180-bcbe0e3960cd084eb8eaf1353cf3c730.png",
+      "format": "png",
+      "width": 180,
+      "height": 180,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://www.airbnb.co.in/?locale=en",
+          "method": "meta-tag",
+          "detail": "<link rel=\"apple-touch-icon\">"
+        }
+      ]
+    },
+    "ogImage": {
+      "kind": "og-image",
+      "url": "https://a0.muscache.com/im/pictures/fe7217ff-0b24-438d-880d-b94722c75bf5.jpg?im_w=1200",
+      "format": "jpg",
+      "width": null,
+      "height": null,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://www.airbnb.co.in/?locale=en",
+          "method": "meta-tag",
+          "detail": "og:image meta"
+        }
+      ]
+    }
+  },
+  "voice": {
+    "source": "heuristic",
+    "summary": null,
+    "traits": [],
+    "do": [],
+    "dont": [],
+    "vocabulary": {
+      "prefer": [],
+      "avoid": []
+    },
+    "sentenceStyle": {
+      "avgWords": 0,
+      "person": "third",
+      "readingGrade": 0,
+      "headlineCase": "sentence",
+      "notes": null
+    },
+    "examples": [],
+    "rewrite": null,
+    "confidence": 0.25
+  },
+  "visual": {
+    "source": "heuristic",
+    "imagery": null,
+    "density": "dense",
+    "cornerRadius": {
+      "px": 8,
+      "style": "pill"
+    },
+    "shadows": "subtle",
+    "gradients": false,
+    "iconography": null,
+    "motifs": [],
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "source": "https://www.airbnb.co.in/?locale=en",
+        "method": "computed-style",
+        "selector": "div.atm_mk_h2mmj6.dir > div.atm_l1_1wugsn5.atm_mk_h2mmj6 > div.atm_9s_1txwivl.atm_vv_1q9ccgz > button.atm_bx_nm7nsd.atm_c8_1h3mmnw",
+        "detail": "border-radius: 8px"
+      },
+      {
+        "source": "https://www.airbnb.co.in/?locale=en",
+        "method": "computed-style",
+        "selector": "div.atm_9s_11p5wf0.atm_dy_1d5hmr4 > div.atm_9s_11p5wf0.atm_d2_pute4x > div.tsdpl5w.atm_fg_1y6m0gg > div.atm_2a_usvi9m.atm_5j_1ah56o2",
+        "detail": "box-shadow: color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.04) 0px 2px 6px 0"
+      }
+    ]
+  },
+  "meta": {
+    "generator": "brandkit@0.1.0",
+    "fetcher": "playwright",
+    "durationMs": 20,
+    "partial": false,
+    "skipped": [
+      {
+        "section": "voice",
+        "reason": "not enough copy on the site"
+      },
+      {
+        "section": "visual",
+        "reason": "no screenshot (fetcher does not render pages)"
+      }
+    ],
+    "warnings": [],
+    "cost": {
+      "usd": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "modelCalls": 0,
+      "cached": false
+    },
+    "model": "claude-opus-5-5"
+  }
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Supabase Assistant | Supabase</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Code+Pro:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#121212;color:#ededed;font-family:Inter,system-ui,sans-serif;height:900px;overflow:hidden}
+nav{height:64px;display:flex;align-items:center;padding:0 64px;border-bottom:1px solid #242424}
+.logo{display:flex;align-items:center;gap:8px;font-weight:600;font-size:19px}
+.links{display:flex;gap:28px;margin-left:44px;font-size:14px;color:#a0a0a0}
+.right{margin-left:auto;display:flex;gap:10px;align-items:center}
+.btn{font-size:13px;padding:7px 12px;border-radius:6px;border:1px solid #2e2e2e;background:#1c1c1c;color:#ededed}
+.pri{background:#006239;border-color:#3ecf8e80}
+.hero{text-align:center;padding-top:72px;position:relative}
+.glow{position:absolute;left:50%;top:-80px;width:900px;height:500px;transform:translateX(-50%);background:radial-gradient(ellipse,#3ecf8e22,transparent 65%)}
+.pill{display:inline-flex;gap:8px;align-items:center;font-size:13px;color:#a0a0a0;border:1px solid #2e2e2e;border-radius:999px;padding:5px 14px 5px 6px;background:#181818;position:relative}
+.pill b{background:#3ecf8e1f;color:#3ecf8e;font-weight:500;border-radius:999px;padding:2px 8px;font-size:12px}
+h1{font-size:72px;line-height:1.05;font-weight:500;letter-spacing:-2px;margin-top:26px;position:relative}
+h1 span{color:#3ecf8e}
+p.sub{color:#a0a0a0;font-size:19px;max-width:620px;margin:22px auto 0;line-height:1.55;position:relative}
+.ctas{margin-top:32px;display:flex;gap:12px;justify-content:center;position:relative}
+.ctas .btn{font-size:15px;padding:10px 20px}
+.win{width:860px;margin:52px auto 0;background:#171717;border:1px solid #2e2e2e;border-radius:10px;text-align:left;overflow:hidden;position:relative;box-shadow:0 30px 80px #000a}
+.bar{height:38px;border-bottom:1px solid #2e2e2e;display:flex;align-items:center;padding:0 14px;gap:8px;font-size:12px;color:#8f8f8f}
+.dot{width:10px;height:10px;border-radius:50%;background:#2e2e2e}
+.body{padding:20px 24px;font-size:14px;display:grid;gap:14px}
+.u{justify-self:end;background:#232323;border:1px solid #2e2e2e;padding:9px 14px;border-radius:8px}
+.a{display:flex;gap:12px;color:#c8c8c8;line-height:1.5}
+.av{width:26px;height:26px;border-radius:6px;background:#3ecf8e1f;border:1px solid #3ecf8e60;display:grid;place-items:center;flex:none}
+code{display:block;font-family:"Source Code Pro",monospace;font-size:13px;background:#121212;border:1px solid #2e2e2e;border-radius:6px;padding:12px 14px;margin-top:8px;color:#ededed}
+.k{color:#3ecf8e}.s{color:#ffb86c}
+</style>
+</head>
+<body>
+<nav>
+<div class="logo"><svg width="22" height="23" viewBox="0 0 109 113"><path d="M63.7 110.3c-2.9 3.6-8.6 1.6-8.7-3L54 40h45.3c8.2 0 12.8 9.5 7.7 15.9z" fill="#249361"/><path d="M45.3 2.1c2.9-3.6 8.6-1.6 8.7 3l.4 67.2H9.8c-8.2 0-12.8-9.5-7.7-15.9z" fill="#3ECF8E"/></svg>supabase</div>
+<div class="links"><span>Product</span><span>Developers</span><span>Solutions</span><span>Pricing</span><span>Docs</span><span>Blog</span></div>
+<div class="right"><span class="btn">Sign in</span><span class="btn pri">Start your project</span></div>
+</nav>
+<section class="hero">
+<div class="glow"></div>
+<span class="pill"><b>New</b> Supabase Assistant is now available in every project →</span>
+<h1>Ask your database.<br><span>Then ship it.</span></h1>
+<p class="sub">Supabase Assistant is an AI built into your dashboard. It knows your schema, writes SQL and RLS policies, debugs Edge Functions, and runs the work for you, with your approval.</p>
+<div class="ctas"><span class="btn pri">Try Supabase Assistant</span><span class="btn">Read the announcement</span></div>
+<div class="win">
+<div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>&nbsp; Supabase Assistant · acme-prod</div>
+<div class="body">
+<div class="u">Only let users read their own todos, and add an index on user_id.</div>
+<div class="a"><div class="av"><svg width="12" height="12" viewBox="0 0 109 113"><path d="M45.3 2.1c2.9-3.6 8.6-1.6 8.7 3l.4 67.2H9.8c-8.2 0-12.8-9.5-7.7-15.9z" fill="#3ECF8E"/></svg></div>
+<div>Done. I've drafted an RLS policy and an index for <span class="k">public.todos</span>. Review and run:
+<code><span class="k">alter table</span> todos <span class="k">enable row level security</span>;<br><span class="k">create policy</span> <span class="s">"Own todos"</span> <span class="k">on</span> todos <span class="k">for select using</span> (auth.uid() = user_id);<br><span class="k">create index on</span> todos (user_id);</code></div></div>
+</div>
+</div>
+</section>
+</body>
+</html>

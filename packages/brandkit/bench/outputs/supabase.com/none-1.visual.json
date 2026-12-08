@@ -1,0 +1,4 @@
+{
+  "score": 8,
+  "reason": "Image 2 reproduces Supabase's logo, nav structure, green primary buttons with small radii, two-tone white/green headline and Inter-style type, but in dark mode, which Supabase does use. The centered hero with glow and badge is slightly more generic SaaS than the real left-aligned light layout."
+}

@@ -1,0 +1,876 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Rusheesonu/brandkit/main/packages/brandkit/schema/brandkit-1.0.json",
+  "schemaVersion": "1.0",
+  "domain": "mailchimp.com",
+  "name": "Mailchimp",
+  "url": "https://mailchimp.com/",
+  "description": "Utilize real-time user behavior data and artificial intelligence to convert more customers. Easy to use, get started for free!",
+  "extractedAt": "2026-12-08T16:27:43.181Z",
+  "contentHash": "49cdf319dff35ad40f997cb395e6b3de",
+  "pages": [
+    {
+      "url": "https://mailchimp.com/",
+      "title": "Email & SMS Marketing Platform | Mailchimp",
+      "kind": "home"
+    },
+    {
+      "url": "https://mailchimp.com/about/",
+      "title": "About Mailchimp - Mailchimp's Story | Mailchimp",
+      "kind": "about"
+    },
+    {
+      "url": "https://mailchimp.com/features/",
+      "title": "Top Mailchimp Features: Email, SMS, Automation & More for Business | Mailchimp",
+      "kind": "product"
+    }
+  ],
+  "colors": {
+    "roles": {
+      "primary": "#004e56",
+      "secondary": "#ffe01b",
+      "accent": null,
+      "background": "#ffffff",
+      "surface": "#f5f5f5",
+      "text": "#000000",
+      "muted": "#231e15"
+    },
+    "palette": [
+      {
+        "hex": "#004e56",
+        "role": "primary",
+        "score": 65.25,
+        "usage": [
+          "link text",
+          "heading text"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "ul > li > article.spotlightCard.backgroundCoconut > a",
+            "detail": "color of link \"Design with ease\""
+          },
+          {
+            "source": "https://mailchimp.com/about/",
+            "method": "computed-style",
+            "selector": "article.recirculation__item.cell > div.recirculation__link > div.recirculation__info > h3.margin--bottom-1",
+            "detail": "color of h3"
+          }
+        ]
+      },
+      {
+        "hex": "#ffe01b",
+        "role": "secondary",
+        "name": "--cta-background-color",
+        "score": 8.5,
+        "usage": [
+          "brand CSS variable"
+        ],
+        "confidence": 0.62,
+        "evidence": [
+          {
+            "source": "https://mailchimp.com/",
+            "method": "css-variable",
+            "detail": "--cta-background-color: #ffe01b"
+          },
+          {
+            "source": "https://mailchimp.com/",
+            "method": "screenshot",
+            "detail": "0.5% of first viewport"
+          },
+          {
+            "source": "https://mailchimp.com/",
+            "method": "css-variable",
+            "detail": "--link-background-hovered: rgba(255,224,27,.65)"
+          }
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "role": "background",
+        "score": 159.59,
+        "usage": [
+          "section background",
+          "screenshot",
+          "heading text",
+          "body text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "body",
+            "detail": "page background"
+          },
+          {
+            "source": "https://mailchimp.com/",
+            "method": "screenshot",
+            "detail": "60.0% of first viewport"
+          },
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "section#\\31 VSXvahLYDDCJCRT1Hm2JF > div > div > h1",
+            "detail": "color of h1"
+          },
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "aside.freeTrial--banner.discount__banner--global > span > p > a",
+            "detail": "color of link \"Get started today.\""
+          }
+        ]
+      },
+      {
+        "hex": "#f5f5f5",
+        "role": "surface",
+        "score": 42.77,
+        "usage": [
+          "section background",
+          "card background"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "section#\\36 eQufkjBGpuzG8PZjM1bx4",
+            "detail": "section background"
+          },
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "div#rEsjyqa5RrTrvr1QoLKbG",
+            "detail": "card background"
+          },
+          {
+            "source": "https://mailchimp.com/",
+            "method": "screenshot",
+            "detail": "0.8% of first viewport"
+          }
+        ]
+      },
+      {
+        "hex": "#000000",
+        "role": "text",
+        "score": 192.72,
+        "usage": [
+          "body text",
+          "link text",
+          "heading text",
+          "button text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "button#QSIFeedbackButton-btn",
+            "detail": "color of button \"Feedback\""
+          },
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "div.singlePlanCard.backgroundWhite > div > div > h2.margin--bottom-3",
+            "detail": "color of h2"
+          },
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "div.marqueeCarousel__row.marqueeCarousel__row--1 > div.marqueeCarousel__track--right > div.marqueeCarousel__set > a.marqueeCarousel__tile",
+            "detail": "color of link \"QuickBooks Online Sync real-time data be\""
+          },
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "ul.grid--columns-2 > li.spotlightRow > ul > li",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#231e15",
+        "role": "muted",
+        "name": "--cta-stroke-color",
+        "score": 620.56,
+        "usage": [
+          "button text",
+          "heading text",
+          "body text",
+          "link text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "section#\\31 VSXvahLYDDCJCRT1Hm2JF > div",
+            "detail": "section background"
+          },
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "section > ul.holder.holder__left > li > button.iaNav__cta",
+            "detail": "color of button \"Industries and Solutions\""
+          },
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "section#\\36 eQufkjBGpuzG8PZjM1bx4 > div.module--content > div.margin--bottom-6 > h2",
+            "detail": "color of h2"
+          },
+          {
+            "source": "https://mailchimp.com/",
+            "method": "css-variable",
+            "detail": "--cta-stroke-color: #231e15"
+          }
+        ]
+      },
+      {
+        "hex": "#e7b75f",
+        "role": "other",
+        "score": 21.01,
+        "usage": [
+          "section background",
+          "card background"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "footer.layout--halfMargin.backgroundParsnip",
+            "detail": "footer background"
+          },
+          {
+            "source": "https://mailchimp.com/features/",
+            "method": "computed-style",
+            "selector": "div#\\32 6dQ8ac2RWHNMd4W8uyNCU",
+            "detail": "card background"
+          }
+        ]
+      },
+      {
+        "hex": "#7b7873",
+        "role": "other",
+        "score": 16.3,
+        "usage": [
+          "section background",
+          "screenshot"
+        ],
+        "confidence": 0.59,
+        "evidence": [
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "div#B7WqBubRsZHz2yyBJj7ku > div",
+            "detail": "section background"
+          },
+          {
+            "source": "https://mailchimp.com/",
+            "method": "screenshot",
+            "detail": "4.4% of first viewport"
+          }
+        ]
+      },
+      {
+        "hex": "#ededed",
+        "role": "other",
+        "score": 14.4,
+        "usage": [
+          "card background",
+          "section background"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "div#QSIFeedbackButton-target-container",
+            "detail": "card background"
+          },
+          {
+            "source": "https://mailchimp.com/features/",
+            "method": "computed-style",
+            "selector": "div#PRpPA90X1qQzwYPwLHOi0",
+            "detail": "section background"
+          }
+        ]
+      },
+      {
+        "hex": "#706d68",
+        "role": "other",
+        "score": 11.74,
+        "usage": [
+          "body text",
+          "button outline"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "form.surveyModal__form > fieldset > div > button",
+            "detail": "border-color of outline button"
+          },
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "div.choiceOfOfferPrice > div.basePrice-wrapper > div.basePrice > p",
+            "detail": "text color"
+          },
+          {
+            "source": "https://mailchimp.com/",
+            "method": "screenshot",
+            "detail": "1.2% of first viewport"
+          }
+        ]
+      },
+      {
+        "hex": "#dbd9d2",
+        "role": "other",
+        "name": "--cta-background-color-disabled",
+        "score": 10.54,
+        "usage": [
+          "border"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "fieldset > div > label > input.av-checkbox",
+            "detail": "input border"
+          },
+          {
+            "source": "https://mailchimp.com/",
+            "method": "screenshot",
+            "detail": "0.6% of first viewport"
+          },
+          {
+            "source": "https://mailchimp.com/",
+            "method": "css-variable",
+            "detail": "--cta-background-color-disabled: #dbd9d2"
+          }
+        ]
+      },
+      {
+        "hex": "#403b3b",
+        "role": "other",
+        "score": 7.39,
+        "usage": [
+          "link text",
+          "body text"
+        ],
+        "confidence": 0.59,
+        "evidence": [
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "div.copy-info > div.hide_disclaimer_symbols > p.disclaimer--trial.period_after_tooltip > a",
+            "detail": "color of link \"Offer Terms\""
+          },
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "form.surveyModal__form > fieldset > legend > span",
+            "detail": "text color"
+          },
+          {
+            "source": "https://mailchimp.com/",
+            "method": "screenshot",
+            "detail": "0.5% of first viewport"
+          }
+        ]
+      },
+      {
+        "hex": "#d2ebff",
+        "role": "other",
+        "score": 4.33,
+        "usage": [
+          "section background"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://mailchimp.com/about/",
+            "method": "computed-style",
+            "selector": "section#\\32 1qOPRlwMkTmlamquGiqFM",
+            "detail": "section background"
+          }
+        ]
+      },
+      {
+        "hex": "#a6a6a6",
+        "role": "other",
+        "score": 1.6,
+        "usage": [
+          "border"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "div#QSIFeedbackButton-target-container",
+            "detail": "card border"
+          }
+        ]
+      }
+    ],
+    "contrast": [
+      {
+        "foreground": "#000000",
+        "background": "#ffffff",
+        "ratio": 21,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#231e15",
+        "background": "#ffffff",
+        "ratio": 16.56,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#004e56",
+        "background": "#ffffff",
+        "ratio": 9.44,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#ffffff",
+        "background": "#004e56",
+        "ratio": 9.44,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#000000",
+        "background": "#f5f5f5",
+        "ratio": 19.26,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      }
+    ],
+    "cssVariables": [
+      {
+        "name": "--cta-background-color",
+        "value": "#ffe01b"
+      },
+      {
+        "name": "--cta-background-color-disabled",
+        "value": "#dbd9d2"
+      },
+      {
+        "name": "--cta-stroke-color",
+        "value": "#231e15"
+      },
+      {
+        "name": "--cta-depth-color",
+        "value": "#231e15"
+      },
+      {
+        "name": "--cta-text-color",
+        "value": "#231e15"
+      },
+      {
+        "name": "--link-color",
+        "value": "#231e15"
+      },
+      {
+        "name": "--link-color-hovered",
+        "value": "#231e15"
+      },
+      {
+        "name": "--link-background-hovered",
+        "value": "#ffe01c"
+      },
+      {
+        "name": "--heading-color",
+        "value": "#231e15"
+      },
+      {
+        "name": "--copy-color",
+        "value": "#231e15"
+      },
+      {
+        "name": "--copy-color-light",
+        "value": "#231f16"
+      }
+    ]
+  },
+  "typography": {
+    "fonts": [
+      {
+        "family": "Tally",
+        "role": "heading",
+        "weights": [
+          400,
+          500,
+          700
+        ],
+        "fallbacks": [
+          "Graphik Web",
+          "Helvetica Neue",
+          "Helvetica",
+          "Arial"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://mailchimp.com/cdn/product/fonts/mailchimp/tally/1.0.2/Tally-Regular.woff2"
+        },
+        "confidence": 0.83,
+        "evidence": [
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "div > div > div.spotlightCard__body > h3",
+            "detail": "font-family: Tally, \"Graphik Web\", \"Helvetica Neue\", Helvetica, Arial, Verdana, sans-serif"
+          },
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "div.related_links.layout > ul.related_links__list.flex > li > h3.copy",
+            "detail": "font-family: Tally, \"Graphik Web\", \"Helvetica Neue\", Helvetica, Arial, Verdana, sans-serif"
+          },
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "div.layout.content > div.contentBox--top > div.footerItemColumn > h3.copy.margin--bottom-c6",
+            "detail": "font-family: Tally, \"Graphik Web\", \"Helvetica Neue\", Helvetica, Arial, Verdana, sans-serif"
+          }
+        ]
+      },
+      {
+        "family": "Tally",
+        "role": "body",
+        "weights": [
+          400,
+          500,
+          600,
+          700
+        ],
+        "fallbacks": [
+          "Graphik Web",
+          "Helvetica Neue",
+          "Helvetica",
+          "Arial"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://mailchimp.com/cdn/product/fonts/mailchimp/tally/1.0.2/Tally-Regular.woff2"
+        },
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "aside.freeTrial--banner.discount__banner--global > span",
+            "detail": "font-family: Tally, \"Graphik Web\", \"Helvetica Neue\", Helvetica, Arial, Verdana, sans-serif"
+          },
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "aside.freeTrial--banner.discount__banner--global > span > p",
+            "detail": "font-family: Tally, \"Graphik Web\", \"Helvetica Neue\", Helvetica, Arial, Verdana, sans-serif"
+          },
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "aside.freeTrial--banner.discount__banner--global > span > p > a",
+            "detail": "font-family: Tally, \"Graphik Web\", \"Helvetica Neue\", Helvetica, Arial, Verdana, sans-serif"
+          }
+        ]
+      },
+      {
+        "family": "Means Web",
+        "role": "display",
+        "weights": [
+          400
+        ],
+        "fallbacks": [
+          "Georgia",
+          "Times",
+          "Times New Roman",
+          "serif"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://mailchimp.com/cdn/product/fonts/mailchimp/means/Means-Light-Web.woff2"
+        },
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "section#\\31 VSXvahLYDDCJCRT1Hm2JF > div > div > h1",
+            "detail": "font-family: \"Means Web\", Georgia, Times, \"Times New Roman\", serif"
+          },
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "h2#surveyModal__title",
+            "detail": "font-family: \"Means Web\", Georgia, Times, \"Times New Roman\", serif"
+          },
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "section#\\39 SbDOATJ6zpaaD9zVgvgh > div.singlePlan__flex.module--content > div.flex > h2.margin--bottom-4",
+            "detail": "font-family: \"Means Web\", Georgia, Times, \"Times New Roman\", serif"
+          }
+        ]
+      }
+    ],
+    "scale": [
+      {
+        "px": 64,
+        "role": "h1",
+        "sample": "Turn ideas into emails that connect"
+      },
+      {
+        "px": 40,
+        "role": "h2",
+        "sample": "Recommended for your business"
+      },
+      {
+        "px": 16,
+        "role": "h3",
+        "sample": "Related Links:"
+      },
+      {
+        "px": 13,
+        "role": "small"
+      }
+    ],
+    "lineHeight": 1.35,
+    "letterSpacing": {
+      "heading": "-0.5px",
+      "body": "normal"
+    },
+    "textTransform": {
+      "heading": "none",
+      "button": "none"
+    }
+  },
+  "logo": {
+    "primary": {
+      "kind": "wordmark",
+      "url": "https://digitalasset.intuit.com/render/content/dam/intuit/mc-fe/en_us/images/dotcom/oneintuit2026-logos-mc-dotcom-inapp/cornerstoneBrand_mailchimp.svg",
+      "format": "svg",
+      "width": 52,
+      "height": 11,
+      "variant": "light",
+      "confidence": 0.97,
+      "evidence": [
+        {
+          "source": "https://mailchimp.com/",
+          "method": "html",
+          "selector": "li > a > span.coBrandedLinks__logo.coBrandedLinks__logo--lockup > img.coBrandedLinks__text",
+          "detail": "Chosen because it links to the homepage, sits in the header, is named logo, is 9px from the top"
+        }
+      ]
+    },
+    "variants": [],
+    "favicon": {
+      "kind": "favicon",
+      "url": "https://mailchimp.com/cdn/product/plums/3a3e92cfc284c7bc.ico",
+      "format": "ico",
+      "width": null,
+      "height": null,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://mailchimp.com/",
+          "method": "meta-tag",
+          "detail": "<link rel=\"icon\">"
+        }
+      ]
+    },
+    "appleTouchIcon": {
+      "kind": "apple-touch-icon",
+      "url": "https://digitalasset.intuit.com/render/content/dam/intuit/mc-fe/en_us/images/mailchimp-favicons/apple-touch-icon.png",
+      "format": "png",
+      "width": 180,
+      "height": 180,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://mailchimp.com/",
+          "method": "meta-tag",
+          "detail": "<link rel=\"apple-touch-icon\">"
+        }
+      ]
+    },
+    "ogImage": {
+      "kind": "og-image",
+      "url": "https://mailchimp.com/ctf/images/yzco4xsimv0y/1SB1jCYU95Dh5YDdrucTh0/b8a7462001c1152ff92fef2c02b3b551/Intuit_Mailchimp_-_Wordmark_2023_-_Recirculation_.png",
+      "format": "png",
+      "width": null,
+      "height": null,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://mailchimp.com/",
+          "method": "meta-tag",
+          "detail": "og:image meta"
+        }
+      ]
+    }
+  },
+  "voice": {
+    "source": "llm",
+    "summary": "Mailchimp sounds like a friendly, plainspoken growth partner for small businesses, pairing short verb-first promises with concrete numbers and a soft spot for the underdog.",
+    "traits": [
+      {
+        "trait": "Verb-first and action-oriented",
+        "description": "Feature lines open with imperatives like \"Test and optimize your emails\" and \"Connect your favorite apps,\" so every line reads as something you can do."
+      },
+      {
+        "trait": "Proof by numbers",
+        "description": "Claims lean on specifics such as \"300+ templates,\" \"up to 30x ROI,\" and \"97% click rate\" rather than vague superlatives."
+      },
+      {
+        "trait": "Small-business champion",
+        "description": "The brand speaks up for the little guy with lines like \"empower the underdog\" and \"small world changers need a champion.\""
+      },
+      {
+        "trait": "Casual and conversational",
+        "description": "Copy slips into easy asides like \"Got a second to answer a couple questions?\" and \"And, we're hiring.\""
+      },
+      {
+        "trait": "Outcome over mechanics",
+        "description": "Tools are framed by what they produce, as in \"turn shoppers into buyers\" and \"Turn website visitors into loyal customers.\""
+      }
+    ],
+    "do": [
+      "Start feature and benefit lines with a strong verb: Create, Send, Connect, Turn, Grow.",
+      "Back up claims with a specific figure such as 300+, 50%, or 24/7.",
+      "Frame benefits as transformations using a \"turn X into Y\" structure.",
+      "Use \"small\" and \"big\" together to celebrate growth, as in \"start small... do big things.\"",
+      "Use a quick, casual aside when inviting the reader to act.",
+      "Speak to \"you and your business\" directly."
+    ],
+    "dont": [
+      "Don't use corporate filler like \"wide range of solutions.\"",
+      "Don't write long, clause-heavy sentences in headlines or feature copy.",
+      "Don't sound exclusive or enterprise-cold; keep small businesses at the center.",
+      "Don't make unquantified superlatives without a number or a footnote.",
+      "Don't bury the action; lead with what the reader gets.",
+      "Don't get jokey or slangy beyond a light conversational aside."
+    ],
+    "vocabulary": {
+      "prefer": [
+        "grow",
+        "turn ideas into",
+        "connect",
+        "personalized",
+        "seamlessly",
+        "on-brand",
+        "get more done",
+        "start small",
+        "do big things",
+        "the right message"
+      ],
+      "avoid": [
+        "solutions",
+        "synergy",
+        "leverage",
+        "best-in-class",
+        "enterprise-grade",
+        "revolutionary",
+        "utilize",
+        "holistic"
+      ]
+    },
+    "sentenceStyle": {
+      "avgWords": 10.1,
+      "person": "mixed",
+      "readingGrade": 8.6,
+      "headlineCase": "mixed",
+      "notes": "Short, punchy sentences of about ten words, with headlines and feature blurbs often written as three-to-five-word imperative fragments. The copy favors em dashes for asides (\"in one place—automatically\"), uses plus-sign numerals like 300+, and uses asterisks to flag claims backed by a footnote."
+    },
+    "examples": [
+      {
+        "quote": "Turn ideas into emails that connect",
+        "source": "https://mailchimp.com/"
+      },
+      {
+        "quote": "Send effective, personalized messages that turn shoppers into buyers.",
+        "source": "https://mailchimp.com/"
+      },
+      {
+        "quote": "All businesses start small, but Mailchimp's marketing tools give you the power to do big things.",
+        "source": "https://mailchimp.com/about/"
+      }
+    ],
+    "rewrite": {
+      "generic": "We offer a wide range of solutions to help your business grow and succeed.",
+      "onBrand": "Every business starts small, and our tools help you grow your own way."
+    },
+    "confidence": 0.7000000000000001
+  },
+  "visual": {
+    "source": "heuristic",
+    "imagery": null,
+    "density": "dense",
+    "cornerRadius": {
+      "px": 0,
+      "style": "sharp"
+    },
+    "shadows": "subtle",
+    "gradients": false,
+    "iconography": null,
+    "motifs": [],
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "source": "https://mailchimp.com/",
+        "method": "computed-style",
+        "selector": "main#content > section.verticalStatCarousel.module > div.verticalStatCarousel__host",
+        "detail": "border-radius: 0px"
+      },
+      {
+        "source": "https://mailchimp.com/",
+        "method": "computed-style",
+        "selector": "section > ul.holder.globalNavResponsivenessFlagOn > li > a.ctaSecondary",
+        "detail": "box-shadow: rgb(35, 30, 21) 0px 0px 0px 1px"
+      }
+    ]
+  },
+  "meta": {
+    "generator": "brandkit@0.1.0",
+    "fetcher": "playwright",
+    "durationMs": 14070,
+    "partial": false,
+    "skipped": [
+      {
+        "section": "visual",
+        "reason": "no screenshot (fetcher does not render pages)"
+      }
+    ],
+    "warnings": [
+      "voice: dropped 2 example quote(s) the model returned that do not appear verbatim on the site"
+    ],
+    "cost": {
+      "usd": 0.0448,
+      "inputTokens": 5812,
+      "outputTokens": 1080,
+      "modelCalls": 1,
+      "cached": false
+    },
+    "model": "claude-opus-5-5"
+  }
+}

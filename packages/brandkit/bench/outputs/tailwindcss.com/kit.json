@@ -1,0 +1,1288 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Rusheesonu/brandkit/main/packages/brandkit/schema/brandkit-1.0.json",
+  "schemaVersion": "1.0",
+  "domain": "tailwindcss.com",
+  "name": "Tailwind CSS",
+  "url": "https://tailwindcss.com/",
+  "description": "Tailwind CSS is a utility-first CSS framework for rapidly building modern websites without ever leaving your HTML.",
+  "extractedAt": "2026-12-08T16:26:01.066Z",
+  "contentHash": "8423b6821fc3591984946d900b440b0f",
+  "pages": [
+    {
+      "url": "https://tailwindcss.com/",
+      "title": "Tailwind CSS - Rapidly build modern websites without ever leaving your HTML.",
+      "kind": "home"
+    }
+  ],
+  "colors": {
+    "roles": {
+      "primary": "#00bcff",
+      "secondary": null,
+      "accent": null,
+      "background": "#ffffff",
+      "surface": "#cbfbf1",
+      "text": "#030712",
+      "muted": "#4a5565"
+    },
+    "palette": [
+      {
+        "hex": "#00bcff",
+        "role": "primary",
+        "name": "--color-sky-400",
+        "score": 15.72,
+        "usage": [
+          "logo",
+          "theme-color meta",
+          "card background"
+        ],
+        "confidence": 0.76,
+        "evidence": [
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "html",
+            "selector": "div.flex.h-14 > div.flex.items-center > a.shrink-0 > svg.h-5.text-black",
+            "detail": "logo fill"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "meta-tag",
+            "detail": "msapplication-TileColor #38bdf8"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.h-112.p-4 > div.\\@container > div.my-4.-mb-16 > div.absolute.inset-x-1\\/2",
+            "detail": "card background"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "css-variable",
+            "detail": "--color-sky-400: lab(70.687% -23.6078 -45.9483)"
+          }
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "role": "background",
+        "name": "--color-white",
+        "score": 154.46,
+        "usage": [
+          "card background",
+          "section background",
+          "button text",
+          "screenshot"
+        ],
+        "confidence": 0.93,
+        "evidence": [
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "body",
+            "detail": "page background"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "screenshot",
+            "detail": "67.4% of first viewport"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div > div.mt-4.sm\\:mt-10 > div.flex.gap-4 > a.z-1.max-sm\\:hidden",
+            "detail": "color of button \"Get started\""
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.relative.max-w-full > div.mt-16.relative > div.grid.w-full > div.\\@container.isolate",
+            "detail": "card background"
+          }
+        ]
+      },
+      {
+        "hex": "#030712",
+        "role": "text",
+        "name": "--color-gray-950",
+        "score": 158.48,
+        "usage": [
+          "link text",
+          "body text",
+          "heading text",
+          "card background"
+        ],
+        "confidence": 0.93,
+        "evidence": [
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.grid.gap-24 > div > div.relative.before\\:absolute > h1.px-2.text-4xl",
+            "detail": "color of h1"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.mt-24.relative > div.grid.grid-cols-1 > div.bg-gray-950\\/5.p-2 > div.rounded-xl.bg-gray-950",
+            "detail": "card background"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "button#headlessui-menu-button-_R_ualudb_",
+            "detail": "color of button \"v4.3\""
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.mt-16.relative > div.w-full.bg-gray-950\\/5 > div.not-prose > div.\\@container.rounded-xl",
+            "detail": "section background"
+          }
+        ]
+      },
+      {
+        "hex": "#4a5565",
+        "role": "muted",
+        "name": "--color-gray-600",
+        "score": 27.88,
+        "usage": [
+          "body text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.grid.gap-24 > div > div.relative.before\\:absolute > p.max-w-\\(--breakpoint-md\\).px-2",
+            "detail": "text color"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "css-variable",
+            "detail": "--color-gray-600: lab(35.6337% -1.58697 -10.8425)"
+          }
+        ]
+      },
+      {
+        "hex": "#f8fafc",
+        "role": "other",
+        "name": "--color-slate-50",
+        "score": 60.95,
+        "usage": [
+          "body text",
+          "card background"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.\\*\\:flex.\\*\\:\\*\\:max-w-none > pre.shiki.tailwindcss-theme > code > span.line",
+            "detail": "text color"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.mt-8.-mr-16 > div.group.grid > div.group.relative > div.h-\\(--height\\).w-\\(--width\\)",
+            "detail": "card background"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "screenshot",
+            "detail": "0.7% of first viewport"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "css-variable",
+            "detail": "--color-slate-50: lab(98.1434% -.369519 -1.05966)"
+          }
+        ]
+      },
+      {
+        "hex": "#fb64b6",
+        "role": "other",
+        "name": "--color-pink-400",
+        "score": 27.48,
+        "usage": [
+          "body text",
+          "card background"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "code > code > span.line > span",
+            "detail": "text color"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.grid.grid-cols-\\[auto_1fr\\] > div.flex.w-full > div.\\@container.relative > div.absolute.size-8",
+            "detail": "card background"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "css-variable",
+            "detail": "--color-pink-400: lab(64.5597% 64.3615 -12.7988)"
+          }
+        ]
+      },
+      {
+        "hex": "#74d4ff",
+        "role": "other",
+        "name": "--color-sky-300",
+        "score": 24.96,
+        "usage": [
+          "body text",
+          "card background"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "code > code > span.line > span",
+            "detail": "text color"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.mt-8.-mr-16 > div.group.grid > div.group.relative > div.h-\\(--height\\).w-\\(--width\\)",
+            "detail": "card background"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "css-variable",
+            "detail": "--color-sky-300: lab(80.3307% -20.2945 -31.385)"
+          }
+        ]
+      },
+      {
+        "hex": "#cad5e2",
+        "role": "other",
+        "name": "--color-slate-300",
+        "score": 24.68,
+        "usage": [
+          "body text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "code > code > span.line > span",
+            "detail": "text color"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "css-variable",
+            "detail": "--color-slate-300: lab(84.7652% -1.94535 -7.93337)"
+          }
+        ]
+      },
+      {
+        "hex": "#90a1b9",
+        "role": "other",
+        "name": "--color-slate-400",
+        "score": 18.09,
+        "usage": [
+          "body text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "code > code > span.line > span",
+            "detail": "text color"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "css-variable",
+            "detail": "--color-slate-400: lab(65.5349% -2.25151 -14.5072)"
+          }
+        ]
+      },
+      {
+        "hex": "#96f7e4",
+        "role": "other",
+        "name": "--color-teal-200",
+        "score": 10.16,
+        "usage": [
+          "body text",
+          "card background"
+        ],
+        "confidence": 0.59,
+        "evidence": [
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "pre.shiki.tailwindcss-theme > code > span.line > span",
+            "detail": "text color"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.mt-8.-mr-16 > div.group.grid > div.group.relative > div.h-\\(--height\\).w-\\(--width\\)",
+            "detail": "card background"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "css-variable",
+            "detail": "--color-teal-200: lab(90.7612% -33.1343 -.542295)"
+          }
+        ]
+      },
+      {
+        "hex": "#364153",
+        "role": "other",
+        "name": "--color-gray-700",
+        "score": 8.11,
+        "usage": [
+          "body text",
+          "link text"
+        ],
+        "confidence": 0.59,
+        "evidence": [
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.px-2.pt-10 > div.mx-auto.flex > div.flex.flex-col > a.hover\\:underline",
+            "detail": "color of link \"Trademark Policy\""
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.h-112.p-4 > div.-mt-27.-mr-124 > div.flex.flex-col > p.text-lg\\/7.font-medium",
+            "detail": "text color"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "css-variable",
+            "detail": "--color-gray-700: lab(27.1134% -.956401 -12.3224)"
+          }
+        ]
+      },
+      {
+        "hex": "#000000",
+        "role": "other",
+        "name": "--color-black",
+        "score": 7.95,
+        "usage": [
+          "button text",
+          "logo"
+        ],
+        "confidence": 0.64,
+        "evidence": [
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.bg-white.dark\\:bg-gray-950 > div.flex.h-14 > div.flex.items-center > button.inline-flex.items-center",
+            "detail": "color of button \"⌘K\""
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "html",
+            "selector": "div.flex.h-14 > div.flex.items-center > a.shrink-0 > svg.h-5.text-black",
+            "detail": "logo fill"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "css-variable",
+            "detail": "--color-black: #000"
+          }
+        ]
+      },
+      {
+        "hex": "#cccccc",
+        "role": "other",
+        "score": 7.56,
+        "usage": [
+          "body text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.grid.gap-24 > div > div.flex.h-16 > span.inline.dark\\:hidden",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#bedbff",
+        "role": "other",
+        "name": "--color-blue-200",
+        "score": 6.91,
+        "usage": [
+          "body text",
+          "card background"
+        ],
+        "confidence": 0.59,
+        "evidence": [
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "pre.shiki.tailwindcss-theme > code > span.line > span",
+            "detail": "text color"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.mt-8.-mr-16 > div.group.grid > div.group.relative > div.h-\\(--height\\).w-\\(--width\\)",
+            "detail": "card background"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "css-variable",
+            "detail": "--color-blue-200: lab(86.15% -4.04379 -21.0797)"
+          }
+        ]
+      }
+    ],
+    "contrast": [
+      {
+        "foreground": "#030712",
+        "background": "#ffffff",
+        "ratio": 20.13,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#4a5565",
+        "background": "#ffffff",
+        "ratio": 7.56,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#00bcff",
+        "background": "#ffffff",
+        "ratio": 2.18,
+        "aa": false,
+        "aaLarge": false,
+        "aaa": false
+      },
+      {
+        "foreground": "#ffffff",
+        "background": "#00bcff",
+        "ratio": 2.18,
+        "aa": false,
+        "aaLarge": false,
+        "aaa": false
+      },
+      {
+        "foreground": "#030712",
+        "background": "#cbfbf1",
+        "ratio": 17.84,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#030712",
+        "background": "#00bcff",
+        "ratio": 9.24,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      }
+    ],
+    "cssVariables": [
+      {
+        "name": "--color-red-50",
+        "value": "#fef2f2"
+      },
+      {
+        "name": "--color-red-100",
+        "value": "#ffe2e2"
+      },
+      {
+        "name": "--color-red-200",
+        "value": "#ffc9c9"
+      },
+      {
+        "name": "--color-red-300",
+        "value": "#ffa2a2"
+      },
+      {
+        "name": "--color-red-400",
+        "value": "#ff6467"
+      },
+      {
+        "name": "--color-red-500",
+        "value": "#fb2c36"
+      },
+      {
+        "name": "--color-red-600",
+        "value": "#e7000b"
+      },
+      {
+        "name": "--color-red-700",
+        "value": "#c10007"
+      },
+      {
+        "name": "--color-red-800",
+        "value": "#9f0712"
+      },
+      {
+        "name": "--color-red-900",
+        "value": "#82181a"
+      },
+      {
+        "name": "--color-red-950",
+        "value": "#460809"
+      },
+      {
+        "name": "--color-orange-50",
+        "value": "#fff7ed"
+      },
+      {
+        "name": "--color-orange-100",
+        "value": "#ffedd4"
+      },
+      {
+        "name": "--color-orange-200",
+        "value": "#ffd6a7"
+      },
+      {
+        "name": "--color-orange-300",
+        "value": "#ffb86a"
+      },
+      {
+        "name": "--color-orange-400",
+        "value": "#ff8904"
+      },
+      {
+        "name": "--color-orange-500",
+        "value": "#ff6900"
+      },
+      {
+        "name": "--color-orange-600",
+        "value": "#f54a00"
+      },
+      {
+        "name": "--color-orange-700",
+        "value": "#ca3500"
+      },
+      {
+        "name": "--color-orange-800",
+        "value": "#9f2d00"
+      },
+      {
+        "name": "--color-orange-900",
+        "value": "#7e2a0c"
+      },
+      {
+        "name": "--color-orange-950",
+        "value": "#441306"
+      },
+      {
+        "name": "--color-amber-50",
+        "value": "#fffbeb"
+      },
+      {
+        "name": "--color-amber-100",
+        "value": "#fef3c6"
+      },
+      {
+        "name": "--color-amber-200",
+        "value": "#fee685"
+      },
+      {
+        "name": "--color-amber-300",
+        "value": "#ffd230"
+      },
+      {
+        "name": "--color-amber-400",
+        "value": "#ffb900"
+      },
+      {
+        "name": "--color-amber-500",
+        "value": "#fe9a00"
+      },
+      {
+        "name": "--color-amber-600",
+        "value": "#e17100"
+      },
+      {
+        "name": "--color-amber-700",
+        "value": "#bb4d00"
+      },
+      {
+        "name": "--color-amber-800",
+        "value": "#973c00"
+      },
+      {
+        "name": "--color-amber-900",
+        "value": "#7b3306"
+      },
+      {
+        "name": "--color-amber-950",
+        "value": "#461901"
+      },
+      {
+        "name": "--color-yellow-50",
+        "value": "#fefce8"
+      },
+      {
+        "name": "--color-yellow-100",
+        "value": "#fef9c2"
+      },
+      {
+        "name": "--color-yellow-200",
+        "value": "#fff085"
+      },
+      {
+        "name": "--color-yellow-300",
+        "value": "#ffdf20"
+      },
+      {
+        "name": "--color-yellow-400",
+        "value": "#fdc700"
+      },
+      {
+        "name": "--color-yellow-500",
+        "value": "#f0b100"
+      },
+      {
+        "name": "--color-yellow-600",
+        "value": "#d08700"
+      },
+      {
+        "name": "--color-yellow-700",
+        "value": "#a65f00"
+      },
+      {
+        "name": "--color-yellow-800",
+        "value": "#894b00"
+      },
+      {
+        "name": "--color-yellow-900",
+        "value": "#733e0a"
+      },
+      {
+        "name": "--color-yellow-950",
+        "value": "#432004"
+      },
+      {
+        "name": "--color-lime-50",
+        "value": "#f7fee7"
+      },
+      {
+        "name": "--color-lime-100",
+        "value": "#ecfcca"
+      },
+      {
+        "name": "--color-lime-200",
+        "value": "#d8f999"
+      },
+      {
+        "name": "--color-lime-300",
+        "value": "#bbf451"
+      },
+      {
+        "name": "--color-lime-400",
+        "value": "#9ae600"
+      },
+      {
+        "name": "--color-lime-500",
+        "value": "#7ccf00"
+      },
+      {
+        "name": "--color-lime-600",
+        "value": "#5ea500"
+      },
+      {
+        "name": "--color-lime-700",
+        "value": "#497d00"
+      },
+      {
+        "name": "--color-lime-800",
+        "value": "#3c6300"
+      },
+      {
+        "name": "--color-lime-900",
+        "value": "#35530e"
+      },
+      {
+        "name": "--color-lime-950",
+        "value": "#192e03"
+      },
+      {
+        "name": "--color-green-50",
+        "value": "#f0fdf4"
+      },
+      {
+        "name": "--color-green-100",
+        "value": "#dbfce7"
+      },
+      {
+        "name": "--color-green-200",
+        "value": "#b9f8cf"
+      },
+      {
+        "name": "--color-green-300",
+        "value": "#7bf1a8"
+      },
+      {
+        "name": "--color-green-400",
+        "value": "#05df72"
+      },
+      {
+        "name": "--color-green-500",
+        "value": "#00c950"
+      },
+      {
+        "name": "--color-green-600",
+        "value": "#00a63e"
+      },
+      {
+        "name": "--color-green-700",
+        "value": "#008236"
+      },
+      {
+        "name": "--color-green-800",
+        "value": "#016630"
+      },
+      {
+        "name": "--color-green-900",
+        "value": "#0d542b"
+      },
+      {
+        "name": "--color-green-950",
+        "value": "#032e15"
+      },
+      {
+        "name": "--color-emerald-50",
+        "value": "#ecfdf5"
+      },
+      {
+        "name": "--color-emerald-100",
+        "value": "#d0fae5"
+      },
+      {
+        "name": "--color-emerald-200",
+        "value": "#a4f4cf"
+      },
+      {
+        "name": "--color-emerald-300",
+        "value": "#5ee9b5"
+      },
+      {
+        "name": "--color-emerald-400",
+        "value": "#00d492"
+      },
+      {
+        "name": "--color-emerald-500",
+        "value": "#00bc7d"
+      },
+      {
+        "name": "--color-emerald-600",
+        "value": "#009966"
+      },
+      {
+        "name": "--color-emerald-700",
+        "value": "#007a55"
+      },
+      {
+        "name": "--color-emerald-800",
+        "value": "#006045"
+      },
+      {
+        "name": "--color-emerald-900",
+        "value": "#004f3b"
+      },
+      {
+        "name": "--color-emerald-950",
+        "value": "#002c22"
+      },
+      {
+        "name": "--color-teal-50",
+        "value": "#f0fdfa"
+      },
+      {
+        "name": "--color-teal-100",
+        "value": "#cbfbf1"
+      },
+      {
+        "name": "--color-teal-200",
+        "value": "#96f7e4"
+      },
+      {
+        "name": "--color-teal-300",
+        "value": "#46edd5"
+      },
+      {
+        "name": "--color-teal-400",
+        "value": "#00d5be"
+      },
+      {
+        "name": "--color-teal-500",
+        "value": "#00bba7"
+      },
+      {
+        "name": "--color-teal-600",
+        "value": "#009689"
+      },
+      {
+        "name": "--color-teal-700",
+        "value": "#00786f"
+      },
+      {
+        "name": "--color-teal-800",
+        "value": "#005f5a"
+      },
+      {
+        "name": "--color-teal-900",
+        "value": "#0b4f4a"
+      },
+      {
+        "name": "--color-teal-950",
+        "value": "#022f2e"
+      },
+      {
+        "name": "--color-cyan-50",
+        "value": "#ecfeff"
+      },
+      {
+        "name": "--color-cyan-100",
+        "value": "#cefafe"
+      },
+      {
+        "name": "--color-cyan-200",
+        "value": "#a2f4fd"
+      },
+      {
+        "name": "--color-cyan-300",
+        "value": "#53eafd"
+      },
+      {
+        "name": "--color-cyan-400",
+        "value": "#00d3f2"
+      },
+      {
+        "name": "--color-cyan-500",
+        "value": "#00b8db"
+      },
+      {
+        "name": "--color-cyan-600",
+        "value": "#0092b8"
+      },
+      {
+        "name": "--color-cyan-700",
+        "value": "#007595"
+      },
+      {
+        "name": "--color-cyan-800",
+        "value": "#005f78"
+      },
+      {
+        "name": "--color-cyan-900",
+        "value": "#104e64"
+      },
+      {
+        "name": "--color-cyan-950",
+        "value": "#053345"
+      },
+      {
+        "name": "--color-sky-50",
+        "value": "#f0f9ff"
+      },
+      {
+        "name": "--color-sky-100",
+        "value": "#dff2fe"
+      },
+      {
+        "name": "--color-sky-200",
+        "value": "#b8e6fe"
+      },
+      {
+        "name": "--color-sky-300",
+        "value": "#74d4ff"
+      },
+      {
+        "name": "--color-sky-400",
+        "value": "#00bcff"
+      },
+      {
+        "name": "--color-sky-500",
+        "value": "#00a6f4"
+      },
+      {
+        "name": "--color-sky-600",
+        "value": "#0084d1"
+      },
+      {
+        "name": "--color-sky-700",
+        "value": "#0069a8"
+      },
+      {
+        "name": "--color-sky-800",
+        "value": "#00598a"
+      },
+      {
+        "name": "--color-sky-900",
+        "value": "#024a70"
+      },
+      {
+        "name": "--color-sky-950",
+        "value": "#052f4a"
+      },
+      {
+        "name": "--color-blue-50",
+        "value": "#eff6ff"
+      },
+      {
+        "name": "--color-blue-100",
+        "value": "#dbeafe"
+      },
+      {
+        "name": "--color-blue-200",
+        "value": "#bedbff"
+      },
+      {
+        "name": "--color-blue-300",
+        "value": "#8ec5ff"
+      },
+      {
+        "name": "--color-blue-400",
+        "value": "#50a2ff"
+      },
+      {
+        "name": "--color-blue-500",
+        "value": "#2b7fff"
+      },
+      {
+        "name": "--color-blue-600",
+        "value": "#155dfc"
+      },
+      {
+        "name": "--color-blue-700",
+        "value": "#1447e6"
+      },
+      {
+        "name": "--color-blue-800",
+        "value": "#193cb8"
+      },
+      {
+        "name": "--color-blue-900",
+        "value": "#1c398e"
+      }
+    ]
+  },
+  "typography": {
+    "fonts": [
+      {
+        "family": "inter",
+        "role": "heading",
+        "weights": [
+          400,
+          500,
+          600
+        ],
+        "fallbacks": [
+          "system-ui"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://tailwindcss.com/_next/static/media/InterVariable-s.p.0r27kd5h06n72.woff2"
+        },
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.grid.gap-24 > div > div.relative.before\\:absolute > h1.px-2.text-4xl",
+            "detail": "font-family: inter, \"inter Fallback\", system-ui"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.grid.gap-24 > div.relative.max-w-full > div.relative.before\\:absolute > h2.max-w-lg.px-2",
+            "detail": "font-family: inter, \"inter Fallback\", system-ui"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.-mr-16.-mb-8 > div.-mt-18.sm\\:-mt-26 > div.bg-white.p-6 > h3.text-base\\/6.font-semibold",
+            "detail": "font-family: inter, \"inter Fallback\", system-ui"
+          }
+        ]
+      },
+      {
+        "family": "plexMono",
+        "role": "body",
+        "weights": [
+          400,
+          600
+        ],
+        "fallbacks": [
+          "monospace"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://tailwindcss.com/_next/static/media/IBMPlexMono_Regular-s.p.182ynbf68e-7x.woff2"
+        },
+        "confidence": 0.8,
+        "evidence": [
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.grid.gap-24 > div > div.flex.h-16 > span.hidden.xl\\:inline",
+            "detail": "font-family: plexMono, \"plexMono Fallback\", monospace"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.grid.gap-24 > div > div.flex.h-16 > span.inline.dark\\:hidden",
+            "detail": "font-family: plexMono, \"plexMono Fallback\", monospace"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.grid.gap-24 > div > div.flex.h-16 > span.max-sm\\:hidden",
+            "detail": "font-family: plexMono, \"plexMono Fallback\", monospace"
+          }
+        ]
+      }
+    ],
+    "scale": [
+      {
+        "px": 96,
+        "role": "h1",
+        "sample": "Rapidly build modern websites without ever leaving your HTML"
+      },
+      {
+        "px": 40,
+        "role": "h2",
+        "sample": "Supported by the best."
+      },
+      {
+        "px": 14,
+        "role": "h3",
+        "sample": "Tailwind CSS"
+      },
+      {
+        "px": 12,
+        "role": "small"
+      }
+    ],
+    "lineHeight": 2,
+    "letterSpacing": {
+      "heading": "-2px",
+      "body": "normal"
+    },
+    "textTransform": {
+      "heading": "none",
+      "button": "none"
+    }
+  },
+  "logo": {
+    "primary": {
+      "kind": "wordmark",
+      "url": null,
+      "format": "svg",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 167 21\" fill=\"none\" class=\"h-5 text-black dark:text-white\"><path class=\"fill-sky-400\" d=\"M17.183 0C12.6 0 9.737 2.291 8.59 6.873c1.719-2.29 3.723-3.15 6.014-2.577 1.307.326 2.242 1.274 3.275 2.324 1.685 1.71 3.635 3.689 7.894 3.689 4.582 0 7.445-2.291 8.591-6.872-1.718 2.29-3.723 3.15-6.013 2.576-1.308-.326-2.243-1.274-3.276-2.324C23.39 1.98 21.44 0 17.183 0ZM8.59 10.309C4.01 10.309 1.145 12.6 0 17.182c1.718-2.291 3.723-3.15 6.013-2.577 1.308.326 2.243 1.274 3.276 2.324 1.685 1.71 3.635 3.689 7.894 3.689 4.582 0 7.445-2.29 8.59-6.872-1.718 2.29-3.722 3.15-6.013 2.577-1.307-.327-2.242-1.276-3.276-2.325-1.684-1.71-3.634-3.689-7.893-3.689Z\"></path><path fill=\"#000000\" d=\"M51.547 8.688h-3v5.803c0 1.548 1.016 1.524 3 1.427v2.346c-4.015.483-5.611-.629-5.611-3.773V8.688H43.71V6.172h2.225V2.925l2.612-.774v4.021h2.998v2.516Zm11.43-2.516h2.61v12.092h-2.61v-1.741c-.92 1.28-2.346 2.055-4.233 2.055-3.288 0-6.021-2.78-6.021-6.36 0-3.603 2.733-6.36 6.021-6.36 1.886 0 3.313.774 4.233 2.032V6.172Zm-3.821 9.915c2.176 0 3.82-1.62 3.82-3.87 0-2.248-1.644-3.868-3.82-3.868-2.177 0-3.821 1.62-3.821 3.869s1.644 3.87 3.82 3.87ZM69.94 4.36a1.687 1.687 0 0 1-1.668-1.669c.002-.443.179-.868.491-1.18a1.662 1.662 0 0 1 2.354 0c.312.312.49.737.491 1.18 0 .895-.75 1.669-1.668 1.669Zm-1.306 13.905V6.172h2.612v12.092h-2.612Zm5.635 0V.609h2.611v17.654H74.27ZM93.834 6.172h2.757l-3.797 12.092h-2.563l-2.516-8.15-2.539 8.15h-2.563L78.816 6.172h2.757l2.346 8.343 2.54-8.343h2.49l2.514 8.343 2.37-8.343ZM99.83 4.36c-.92 0-1.669-.774-1.669-1.669.002-.443.18-.868.492-1.18a1.661 1.661 0 0 1 2.354 0c.313.312.49.737.492 1.18 0 .895-.75 1.669-1.669 1.669Zm-1.306 13.905V6.172h2.612v12.092h-2.612ZM110.52 5.858c2.708 0 4.643 1.838 4.643 4.982v7.423h-2.612v-7.158c0-1.838-1.064-2.804-2.708-2.804-1.717 0-3.071 1.015-3.071 3.482v6.48h-2.612V6.174h2.612V7.72c.798-1.257 2.103-1.862 3.748-1.862Zm17.024-4.522h2.612v16.927h-2.612v-1.741c-.918 1.282-2.345 2.055-4.231 2.055-3.289 0-6.022-2.78-6.022-6.36 0-3.603 2.733-6.36 6.022-6.36 1.886 0 3.313.774 4.231 2.032V1.336Zm-3.821 14.751c2.177 0 3.821-1.62 3.821-3.87 0-2.248-1.644-3.868-3.821-3.868-2.176 0-3.82 1.62-3.82 3.869s1.644 3.87 3.82 3.87Zm15.187 2.49c-3.651 0-6.384-2.78-6.384-6.36 0-3.602 2.733-6.359 6.384-6.359 2.37 0 4.426 1.233 5.393 3.12l-2.249 1.306c-.532-1.137-1.717-1.863-3.168-1.863-2.128 0-3.748 1.62-3.748 3.797 0 2.176 1.62 3.797 3.748 3.797 1.451 0 2.636-.75 3.216-1.863l2.249 1.282c-1.015 1.91-3.071 3.144-5.441 3.144Zm9.746-9.068c0 2.201 6.505.87 6.505 5.345 0 2.419-2.104 3.724-4.716 3.724-2.418 0-4.159-1.089-4.933-2.83l2.249-1.305c.387 1.088 1.355 1.74 2.684 1.74 1.161 0 2.056-.386 2.056-1.354 0-2.151-6.505-.942-6.505-5.27 0-2.274 1.959-3.701 4.425-3.701 1.983 0 3.628.92 4.474 2.515l-2.2 1.233c-.436-.943-1.283-1.378-2.274-1.378-.943 0-1.765.41-1.765 1.281Zm11.148 0c0 2.201 6.505.87 6.505 5.345 0 2.419-2.104 3.724-4.716 3.724-2.418 0-4.158-1.089-4.933-2.83l2.249-1.305c.387 1.088 1.354 1.74 2.684 1.74 1.161 0 2.056-.386 2.056-1.354 0-2.151-6.505-.942-6.505-5.27 0-2.274 1.959-3.701 4.426-3.701 1.982 0 3.627.92 4.473 2.515l-2.2 1.233c-.435-.943-1.282-1.378-2.273-1.378-.944 0-1.766.41-1.766 1.281Z\"></path></svg>",
+      "width": 159,
+      "height": 20,
+      "variant": "light",
+      "confidence": 0.91,
+      "evidence": [
+        {
+          "source": "https://tailwindcss.com/",
+          "method": "html",
+          "selector": "div.flex.h-14 > div.flex.items-center > a.shrink-0 > svg.h-5.text-black",
+          "detail": "Chosen because it links to the homepage, sits in the header, is 18px from the top"
+        }
+      ]
+    },
+    "variants": [],
+    "favicon": {
+      "kind": "favicon",
+      "url": "https://tailwindcss.com/favicon.ico?favicon.0cgjfh1m3jfig.ico",
+      "format": "ico",
+      "width": 48,
+      "height": 48,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://tailwindcss.com/",
+          "method": "meta-tag",
+          "detail": "<link rel=\"icon\">"
+        }
+      ]
+    },
+    "appleTouchIcon": {
+      "kind": "apple-touch-icon",
+      "url": "https://tailwindcss.com/favicons/apple-touch-icon.png?v=4",
+      "format": "png",
+      "width": 180,
+      "height": 180,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://tailwindcss.com/",
+          "method": "meta-tag",
+          "detail": "<link rel=\"apple-touch-icon\">"
+        }
+      ]
+    },
+    "ogImage": {
+      "kind": "og-image",
+      "url": "https://tailwindcss.com/opengraph-image.jpg?opengraph-image.0jwfhnd690..4.jpg",
+      "format": "jpg",
+      "width": 1200,
+      "height": 630,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://tailwindcss.com/",
+          "method": "meta-tag",
+          "detail": "og:image meta"
+        }
+      ]
+    }
+  },
+  "voice": {
+    "source": "llm",
+    "summary": "Tailwind talks like a confident, slightly cheeky senior developer showing you a tool they love: concrete class names, casual asides, and self-aware jokes that undercut marketing hype.",
+    "traits": [
+      {
+        "trait": "Show, don't claim",
+        "description": "Copy names real utilities (flex, pt-4, dark:, rotate-90) and real numbers (less than 10kB) instead of abstract benefits."
+      },
+      {
+        "trait": "Wry and self-deprecating",
+        "description": "Lines like \"Okay, it’s not exactly cutting edge\" and \"until your designer asks you to please, please stop\" puncture their own hype."
+      },
+      {
+        "trait": "Casual developer-to-developer",
+        "description": "Uses \"just throw,\" \"stick,\" \"you're in business\" — spoken shorthand a coworker would use."
+      },
+      {
+        "trait": "Pain-relief framing",
+        "description": "Features are pitched as removing hassles: specificity issues, gradient syntax, RTL nightmares, retina burning."
+      },
+      {
+        "trait": "Unapologetically confident",
+        "description": "Short declarative headlines (\"Built for the modern web.\" \"Ship faster and smaller.\") state the position without hedging."
+      }
+    ],
+    "do": [
+      "Name the exact class, syntax, or number that proves the point",
+      "Frame each feature as a chore the reader no longer has to do",
+      "Add one dry, self-aware aside per section to deflate the hype",
+      "Use casual verbs like throw, stick, stack, ship",
+      "Keep headlines short, declarative, and end them with a period",
+      "Speak directly to \"you\" as a working developer"
+    ],
+    "dont": [
+      "Don't use vague enterprise benefit language like solutions or synergy",
+      "Don't over-explain concepts developers already know",
+      "Don't stack adjectives without a concrete example behind them",
+      "Don't sound corporate or reverential about the product",
+      "Don't write headlines in title case"
+    ],
+    "vocabulary": {
+      "prefer": [
+        "just throw",
+        "directly in your markup",
+        "without ever leaving your HTML",
+        "no need to",
+        "you're in business",
+        "ship",
+        "utility-first",
+        "unapologetically modern",
+        "so you don’t have to worry about",
+        "build whatever you want"
+      ],
+      "avoid": [
+        "solutions",
+        "empower",
+        "leverage",
+        "synergy",
+        "best-in-class",
+        "seamless",
+        "unlock",
+        "journey"
+      ]
+    },
+    "sentenceStyle": {
+      "avgWords": 15.7,
+      "person": "second",
+      "readingGrade": 9,
+      "headlineCase": "sentence",
+      "notes": "Mostly one- or two-sentence paragraphs mixing a crisp claim with a conversational follow-up; em dashes join the problem to the fix, and headlines are terse sentence-case statements ending in periods."
+    },
+    "examples": [
+      {
+        "quote": "Rapidly build modern websites without ever leaving your HTML.",
+        "source": "https://tailwindcss.com/"
+      },
+      {
+        "quote": "Okay, it’s not exactly cutting edge, but just throw a screen size in front of literally any utility to apply it at a specific breakpoint.",
+        "source": "https://tailwindcss.com/"
+      },
+      {
+        "quote": "What’s a website these days without a few backdrop blurs? Keep stacking filters until your designer asks you to please, please stop.",
+        "source": "https://tailwindcss.com/"
+      }
+    ],
+    "rewrite": {
+      "generic": "We offer a wide range of solutions to help your business grow and succeed.",
+      "onBrand": "Whatever you're building, just grab the pieces you need and get back to shipping — no sales call required."
+    },
+    "confidence": 0.6175
+  },
+  "visual": {
+    "source": "heuristic",
+    "imagery": null,
+    "density": "dense",
+    "cornerRadius": {
+      "px": 4,
+      "style": "soft"
+    },
+    "shadows": "none",
+    "gradients": false,
+    "iconography": null,
+    "motifs": [],
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "source": "https://tailwindcss.com/",
+        "method": "computed-style",
+        "selector": "div.flex.flex-col > div.isolate.flex > div.sticky.top-0 > button.isolate.rounded-sm",
+        "detail": "border-radius: 4px"
+      }
+    ]
+  },
+  "meta": {
+    "generator": "brandkit@0.1.0",
+    "fetcher": "playwright",
+    "durationMs": 11858,
+    "partial": false,
+    "skipped": [
+      {
+        "section": "visual",
+        "reason": "no screenshot (fetcher does not render pages)"
+      }
+    ],
+    "warnings": [
+      "voice: dropped 2 example quote(s) the model returned that do not appear verbatim on the site"
+    ],
+    "cost": {
+      "usd": 0.0299,
+      "inputTokens": 2351,
+      "outputTokens": 1025,
+      "modelCalls": 1,
+      "cached": false
+    },
+    "model": "claude-opus-5-5"
+  }
+}

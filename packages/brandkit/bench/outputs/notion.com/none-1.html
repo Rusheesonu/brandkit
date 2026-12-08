@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Notion Assistant – Ask anything. Get it done.</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;color:#191919;background:#fff;height:900px;overflow:hidden;-webkit-font-smoothing:antialiased}
+nav{height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 32px;border-bottom:1px solid #f1f1ef}
+.left{display:flex;align-items:center;gap:28px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:600;font-size:17px}
+.mark{width:28px;height:28px;border:2px solid #191919;border-radius:5px;display:grid;place-items:center;font-weight:700;font-family:Georgia,serif;font-size:17px;box-shadow:2px 2px 0 #191919}
+.links a{font-size:15px;color:#37352f;text-decoration:none;margin-right:22px;font-weight:500}
+.right{display:flex;gap:10px;align-items:center}
+.btn{font-size:15px;font-weight:500;padding:7px 14px;border-radius:8px;text-decoration:none}
+.ghost{color:#37352f}
+.dark{background:#0b6bcb;color:#fff}
+.hero{text-align:center;padding-top:70px}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#f2f9ff;color:#0b6bcb;font-size:14px;font-weight:500;padding:5px 12px;border-radius:999px;margin-bottom:26px}
+.pill b{background:#0b6bcb;color:#fff;font-size:11px;padding:2px 7px;border-radius:999px;letter-spacing:.04em}
+h1{font-size:68px;line-height:1.05;font-weight:700;letter-spacing:-.035em;max-width:900px;margin:0 auto}
+p.sub{font-size:21px;color:#615d59;margin:22px auto 0;max-width:620px;line-height:1.45;font-weight:500}
+.ctas{margin-top:32px;display:flex;gap:12px;justify-content:center}
+.big{font-size:17px;padding:12px 20px;border-radius:10px;font-weight:600;text-decoration:none}
+.primary{background:#0b6bcb;color:#fff}
+.secondary{background:#f2f9ff;color:#0b6bcb}
+.stage{margin:48px auto 0;width:880px;height:330px;border:1px solid #e9e9e7;border-radius:14px;box-shadow:0 20px 60px rgba(0,0,0,.08);display:flex;overflow:hidden;text-align:left}
+.side{width:200px;background:#fbfbfa;border-right:1px solid #eee;padding:18px 14px;font-size:13px;color:#5f5e5b}
+.side div{padding:5px 8px;border-radius:5px}
+.side .on{background:#efefed;color:#191919}
+.doc{flex:1;padding:26px 34px;position:relative}
+.doc h3{font-size:24px;margin-bottom:12px}
+.line{height:9px;background:#f1f1ef;border-radius:4px;margin:10px 0}
+.ask{position:absolute;left:34px;right:34px;bottom:24px;border:1px solid #e3e2e0;border-radius:12px;padding:14px 16px;background:#fff;box-shadow:0 6px 24px rgba(0,0,0,.08)}
+.q{font-size:14px;color:#9b9a97;display:flex;gap:10px;align-items:center}
+.a{font-size:14px;line-height:1.5;margin-bottom:12px;color:#37352f}
+.a strong{color:#191919}
+</style>
+</head>
+<body>
+<nav>
+ <div class="left">
+  <div class="logo"><div class="mark">N</div>Notion</div>
+  <div class="links"><a>Product</a><a>Assistant</a><a>Teams</a><a>Resources</a><a>Pricing</a></div>
+ </div>
+ <div class="right"><a class="btn ghost">Request a demo</a><a class="btn ghost">Log in</a><a class="btn dark">Get Notion free</a></div>
+</nav>
+<section class="hero">
+ <div class="pill"><b>NEW</b> Meet Notion Assistant →</div>
+ <h1>Ask anything.<br>Get it done.</h1>
+ <p class="sub">Notion Assistant knows your docs, projects, and wikis — so it can answer questions and do the work, right where you already are.</p>
+ <div class="ctas"><a class="big primary">Try Notion Assistant free</a><a class="big secondary">Watch it work</a></div>
+ <div class="stage">
+  <div class="side"><div>🔍 Search</div><div class="on">✨ Assistant</div><div>🏠 Home</div><br><div>📘 Team wiki</div><div>🚀 Q3 Launch</div><div>📝 Meeting notes</div><div>🎯 Roadmap</div></div>
+  <div class="doc">
+   <h3>🚀 Q3 Launch plan</h3>
+   <div class="line" style="width:80%"></div><div class="line" style="width:64%"></div><div class="line" style="width:72%"></div>
+   <div class="ask">
+    <div class="a">✨ <strong>3 tasks are blocked</strong> before launch: final pricing copy, legal review, and the onboarding email. I've drafted a status update and assigned owners in <strong>Roadmap</strong>.</div>
+    <div class="q">💬 What's blocking our launch this week?</div>
+   </div>
+  </div>
+ </div>
+</section>
+</body>
+</html>

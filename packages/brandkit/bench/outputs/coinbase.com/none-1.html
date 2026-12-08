@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Coinbase Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"Coinbase Sans","Inter",-apple-system,Helvetica,Arial,sans-serif;background:#fff;color:#0a0b0d;width:1440px;height:900px;overflow:hidden}
+nav{height:72px;display:flex;align-items:center;padding:0 40px;border-bottom:1px solid #eef0f3}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:22px;color:#0052ff;letter-spacing:-.5px}
+.links{display:flex;gap:28px;margin-left:44px;font-size:15px;font-weight:600}
+.right{margin-left:auto;display:flex;gap:12px;align-items:center}
+.btn{border-radius:100px;padding:12px 20px;font-weight:600;font-size:15px;border:none;text-decoration:none;display:inline-block}
+.ghost{background:#eef0f3;color:#0a0b0d}
+.primary{background:#0052ff;color:#fff}
+main{display:flex;align-items:center;padding:0 80px;height:828px;gap:64px}
+.copy{flex:1}
+.tag{display:inline-flex;align-items:center;gap:8px;background:#eef3ff;color:#0052ff;font-weight:600;font-size:14px;padding:8px 14px;border-radius:100px;margin-bottom:28px}
+h1{font-size:76px;line-height:1.02;letter-spacing:-2.5px;font-weight:600;margin-bottom:24px}
+h1 span{color:#0052ff}
+p.sub{font-size:20px;line-height:1.5;color:#5b616e;max-width:520px;margin-bottom:36px}
+form{display:flex;gap:12px;max-width:540px}
+input{flex:1;border:1px solid #cfd3da;border-radius:12px;padding:18px 18px;font-size:16px;font-family:inherit}
+form .primary{border-radius:12px;padding:18px 28px;font-size:16px}
+.fine{font-size:13px;color:#8a919e;margin-top:16px}
+.visual{flex:1;height:640px;background:#0a0b0d;border-radius:40px;position:relative;overflow:hidden;padding:44px}
+.glow{position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,#0052ff 0%,transparent 65%);right:-160px;top:-160px;opacity:.7}
+.chat{position:relative;background:#16171a;border:1px solid #2a2c31;border-radius:24px;padding:24px;color:#fff;margin-top:20px}
+.row{display:flex;gap:12px;margin-bottom:18px}
+.av{width:36px;height:36px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center}
+.bubble{background:#24262b;border-radius:16px;padding:14px 16px;font-size:15px;line-height:1.5}
+.me{justify-content:flex-end}
+.me .bubble{background:#0052ff}
+.asset{display:flex;justify-content:space-between;background:#0a0b0d;border-radius:12px;padding:12px 14px;margin-top:10px;font-size:14px}
+.green{color:#27ad75}
+.act{display:flex;gap:8px;margin-top:12px}
+.act span{background:#fff;color:#0a0b0d;border-radius:100px;padding:8px 14px;font-size:13px;font-weight:600}
+.hd{color:#fff;font-size:15px;font-weight:600;display:flex;align-items:center;gap:10px;position:relative}
+</style>
+</head>
+<body>
+<nav>
+ <div class="logo"><svg width="32" height="32" viewBox="0 0 32 32"><circle cx="16" cy="16" r="16" fill="#0052ff"/><path d="M16 9a7 7 0 1 0 6.9 8h-4.1a3 3 0 1 1 0-2h4.1A7 7 0 0 0 16 9z" fill="#fff"/></svg>coinbase</div>
+ <div class="links"><span>Cryptocurrencies</span><span>Individuals</span><span>Businesses</span><span>Institutions</span><span>Developers</span><span>Company</span></div>
+ <div class="right"><a class="btn ghost">Sign in</a><a class="btn primary">Sign up</a></div>
+</nav>
+<main>
+ <div class="copy">
+  <div class="tag">✦ New: Coinbase Assistant</div>
+  <h1>Ask anything.<br><span>Get it done.</span></h1>
+  <p class="sub">Coinbase Assistant is AI built right into your account. Get clear answers about crypto, track your portfolio, and set up trades — just by asking.</p>
+  <form><input placeholder="satoshi@nakamoto.com"><a class="btn primary">Try Assistant</a></form>
+  <p class="fine">Available now in the Coinbase app and on web. Assistant never trades without your confirmation.</p>
+ </div>
+ <div class="visual">
+  <div class="glow"></div>
+  <div class="hd"><span class="av" style="background:#0052ff">✦</span>Coinbase Assistant</div>
+  <div class="chat">
+   <div class="row me"><div class="bubble">How did my portfolio do this week?</div></div>
+   <div class="row"><div class="av" style="background:#0052ff">✦</div><div class="bubble">You're up <b class="green">+4.2%</b> this week. Most of that came from ETH.
+    <div class="asset"><span>Ethereum · ETH</span><span class="green">+6.8%</span></div>
+    <div class="asset"><span>Bitcoin · BTC</span><span class="green">+2.1%</span></div></div></div>
+   <div class="row me"><div class="bubble">Buy $50 of BTC every Monday.</div></div>
+   <div class="row"><div class="av" style="background:#0052ff">✦</div><div class="bubble">Got it. Here's your recurring buy: $50 BTC, weekly on Mondays, from USD balance.
+    <div class="act"><span>Confirm</span><span style="background:#24262b;color:#fff">Edit</span></div></div></div>
+  </div>
+ </div>
+</main>
+</body>
+</html>

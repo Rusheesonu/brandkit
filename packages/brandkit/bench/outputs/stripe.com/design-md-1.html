@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Stripe | Stripe Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Söhne",Inter,-apple-system,sans-serif;background:#fff;color:#0A2540;width:1440px;height:900px;overflow:hidden;position:relative}
+.gut{position:absolute;top:0;bottom:0;width:1px;background:#E6EBF1;z-index:1}
+nav{position:relative;z-index:5;height:76px;border-bottom:1px solid #E6EBF1;background:rgba(255,255,255,.85);display:flex;align-items:center;padding:0 95px}
+.links{display:flex;gap:30px;margin-left:48px;font-size:15px;font-weight:500}
+.right{margin-left:auto;display:flex;gap:12px;align-items:center}
+.btn{font-size:15px;font-weight:500;padding:11px 20px;border-radius:5px;text-decoration:none;display:inline-block}
+.pri{background:#533AFD;color:#fff}
+.sec{background:#fff;color:#533AFD;border:1px solid #E6EBF1}
+.ribbon{position:absolute;right:-120px;top:-60px;width:900px;height:760px;z-index:0}
+.hero{position:relative;z-index:3;padding:96px 0 0 200px;width:840px}
+.tag{display:inline-flex;gap:8px;align-items:center;font-size:13px;font-weight:500;color:#533AFD;background:#F3F1FF;border-radius:20px;padding:6px 12px;margin-bottom:28px}
+h1{font-size:52px;font-weight:500;line-height:1.15;letter-spacing:-.02em}
+h1 .b{color:#533AFD}h1 .s{color:#425466}
+p.sub{font-size:18px;line-height:1.55;color:#425466;margin:28px 0 36px;max-width:560px}
+.card{position:absolute;z-index:4;left:880px;top:300px;width:420px;background:#fff;border-radius:10px;box-shadow:0 30px 60px -12px rgba(50,50,93,.25),0 18px 36px -18px rgba(0,0,0,.3);padding:22px;font-size:14px}
+.q{background:#F6F9FC;border-radius:8px;padding:12px 14px;color:#0A2540;margin-bottom:14px}
+.a{color:#425466;line-height:1.5}
+.row{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #E6EBF1;font-size:13px}
+.m{color:#64748D}
+.logos{position:absolute;bottom:0;left:0;right:0;height:110px;border-top:1px solid #E6EBF1;display:flex;align-items:center;justify-content:space-around;padding:0 200px;color:#0A2540;font-weight:600;font-size:22px;opacity:.75;z-index:3;background:#fff}
+</style>
+</head>
+<body>
+<div class="gut" style="left:95px"></div><div class="gut" style="left:1345px"></div>
+<svg class="ribbon" viewBox="0 0 900 760"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F96BEE"/><stop offset=".3" stop-color="#FF8A3D"/><stop offset=".5" stop-color="#FFB547"/><stop offset=".75" stop-color="#A8C8FF"/><stop offset="1" stop-color="#7A5CFA"/></linearGradient><filter id="f"><feGaussianBlur stdDeviation="18"/></filter></defs>
+<path d="M120 40 C420 120 380 380 620 420 S900 300 960 520 L960 760 C760 600 560 700 420 560 S220 260 120 40Z" fill="url(#g)" filter="url(#f)" opacity=".9"/>
+<path d="M300 0 C520 160 500 300 760 330 S960 200 980 360 L980 420 C800 380 640 470 520 360 S360 120 300 0Z" fill="url(#g)" opacity=".55"/></svg>
+<nav>
+<svg width="62" height="26" viewBox="0 0 62 26"><text x="0" y="21" font-family="Inter" font-weight="700" font-size="25" letter-spacing="-1.2" fill="#0A2540">stripe</text></svg>
+<div class="links"><span>Products</span><span>Solutions</span><span>Developers</span><span>Resources</span><span>Pricing</span></div>
+<div class="right"><a class="btn sec">Sign in ›</a><a class="btn pri">Contact sales ›</a></div>
+</nav>
+<section class="hero">
+<div class="tag">New · Stripe Assistant</div>
+<h1>Ask anything about <span class="b">your revenue.</span> <span class="s">Stripe Assistant answers with your live data, then gets the work done.</span></h1>
+<p class="sub">Built into the Dashboard. Investigate disputes, reconcile payouts, and update subscriptions in plain language, with every action reviewed and logged.</p>
+<a class="btn pri" style="padding:12px 24px">Try Stripe Assistant ›</a>
+<a class="btn" style="color:#533AFD;margin-left:12px">Read the docs ›</a>
+</section>
+<div class="card">
+<div class="q">Why did net revenue dip last Tuesday?</div>
+<div class="a">Card declines rose to 6.2% in the EU after a bank outage. 412 payments are eligible for retry.</div>
+<div style="margin:14px 0">
+<div class="row"><span>Declined volume</span><span class="m">€38,214.90</span></div>
+<div class="row"><span>Recoverable</span><span class="m">€31,602.15</span></div>
+<div class="row" style="border:0"><span>Retry success (est.)</span><span class="m">82.4%</span></div>
+</div>
+<a class="btn pri" style="font-size:14px;padding:9px 16px">Retry 412 payments ›</a>
+</div>
+<div class="logos"><span>OpenAI</span><span>Amazon</span><span>Shopify</span><span>Ford</span><span>Marriott</span><span>Anthropic</span></div>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Firecrawl — Introducing Firecrawl Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:#f9f9f9;color:#262626;height:900px;overflow:hidden;position:relative}
+.grid{position:absolute;inset:0;background-image:linear-gradient(#ececec 1px,transparent 1px),linear-gradient(90deg,#ececec 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse at 50% 35%,#000 30%,transparent 75%)}
+nav{position:relative;display:flex;align-items:center;justify-content:space-between;padding:20px 64px;border-bottom:1px solid #ededed;background:rgba(249,249,249,.85)}
+.logo{display:flex;align-items:center;gap:8px;font-weight:600;font-size:18px}
+.links{display:flex;gap:28px;font-size:14px;color:#555}
+.nav-r{display:flex;gap:10px;align-items:center;font-size:14px}
+.btn{padding:9px 16px;border-radius:10px;font-weight:500;font-size:14px;text-decoration:none}
+.dark{background:#fa5d19;color:#fff;box-shadow:inset 0 -2px 0 rgba(0,0,0,.15),0 1px 3px rgba(250,93,25,.3)}
+.ghost{background:#fff;border:1px solid #e5e5e5;color:#262626}
+main{position:relative;text-align:center;padding-top:72px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px 6px 6px;border-radius:999px;background:#fff;border:1px solid #e8e8e8;font-size:13px;color:#555}
+.pill b{background:#fff1ea;color:#fa5d19;padding:3px 9px;border-radius:999px;font-weight:600;font-size:12px}
+h1{font-size:68px;line-height:1.05;letter-spacing:-.035em;font-weight:600;margin:26px auto 20px;max-width:900px}
+h1 span{color:#fa5d19}
+p.sub{font-size:19px;color:#666;max-width:620px;margin:0 auto 34px;line-height:1.5}
+.ctas{display:flex;gap:12px;justify-content:center}
+.ctas .btn{padding:13px 22px;font-size:15px}
+.mono{font-family:'Geist Mono',monospace}
+.card{width:820px;margin:52px auto 0;background:#fff;border:1px solid #e8e8e8;border-radius:16px;box-shadow:0 20px 50px rgba(0,0,0,.06);text-align:left;overflow:hidden}
+.bar{display:flex;align-items:center;gap:6px;padding:12px 16px;border-bottom:1px solid #f0f0f0;font-size:12px;color:#999}
+.dot{width:9px;height:9px;border-radius:50%;background:#e5e5e5}
+.body{padding:20px 24px;font-size:14px;display:flex;flex-direction:column;gap:12px}
+.q{align-self:flex-end;background:#f4f4f4;padding:10px 14px;border-radius:12px}
+.a{display:flex;gap:10px}
+.av{width:26px;height:26px;border-radius:8px;background:#fa5d19;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.step{font-size:12.5px;color:#777;margin-top:6px}
+.step i{color:#22a06b;font-style:normal}
+</style>
+</head>
+<body>
+<div class="grid"></div>
+<nav>
+ <div class="logo"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 2c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z" fill="#fa5d19"/></svg>Firecrawl</div>
+ <div class="links"><span>Playground</span><span>Docs</span><span>Pricing</span><span>Blog</span><span>Resources</span></div>
+ <div class="nav-r"><a class="btn ghost" href="#">Log in</a><a class="btn dark" href="#">Sign up</a></div>
+</nav>
+<main>
+ <span class="pill"><b>New</b>Introducing Firecrawl Assistant →</span>
+ <h1>Ask the web.<br><span>Get the work done.</span></h1>
+ <p class="sub">Firecrawl Assistant answers your questions and runs scrapes, crawls and extractions for you — turning any website into clean, LLM-ready data from a single prompt.</p>
+ <div class="ctas">
+  <a class="btn dark" href="#">Try Firecrawl Assistant</a>
+  <a class="btn ghost mono" href="#">Read the docs</a>
+ </div>
+ <div class="card">
+  <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="mono" style="margin-left:10px">firecrawl.dev/app/assistant</span></div>
+  <div class="body">
+   <div class="q">Pull pricing tiers from the top 5 vector DB sites into a table.</div>
+   <div class="a"><div class="av"><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 2c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z" fill="#fff"/></svg></div>
+    <div>On it. Searching, scraping and extracting structured pricing now.
+     <div class="step mono"><i>✓</i> /search "vector database pricing" &nbsp; <i>✓</i> /scrape 5 pages &nbsp; ● /extract schema: {plan, price, limits}</div>
+    </div>
+   </div>
+  </div>
+ </div>
+</main>
+</body>
+</html>

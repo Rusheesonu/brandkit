@@ -1,0 +1,13 @@
+{
+  "turns": 2,
+  "toolCalls": [
+    {
+      "name": "brand_prompt",
+      "args": {
+        "domain": "airbnb.co.in"
+      }
+    }
+  ],
+  "contextChars": 732,
+  "usd": 0.10435599999999999
+}

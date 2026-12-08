@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Autumn Assistant — Autumn</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:#fbfaf8;color:#17141f;height:900px;overflow:hidden;
+background-image:radial-gradient(circle at 78% 30%,rgba(136,56,255,.10),transparent 45%),linear-gradient(#efeef0 1px,transparent 1px),linear-gradient(90deg,#efeef0 1px,transparent 1px);
+background-size:auto,48px 48px,48px 48px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 64px;border-bottom:1px solid #ebe9ee;background:rgba(251,250,248,.85)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:600;font-size:19px;letter-spacing:-.02em}
+.links{display:flex;gap:32px;font-size:14px;color:#5b5666}
+.navr{display:flex;gap:12px;align-items:center;font-size:14px}
+.btn{padding:10px 18px;border-radius:8px;font-weight:500;text-decoration:none;font-size:14px}
+.dark{background:#17141f;color:#fff}
+.ghost{border:1px solid #dcd9e1;color:#17141f;background:#fff}
+.purple{background:#8838ff;color:#fff;box-shadow:0 6px 20px rgba(136,56,255,.3)}
+main{display:grid;grid-template-columns:1fr 600px;gap:56px;padding:88px 64px 0;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:13px;padding:6px 12px 6px 6px;border:1px solid #e2d5ff;background:#f5efff;border-radius:99px;color:#5a20b5;margin-bottom:28px}
+.pill b{background:#8838ff;color:#fff;font-weight:600;padding:3px 9px;border-radius:99px;font-size:11px;letter-spacing:.04em}
+h1{font-size:68px;line-height:1.03;letter-spacing:-.045em;font-weight:600;margin-bottom:24px}
+h1 span{color:#8838ff}
+p.sub{font-size:19px;line-height:1.55;color:#5b5666;max-width:540px;margin-bottom:36px}
+.ctas{display:flex;gap:12px;align-items:center}
+.ctas .btn{padding:14px 22px;font-size:15px}
+.code{font-family:'JetBrains Mono',monospace;font-size:13px;color:#7a7486;margin-top:28px}
+.code kbd{border:1px solid #dcd9e1;background:#fff;border-radius:5px;padding:2px 7px;font-family:inherit}
+.panel{background:#fff;border:1px solid #e6e3ea;border-radius:16px;box-shadow:0 30px 60px -20px rgba(40,20,80,.18);overflow:hidden}
+.ph{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid #efedf1;font-size:13px;font-weight:500}
+.ph i{font-style:normal;font-family:'JetBrains Mono',monospace;color:#8a8494;font-size:12px}
+.chat{padding:22px;display:flex;flex-direction:column;gap:16px;font-size:14px;line-height:1.5}
+.me{align-self:flex-end;background:#17141f;color:#fff;padding:10px 14px;border-radius:12px 12px 2px 12px;max-width:80%}
+.ai{display:flex;gap:10px}
+.av{width:26px;height:26px;border-radius:7px;background:#8838ff;flex:none;display:grid;place-items:center}
+.card{border:1px solid #efedf1;border-radius:10px;margin-top:10px;font-family:'JetBrains Mono',monospace;font-size:12px}
+.row{display:flex;justify-content:space-between;padding:9px 12px;border-bottom:1px solid #f3f1f5}
+.row:last-child{border:0}
+.tag{color:#1f9d55}
+.act{display:flex;gap:8px;margin-top:10px}
+.act span{font-size:12px;padding:6px 10px;border-radius:6px;border:1px solid #dcd9e1}
+.act .ok{background:#8838ff;color:#fff;border-color:#8838ff}
+.input{margin:0 22px 22px;border:1px solid #e6e3ea;border-radius:10px;padding:12px 14px;color:#9d97a8;font-size:14px;display:flex;justify-content:space-between}
+</style>
+</head>
+<body>
+<nav>
+<div class="logo"><svg width="26" height="26" viewBox="0 0 26 26"><rect width="26" height="26" rx="7" fill="#8838ff"/><path d="M8 18c0-6 4-10 10-10-1 6-4 10-10 10z" fill="#fff"/></svg>autumn</div>
+<div class="links"><span>Docs</span><span>Pricing</span><span>Changelog</span><span>GitHub ★ 2.1k</span></div>
+<div class="navr"><a class="btn ghost">Sign in</a><a class="btn dark">Get started</a></div>
+</nav>
+<main>
+<section>
+<div class="pill"><b>NEW</b>Introducing Autumn Assistant →</div>
+<h1>Your billing,<br>now on <span>speaking terms.</span></h1>
+<p class="sub">Autumn Assistant knows your plans, customers and usage. Ask why an invoice spiked, change a price, or grant credits — it answers in seconds and does the work, with your approval.</p>
+<div class="ctas"><a class="btn purple">Try Autumn Assistant</a><a class="btn ghost">Read the docs</a></div>
+<div class="code">Open it anywhere in the dashboard with <kbd>⌘</kbd> <kbd>K</kbd></div>
+</section>
+<div class="panel">
+<div class="ph"><span>✦ Autumn Assistant</span><i>production</i></div>
+<div class="chat">
+<div class="me">Why did Acme's bill jump this month?</div>
+<div class="ai"><div class="av"><svg width="14" height="14" viewBox="0 0 26 26"><path d="M5 21c0-9 6-16 16-16-1 9-6 16-16 16z" fill="#fff"/></svg></div>
+<div>Acme used <b>4.2M AI credits</b> vs. 1.1M last month — 3.1M over their Pro allowance, billed at overage rates.
+<div class="card">
+<div class="row"><span>plan</span><span>pro_monthly</span></div>
+<div class="row"><span>ai_credits.included</span><span>1,000,000</span></div>
+<div class="row"><span>ai_credits.overage</span><span>$310.00</span></div>
+<div class="row"><span>status</span><span class="tag">● invoiced</span></div>
+</div></div></div>
+<div class="me">Move them to Scale and credit the overage.</div>
+<div class="ai"><div class="av"><svg width="14" height="14" viewBox="0 0 26 26"><path d="M5 21c0-9 6-16 16-16-1 9-6 16-16 16z" fill="#fff"/></svg></div>
+<div>Ready: upgrade Acme to <b>scale_monthly</b> (prorated) and issue a <b>$310.00</b> credit.
+<div class="act"><span class="ok">Approve</span><span>Review changes</span></div></div></div>
+</div>
+<div class="input"><span>Ask anything about your billing…</span><span>↵</span></div>
+</div>
+</main>
+</body>
+</html>

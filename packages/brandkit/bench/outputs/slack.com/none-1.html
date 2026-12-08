@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Slack Assistant | Slack</title>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Lato,"Helvetica Neue",Arial,sans-serif;background:#4A154B;color:#fff;height:900px;overflow:hidden}
+nav{display:flex;align-items:center;height:76px;padding:0 56px;gap:34px;font-size:15px;font-weight:700}
+.logo{display:flex;align-items:center;gap:10px;font-size:26px;font-weight:900;letter-spacing:-.5px;margin-right:12px}
+nav a{color:#fff;text-decoration:none;opacity:.92}
+.right{margin-left:auto;display:flex;gap:14px;align-items:center}
+.btn{display:inline-block;padding:16px 28px;border-radius:6px;font-weight:900;font-size:15px;letter-spacing:.6px;text-transform:uppercase;text-decoration:none}
+.sm{padding:12px 20px;font-size:13px}
+.white{background:#fff;color:#4A154B}
+.ghost{border:2px solid #fff;color:#fff}
+.hero{display:grid;grid-template-columns:600px 1fr;gap:56px;padding:70px 56px 0 96px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);padding:7px 14px;border-radius:30px;font-size:14px;font-weight:700;margin-bottom:26px}
+.pill b{background:#ECB22E;color:#4A154B;border-radius:20px;padding:2px 8px;font-size:12px}
+h1{font-size:76px;line-height:1.02;font-weight:900;letter-spacing:-2px}
+h1 span{color:#ECB22E}
+p.sub{font-size:21px;line-height:1.5;margin:28px 0 38px;opacity:.9;max-width:520px}
+.ctas{display:flex;gap:16px}
+.note{margin-top:22px;font-size:14px;opacity:.75}
+.win{background:#fff;border-radius:14px;box-shadow:0 30px 60px rgba(0,0,0,.35);display:flex;height:560px;overflow:hidden;color:#1d1c1d}
+.side{width:200px;background:#3F0E40;color:#cfc3cf;padding:18px 0;font-size:14px}
+.side h4{color:#fff;padding:0 18px 14px;font-size:16px;border-bottom:1px solid rgba(255,255,255,.12);margin-bottom:12px}
+.side div{padding:5px 18px}
+.side .on{background:#1164A3;color:#fff}
+.main{flex:1;display:flex;flex-direction:column}
+.top{padding:16px 22px;border-bottom:1px solid #e5e5e5;font-weight:900;display:flex;align-items:center;gap:8px}
+.msgs{flex:1;padding:20px 22px;display:flex;flex-direction:column;gap:18px;font-size:15px;line-height:1.45}
+.m{display:flex;gap:12px}
+.av{width:38px;height:38px;border-radius:8px;flex:none}
+.name{font-weight:900}.name small{font-weight:400;color:#888;margin-left:6px;font-size:12px}
+.card{border-left:4px solid #36C5F0;background:#f6f6f6;border-radius:4px;padding:10px 14px;margin-top:8px;font-size:14px}
+.card li{margin-left:18px}
+.chip{display:inline-block;border:1px solid #ddd;border-radius:6px;padding:5px 10px;font-size:13px;margin:8px 6px 0 0;font-weight:700;color:#4A154B}
+.input{margin:0 22px 20px;border:1px solid #bbb;border-radius:8px;padding:14px;color:#888;font-size:15px}
+</style>
+</head>
+<body>
+<nav>
+ <div class="logo">
+  <svg width="30" height="30" viewBox="0 0 30 30"><rect x="3" y="11" width="11" height="5" rx="2.5" fill="#36C5F0"/><rect x="11" y="3" width="5" height="11" rx="2.5" fill="#2EB67D"/><rect x="16" y="14" width="11" height="5" rx="2.5" fill="#ECB22E"/><rect x="14" y="16" width="5" height="11" rx="2.5" fill="#E01E5A"/></svg>
+  slack</div>
+ <a href="#">Features</a><a href="#">Solutions</a><a href="#">Enterprise</a><a href="#">Resources</a><a href="#">Pricing</a>
+ <div class="right"><a href="#">Sign in</a><a class="btn sm ghost" href="#">Talk to sales</a><a class="btn sm white" href="#">Get started</a></div>
+</nav>
+<section class="hero">
+ <div>
+  <div class="pill"><b>NEW</b> Meet Slack Assistant</div>
+  <h1>Ask anything.<br>Get <span>work</span> done.</h1>
+  <p class="sub">Slack Assistant is AI that lives right where you work. It catches you up on channels, finds answers across your conversations, and takes care of the busywork, so your team can focus on what matters.</p>
+  <div class="ctas"><a class="btn white" href="#">Try Slack Assistant</a><a class="btn ghost" href="#">Watch the demo</a></div>
+  <div class="note">Available on paid plans. Your data stays yours, always.</div>
+ </div>
+ <div class="win">
+  <div class="side"><h4>Acme Co.</h4><div class="on">✦ Slack Assistant</div><div># general</div><div># launch-q3</div><div># design-crit</div><div># support</div><div style="margin-top:12px">Direct messages</div><div>● Priya</div><div>● Marcus</div></div>
+  <div class="main">
+   <div class="top"><span style="color:#E01E5A">✦</span> Slack Assistant</div>
+   <div class="msgs">
+    <div class="m"><div class="av" style="background:#2EB67D"></div><div><div class="name">Jordan <small>9:02 AM</small></div>I was out yesterday. What did I miss in #launch-q3?</div></div>
+    <div class="m"><div class="av" style="background:#4A154B;display:grid;place-items:center;color:#ECB22E;font-weight:900">✦</div><div><div class="name">Slack Assistant <small>9:02 AM</small></div>Here's your catch-up:
+     <div class="card"><ul><li>Launch date moved to <b>Sept 14</b> (Priya)</li><li>Final hero copy approved by design</li><li>You're tagged to review the pricing FAQ by Thursday</li></ul></div>
+     <span class="chip">Draft a reply</span><span class="chip">Open pricing FAQ</span><span class="chip">Set a reminder</span></div></div>
+   </div>
+   <div class="input">Ask Slack Assistant anything…</div>
+  </div>
+ </div>
+</section>
+</body>
+</html>

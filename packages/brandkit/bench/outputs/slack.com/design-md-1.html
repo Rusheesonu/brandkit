@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Slack Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Lato,sans-serif;color:#1D1C1D;background:#fff;width:1440px;height:900px;overflow:hidden}
+header{height:80px;display:flex;align-items:center;padding:0 80px;gap:40px}
+.logo{display:flex;align-items:center;gap:8px}
+.logo b{font-family:Inter;font-weight:800;font-size:26px;letter-spacing:-.03em;line-height:1}
+.logo small{display:block;font-size:10px;color:#616061}
+nav{display:flex;gap:28px;font-family:Inter;font-weight:500;font-size:16px}
+nav span:after{content:" ⌄";font-size:12px}
+.right{margin-left:auto;display:flex;align-items:center;gap:20px;font-family:Inter;font-size:16px;font-weight:500}
+.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:4px;font-family:Inter;font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;padding:0 20px;height:44px}
+.p{background:#611F69;color:#fff}.o{border:1px solid #611F69;color:#611F69;background:#fff}
+.hero{text-align:center;padding-top:48px;background:linear-gradient(#fff 40%,#F4EDF9 70%,#E8D5F7)}
+.pill{display:inline-flex;gap:8px;align-items:center;font-size:14px;font-weight:700;color:#611F69;background:#F4EDF9;border-radius:20px;padding:6px 14px;margin-bottom:24px}
+h1{font-family:Inter;font-weight:700;font-size:72px;line-height:1.03;letter-spacing:-.03em;max-width:1000px;margin:0 auto}
+.sub{font-size:20px;color:#454245;max-width:680px;margin:24px auto 32px;line-height:1.5}
+.ctas{display:flex;gap:16px;justify-content:center}
+.ctas .btn{height:56px;padding:0 32px;font-size:15px}
+.win{width:1000px;height:330px;margin:48px auto 0;background:#fff;border-radius:12px 12px 0 0;box-shadow:0 -4px 40px rgba(74,21,75,.18);display:flex;overflow:hidden;text-align:left}
+.side{width:220px;background:#4A154B;color:#e9d9ea;padding:16px;font-size:15px}
+.side p{padding:5px 8px;border-radius:6px}
+.dots{display:flex;gap:6px;margin-bottom:16px}.dots i{width:11px;height:11px;border-radius:50%;background:#ff5f57}
+.main{flex:1;padding:24px 32px;font-size:15px}
+.msg{display:flex;gap:12px;margin-bottom:16px}
+.av{width:36px;height:36px;border-radius:8px;flex:none}
+.input{margin-top:18px;border-radius:10px;padding:2px;background:linear-gradient(90deg,#36C5F0,#2EB67D,#ECB22E,#E01E5A)}
+.input div{background:#fff;border-radius:8px;padding:12px 14px;color:#616061}
+</style></head><body>
+<header>
+<div class="logo"><svg width="30" height="30" viewBox="0 0 30 30"><rect x="11" y="2" width="5" height="12" rx="2.5" fill="#36C5F0"/><rect x="16" y="11" width="12" height="5" rx="2.5" fill="#2EB67D"/><rect x="14" y="16" width="5" height="12" rx="2.5" fill="#ECB22E"/><rect x="2" y="14" width="12" height="5" rx="2.5" fill="#E01E5A"/></svg><div><b>slack</b><small>from Salesforce</small></div></div>
+<nav><span>Features</span><span>Solutions</span><a>Enterprise</a><span>Resources</span><a>Pricing</a></nav>
+<div class="right"><span>⌕</span><span>Sign in</span><a class="btn o">Request a demo</a><a class="btn p">Get started</a></div>
+</header>
+<section class="hero">
+<div class="pill">✦ New: Slack Assistant</div>
+<h1>Ask anything. Get it done. Right where you work.</h1>
+<p class="sub">Slack Assistant knows your channels, files and apps, so you get answers in seconds and hand off the busywork without ever leaving the conversation.</p>
+<div class="ctas"><a class="btn p">Try Slack Assistant →</a><a class="btn o">Watch the demo</a></div>
+<div class="win">
+<div class="side"><div class="dots"><i></i><i style="background:#febc2e"></i><i style="background:#28c840"></i></div><p style="font-weight:700;color:#fff">Acme Co.</p><p style="background:#611F69;color:#fff">✦ Assistant</p><p># launch-plan</p><p># design-team</p><p># general</p></div>
+<div class="main">
+<p style="font-weight:700;font-size:18px;margin-bottom:16px">Good morning, Karandeep!</p>
+<div class="msg"><div class="av" style="background:#ECB22E"></div><div><b>You</b><br>Catch me up on #launch-plan and draft a status update for Friday.</div></div>
+<div class="msg"><div class="av" style="background:conic-gradient(#36C5F0,#2EB67D,#ECB22E,#E01E5A,#36C5F0)"></div><div><b>Slack Assistant</b><br>Here's what changed: the beta date moved to May 14, legal signed off, and Priya needs final copy by Wed. I drafted your update. Want me to post it?</div></div>
+<div class="input"><div>Ask Slack Assistant anything…</div></div>
+</div></div>
+</section>
+</body></html>

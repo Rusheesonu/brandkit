@@ -1,0 +1,10 @@
+[
+  {
+    "winner": "A",
+    "reason": "A's short, clipped declaratives ('Ask your database. Get it done.', 'You review every change.') and terse feature lists match Supabase's punchy, minimal phrasing more closely than B's longer, more explanatory sentences."
+  },
+  {
+    "winner": "B",
+    "reason": "B uses terse, clipped feature lists and short declarative fragments ('Ask questions, write SQL, add RLS policies, deploy Edge Functions. You review every change.') that match Supabase's lean rhythm more closely than A's longer, more explanatory sentences."
+  }
+]

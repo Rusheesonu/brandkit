@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Linear Assistant – Linear</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#08090a;color:#f7f8f8;font-family:"Inter Variable","Inter",-apple-system,sans-serif;font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.glow{position:absolute;top:-260px;left:50%;transform:translateX(-50%);width:1200px;height:700px;background:radial-gradient(ellipse at center,rgba(94,106,210,.28),rgba(94,106,210,0) 65%);pointer-events:none}
+nav{position:relative;height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;border-bottom:1px solid rgba(255,255,255,.06)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:600;font-size:16px;letter-spacing:-.01em}
+.links{display:flex;gap:28px;font-size:13px;color:#8a8f98}
+.right{display:flex;gap:10px;align-items:center;font-size:13px}
+.btn{display:inline-flex;align-items:center;gap:6px;border-radius:8px;font-weight:510;text-decoration:none}
+.sm{padding:6px 12px;font-size:13px}
+.ghost{color:#d0d6e0}
+.light{background:#f7f8f8;color:#08090a}
+main{position:relative;text-align:center;padding-top:72px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:4px 12px 4px 4px;border:1px solid rgba(255,255,255,.1);border-radius:999px;background:rgba(255,255,255,.03);font-size:13px;color:#d0d6e0}
+.pill b{background:#5e6ad2;color:#fff;font-weight:510;padding:2px 8px;border-radius:999px;font-size:12px}
+h1{margin:28px auto 0;font-size:64px;line-height:1.06;font-weight:590;letter-spacing:-.035em;max-width:900px;background:linear-gradient(180deg,#f7f8f8 40%,rgba(247,248,248,.55));-webkit-background-clip:text;color:transparent}
+.sub{margin:22px auto 0;max-width:560px;font-size:18px;color:#8a8f98;font-weight:400}
+.ctas{margin-top:34px;display:flex;justify-content:center;gap:12px}
+.lg{padding:11px 18px;font-size:15px}
+.primary{background:#5e6ad2;color:#fff;box-shadow:0 0 0 1px rgba(255,255,255,.08) inset,0 8px 24px rgba(94,106,210,.35)}
+.second{color:#d0d6e0;border:1px solid rgba(255,255,255,.1);background:#0f1011}
+.app{position:relative;margin:56px auto 0;width:1120px;height:340px;border:1px solid rgba(255,255,255,.08);border-radius:12px 12px 0 0;background:#0f1011;display:flex;overflow:hidden;text-align:left;box-shadow:0 -20px 80px rgba(94,106,210,.12)}
+.app:after{content:"";position:absolute;inset:auto 0 0 0;height:140px;background:linear-gradient(transparent,#08090a)}
+.side{width:200px;border-right:1px solid rgba(255,255,255,.06);padding:16px 12px;font-size:13px;color:#8a8f98}
+.side div{padding:5px 8px;border-radius:6px}
+.side .on{background:rgba(255,255,255,.05);color:#f7f8f8}
+.list{flex:1;padding:12px 0;font-size:13px}
+.row{display:flex;align-items:center;gap:12px;padding:9px 20px;border-bottom:1px solid rgba(255,255,255,.04);color:#d0d6e0}
+.id{font-family:"Berkeley Mono","JetBrains Mono",monospace;color:#62666d;font-size:12px;width:64px}
+.dot{width:12px;height:12px;border-radius:50%;border:1.5px solid #8a8f98}
+.tag{margin-left:auto;font-size:11px;color:#8a8f98;border:1px solid rgba(255,255,255,.08);border-radius:999px;padding:1px 8px}
+.ai{width:380px;border-left:1px solid rgba(255,255,255,.06);background:#0b0c0d;padding:16px;font-size:13px}
+.ai h4{font-size:13px;font-weight:510;display:flex;align-items:center;gap:8px;margin-bottom:14px}
+.q{background:#1a1b1e;border-radius:8px;padding:9px 12px;margin-left:40px;color:#f7f8f8}
+.a{margin-top:12px;color:#d0d6e0}
+.a code{font-family:"Berkeley Mono","JetBrains Mono",monospace;font-size:12px;color:#a5adf0}
+.act{margin-top:10px;display:flex;gap:8px}
+.act span{font-size:12px;padding:4px 10px;border-radius:6px;border:1px solid rgba(255,255,255,.1);color:#d0d6e0}
+.act span:first-child{background:#5e6ad2;border-color:#5e6ad2;color:#fff}
+</style>
+</head>
+<body>
+<div class="glow"></div>
+<nav>
+  <div class="logo">
+    <svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" fill="none" stroke="#f7f8f8" stroke-width="1.6"/><path d="M4 12l4 4M4 8l8 8M5.5 5l9.5 9.5" stroke="#f7f8f8" stroke-width="1.6" stroke-linecap="round"/></svg>
+    Linear
+  </div>
+  <div class="links"><span>Product</span><span>Resources</span><span>Customers</span><span>Pricing</span><span>Now</span><span>Contact</span></div>
+  <div class="right"><a class="btn sm ghost" href="#">Log in</a><a class="btn sm light" href="#">Sign up</a></div>
+</nav>
+<main>
+  <span class="pill"><b>New</b> Linear Assistant is now available on all plans →</span>
+  <h1>Ask anything.<br>Get work done.</h1>
+  <p class="sub">Linear Assistant is built into your workspace. It answers questions about your issues, projects, and roadmaps. Then it takes action.</p>
+  <div class="ctas">
+    <a class="btn lg primary" href="#">Try Linear Assistant</a>
+    <a class="btn lg second" href="#">Read the announcement →</a>
+  </div>
+
+  <div class="app">
+    <div class="side">
+      <div>Inbox</div><div>My issues</div><div style="margin-top:10px;color:#62666d;font-size:12px">Workspace</div>
+      <div class="on">Engineering</div><div>Projects</div><div>Roadmap</div><div>Cycles</div>
+    </div>
+    <div class="list">
+      <div class="row"><span class="id">ENG-2141</span><span class="dot" style="border-color:#f2c94c"></span>Migrate sync engine to new transport<span class="tag">Cycle 42</span></div>
+      <div class="row"><span class="id">ENG-2138</span><span class="dot" style="border-color:#5e6ad2"></span>Cache warm-up regresses cold start<span class="tag">Bug</span></div>
+      <div class="row"><span class="id">ENG-2133</span><span class="dot"></span>Draft PRD for offline editing<span class="tag">Docs</span></div>
+      <div class="row"><span class="id">ENG-2129</span><span class="dot" style="border-color:#4cb782;background:#4cb782"></span>Ship diff viewer for PR reviews<span class="tag">Done</span></div>
+      <div class="row"><span class="id">ENG-2120</span><span class="dot"></span>Triage incoming customer requests<span class="tag">Triage</span></div>
+    </div>
+    <div class="ai">
+      <h4><svg width="16" height="16" viewBox="0 0 16 16"><path d="M8 1l1.6 4.4L14 7l-4.4 1.6L8 13l-1.6-4.4L2 7l4.4-1.6z" fill="#5e6ad2"/></svg>Assistant</h4>
+      <div class="q">What's blocking the sync engine launch?</div>
+      <div class="a">Two issues. <code>ENG-2138</code> is unassigned and blocks <code>ENG-2141</code>. The open PR has failing checks since yesterday.</div>
+      <div class="act"><span>Assign to agent</span><span>Move to Cycle 42</span></div>
+    </div>
+  </div>
+</main>
+</body>
+</html>

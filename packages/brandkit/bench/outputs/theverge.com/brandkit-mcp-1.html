@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Verge Assistant — The Verge</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@300;400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1440px;height:900px;overflow:hidden;background:#131313;color:#fff;font-family:"polySans","Space Grotesk",Helvetica,Arial,sans-serif;line-height:1.3}
+.mono{font-family:"polySansMono","Space Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.08em}
+header{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 40px;border-bottom:1px solid #333}
+.logo{font-family:"manuka","Anton",Impact,sans-serif;font-size:40px;letter-spacing:-.01em;text-transform:uppercase;color:#fff}
+.logo span{color:#3cffd0}
+nav{display:flex;gap:28px;font-size:12px}
+nav a{color:#fff;text-decoration:none}
+nav a.on{color:#3cffd0}
+.hero{position:relative;height:828px;display:grid;grid-template-columns:840px 1fr;overflow:hidden}
+.left{padding:64px 40px 0 40px;position:relative;z-index:2}
+.tag{display:inline-block;background:#d6f31f;color:#131313;font-size:11px;font-weight:700;padding:6px 10px;margin-bottom:28px}
+h1{font-family:"manuka","Anton",Impact,sans-serif;font-weight:900;font-size:158px;line-height:.86;text-transform:uppercase;letter-spacing:-.01em}
+h1 em{font-style:normal;color:#3cffd0}
+.deck{font-size:26px;font-weight:400;max-width:640px;margin-top:34px;color:#e8e8e8}
+.ctas{display:flex;gap:16px;margin-top:40px;align-items:center}
+.btn{background:#5200ff;color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:18px 28px;border:2px solid #5200ff}
+.btn2{color:#3cffd0;text-decoration:none;font-size:12px;border-bottom:1px solid #3cffd0;padding-bottom:3px}
+.byline{position:absolute;bottom:36px;left:40px;font-size:11px;color:#9a9a9a}
+.right{position:relative;background:linear-gradient(160deg,#5200ff 0%,#2a00a0 55%,#131313 100%);padding:56px 48px}
+.right:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 59px,rgba(255,255,255,.06) 59px 60px)}
+.chat{position:relative;background:#131313;border:1px solid #3cffd0;margin-top:20px}
+.chat .bar{display:flex;justify-content:space-between;padding:12px 16px;font-size:11px;border-bottom:1px solid #333;color:#3cffd0}
+.msg{padding:18px 20px;font-size:17px;border-bottom:1px solid #262626}
+.msg .who{font-size:10px;color:#9a9a9a;margin-bottom:6px}
+.q{background:#1e1e1e}
+.a b{color:#d6f31f;font-weight:700}
+.input{display:flex;justify-content:space-between;padding:16px 20px;color:#777;font-size:15px}
+.input span:last-child{background:#3cffd0;color:#131313;padding:2px 10px;font-weight:700}
+.sticker{position:absolute;right:36px;bottom:40px;background:#d6f31f;color:#131313;width:170px;height:170px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font-size:12px;font-weight:700;transform:rotate(-10deg);line-height:1.25;padding:18px}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">The Verge<span>.</span></div>
+  <nav class="mono">
+    <a href="#">Tech</a><a href="#">Reviews</a><a href="#">Science</a><a href="#">Entertainment</a><a href="#">AI</a><a class="on" href="#">Assistant</a>
+  </nav>
+  <a href="#" class="mono" style="color:#fff;font-size:12px;text-decoration:none;border:1px solid #fff;padding:8px 14px">Subscribe</a>
+</header>
+<section class="hero">
+  <div class="left">
+    <div class="tag mono">New · The Verge Assistant</div>
+    <h1>We built an <em>AI</em> that actually read the review</h1>
+    <p class="deck">Ask The Verge Assistant anything about tech, and it answers using 15 years of our reporting. It can also compare specs, build you a shortlist, and sum up a launch — and it’ll still tell you the one big flaw.</p>
+    <div class="ctas">
+      <a href="#" class="btn">Ask the Assistant →</a>
+      <a href="#" class="btn2 mono">How it works, and what it won’t do</a>
+    </div>
+    <div class="byline mono">Free in beta for subscribers · Every answer links to its sources</div>
+  </div>
+  <div class="right">
+    <div class="mono" style="font-size:11px;position:relative;color:#3cffd0">Live demo</div>
+    <div class="chat">
+      <div class="bar mono"><span>● Verge Assistant</span><span>Beta</span></div>
+      <div class="msg q"><div class="who mono">You</div>Should I buy the new Kindle or wait?</div>
+      <div class="msg a"><div class="who mono">Assistant</div>Buy it. The new models finally get the hardware right — and our reviewer said they’re <b>worth the price hike</b>. One big flaw: there’s still no physical page-turn button.<div class="mono" style="font-size:10px;color:#3cffd0;margin-top:10px">Source: Verge review ↗</div></div>
+      <div class="msg q"><div class="who mono">You</div>Make me a list of phones under $500.</div>
+      <div class="input"><span>Ask about tech, reviews, or the news…</span><span class="mono">↵</span></div>
+    </div>
+    <div class="sticker mono">No hype. Just receipts.</div>
+  </div>
+</section>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "turns": 2,
+  "toolCalls": [
+    {
+      "name": "brand_prompt",
+      "args": {
+        "domain": "mailchimp.com"
+      }
+    }
+  ],
+  "contextChars": 2835,
+  "usd": 0.06654399999999999
+}

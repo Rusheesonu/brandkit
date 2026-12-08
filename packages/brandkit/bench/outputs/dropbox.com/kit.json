@@ -1,0 +1,1020 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Rusheesonu/brandkit/main/packages/brandkit/schema/brandkit-1.0.json",
+  "schemaVersion": "1.0",
+  "domain": "dropbox.com",
+  "name": "Dropbox",
+  "url": "https://www.dropbox.com/",
+  "description": "Easily store, sync, sign, and share your files from any device. Join over 700 million users who trust Dropbox and start a free trial today.",
+  "extractedAt": "2026-12-08T16:28:04.152Z",
+  "contentHash": "e427b8d023c550ab6b9124261dc5b4a6",
+  "pages": [
+    {
+      "url": "https://www.dropbox.com/",
+      "title": "Dropbox: Secure cloud storage, file sharing, and more",
+      "kind": "home"
+    },
+    {
+      "url": "https://www.dropbox.com/about",
+      "title": "About the Company - Dropbox",
+      "kind": "about"
+    },
+    {
+      "url": "https://www.dropbox.com/plans",
+      "title": "Find Your Dropbox Plan | Get 30 Days Free Trial",
+      "kind": "pricing"
+    },
+    {
+      "url": "https://www.dropbox.com/features",
+      "title": "What is Dropbox? Secure Features Overview - Dropbox",
+      "kind": "product"
+    }
+  ],
+  "colors": {
+    "roles": {
+      "primary": "#0061fe",
+      "secondary": "#dff29f",
+      "accent": "#cd2f7b",
+      "background": "#f7f5f2",
+      "surface": "#ffffff",
+      "text": "#1e1919",
+      "muted": "#70695e"
+    },
+    "palette": [
+      {
+        "hex": "#0061fe",
+        "role": "primary",
+        "name": "--dwg-theme__color__core__accent",
+        "score": 71.77,
+        "usage": [
+          "button outline",
+          "logo",
+          "brand CSS variable",
+          "link text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "html",
+            "selector": "div.dwg-box.dwg-display--flex > a.dwg-nav-logo-button.dwg-box > span.dwg-box.dwg-display--flex > svg",
+            "detail": "logo fill"
+          },
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "computed-style",
+            "selector": "nav.dwg-nav.dwg-nav--sticky > div.dwg-box.dwg-display--flex > div.dwg-box.dwg-display--none > a.dwg-button2.dwg-box",
+            "detail": "border-color of outline button"
+          },
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "css-variable",
+            "detail": "--dwg-theme__color__core__accent: #0061fe"
+          },
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "computed-style",
+            "selector": "div.dwg-flex-grid__cell.dwg-box > div.dwg-text.dwg-font-family--atlas-grotesk > p.dwg-text.dwg-font-family--inherit > a.dwg-text.dwg-font-family--atlas-grotesk",
+            "detail": "color of link \"View more resources\""
+          }
+        ]
+      },
+      {
+        "hex": "#f7f5f2",
+        "role": "background",
+        "name": "--DWG__TEMP__color__brand__coconut",
+        "score": 731.2,
+        "usage": [
+          "link text",
+          "body text",
+          "button text",
+          "card background"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "screenshot",
+            "detail": "60.6% of first viewport"
+          },
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "computed-style",
+            "selector": "div#dwg_hero_l3_plank-f1b20aceb6",
+            "detail": "section background"
+          },
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "computed-style",
+            "selector": "div#dwg_logos_plank-d6d36cf8f8",
+            "detail": "card background"
+          },
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "css-variable",
+            "detail": "--DWG__TEMP__color__brand__coconut: #f7f5f2"
+          }
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "role": "surface",
+        "name": "--DWG__TEMP__color__brand__coconut_200",
+        "score": 209.95,
+        "usage": [
+          "section background",
+          "card background",
+          "header background",
+          "brand CSS variable"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "computed-style",
+            "selector": "body",
+            "detail": "page background"
+          },
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "computed-style",
+            "selector": "div#warp-metadata > nav.dwg-nav.dwg-nav--sticky",
+            "detail": "nav background"
+          },
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "css-variable",
+            "detail": "--DWG__TEMP__color__brand__coconut_200: #fff"
+          },
+          {
+            "source": "https://www.dropbox.com/plans",
+            "method": "computed-style",
+            "selector": "div#warp_plan_card__basic_extra_base",
+            "detail": "card background"
+          }
+        ]
+      },
+      {
+        "hex": "#1e1919",
+        "role": "text",
+        "name": "--DWG__TEMP__color__brand__graphite",
+        "score": 575.78,
+        "usage": [
+          "button text",
+          "body text",
+          "heading text",
+          "brand CSS variable"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "computed-style",
+            "selector": "div.dwg-box.dwg-display--flex > div.dwg-box.dwg-display--flex > div.dwg-stack.dwg-stack--v2 > h1.dwg-text.dwg-font-size--32",
+            "detail": "color of h1"
+          },
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "css-variable",
+            "detail": "--DWG__TEMP__color__brand__graphite: #1e1919"
+          },
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "computed-style",
+            "selector": "button#nav-item-horizontal-0-controller",
+            "detail": "color of button \"Products\""
+          },
+          {
+            "source": "https://www.dropbox.com/about",
+            "method": "computed-style",
+            "selector": "main#main-content > div.dwg-hero-l3-plank.dwg-plank-frame",
+            "detail": "section background"
+          }
+        ]
+      },
+      {
+        "hex": "#70695e",
+        "role": "muted",
+        "score": 40.64,
+        "usage": [
+          "body text",
+          "badge",
+          "heading text"
+        ],
+        "confidence": 0.81,
+        "evidence": [
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "computed-style",
+            "selector": "div.dwg-box.dwg-display--flex > div.dwg-box.dwg-display--flex > div.dwg-stack.dwg-stack--v2 > p.dwg-text.dwg-font-family--atlas-grotesk",
+            "detail": "text color"
+          },
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "computed-style",
+            "selector": "div._plankContentWrapper_aez5p_175.dwg-box > div.dwg-stack.dwg-stack--v2 > div.dwg-stack.dwg-stack--v2 > div._pill_aez5p_49.dwg-box",
+            "detail": "badge text"
+          },
+          {
+            "source": "https://www.dropbox.com/plans",
+            "method": "computed-style",
+            "selector": "div.dwg-box.dwg-display--grid > div.dwg-box.dwg-display--flex > div.dwg-stack.dwg-stack--v2 > h3.dwg-text.dwg-font-family--atlas-grotesk",
+            "detail": "color of h3"
+          }
+        ]
+      },
+      {
+        "hex": "#eee9e2",
+        "role": "other",
+        "name": "--DWG__TEMP__color__brand__coconut_600",
+        "score": 63.78,
+        "usage": [
+          "card background",
+          "brand CSS variable"
+        ],
+        "confidence": 0.74,
+        "evidence": [
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "css-variable",
+            "detail": "--DWG__TEMP__color__brand__coconut_600: #eee9e2"
+          },
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "computed-style",
+            "selector": "div.dwg-box.dwg-height--full > div.dwg-card.dwg-box > div.dwg-stack.dwg-stack--v2 > div.dwg-media-frame.dwg-box",
+            "detail": "card background"
+          }
+        ]
+      },
+      {
+        "hex": "#000000",
+        "role": "other",
+        "name": "--DWG__TEMP__color__brand__graphite_600",
+        "score": 39.93,
+        "usage": [
+          "brand CSS variable",
+          "card background",
+          "section background",
+          "body text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "css-variable",
+            "detail": "--DWG__TEMP__color__brand__graphite_600: #000"
+          },
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "computed-style",
+            "selector": "div#warp-metadata > footer > div.dwg-footer-plank.dwg-plank-frame",
+            "detail": "section background"
+          },
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "computed-style",
+            "selector": "div#warp-metadata > footer > div.warp-dwg-locale-selector-plank.dwg-plank-frame",
+            "detail": "card background"
+          },
+          {
+            "source": "https://www.dropbox.com/features",
+            "method": "computed-style",
+            "selector": "div.dwg-accordion.dwg-box > div.dwg-accordion-item.dwg-box > div.dwg-accordion-item__content-box.dwg-box > label.dwg-accordion-item__label-box.dwg-box",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#f2eee8",
+        "role": "other",
+        "name": "--DWG__TEMP__color__brand__coconut_500",
+        "score": 37.84,
+        "usage": [
+          "card background",
+          "brand CSS variable"
+        ],
+        "confidence": 0.74,
+        "evidence": [
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "css-variable",
+            "detail": "--DWG__TEMP__color__brand__coconut_500: #f2eee8"
+          },
+          {
+            "source": "https://www.dropbox.com/plans",
+            "method": "computed-style",
+            "selector": "thead.dwg-box.dwg-border-style-b--none > tr.dwg-table__row.dwg-box > td.dwg-table__cell.dwg-box > div.dwg-box.dwg-height--full",
+            "detail": "card background"
+          }
+        ]
+      },
+      {
+        "hex": "#2b2929",
+        "role": "other",
+        "name": "--DWG__TEMP__color__brand__graphite_200",
+        "score": 17.31,
+        "usage": [
+          "brand CSS variable",
+          "card background"
+        ],
+        "confidence": 0.74,
+        "evidence": [
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "css-variable",
+            "detail": "--DWG__TEMP__color__brand__graphite_200: #2b2929"
+          },
+          {
+            "source": "https://www.dropbox.com/features",
+            "method": "computed-style",
+            "selector": "div.dwg-segmentation.dwg-flex-grid > div.dwg-flex-grid__cell.dwg-box > div.dwg-box.dwg-height--auto > div.dwg-segmentation-card.dwg-box",
+            "detail": "card background"
+          },
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "css-variable",
+            "detail": "--dwg-tooltip__background--inverse: #2b2929"
+          }
+        ]
+      },
+      {
+        "hex": "#242121",
+        "role": "other",
+        "name": "--DWG__TEMP__color__brand__graphite_300",
+        "score": 15,
+        "usage": [
+          "brand CSS variable"
+        ],
+        "confidence": 0.62,
+        "evidence": [
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "css-variable",
+            "detail": "--DWG__TEMP__color__brand__graphite_300: #242121"
+          }
+        ]
+      },
+      {
+        "hex": "#161313",
+        "role": "other",
+        "name": "--DWG__TEMP__color__brand__graphite_500",
+        "score": 15,
+        "usage": [
+          "brand CSS variable"
+        ],
+        "confidence": 0.62,
+        "evidence": [
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "css-variable",
+            "detail": "--DWG__TEMP__color__brand__graphite_500: #161313"
+          }
+        ]
+      },
+      {
+        "hex": "#3984ff",
+        "role": "other",
+        "name": "--dwg-theme__color__inverse__attention__text",
+        "score": 7.65,
+        "usage": [
+          "button outline"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://www.dropbox.com/features",
+            "method": "computed-style",
+            "selector": "div.dwg-flex-grid__cell.dwg-box > div.dwg-box > div.dwg-stack.dwg-stack--v2 > a.dwg-button2.dwg-button2--button-size-large",
+            "detail": "border-color of outline button"
+          },
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "css-variable",
+            "detail": "--dwg-theme__color__inverse__attention__text: #3984ff"
+          }
+        ]
+      },
+      {
+        "hex": "#120f0f",
+        "role": "other",
+        "score": 5,
+        "usage": [
+          "button background"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://www.dropbox.com/features",
+            "method": "computed-style",
+            "selector": "div.dwg-box.dwg-display--flex > div.dwg-box.dwg-display--flex > div.dwg-box.dwg-position--relative > button.dwg-box.dwg-theme--graphite",
+            "detail": "background-color of button \"\""
+          }
+        ]
+      },
+      {
+        "hex": "#1c1d21",
+        "role": "other",
+        "score": 4.88,
+        "usage": [
+          "card background"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "computed-style",
+            "selector": "div.dwg-box.dwg-width--full > div._scrollArea_bb0ya_5._grabbable_bb0ya_17 > div._quoteCardsGrid_thadj_158.dwg-box > div._card_1b963_1._cardEntryAnimation_1b963_1",
+            "detail": "card background"
+          }
+        ]
+      }
+    ],
+    "contrast": [
+      {
+        "foreground": "#1e1919",
+        "background": "#f7f5f2",
+        "ratio": 15.97,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#70695e",
+        "background": "#f7f5f2",
+        "ratio": 4.98,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": false
+      },
+      {
+        "foreground": "#0061fe",
+        "background": "#f7f5f2",
+        "ratio": 4.66,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": false
+      },
+      {
+        "foreground": "#f7f5f2",
+        "background": "#0061fe",
+        "ratio": 4.66,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": false
+      },
+      {
+        "foreground": "#1e1919",
+        "background": "#ffffff",
+        "ratio": 17.38,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#cd2f7b",
+        "background": "#f7f5f2",
+        "ratio": 4.5,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": false
+      },
+      {
+        "foreground": "#ffffff",
+        "background": "#0061fe",
+        "ratio": 5.07,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": false
+      }
+    ],
+    "cssVariables": [
+      {
+        "name": "--dwg-tooltip__background",
+        "value": "#faf9f7"
+      },
+      {
+        "name": "--dwg-tooltip__background--inverse",
+        "value": "#2b2929"
+      },
+      {
+        "name": "--DWG__TEMP__color__brand__coconut_200",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--DWG__TEMP__color__brand__coconut_300",
+        "value": "#faf9f7"
+      },
+      {
+        "name": "--DWG__TEMP__color__brand__coconut",
+        "value": "#f7f5f2"
+      },
+      {
+        "name": "--DWG__TEMP__color__brand__coconut_500",
+        "value": "#f2eee8"
+      },
+      {
+        "name": "--DWG__TEMP__color__brand__coconut_600",
+        "value": "#eee9e2"
+      },
+      {
+        "name": "--DWG__TEMP__color__brand__graphite_200",
+        "value": "#2b2929"
+      },
+      {
+        "name": "--DWG__TEMP__color__brand__graphite_300",
+        "value": "#242121"
+      },
+      {
+        "name": "--DWG__TEMP__color__brand__graphite",
+        "value": "#1e1919"
+      },
+      {
+        "name": "--DWG__TEMP__color__brand__graphite_500",
+        "value": "#161313"
+      },
+      {
+        "name": "--DWG__TEMP__color__brand__graphite_600",
+        "value": "#000000"
+      },
+      {
+        "name": "--dwg-theme__color__core__primary",
+        "value": "#1e1919"
+      },
+      {
+        "name": "--dwg-theme__color__core__secondary",
+        "value": "#f7f5f2"
+      },
+      {
+        "name": "--dwg-theme__color__core__accent",
+        "value": "#0061fe"
+      },
+      {
+        "name": "--dwg-theme__color__standard__text",
+        "value": "#1e1919"
+      },
+      {
+        "name": "--dwg-theme__color__faint__text",
+        "value": "#524a3e"
+      },
+      {
+        "name": "--dwg-theme__color__standard__border",
+        "value": "#a79e93"
+      },
+      {
+        "name": "--dwg-theme__color__disabled__border",
+        "value": "#c0bbb4"
+      },
+      {
+        "name": "--dwg-theme__color__standard__background",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--dwg-theme__color__faint__background",
+        "value": "#f7f5f2"
+      },
+      {
+        "name": "--dwg-theme__color__disabled__background",
+        "value": "#c0bbb4"
+      },
+      {
+        "name": "--dwg-theme__color__attention__text",
+        "value": "#0061fe"
+      },
+      {
+        "name": "--dwg-theme__color__success__text",
+        "value": "#2d7a02"
+      },
+      {
+        "name": "--dwg-theme__color__alert__text",
+        "value": "#9b0032"
+      },
+      {
+        "name": "--dwg-theme__color__warning__text",
+        "value": "#9b6400"
+      },
+      {
+        "name": "--dwg-theme__color__success__border",
+        "value": "#2d7a02"
+      },
+      {
+        "name": "--dwg-theme__color__alert__border",
+        "value": "#9b0032"
+      },
+      {
+        "name": "--dwg-theme__color__attention__border",
+        "value": "#0061fe"
+      },
+      {
+        "name": "--dwg-theme__color__warning__border",
+        "value": "#9b6400"
+      },
+      {
+        "name": "--dwg-theme__color__utility__focusring",
+        "value": "#428bff"
+      },
+      {
+        "name": "--dwg-theme__color__primary__button--hover",
+        "value": "#0057e5"
+      },
+      {
+        "name": "--dwg-theme__color__primary__button--active",
+        "value": "#0050d0"
+      },
+      {
+        "name": "--dwg-theme__color__inverse__standard__text",
+        "value": "#f7f5f2"
+      },
+      {
+        "name": "--dwg-theme__color__inverse__faint__text",
+        "value": "#f7f5f2"
+      },
+      {
+        "name": "--dwg-theme__color__inverse__attention__text",
+        "value": "#3984ff"
+      },
+      {
+        "name": "--dwg-theme__color__inverse__success__text",
+        "value": "#b4dc19"
+      },
+      {
+        "name": "--dwg-theme__color__inverse__alert__text",
+        "value": "#fa551e"
+      },
+      {
+        "name": "--dwg-theme__color__inverse__warning__text",
+        "value": "#fad24b"
+      },
+      {
+        "name": "--dwg-theme__color__banner__background",
+        "value": "#2d7a02"
+      },
+      {
+        "name": "--dwg-color__secondary__base",
+        "value": "#050505"
+      },
+      {
+        "name": "--dwg-color__secondary__base--state-2",
+        "value": "#363739"
+      },
+      {
+        "name": "--dwg-color__secondary__on-base",
+        "value": "#f7f5f2"
+      }
+    ]
+  },
+  "typography": {
+    "fonts": [
+      {
+        "family": "Atlas Grotesk Web",
+        "role": "heading",
+        "weights": [
+          400,
+          500
+        ],
+        "fallbacks": [
+          "-apple-system",
+          "system-ui",
+          "Segoe UI",
+          "Helvetica Neue"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://cfl.dropboxstatic.com/static/metaserver/static/fonts/dig-fonts/atlas_grotesk/AtlasGrotesk-Regular-Web-vflk7bxjs.woff2"
+        },
+        "confidence": 0.81,
+        "evidence": [
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "computed-style",
+            "selector": "div.dwg-flex-grid__cell.dwg-box > div.dwg-box.dwg-pb--4 > div.dwg-box > h2.dwg-text.dwg-font-family--atlas-grotesk",
+            "detail": "font-family: \"Atlas Grotesk Web\", \"Atlas Grotesk\", AtlasGrotesk, -apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Helvetica,"
+          },
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "computed-style",
+            "selector": "div.dwg-stack.dwg-stack--v2 > div.dwg-box.dwg-display--flex > div.dwg-box.dwg-flex-grow > h3.dwg-text.dwg-font-family--atlas-grotesk",
+            "detail": "font-family: \"Atlas Grotesk Web\", \"Atlas Grotesk\", AtlasGrotesk, -apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Helvetica,"
+          },
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "computed-style",
+            "selector": "div.dwg-flex-grid.dwg-flex-row-gap--3 > div.dwg-flex-grid__cell.dwg-box > div.dwg-box.dwg-pr--3 > h3.dwg-text.dwg-font-family--atlas-grotesk",
+            "detail": "font-family: \"Atlas Grotesk Web\", \"Atlas Grotesk\", AtlasGrotesk, -apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Helvetica,"
+          }
+        ]
+      },
+      {
+        "family": "Atlas Grotesk Web",
+        "role": "body",
+        "weights": [
+          400,
+          500,
+          700
+        ],
+        "fallbacks": [
+          "-apple-system",
+          "system-ui",
+          "Segoe UI",
+          "Helvetica Neue"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://cfl.dropboxstatic.com/static/metaserver/static/fonts/dig-fonts/atlas_grotesk/AtlasGrotesk-Regular-Web-vflk7bxjs.woff2"
+        },
+        "confidence": 0.89,
+        "evidence": [
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "computed-style",
+            "selector": "div#warp-metadata > div._banner_570wc_9.banner--sticky > a.dwg-text.dwg-font-family--atlas-grotesk",
+            "detail": "font-family: \"Atlas Grotesk Web\", \"Atlas Grotesk\", AtlasGrotesk, -apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Helvetica,"
+          },
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "computed-style",
+            "selector": "button#nav-item-horizontal-0-controller > div.dwg-box.dwg-display--flex > span.dwg-text.dwg-font-family--atlas-grotesk",
+            "detail": "font-family: \"Atlas Grotesk Web\", \"Atlas Grotesk\", AtlasGrotesk, -apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Helvetica,"
+          },
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "computed-style",
+            "selector": "button#nav-item-horizontal-1-controller > div.dwg-box.dwg-display--flex > span.dwg-text.dwg-font-family--atlas-grotesk",
+            "detail": "font-family: \"Atlas Grotesk Web\", \"Atlas Grotesk\", AtlasGrotesk, -apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Helvetica,"
+          }
+        ]
+      },
+      {
+        "family": "Sharp Grotesk",
+        "role": "display",
+        "weights": [
+          400,
+          500
+        ],
+        "fallbacks": [
+          "Sharp Grotesk KR",
+          "Sharp Grotesk Thai",
+          "Atlas Grotesk Web",
+          "Atlas Grotesk"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://cfl.dropboxstatic.com/static/metaserver/static/fonts/dig-fonts/sharp_grotesk/SharpGroteskDBCyrBook20-vfl6-4ZSp.woff2"
+        },
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "computed-style",
+            "selector": "div.dwg-box.dwg-display--flex > div.dwg-box.dwg-display--flex > div.dwg-stack.dwg-stack--v2 > h1.dwg-text.dwg-font-size--32",
+            "detail": "font-family: \"Sharp Grotesk\", SharpGrotesk, \"Sharp Grotesk KR\", \"Sharp Grotesk Thai\", \"Atlas Grotesk Web\", \"Atlas Grotesk\", AtlasGrot"
+          }
+        ]
+      }
+    ],
+    "scale": [
+      {
+        "px": 40,
+        "role": "h1",
+        "sample": "One place to store, share, and collaborate"
+      },
+      {
+        "px": 26,
+        "role": "h2",
+        "sample": "Cloud storage that keeps everyone in sync"
+      },
+      {
+        "px": 20,
+        "role": "h3",
+        "sample": "OpenAI"
+      },
+      {
+        "px": 16,
+        "role": "body",
+        "sample": "Connect Dropbox with leading AI platforms to summarize conte"
+      },
+      {
+        "px": 14,
+        "role": "small"
+      }
+    ],
+    "lineHeight": 1.5,
+    "letterSpacing": {
+      "heading": "normal",
+      "body": "normal"
+    },
+    "textTransform": {
+      "heading": "none",
+      "button": "none"
+    }
+  },
+  "logo": {
+    "primary": {
+      "kind": "wordmark",
+      "url": null,
+      "format": "svg",
+      "svg": "<svg width=\"93\" height=\"22\" viewBox=\"0 0 93 22\" fill=\"#1e1919\" xmlns=\"http://www.w3.org/2000/svg\" data-testid=\"dropbox-wordmark\"><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M79.0027 17.1956L83.8346 10.6951L79.3777 4.55302H83.1948L85.7762 8.38529L88.3798 4.55302H92.1748L87.6517 10.6731L92.4175 17.1956H88.6666L85.7321 13.0709L82.8859 17.1956H79.0027Z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M66.8534 11.1269C66.8534 15.2995 69.1327 17.5177 73.1703 17.5177C76.9474 17.5177 79.5089 15.2995 79.5089 11.1269V10.7755C79.5089 6.55884 76.904 4.23092 73.1703 4.23092C69.5234 4.23092 66.8534 6.51492 66.8534 10.7755V11.1269ZM76.2184 11.1278C76.2184 13.4426 75.0645 14.6993 73.1702 14.6993C71.2978 14.6993 70.1438 13.4206 70.1438 11.1278V10.8192C70.1438 8.35003 71.3631 7.04932 73.192 7.04932C75.0427 7.04932 76.2184 8.43822 76.2184 10.8192V11.1278Z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M55.8155 14.8834C56.5002 16.5079 57.8695 17.5177 59.9678 17.5177C63.2144 17.5177 65.3347 15.1468 65.3347 10.932V10.5588C65.3347 6.34398 63.0819 4.25851 60.0561 4.23656C58.0462 4.23656 56.6327 5.1366 55.926 6.78302V0.285156H52.6793V17.1884H55.5505L55.8155 14.8834ZM62.0443 10.9622C62.0443 13.4682 60.8862 14.6993 58.9851 14.6993C57.1715 14.6993 55.9697 13.3363 55.9697 10.9622V10.6984C55.9697 8.52216 57.2152 7.04932 59.0288 7.04932C60.7769 7.04932 62.0443 8.32431 62.0443 10.6545V10.9622Z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M38.252 4.56791V21.544H41.493V15.1865C42.1765 16.6635 43.5215 17.5672 45.5499 17.5672C48.5484 17.5672 50.9075 15.3849 50.9075 11.1967V10.844C50.9075 6.56753 48.7909 4.23092 45.5499 4.23092C43.4553 4.23092 42.0442 5.31105 41.3608 6.94227L41.03 4.56791H38.252ZM47.6171 11.1161C47.6171 13.4463 46.4152 14.6993 44.536 14.6993C42.7224 14.6993 41.5424 13.2924 41.5424 11.0502V10.8083C41.5424 8.45621 42.7661 7.04932 44.6016 7.04932C46.3278 7.04932 47.6171 8.30233 47.6171 10.8303V11.1161Z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M23.8248 11.1269C23.8248 15.2995 26.1258 17.5177 30.1634 17.5177C33.9405 17.5177 36.4802 15.2995 36.4802 11.1269V10.7755C36.4802 6.55884 33.897 4.23092 30.1634 4.23092C26.5165 4.23092 23.8248 6.51492 23.8248 10.7755V11.1269ZM33.1898 11.1278C33.1898 13.4426 32.0141 14.6993 30.1416 14.6993C28.2692 14.6993 27.1152 13.4206 27.1152 11.1278V10.8192C27.1152 8.35003 28.3345 7.04932 30.1634 7.04932C32.0141 7.04932 33.1898 8.43822 33.1898 10.8192V11.1278Z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M14.9659 17.1956H18.2854V11.3877C18.2854 8.70383 18.9493 7.75786 21.6934 7.75786H23.0654V4.39197H22.2466C19.8788 4.39197 18.5731 5.42593 18.0641 7.44987L17.6436 4.55228H14.9659V17.1956Z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M0.285583 1.57357V17.1956H6.31261C10.2386 17.1956 13.1942 14.9151 13.1942 9.87184V8.7974C13.1942 3.77605 10.0622 1.57357 6.22439 1.57357H0.285583ZM3.57601 4.39197H6.08687C8.35455 4.39197 9.90375 5.82472 9.90375 8.97678V9.79235C9.90375 12.9444 8.39945 14.3772 6.19913 14.3772H3.57601V4.39197Z\"></path></svg>",
+      "width": 93,
+      "height": 22,
+      "variant": "light",
+      "confidence": 0.97,
+      "evidence": [
+        {
+          "source": "https://www.dropbox.com/",
+          "method": "html",
+          "selector": "div.dwg-box.dwg-display--flex > a.dwg-nav-logo-button.dwg-box > span.dwg-box.dwg-display--flex > svg",
+          "detail": "Chosen because it links to the homepage, sits in the header, is named logo, is 81px from the top"
+        }
+      ]
+    },
+    "variants": [
+      {
+        "kind": "symbol",
+        "url": null,
+        "format": "svg",
+        "svg": "<svg width=\"32\" height=\"27\" viewBox=\"0 0 32 27\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" data-testid=\"dropbox-glyph\"><path d=\"M7.75 0L15.5 4.75L7.75 9.5L0 4.75L7.75 0ZM23.25 0L31 4.75L23.25 9.5L15.5 4.75L23.25 0ZM7.75 9.5L15.5 14.25L7.75 19L0 14.25L7.75 9.5ZM23.25 9.5L31 14.25L23.25 19L15.5 14.25L23.25 9.5ZM15.5 17L23 21.5L15.5 26L8 21.5L15.5 17Z\" fill=\"#0061FE\"></path></svg>",
+        "width": 32,
+        "height": 27,
+        "variant": "light",
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "html",
+            "selector": "div.dwg-box.dwg-display--flex > a.dwg-nav-logo-button.dwg-box > span.dwg-box.dwg-display--flex > svg",
+            "detail": "Chosen because it links to the homepage, sits in the header, is named logo, is 79px from the top"
+          }
+        ]
+      }
+    ],
+    "favicon": {
+      "kind": "favicon",
+      "url": "https://cfl.dropboxstatic.com/static/metaserver/static/images/favicon.ico",
+      "format": "ico",
+      "width": null,
+      "height": null,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://www.dropbox.com/",
+          "method": "meta-tag",
+          "detail": "<link rel=\"shortcut icon\">"
+        }
+      ]
+    },
+    "appleTouchIcon": null,
+    "ogImage": {
+      "kind": "og-image",
+      "url": "https://cfl.dropboxstatic.com/static/metaserver/static/images/logo_catalog/dropbox_opengraph_image%402x.png",
+      "format": "png",
+      "width": 1200,
+      "height": 628,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://www.dropbox.com/",
+          "method": "meta-tag",
+          "detail": "og:image meta"
+        }
+      ]
+    }
+  },
+  "voice": {
+    "source": "llm",
+    "summary": "Dropbox sounds like a calm, practical workmate that promises less busywork and more focus, speaking plainly to you about keeping files, teams, and tools in sync.",
+    "traits": [
+      {
+        "trait": "Flow-obsessed",
+        "description": "Copy keeps returning to momentum and friction: \"keeps your workflow moving,\" \"without switching tools,\" \"without breaking your workflow.\""
+      },
+      {
+        "trait": "Verb-led and practical",
+        "description": "Sentences open with action verbs in series (store, share, sign, send, find) and name concrete outcomes rather than abstractions."
+      },
+      {
+        "trait": "Quietly principled",
+        "description": "Mission copy takes a gentle stance against busywork and noisy productivity tools, aiming for a \"more enlightened way of working.\""
+      },
+      {
+        "trait": "Reassuring on safety",
+        "description": "Security is stated flatly and confidently (\"Security never comes second,\" \"never sells your data\") rather than with alarm."
+      },
+      {
+        "trait": "Specific when it counts",
+        "description": "Claims are backed by hard numbers: 175+ file types, up to 250GB, 700 million users."
+      }
+    ],
+    "do": [
+      "Lead with a verb and list two or three concrete actions in a row",
+      "Frame benefits as less switching, searching, or busywork and more time on work that matters",
+      "Use \"so you\" clauses to link a feature to the payoff",
+      "Address the reader as \"you\" and \"your team\"",
+      "Back claims with a specific number or file type when available",
+      "Use an em dash to tack on a summarizing payoff, like \"—all without switching tools\""
+    ],
+    "dont": [
+      "Don't use hype adjectives like \"revolutionary\" or \"game-changing\"",
+      "Don't write title-case headlines; keep them sentence case",
+      "Don't lecture on security with fear language",
+      "Don't stack jargon like \"synergy\" or \"leverage\"",
+      "Don't write vague \"solutions\" claims without naming what the reader actually does",
+      "Don't let sentences run long; split them at the payoff"
+    ],
+    "vocabulary": {
+      "prefer": [
+        "in sync",
+        "without switching tools",
+        "keeps your workflow moving",
+        "busywork",
+        "the work that matters",
+        "one place",
+        "organized",
+        "seamlessly",
+        "securely",
+        "Go from idea to done"
+      ],
+      "avoid": [
+        "solutions",
+        "synergy",
+        "leverage",
+        "revolutionary",
+        "best-of-breed",
+        "disrupt",
+        "paradigm",
+        "cutting-edge"
+      ]
+    },
+    "sentenceStyle": {
+      "avgWords": 13.8,
+      "person": "second",
+      "readingGrade": 8.8,
+      "headlineCase": "sentence",
+      "notes": "Short to mid-length sentences, often a verb triplet followed by a \"so you\" outcome or an em-dash tag like \"—all without switching tools.\" Headlines are brief, sentence case, and sometimes punchy fragments (\"Find it fast, every time\")."
+    },
+    "examples": [
+      {
+        "quote": "Dropbox keeps your workflow moving. Send files, gather signatures, and review feedback without switching tools.",
+        "source": "https://www.dropbox.com/"
+      },
+      {
+        "quote": "Get to the right file, fact, or message when you need it, so you spend less time searching and more time working.",
+        "source": "https://www.dropbox.com/"
+      },
+      {
+        "quote": "Most “productivity tools” get in your way.",
+        "source": "https://www.dropbox.com/about"
+      }
+    ],
+    "rewrite": {
+      "generic": "We offer a wide range of solutions to help your business grow and succeed.",
+      "onBrand": "Store, share, and sign in one place, so your team spends less time on busywork and more time growing the business."
+    },
+    "confidence": 0.7000000000000001
+  },
+  "visual": {
+    "source": "heuristic",
+    "imagery": null,
+    "density": "balanced",
+    "cornerRadius": {
+      "px": 0,
+      "style": "sharp"
+    },
+    "shadows": "none",
+    "gradients": false,
+    "iconography": null,
+    "motifs": [],
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "source": "https://www.dropbox.com/",
+        "method": "computed-style",
+        "selector": "div#root > div > a.skip-to-main-content.dwg-box",
+        "detail": "border-radius: 0px"
+      }
+    ]
+  },
+  "meta": {
+    "generator": "brandkit@0.1.0",
+    "fetcher": "playwright",
+    "durationMs": 10809,
+    "partial": false,
+    "skipped": [
+      {
+        "section": "visual",
+        "reason": "no screenshot (fetcher does not render pages)"
+      }
+    ],
+    "warnings": [
+      "voice: dropped 2 example quote(s) the model returned that do not appear verbatim on the site"
+    ],
+    "cost": {
+      "usd": 0.0455,
+      "inputTokens": 6207,
+      "outputTokens": 1034,
+      "modelCalls": 1,
+      "cached": false
+    },
+    "model": "claude-opus-5-5"
+  }
+}

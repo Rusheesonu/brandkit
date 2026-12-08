@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Stripe Assistant | Stripe</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Source+Code+Pro:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;font-family:"sohne-var","Inter",-apple-system,"Segoe UI",sans-serif;color:#061b31;background:#fff;position:relative;-webkit-font-smoothing:antialiased}
+.wave{position:absolute;inset:0 0 auto 0;height:900px;z-index:0;overflow:hidden}
+.wave svg{position:absolute;top:-120px;left:0;width:1600px;transform:skewY(-12deg);transform-origin:0 0}
+nav{position:relative;z-index:2;display:flex;align-items:center;height:76px;padding:0 120px;font-size:15px;font-weight:500}
+.logo{font-size:30px;font-weight:700;letter-spacing:-1.4px;color:#fff;margin-right:56px}
+.links{display:flex;gap:34px;color:#fff;opacity:.95}
+.right{margin-left:auto;display:flex;gap:22px;align-items:center;color:#fff}
+.pill{background:rgba(255,255,255,.22);padding:7px 16px;border-radius:999px}
+main{position:relative;z-index:2;display:grid;grid-template-columns:600px 1fr;gap:56px;padding:88px 120px 0}
+.badge{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:500;color:#061b31;background:#fff;padding:6px 14px 6px 6px;border-radius:999px;margin-bottom:30px}
+.badge b{background:#533afd;color:#fff;font-weight:500;padding:3px 9px;border-radius:999px;font-size:12px}
+h1{font-size:76px;line-height:1.04;letter-spacing:-2.6px;font-weight:500;color:#061b31;mix-blend-mode:multiply}
+.sub{margin-top:28px;font-size:19px;line-height:1.6;color:#425466;max-width:520px}
+.cta{margin-top:36px;display:flex;gap:22px;align-items:center}
+.btn{background:#533afd;color:#fff;font-weight:500;font-size:15px;padding:11px 20px;border-radius:999px;text-decoration:none}
+.ghost{color:#533afd;font-weight:500;font-size:15px;text-decoration:none}
+.note{margin-top:28px;font-size:13px;color:#425466}
+.card{background:#fff;border-radius:8px;box-shadow:0 30px 60px -12px rgba(50,50,93,.25),0 18px 36px -18px rgba(0,0,0,.3);overflow:hidden;width:560px;margin-top:6px}
+.top{display:flex;align-items:center;gap:8px;padding:14px 18px;border-bottom:1px solid #e6ebf1;font-size:13px;font-weight:500}
+.dot{width:8px;height:8px;border-radius:50%;background:#533afd}
+.top span.k{margin-left:auto;font-family:"Source Code Pro",monospace;font-size:11px;color:#8792a2;border:1px solid #e6ebf1;border-radius:4px;padding:2px 6px}
+.body{padding:20px 18px;background:#f8fafd;display:flex;flex-direction:column;gap:14px}
+.q{align-self:flex-end;background:#533afd;color:#fff;font-size:14px;padding:10px 14px;border-radius:8px 8px 2px 8px;max-width:380px}
+.a{background:#fff;border:1px solid #e6ebf1;border-radius:8px;padding:14px;font-size:14px;line-height:1.55;color:#061b31}
+.a .m{color:#425466;font-size:13px;margin-bottom:10px}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:6px 0 12px}
+td{padding:7px 0;border-top:1px solid #eef1f5}
+td.r{text-align:right;font-family:"Source Code Pro",monospace}
+.up{color:#3f7d0a}
+.act{display:flex;gap:8px}
+.act span{font-size:12px;font-weight:500;border:1px solid #d8dee6;border-radius:4px;padding:5px 10px;color:#061b31}
+.act span.p{background:#061b31;color:#fff;border-color:#061b31}
+.input{margin:0 18px 18px;border:1px solid #e6ebf1;border-radius:6px;padding:11px 12px;font-size:13px;color:#8792a2;display:flex;justify-content:space-between;background:#fff}
+</style>
+</head>
+<body>
+<div class="wave">
+<svg viewBox="0 0 1600 700" preserveAspectRatio="none">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="0.3">
+<stop offset="0" stop-color="#ffcb57"/><stop offset=".3" stop-color="#ff5a8a"/><stop offset=".6" stop-color="#a960ee"/><stop offset=".85" stop-color="#533afd"/><stop offset="1" stop-color="#90e0ff"/>
+</linearGradient>
+</defs>
+<rect width="1600" height="700" fill="url(#g)"/>
+</svg>
+</div>
+
+<nav>
+<div class="logo">stripe</div>
+<div class="links"><span>Products</span><span>Solutions</span><span>Developers</span><span>Resources</span><span>Pricing</span></div>
+<div class="right"><span>Sign in</span><span class="pill">Contact sales ›</span></div>
+</nav>
+
+<main>
+<section>
+<div class="badge"><b>New</b> Stripe Assistant is now in the Dashboard ›</div>
+<h1>Ask your business anything. Then get it done.</h1>
+<p class="sub">Stripe Assistant is built into Stripe – answer questions about revenue, refunds and disputes, then issue invoices, update subscriptions and file evidence from one prompt.</p>
+<div class="cta">
+<a class="btn" href="#">Try Stripe Assistant ›</a>
+<a class="ghost" href="#">Read the docs ›</a>
+</div>
+<p class="note">Available to all Stripe accounts. Actions run with your existing Dashboard permissions – nothing changes without your approval.</p>
+</section>
+
+<section>
+<div class="card">
+<div class="top"><span class="dot"></span>Stripe Assistant<span class="k">⌘ K</span></div>
+<div class="body">
+<div class="q">Why did MRR drop last week, and what can I recover?</div>
+<div class="a">
+<div class="m">Analysed 4,812 subscriptions · 3 sec</div>
+MRR fell US$18,240 – 71% from failed card payments, not cancellations.
+<table>
+<tr><td>Failed payments (retryable)</td><td class="r">US$12,950</td></tr>
+<tr><td>Voluntary churn</td><td class="r">US$5,290</td></tr>
+<tr><td>Estimated recovery with Smart Retries</td><td class="r up">+US$9,800</td></tr>
+</table>
+<div class="act"><span class="p">Turn on Smart Retries</span><span>Email 126 customers</span><span>View report</span></div>
+</div>
+</div>
+<div class="input">Ask a question or describe a task…<span>↵</span></div>
+</div>
+</section>
+</main>
+</body>
+</html>

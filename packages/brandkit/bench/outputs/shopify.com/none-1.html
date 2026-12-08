@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Shopify Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Inter,-apple-system,"Helvetica Neue",sans-serif;background:#000;color:#fff;width:1440px;height:900px;overflow:hidden}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 48px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:24px;letter-spacing:-.5px}
+.links{display:flex;gap:32px;font-size:15px;font-weight:500;color:#e5e5e5}
+.right{display:flex;gap:24px;align-items:center;font-size:15px;font-weight:500}
+.pill{background:#fff;color:#000;padding:12px 22px;border-radius:999px;font-weight:600}
+.hero{position:relative;height:820px;display:flex;padding:70px 48px 0;gap:60px}
+.glow{position:absolute;right:-100px;top:40px;width:900px;height:700px;background:radial-gradient(circle at 50% 50%,rgba(149,191,71,.35),rgba(0,128,96,.15) 40%,transparent 70%);filter:blur(20px)}
+.copy{width:620px;position:relative;z-index:2;padding-top:40px}
+.tag{display:inline-flex;align-items:center;gap:8px;border:1px solid #333;border-radius:999px;padding:7px 14px;font-size:14px;color:#cfcfcf;margin-bottom:32px}
+.tag b{background:#95bf47;color:#000;border-radius:999px;padding:2px 8px;font-size:12px}
+h1{font-size:84px;line-height:1;letter-spacing:-3px;font-weight:600;margin-bottom:28px}
+h1 span{color:#95bf47}
+p.sub{font-size:21px;line-height:1.5;color:#bdbdbd;max-width:520px;margin-bottom:40px}
+.ctas{display:flex;gap:16px;align-items:center}
+.btn{background:#fff;color:#000;padding:18px 30px;border-radius:999px;font-weight:600;font-size:17px}
+.btn2{color:#fff;padding:18px 26px;border-radius:999px;border:1px solid #555;font-weight:600;font-size:17px}
+.note{margin-top:22px;font-size:14px;color:#888}
+.ui{position:relative;z-index:2;flex:1;padding-top:20px}
+.panel{background:#f1f1f1;color:#1a1a1a;border-radius:18px;width:640px;box-shadow:0 40px 100px rgba(0,0,0,.6);overflow:hidden}
+.bar{background:#1a1a1a;color:#fff;padding:12px 18px;font-size:13px;display:flex;gap:8px;align-items:center}
+.body{padding:24px;display:flex;flex-direction:column;gap:14px}
+.msg{max-width:78%;padding:14px 16px;border-radius:14px;font-size:15px;line-height:1.45}
+.me{align-self:flex-end;background:#1a1a1a;color:#fff}
+.ai{background:#fff;border:1px solid #e3e3e3}
+.card{background:#fff;border:1px solid #e3e3e3;border-radius:12px;padding:16px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.card div small{display:block;color:#666;font-size:12px}
+.card div strong{font-size:22px}
+.up{color:#008060;font-size:12px;font-weight:600}
+.action{display:flex;gap:10px}
+.action span{background:#1a1a1a;color:#fff;padding:9px 14px;border-radius:8px;font-size:13px;font-weight:600}
+.action span.o{background:#fff;color:#1a1a1a;border:1px solid #ccc}
+.input{margin:0 24px 24px;background:#fff;border:1px solid #ddd;border-radius:12px;padding:14px 16px;font-size:14px;color:#888;display:flex;justify-content:space-between}
+</style>
+</head>
+<body>
+<nav>
+ <div class="logo"><svg width="30" height="34" viewBox="0 0 30 34"><path d="M5 9l20-2 3 24-26 3z" fill="#95bf47"/><path d="M11 9c0-5 7-7 8 0" stroke="#95bf47" stroke-width="2.5" fill="none"/><path d="M18 14c-3-2-7 0-5 3s4 3 2 6-5 1-6 0" stroke="#fff" stroke-width="2.4" fill="none"/></svg>shopify</div>
+ <div class="links"><span>Solutions</span><span>Pricing</span><span>Resources</span><span>Enterprise</span><span>What’s new</span></div>
+ <div class="right"><span>Log in</span><span class="pill">Start for free</span></div>
+</nav>
+<section class="hero">
+ <div class="glow"></div>
+ <div class="copy">
+  <div class="tag"><b>New</b> Shopify Assistant is here</div>
+  <h1>Ask anything.<br>Get it <span>done.</span></h1>
+  <p class="sub">Meet Shopify Assistant, the AI built right into your admin. It knows your store, answers your questions, and takes care of the busywork so you can get back to building your business.</p>
+  <div class="ctas"><span class="btn">Start for free</span><span class="btn2">See it in action →</span></div>
+  <div class="note">Included on every Shopify plan.</div>
+ </div>
+ <div class="ui">
+  <div class="panel">
+   <div class="bar">✦ Shopify Assistant</div>
+   <div class="body">
+    <div class="msg me">How did last weekend’s sale do?</div>
+    <div class="msg ai">Your sale beat last month’s by 24%. Your Linen Tote sold out on Saturday — want me to reorder?</div>
+    <div class="card">
+     <div><small>Sales</small><strong>$18,420</strong><div class="up">▲ 24%</div></div>
+     <div><small>Orders</small><strong>312</strong><div class="up">▲ 18%</div></div>
+     <div><small>Conversion</small><strong>3.8%</strong><div class="up">▲ 0.6%</div></div>
+    </div>
+    <div class="action"><span>Reorder 200 units</span><span class="o">Draft restock email</span></div>
+   </div>
+   <div class="input"><span>Ask Assistant to do anything…</span><span>↵</span></div>
+  </div>
+ </div>
+</section>
+</body>
+</html>

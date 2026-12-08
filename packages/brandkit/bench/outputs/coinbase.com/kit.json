@@ -1,0 +1,759 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Rusheesonu/brandkit/main/packages/brandkit/schema/brandkit-1.0.json",
+  "schemaVersion": "1.0",
+  "domain": "coinbase.com",
+  "name": "Coinbase",
+  "url": "https://www.coinbase.com/en-in",
+  "description": "Coinbase India is a secure online platform for buying, selling, transferring, and storing cryptocurrency.",
+  "extractedAt": "2026-12-08T16:30:31.725Z",
+  "contentHash": "c3824c0b587e6e00808470594f2461be",
+  "pages": [
+    {
+      "url": "https://www.coinbase.com/en-in",
+      "title": "Coinbase - Buy & Sell Bitcoin, Ethereum, and more with trust",
+      "kind": "home"
+    },
+    {
+      "url": "https://www.coinbase.com/en-in/about",
+      "title": "About - Coinbase",
+      "kind": "about"
+    }
+  ],
+  "colors": {
+    "roles": {
+      "primary": "#0052ff",
+      "secondary": null,
+      "accent": null,
+      "background": "#ffffff",
+      "surface": "#eef0f3",
+      "text": "#0a0b0d",
+      "muted": "#5b616e"
+    },
+    "palette": [
+      {
+        "hex": "#0052ff",
+        "role": "primary",
+        "score": 35.1,
+        "usage": [
+          "link text",
+          "body text"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://www.coinbase.com/en-in/about",
+            "method": "computed-style",
+            "selector": "div.flex-ff5rfy6.relative-rmdk4io > div.grid-govvvpf._2-_s3s3vx > div.flex-ff5rfy6 > a.inline-i1d5xt2g.fgPrimary-f1viahif",
+            "detail": "color of link \"Brian Armstrong Co-Founder & Chief Execu\""
+          },
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "div.flex-ff5rfy6._2-_s3s3vx > div.none-nxs3bkk.none-nrrp5u4 > div.flex-ff5rfy6.relative-rmdk4io > span.iconCss-i1t3cbh7.l-lc7jme9",
+            "detail": "text color"
+          },
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "screenshot",
+            "detail": "0.8% of first viewport"
+          }
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "role": "background",
+        "score": 339.72,
+        "usage": [
+          "section background",
+          "button text",
+          "body text",
+          "screenshot"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "body",
+            "detail": "page background"
+          },
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "screenshot",
+            "detail": "64.4% of first viewport"
+          },
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "div.flex-ff5rfy6._2-_s3s3vx > div.kLcYPx > div.doPhVU > button.flex-ff5rfy6.fgInverse-f1sdlwjn",
+            "detail": "color of button \"󰝊\""
+          },
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "main > div.CvcBS > section.flex-ff5rfy6.column-c1fk6aoh > div.flex-ff5rfy6.relative-rmdk4io",
+            "detail": "card background"
+          }
+        ]
+      },
+      {
+        "hex": "#eef0f3",
+        "role": "surface",
+        "score": 78.14,
+        "usage": [
+          "section background",
+          "screenshot",
+          "card background"
+        ],
+        "confidence": 0.81,
+        "evidence": [
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "div#root > div.coinbase.light > div.flex-ff5rfy6.column-c1fk6aoh > div.block-bvmbflj.zIndex-z1q1xk3b",
+            "detail": "section background"
+          },
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "screenshot",
+            "detail": "17.7% of first viewport"
+          },
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "div.inline-i1d5xt2g.fgMuted-fqraqpo > ul.flex-ff5rfy6._2-_s3s3vx > li.flex-ff5rfy6._2-_s3s3vx > div.flex-ff5rfy6.bgAlternate-btxvtgs",
+            "detail": "card background"
+          }
+        ]
+      },
+      {
+        "hex": "#0a0b0d",
+        "role": "text",
+        "score": 136.15,
+        "usage": [
+          "heading text",
+          "body text",
+          "button text",
+          "card background"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "div.flex-ff5rfy6._3-_1d2qff5 > div.flex-ff5rfy6._3-_1d2qff5 > div.inline-i1d5xt2g.fg-f1sorag4 > h1.cNzzFV.vRtMS",
+            "detail": "color of h1"
+          },
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "section.flex-ff5rfy6.column-c1fk6aoh > div.flex-ff5rfy6.relative-rmdk4io > div.flex-ff5rfy6._2-_s3s3vx > div.flex-ff5rfy6._3-_1d2qff5",
+            "detail": "section background"
+          },
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "div.flex-ff5rfy6._3-_1d2qff5 > div.block-bvmbflj.width-ws51euf > div.coinbase.dark > div.flex-ff5rfy6.bg-bp7gg31",
+            "detail": "card background"
+          },
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "a#\\34 CxXjrMkEj5xGD1F1UB2c0",
+            "detail": "color of button \"Trade Options\""
+          }
+        ]
+      },
+      {
+        "hex": "#5b616e",
+        "role": "muted",
+        "score": 276.41,
+        "usage": [
+          "link text",
+          "body text"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "div.flex-ff5rfy6.column-c1fk6aoh > div.flex-ff5rfy6._1-_4wf66 > div.flex-ff5rfy6 > a.jAlaFt",
+            "detail": "color of link \"About\""
+          },
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "div.flex-ff5rfy6._10-_1pqyx3q > div.flex-ff5rfy6._1-_4wf66 > div.inline-i1d5xt2g.fgMuted-fqraqpo > p.cNzzFV.gpNcsr",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#000000",
+        "role": "other",
+        "score": 49.5,
+        "usage": [
+          "button text"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "div.flex-ff5rfy6.borderedBottom-b1oac3bo > div.flex-ff5rfy6._2-_s3s3vx > nav.kjgcGh > div.flex-ff5rfy6._1000-_tqhrr9",
+            "detail": "color of button \"Individuals\""
+          }
+        ]
+      },
+      {
+        "hex": "#f7f8f9",
+        "role": "other",
+        "score": 30.56,
+        "usage": [
+          "card background",
+          "section background"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://www.coinbase.com/en-in/about",
+            "method": "computed-style",
+            "selector": "div.coinbase.light > main > div.cdxv2-secondary-wash.light > section.flex-ff5rfy6.column-c1fk6aoh",
+            "detail": "section background"
+          },
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "div#kKp0K40S64deWZldtXG57",
+            "detail": "card background"
+          }
+        ]
+      },
+      {
+        "hex": "#578bfa",
+        "role": "other",
+        "score": 30,
+        "usage": [
+          "button text",
+          "link text"
+        ],
+        "confidence": 0.59,
+        "evidence": [
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "div.flex-ff5rfy6._0-_gulcqg > a.inline-i1d5xt2g.fgPrimary-f1viahif > span.inline-i1d5xt2g.currentColor-c1ul679q > button.flex-ff5rfy6.center-cjpujcd",
+            "detail": "color of button \"Bitcoin ₹ 9 8 7 6 5 4 3 2 1 0 . , 9 8 7 \""
+          },
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "div.flex-ff5rfy6.bg-bp7gg31 > div.flex-ff5rfy6._3-_1d2qff5 > div.flex-ff5rfy6._0-_gulcqg > a.inline-i1d5xt2g.fgPrimary-f1viahif",
+            "detail": "color of link \"Bitcoin ₹ 9 8 7 6 5 4 3 2 1 0 . , 9 8 7 \""
+          }
+        ]
+      },
+      {
+        "hex": "#141519",
+        "role": "other",
+        "score": 24.28,
+        "usage": [
+          "section background",
+          "card background",
+          "screenshot"
+        ],
+        "confidence": 0.71,
+        "evidence": [
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "main > div.dark > div.CvcBS > section.flex-ff5rfy6.column-c1fk6aoh",
+            "detail": "section background"
+          },
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "div.flex-ff5rfy6._2-_s3s3vx > div.flex-ff5rfy6._3-_1d2qff5 > div.flex-ff5rfy6.width-ws51euf > div.flex-ff5rfy6.bgAlternate-btxvtgs",
+            "detail": "card background"
+          },
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "screenshot",
+            "detail": "4.0% of first viewport"
+          }
+        ]
+      },
+      {
+        "hex": "#0667d0",
+        "role": "other",
+        "score": 9.6,
+        "usage": [
+          "link text"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "div.flex-ff5rfy6.borderedBottom-b1oac3bo > div.flex-ff5rfy6._2-_s3s3vx > nav.kjgcGh > a.fJQZzd.gEGWCd",
+            "detail": "color of link \"Crypto\""
+          }
+        ]
+      },
+      {
+        "hex": "#27ad75",
+        "role": "other",
+        "score": 5.48,
+        "usage": [
+          "body text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "div.flex-ff5rfy6._2-_s3s3vx > div.flex-ff5rfy6.flex-end-ftqfdtf > div.flex-ff5rfy6._1-_4wf66 > span.inline-i1d5xt2g.fgPositive-fbpyopb",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#f0616d",
+        "role": "other",
+        "score": 3.65,
+        "usage": [
+          "body text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "div.flex-ff5rfy6._2-_s3s3vx > div.flex-ff5rfy6.flex-end-ftqfdtf > div.flex-ff5rfy6._1-_4wf66 > span.inline-i1d5xt2g.fgNegative-f1m1ty4u",
+            "detail": "text color"
+          }
+        ]
+      }
+    ],
+    "contrast": [
+      {
+        "foreground": "#0a0b0d",
+        "background": "#ffffff",
+        "ratio": 19.69,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#5b616e",
+        "background": "#ffffff",
+        "ratio": 6.21,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": false
+      },
+      {
+        "foreground": "#0052ff",
+        "background": "#ffffff",
+        "ratio": 5.75,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": false
+      },
+      {
+        "foreground": "#ffffff",
+        "background": "#0052ff",
+        "ratio": 5.75,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": false
+      },
+      {
+        "foreground": "#0a0b0d",
+        "background": "#eef0f3",
+        "ratio": 17.25,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      }
+    ],
+    "cssVariables": []
+  },
+  "typography": {
+    "fonts": [
+      {
+        "family": "CoinbaseSans",
+        "role": "heading",
+        "weights": [
+          600
+        ],
+        "fallbacks": [
+          "-apple-system",
+          "system-ui",
+          "Segoe UI",
+          "Roboto"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://www.coinbase.com/assets/sw-cache/a_BybxolpF.woff2"
+        },
+        "confidence": 0.86,
+        "evidence": [
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "div.flex-ff5rfy6._10-_1pqyx3q > div.flex-ff5rfy6._1-_4wf66 > div.inline-i1d5xt2g.fg-f1sorag4 > h3.cNzzFV.iZEFUm",
+            "detail": "font-family: CoinbaseSans, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe "
+          },
+          {
+            "source": "https://www.coinbase.com/en-in/about",
+            "method": "computed-style",
+            "selector": "div.flex-ff5rfy6._3-_1d2qff5 > div.flex-ff5rfy6._1-_4wf66 > div.inline-i1d5xt2g.fg-f1sorag4 > h3.cNzzFV.iZEFUm",
+            "detail": "font-family: CoinbaseSans, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe "
+          },
+          {
+            "source": "https://www.coinbase.com/en-in/about",
+            "method": "computed-style",
+            "selector": "div#\\32 mI3TmhctetB8i68y2EcM1 > div.flex-ff5rfy6._3-_1d2qff5 > div.inline-i1d5xt2g.fg-f1sorag4 > h3.cNzzFV.iZEFUm",
+            "detail": "font-family: CoinbaseSans, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe "
+          }
+        ]
+      },
+      {
+        "family": "CoinbaseText",
+        "role": "body",
+        "weights": [
+          400
+        ],
+        "fallbacks": [
+          "-apple-system",
+          "system-ui",
+          "Segoe UI",
+          "Roboto"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://www.coinbase.com/assets/sw-cache/a_BDyAm2xz.woff2"
+        },
+        "confidence": 0.81,
+        "evidence": [
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "div.flex-ff5rfy6._3-_1d2qff5 > div.flex-ff5rfy6._3-_1d2qff5 > div.inline-i1d5xt2g.fg-f1sorag4 > p.cNzzFV.gpNcsr",
+            "detail": "font-family: CoinbaseText, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe "
+          },
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "div.flex-ff5rfy6.width-ws51euf > div.flex-ff5rfy6._3-_1d2qff5 > div.inline-i1d5xt2g.fgMuted-fqraqpo > p.cNzzFV.gpNcsr",
+            "detail": "font-family: CoinbaseText, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe "
+          },
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "div.flex-ff5rfy6._2-_s3s3vx > div.flex-ff5rfy6.flex-end-ftqfdtf > div.flex-ff5rfy6._1-_4wf66 > span.inline-i1d5xt2g.fgPositive-fbpyopb",
+            "detail": "font-family: CoinbaseText, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe "
+          }
+        ]
+      },
+      {
+        "family": "CoinbaseDisplay",
+        "role": "display",
+        "weights": [
+          400
+        ],
+        "fallbacks": [
+          "-apple-system",
+          "system-ui",
+          "Segoe UI",
+          "Roboto"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://www.coinbase.com/assets/sw-cache/a_BDyAm2xz.woff2"
+        },
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "div.flex-ff5rfy6._3-_1d2qff5 > div.flex-ff5rfy6._3-_1d2qff5 > div.inline-i1d5xt2g.fg-f1sorag4 > h1.cNzzFV.vRtMS",
+            "detail": "font-family: CoinbaseDisplay, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Seg"
+          },
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "div.flex-ff5rfy6._3-_1d2qff5 > div.flex-ff5rfy6._3-_1d2qff5 > div.inline-i1d5xt2g.fg-f1sorag4 > h2.cNzzFV.dzvjyM",
+            "detail": "font-family: CoinbaseDisplay, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Seg"
+          },
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "div.flex-ff5rfy6.width-ws51euf > div.flex-ff5rfy6._3-_1d2qff5 > div.inline-i1d5xt2g.fg-f1sorag4 > h2.cNzzFV.dzvjyM",
+            "detail": "font-family: CoinbaseDisplay, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Seg"
+          }
+        ]
+      },
+      {
+        "family": "CoinbaseMono",
+        "role": "mono",
+        "weights": [
+          400
+        ],
+        "fallbacks": [],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://www.coinbase.com/assets/sw-cache/a_BhjxHaJp.woff2"
+        },
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "source": "https://www.coinbase.com/assets/sw-cache/a_PDgscyPm.css",
+            "method": "stylesheet",
+            "detail": "@font-face CoinbaseMono"
+          }
+        ]
+      }
+    ],
+    "scale": [
+      {
+        "px": 80,
+        "role": "h1",
+        "sample": "The future of finance is here."
+      },
+      {
+        "px": 52,
+        "role": "h2",
+        "sample": "Trade any market view."
+      },
+      {
+        "px": 20,
+        "role": "h3",
+        "sample": "The largest public crypto company"
+      },
+      {
+        "px": 16,
+        "role": "body",
+        "sample": "Simply and securely buy, sell, and manage hundreds of crypto"
+      },
+      {
+        "px": 13,
+        "role": "small"
+      }
+    ],
+    "lineHeight": 1.5,
+    "letterSpacing": {
+      "heading": "normal",
+      "body": "normal"
+    },
+    "textTransform": {
+      "heading": "none",
+      "button": "none"
+    }
+  },
+  "logo": {
+    "primary": {
+      "kind": "symbol",
+      "url": "https://static-assets.coinbase.com/ui-infra/illustration/v1/pictogram/svg/light/coinbaseLogoNavigation-4.svg",
+      "format": "svg",
+      "width": 44,
+      "height": 44,
+      "variant": "light",
+      "confidence": 0.97,
+      "evidence": [
+        {
+          "source": "https://www.coinbase.com/en-in",
+          "method": "html",
+          "selector": "div.flex-ff5rfy6._2-_s3s3vx > div.doGAIk > a.fJQZzd.BJnNR > img",
+          "detail": "Chosen because it links to the homepage, sits in the header, is named logo, is 12px from the top"
+        }
+      ]
+    },
+    "variants": [],
+    "favicon": {
+      "kind": "favicon",
+      "url": "https://www.coinbase.com/assets/sw-cache/a_CcvONSrV.png",
+      "format": "png",
+      "width": 228,
+      "height": 228,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://www.coinbase.com/en-in",
+          "method": "meta-tag",
+          "detail": "<link rel=\"icon\">"
+        }
+      ]
+    },
+    "appleTouchIcon": {
+      "kind": "apple-touch-icon",
+      "url": "https://www.coinbase.com/assets/sw-cache/a_BIaaMV9S.png",
+      "format": "png",
+      "width": 180,
+      "height": 180,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://www.coinbase.com/en-in",
+          "method": "meta-tag",
+          "detail": "<link rel=\"apple-touch-icon\">"
+        }
+      ]
+    },
+    "ogImage": {
+      "kind": "og-image",
+      "url": "https://images.ctfassets.net/o10es7wu5gm1/NwN4qP0kizrOvWSJm9fhC/900e0f0eb28c040f6bcafb74cdf4f4a8/Group_1547769260__1_.png",
+      "format": "png",
+      "width": null,
+      "height": null,
+      "variant": "unknown",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "https://www.coinbase.com/en-in",
+          "method": "meta-tag",
+          "detail": "og:image meta"
+        }
+      ]
+    }
+  },
+  "voice": {
+    "source": "llm",
+    "summary": "Coinbase sounds like a confident, regulated financial institution that keeps crypto plain and reassuring, pairing big future-of-finance claims with concrete proof points about trust, security, and compliance.",
+    "traits": [
+      {
+        "trait": "Trust-obsessed",
+        "description": "Nearly every section circles back to trust, security, or compliance, with lines like \"The most trusted crypto assets exchange\" and \"See why millions of users trust us.\""
+      },
+      {
+        "trait": "Proof over promise",
+        "description": "Claims get backed by hard specifics: \"$377B\" in assets, \"245,000 ecosystem partners,\" the April 2021 listing, FIU registration, SEC filings."
+      },
+      {
+        "trait": "Plainspoken reassurance",
+        "description": "Short, almost conversational lines that calm the reader, such as \"Your crypto is your crypto. It’s that simple.\""
+      },
+      {
+        "trait": "Bold, mission-level ambition",
+        "description": "Headlines make sweeping statements like \"The future of finance is here.\" and \"increase economic freedom in the world.\""
+      },
+      {
+        "trait": "Fluent for traders",
+        "description": "Product copy drops jargon without apology, including maker fees, order books, Stop Limit, MACD, and Bollinger Bands, for the advanced audience."
+      }
+    ],
+    "do": [
+      "Open with a short declarative headline that states a big idea or a benefit",
+      "Back every trust claim with a number, date, regulator, or filing",
+      "Use verb lists to show breadth, as in \"buy, sell, and manage\" or \"invest, spend, save, earn\"",
+      "Pair \"simply\" or \"easily\" with \"securely\" when describing actions",
+      "Speak directly to the reader about their assets with \"your crypto\" and \"your account\"",
+      "Add risk disclaimers and asterisks plainly where regulation calls for them"
+    ],
+    "dont": [
+      "Don't hype price gains or promise returns",
+      "Don't use slang, memes, or crypto-bro tone",
+      "Don't make a security claim without naming the mechanism or the regulator",
+      "Don't write long abstract paragraphs without a concrete fact",
+      "Don't over-explain advanced trading terms in the trader-facing copy"
+    ],
+    "vocabulary": {
+      "prefer": [
+        "trust",
+        "trusted",
+        "securely",
+        "simply",
+        "the future of finance",
+        "your crypto",
+        "platform",
+        "compliance",
+        "economic freedom",
+        "hundreds of"
+      ],
+      "avoid": [
+        "moon",
+        "HODL",
+        "guaranteed returns",
+        "revolutionary",
+        "disrupt",
+        "synergy",
+        "get rich",
+        "lambo"
+      ]
+    },
+    "sentenceStyle": {
+      "avgWords": 11.4,
+      "person": "mixed",
+      "readingGrade": 8.6,
+      "headlineCase": "mixed",
+      "notes": "Headlines are short declaratives, often with a period, and body copy runs to brief sentences of 10–15 words that lean on comma-separated verb lists. Asterisks link claims to disclosures, and an occasional two-beat punch like \"It’s that simple.\" lands the reassurance."
+    },
+    "examples": [
+      {
+        "quote": "The future of finance is here.",
+        "source": "https://www.coinbase.com/en-in"
+      },
+      {
+        "quote": "Buy, sell and trade crypto on a platform you can trust.",
+        "source": "https://www.coinbase.com/en-in"
+      },
+      {
+        "quote": "Your crypto is your crypto. It’s that simple.",
+        "source": "https://www.coinbase.com/en-in"
+      }
+    ],
+    "rewrite": {
+      "generic": "We offer a wide range of solutions to help your business grow and succeed.",
+      "onBrand": "Trade, pay, and build with crypto on one trusted platform made to help your business grow."
+    },
+    "confidence": 0.7000000000000001
+  },
+  "visual": {
+    "source": "heuristic",
+    "imagery": null,
+    "density": "balanced",
+    "cornerRadius": {
+      "px": 56,
+      "style": "pill"
+    },
+    "shadows": "none",
+    "gradients": false,
+    "iconography": null,
+    "motifs": [],
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "source": "https://www.coinbase.com/en-in",
+        "method": "computed-style",
+        "selector": "div.flex-ff5rfy6._2-_s3s3vx > div.kLcYPx > div.doPhVU > button.flex-ff5rfy6.fgInverse-f1sdlwjn",
+        "detail": "border-radius: 56px"
+      }
+    ]
+  },
+  "meta": {
+    "generator": "brandkit@0.1.0",
+    "fetcher": "playwright",
+    "durationMs": 11816,
+    "partial": false,
+    "skipped": [
+      {
+        "section": "visual",
+        "reason": "no screenshot (fetcher does not render pages)"
+      }
+    ],
+    "warnings": [
+      "voice: dropped 2 example quote(s) the model returned that do not appear verbatim on the site"
+    ],
+    "cost": {
+      "usd": 0.0448,
+      "inputTokens": 5992,
+      "outputTokens": 1043,
+      "modelCalls": 1,
+      "cached": false
+    },
+    "model": "claude-opus-5-5"
+  }
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>GitHub · Build and ship software on a single, collaborative platform</title>
+<link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Mona Sans",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;color:#000;background:#fff;height:900px;overflow:hidden}
+.banner{background:#24292F;color:#fff;font-size:14px;font-weight:500;text-align:center;height:40px;line-height:40px}
+.banner a{color:#fff;text-decoration:underline;margin-left:8px}
+header{height:68px;border-bottom:1px solid #D0D7DE}
+.wrap{max-width:1280px;margin:0 auto;padding:0 16px;height:100%;display:flex;align-items:center;justify-content:space-between}
+.left,.right{display:flex;align-items:center;gap:28px}
+nav{display:flex;gap:24px;font-size:16px;font-weight:500}
+nav span:after{content:"";display:inline-block;margin-left:6px;width:6px;height:6px;border-right:1.5px solid #000;border-bottom:1.5px solid #000;transform:rotate(45deg) translateY(-3px)}
+.search{width:260px;height:34px;border:1px solid #D0D7DE;border-radius:6px;display:flex;align-items:center;justify-content:space-between;padding:0 8px 0 12px;color:#59636e;font-size:14px}
+kbd{font-family:"JetBrains Mono",monospace;font-size:12px;border:1px solid #D0D7DE;border-radius:4px;padding:0 6px;color:#59636e}
+.btn{height:40px;padding:0 16px;border-radius:6px;font-weight:600;font-size:16px;display:inline-flex;align-items:center;gap:8px;border:1px solid #D0D7DE;background:#fff;color:#000;text-decoration:none}
+.btn.black{background:#000;color:#fff;border-color:#000;height:34px}
+.hero{position:relative;max-width:1440px;margin:0 auto;height:792px}
+.gut{position:absolute;top:0;bottom:0;width:1px;background:#D0D7DE}
+.inner{text-align:center;padding-top:56px}
+.pill{display:inline-flex;align-items:center;gap:10px;border:1px solid #D0D7DE;border-radius:999px;padding:6px 16px 6px 8px;font-size:14px;font-weight:500}
+.pill b{background:#000;color:#fff;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:600}
+h1{font-size:64px;font-weight:600;letter-spacing:-0.02em;line-height:1.1;margin:28px auto 20px;max-width:880px}
+.sub{font-size:20px;color:#3d444d;max-width:640px;margin:0 auto 32px;line-height:1.45}
+.cta{display:flex;justify-content:center;gap:16px}
+.form{display:flex}
+.form input{width:320px;height:52px;border:1px solid #D0D7DE;border-right:0;border-radius:6px 0 0 6px;padding:0 16px;font:inherit;font-size:16px;background:#fff}
+.green{height:52px;background:#1F883D;color:#fff;border:0;border-radius:0 6px 6px 0;padding:0 22px;font-weight:600;font-size:17px;font-family:inherit}
+.cta .btn{height:52px;font-size:17px;padding:0 22px}
+.card{position:relative;width:860px;margin:48px auto 0;border:1px solid #D0D7DE;border-radius:12px;background:#fff;text-align:left;box-shadow:0 8px 32px rgba(31,35,40,.08);overflow:hidden}
+.bar{height:6px;display:flex}.bar i{flex:1}
+.ch{padding:14px 20px;border-bottom:1px solid #D0D7DE;font-size:14px;font-weight:600;display:flex;justify-content:space-between}
+.ch span{color:#59636e;font-weight:400;font-family:"JetBrains Mono",monospace;font-size:13px}
+.msg{padding:14px 20px;font-size:15px;line-height:1.5;display:flex;gap:12px}
+.av{width:28px;height:28px;border-radius:50%;flex:none}
+.code{font-family:"JetBrains Mono",monospace;font-size:13px;background:#F3F4F3;border:1px solid #D0D7DE;border-radius:6px;padding:8px 12px;margin-top:8px}
+.ok{color:#1F883D;font-weight:600}
+.px{position:absolute;width:12px;height:12px}
+</style>
+</head>
+<body>
+<div class="banner">GitHub Assistant is now in public preview for all plans.<a href="#">Read the announcement</a></div>
+<header><div class="wrap">
+ <div class="left">
+  <svg width="32" height="32" viewBox="0 0 32 32" aria-label="GitHub"><circle cx="16" cy="16" r="16" fill="#000"/><path d="M10 13l6-5 6 5v9a2 2 0 01-2 2h-8a2 2 0 01-2-2z" fill="#fff"/><circle cx="13.5" cy="16" r="1.4" fill="#000"/><circle cx="18.5" cy="16" r="1.4" fill="#000"/></svg>
+  <nav><span>Product</span><span>Solutions</span><span>Resources</span><span>Open Source</span><span>Enterprise</span><span style="padding-right:0">Pricing</span></nav>
+ </div>
+ <div class="right">
+  <div class="search">Search or jump to... <kbd>/</kbd></div>
+  <span style="font-weight:500">Sign in</span>
+  <a class="btn black" href="#">Sign up</a>
+ </div>
+</div></header>
+
+<section class="hero">
+ <div class="gut" style="left:128px"></div><div class="gut" style="right:128px"></div>
+ <div class="px" style="left:180px;top:120px;background:#C297FF"></div>
+ <div class="px" style="left:204px;top:144px;background:#0969DA"></div>
+ <div class="px" style="right:190px;top:96px;background:#F778BA"></div>
+ <div class="px" style="right:214px;top:120px;background:#D18616"></div>
+ <div class="px" style="right:166px;top:120px;background:#1F883D"></div>
+ <div class="inner">
+  <div class="pill">
+   <svg width="22" height="22" viewBox="0 0 11 11" shape-rendering="crispEdges"><rect x="2" y="1" width="7" height="6" fill="#F778BA"/><rect x="3" y="3" width="1" height="2" fill="#000"/><rect x="7" y="3" width="1" height="2" fill="#000"/><rect x="2" y="7" width="1" height="3" fill="#F778BA"/><rect x="5" y="7" width="1" height="3" fill="#F778BA"/><rect x="8" y="7" width="1" height="3" fill="#F778BA"/><rect x="5" y="0" width="1" height="1" fill="#C297FF"/></svg>
+   <b>New</b> Introducing GitHub Assistant →
+  </div>
+  <h1>Ask GitHub. Then let it do the work.</h1>
+  <p class="sub">GitHub Assistant answers questions about your code, issues, and pull requests—and opens the PR when you're ready. Built in, everywhere you work.</p>
+  <div class="cta">
+   <div class="form"><input placeholder="Enter your email"><button class="green">Sign up for GitHub</button></div>
+   <a class="btn" href="#">Try GitHub Assistant</a>
+  </div>
+
+  <div class="card">
+   <div class="bar"><i style="background:#116329"></i><i style="background:#0969DA"></i><i style="background:#C297FF"></i><i style="background:#F778BA"></i><i style="background:#D18616"></i></div>
+   <div class="ch">GitHub Assistant <span>octo-org/payments-api</span></div>
+   <div class="msg"><div class="av" style="background:#D0D7DE"></div><div>Why is the <b>checkout</b> workflow failing on main?</div></div>
+   <div class="msg" style="background:#F6F8FA"><div class="av" style="background:#000"></div><div>The test job times out after <code style="font-family:JetBrains Mono,monospace;font-size:13px">#4821</code> raised the retry limit. I reverted the default and added a guard.
+    <div class="code"><span class="ok">✓</span> Opened pull request #4830 · 2 files changed · all checks passed</div></div></div>
+  </div>
+ </div>
+</section>
+</body>
+</html>

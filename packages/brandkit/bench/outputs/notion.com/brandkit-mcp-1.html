@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Notion Assistant – Notion</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#fff;color:#191919;font-family:"Noto Sans","Noto Sans Arabic",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;font-weight:450;line-height:1.5}
+.h{font-family:"Die Grotesk","Inter",-apple-system,"Helvetica Neue",Arial,sans-serif}
+nav{height:64px;display:flex;align-items:center;padding:0 32px;gap:28px;font-size:15px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:600;font-size:17px}
+nav a{color:#191919;text-decoration:none}
+.links{display:flex;gap:24px}
+.right{margin-left:auto;display:flex;gap:16px;align-items:center}
+.btn{display:inline-block;background:#097fe8;color:#fff!important;padding:7px 14px;border-radius:6px;font-weight:550;text-decoration:none}
+.btn.lg{padding:12px 20px;font-size:16px}
+.ghost{background:#f2f9ff;color:#097fe8!important}
+.hero{text-align:center;padding-top:56px}
+.pill{display:inline-flex;gap:8px;align-items:center;font-size:14px;color:#5f5e59;background:#f9f8f7;border:1px solid #ecebe9;padding:4px 12px;border-radius:999px}
+.pill b{color:#097fe8;font-weight:550}
+h1{font-size:80px;font-weight:700;letter-spacing:-2.5px;line-height:1.02;margin:22px auto 18px;max-width:1000px}
+.sub{font-size:20px;color:#5f5e59;max-width:640px;margin:0 auto 28px}
+.ctas{display:flex;gap:12px;justify-content:center}
+.demo{width:920px;margin:44px auto 0;background:#f9f8f7;border:1px solid #ecebe9;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.06);padding:22px;text-align:left;display:flex;gap:18px}
+.side{width:180px;font-size:13px;color:#5f5e59;display:flex;flex-direction:column;gap:6px}
+.side div{padding:3px 6px;border-radius:4px}
+.side .on{background:#ecebe9;color:#191919}
+.chat{flex:1;background:#fff;border-radius:8px;border:1px solid #ecebe9;padding:18px;font-size:14px}
+.q{background:#f9f8f7;border-radius:6px;padding:8px 12px;display:inline-block;margin-bottom:12px}
+.a{display:flex;gap:10px}
+.src{font-family:"iA Writer Mono",ui-monospace,Menlo,monospace;font-size:12px;color:#5f5e59;margin-top:8px}
+.src span{background:#f2f9ff;color:#097fe8;padding:1px 6px;border-radius:4px;margin-right:6px}
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">
+    <svg width="26" height="26" viewBox="0 0 26 26"><rect x="2" y="2" width="22" height="22" rx="4" fill="#fff" stroke="#191919" stroke-width="2"/><path d="M8 18V8l10 10V8" fill="none" stroke="#191919" stroke-width="2.2" stroke-linejoin="round"/></svg>
+    Notion
+  </div>
+  <div class="links"><a href="#">Product</a><a href="#">AI</a><a href="#">Solutions</a><a href="#">Resources</a><a href="#">Pricing</a></div>
+  <div class="right"><a href="#">Request a demo</a><a href="#">Log in</a><a class="btn" href="#">Get Notion free</a></div>
+</nav>
+
+<section class="hero">
+  <span class="pill"><b>New</b> Notion Assistant is here →</span>
+  <h1 class="h">Ask your workspace.<br>Then let it do the work.</h1>
+  <p class="sub">Notion Assistant knows your docs, projects and notes. Ask a question, get an answer with sources — or hand off the busywork and get back to yours.</p>
+  <div class="ctas"><a class="btn lg" href="#">Try Notion Assistant</a><a class="btn lg ghost" href="#">See how it works</a></div>
+
+  <div class="demo">
+    <div class="side">
+      <div style="font-weight:550;color:#191919">Acme Inc.</div>
+      <div>🔍 Search</div><div class="on">✦ Notion Assistant</div><div>🏠 Home</div><div>📄 Q3 roadmap</div><div>📋 Customer feedback</div><div>🗒 Meeting notes</div>
+    </div>
+    <div class="chat">
+      <div class="q">What did customers ask for most this month? Draft tickets for the top two.</div>
+      <div class="a">
+        <svg width="22" height="22" viewBox="0 0 22 22"><circle cx="11" cy="11" r="10" fill="#f9f8f7" stroke="#191919"/><circle cx="8" cy="10" r="1.2" fill="#191919"/><circle cx="14" cy="10" r="1.2" fill="#191919"/><path d="M8 14q3 2 6 0" stroke="#191919" fill="none"/></svg>
+        <div>
+          Three customers asked for bulk export, in three different places. Calendar sync came up twice. I drafted both tickets in <b>Engineering backlog</b> and tagged @Maya for review.
+          <div class="src"><span>Customer feedback</span><span>Slack #support</span><span>Sales call notes</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</body>
+</html>
