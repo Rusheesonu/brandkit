@@ -186,6 +186,12 @@ async function benchBrand(
 ) {
   const site = JSON.parse(gunzipSync(await readFile(path.join(o.snapshotDir, `${domain}.json.gz`))).toString("utf8")) as SiteSnapshot;
   const reference = await readFile(path.join(o.referenceDir, `${domain}.jpg`));
+  // Recorded snapshots carry no screenshot. Give brandkit's visual pass the same reference
+  // image the design.md writer sees, so neither condition sees more of the page than the other.
+  if (!site.pages[0]!.screenshot) {
+    site.pages[0]!.screenshot = reference.toString("base64");
+    site.pages[0]!.screenshotMediaType = "image/jpeg";
+  }
 
   // 1. The brand kit, extracted from the same recorded snapshot every condition sees.
   const kitPath = path.join(dir, "kit.json");

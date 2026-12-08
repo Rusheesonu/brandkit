@@ -61,6 +61,7 @@ export function brandPrompt(kit: BrandKit, opts: { for?: "writing" | "design" | 
     if (vis.imagery) lines.push(`Imagery: ${vis.imagery}`);
     if (vis.iconography) lines.push(`Icons: ${vis.iconography}.`);
     if (vis.motifs.length) lines.push(`Motifs: ${vis.motifs.join(", ")}.`);
+    if (vis.layout?.length) lines.push(`Layout:\n${vis.layout.map((l) => `- ${l}`).join("\n")}`);
     const logo = kit.logo.primary;
     if (logo) lines.push(`Logo: ${logo.url ?? `inline SVG ${logo.kind}`}${logo.variant !== "unknown" ? ` (for ${logo.variant} backgrounds)` : ""}.`);
   }

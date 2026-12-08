@@ -20,7 +20,7 @@ function median(xs: number[]): number | null {
   return s[Math.floor(s.length / 2)]!;
 }
 
-export function measureVisual(site: SiteSnapshot): Omit<Visual, "source" | "imagery" | "iconography" | "motifs" | "confidence"> {
+export function measureVisual(site: SiteSnapshot): Omit<Visual, "source" | "imagery" | "iconography" | "motifs" | "layout" | "confidence"> {
   const els = site.pages.flatMap((p) => p.elements.map((e) => ({ e, page: p.finalUrl })));
   const evidence: Evidence[] = [];
   const shaped = els.filter(({ e }) => e.kind === "button" || e.kind === "card" || e.kind === "input");
@@ -59,6 +59,7 @@ const VisualLlm = z.object({
   imagery: z.string(),
   iconography: z.string(),
   motifs: z.array(z.string()),
+  layout: z.array(z.string()),
   density: z.enum(["airy", "balanced", "dense"]),
 });
 
@@ -67,11 +68,12 @@ You see the first screen of the brand's homepage. Describe only what is visible.
 - imagery: the kind of imagery used (photography, illustration, 3D renders, product UI screenshots, abstract shapes...) and its treatment, in one sentence.
 - iconography: icon style in one short phrase (line, filled, duotone, emoji, none visible...).
 - motifs: 2-4 recurring visual motifs, a few words each.
-- density: airy, balanced or dense.`;
+- density: airy, balanced or dense.
+- layout: 3-5 short lines a designer needs to rebuild this first screen: how the hero is arranged (centered, split, left-aligned), how the headline is treated (size, weight, case, color), what sits beside or under it (product UI, photo, illustration), what the buttons look like (fill, shape, outline), and how sections are separated. Describe structure, not copy.`;
 
 export async function extractVisual(site: SiteSnapshot, runner: ModelRunner | null, contentHash: string): Promise<{ visual: Visual; skipped?: string }> {
   const measured = measureVisual(site);
-  const base: Visual = { source: "heuristic", imagery: null, iconography: null, motifs: [], confidence: 0.5, ...measured };
+  const base: Visual = { source: "heuristic", imagery: null, iconography: null, motifs: [], layout: [], confidence: 0.5, ...measured };
   const shot = site.pages[0]?.screenshot;
   if (!shot) return { visual: base, skipped: "no screenshot (fetcher does not render pages)" };
   if (!runner) return { visual: base, skipped: "no model configured (set ANTHROPIC_API_KEY)" };
@@ -81,7 +83,7 @@ export async function extractVisual(site: SiteSnapshot, runner: ModelRunner | nu
       task: "visual@1",
       system: SYSTEM,
       content: [
-        { type: "image", mediaType: "image/png", base64: shot },
+        { type: "image", mediaType: site.pages[0]!.screenshotMediaType ?? "image/png", base64: shot },
         { type: "text", text: `Brand: ${site.domain}. Measured from CSS: corner radius ${measured.cornerRadius.px ?? "n/a"}px (${measured.cornerRadius.style}), shadows ${measured.shadows}, density ${measured.density}.` },
       ],
       schema: VisualLlm,
@@ -97,6 +99,7 @@ export async function extractVisual(site: SiteSnapshot, runner: ModelRunner | nu
       imagery: res.data.imagery,
       iconography: res.data.iconography,
       motifs: res.data.motifs.slice(0, 5),
+      layout: res.data.layout.slice(0, 5),
       density: res.data.density,
       confidence: 0.75,
       evidence: [...measured.evidence, { source: site.pages[0]!.finalUrl, method: "vision" as const, detail: "homepage first viewport, 1440x900" }].slice(0, 5),

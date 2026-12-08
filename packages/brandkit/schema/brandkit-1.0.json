@@ -1466,6 +1466,15 @@
             "type": "string"
           }
         },
+        "layout": {
+          "default": [],
+          "description": "How the first screen is composed: hero arrangement, headline treatment, buttons, section rhythm",
+          "maxItems": 5,
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
         "confidence": {
           "type": "number",
           "minimum": 0,
@@ -1527,6 +1536,7 @@
         "gradients",
         "iconography",
         "motifs",
+        "layout",
         "confidence",
         "evidence"
       ],

@@ -608,7 +608,7 @@ function VisualBlock({ kit }: { kit: BrandKit }) {
           <span>gradients</span>
         </div>
       </div>
-      {v.imagery || v.iconography || v.motifs.length ? (
+      {v.imagery || v.iconography || v.motifs.length || v.layout?.length ? (
         <div className="panel" style={{ marginTop: 14, display: "grid", gap: 8 }}>
           {v.imagery ? (
             <div>
@@ -623,6 +623,16 @@ function VisualBlock({ kit }: { kit: BrandKit }) {
           {v.motifs.length ? (
             <div>
               <span className="label">Motifs</span> <span>{v.motifs.join(" · ")}</span>
+            </div>
+          ) : null}
+          {v.layout?.length ? (
+            <div>
+              <span className="label">Layout</span>
+              <ul style={{ margin: "4px 0 0", paddingLeft: 18 }}>
+                {v.layout.map((l) => (
+                  <li key={l}>{l}</li>
+                ))}
+              </ul>
             </div>
           ) : null}
         </div>

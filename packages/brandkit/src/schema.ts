@@ -174,6 +174,7 @@ export const Visual = z.object({
   gradients: z.boolean(),
   iconography: z.string().nullable(),
   motifs: z.array(z.string()).max(5),
+  layout: z.array(z.string()).max(5).default([]).describe("How the first screen is composed: hero arrangement, headline treatment, buttons, section rhythm"),
   confidence: Confidence,
   evidence: z.array(Evidence).max(5),
 });

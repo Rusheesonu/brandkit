@@ -110,7 +110,8 @@ export interface PageSnapshot {
   logoCandidates: LogoCandidate[];
   copy: CopyBlock[];
   screenshotPalette: { hex: string; share: number }[];
-  screenshot?: string; // base64 png of the first viewport; omitted when not captured
+  screenshot?: string; // base64 image of the first viewport; omitted when not captured
+  screenshotMediaType?: "image/png" | "image/jpeg"; // defaults to png
   internalLinks: { href: string; text: string }[];
 }
 

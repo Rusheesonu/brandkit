@@ -17,7 +17,7 @@ const voice = {
   exampleQuotes: ["Financial infrastructure to grow your revenue.", "This line was invented by the model."],
   rewrite: "Grow your revenue on financial infrastructure built for it.",
 };
-const visual = { imagery: "Product UI and soft gradients", iconography: "Line icons", motifs: ["Diagonal stripes"], density: "balanced" };
+const visual = { imagery: "Product UI and soft gradients", iconography: "Line icons", motifs: ["Diagonal stripes"], density: "balanced", layout: ["Left-aligned hero with product UI on the right"] };
 
 describe("extractBrand on a recorded site", () => {
   it("produces a schema-valid kit with no model when none is configured", async () => {
@@ -41,6 +41,8 @@ describe("extractBrand on a recorded site", () => {
     expect(first.voice.examples.map((e) => e.quote)).not.toContain("This line was invented by the model.");
     expect(first.meta.warnings.some((w) => w.includes("verbatim"))).toBe(true);
     expect(first.meta.cost.usd).toBeCloseTo(0.02);
+    expect(first.visual.source).toBe("vision");
+    expect(first.visual.layout).toEqual(["Left-aligned hero with product UI on the right"]);
 
     const second = await extractBrand("stripe.com", { fetcher: new FakeFetcher(snap), provider, cache });
     expect(provider.calls).toBe(2); // unchanged site: no new model calls

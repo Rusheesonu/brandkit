@@ -27,7 +27,7 @@ const MEASURE = `(() => {
   const clear = (css) => !css || css === "transparent" || /^rgba\\((?:[^,]+,){3}\\s*0(?:\\.0+)?\\)$/.test(css) || /\\/\\s*0(?:\\.0+)?\\)$/.test(css);
   const vis = (el) => { const r = el.getBoundingClientRect(); const s = getComputedStyle(el); return r.width > 2 && r.height > 2 && r.top < 900 && r.bottom > 0 && s.visibility !== "hidden" && s.display !== "none" && +s.opacity > 0.05; };
   const bgOf = (el) => { for (let e = el; e; e = e.parentElement) { const b = getComputedStyle(e).backgroundColor; if (!clear(b)) return b; } return "rgb(255, 255, 255)"; };
-  const gradientStart = (el) => { const m = /(rgba?\([^)]*\)|#[0-9a-f]{3,8})/i.exec(getComputedStyle(el).backgroundImage || ""); return m ? hex(m[1]) : null; };
+  const gradientStart = (el) => { const m = /(rgba?\\([^)]*\\)|#[0-9a-f]{3,8})/i.exec(getComputedStyle(el).backgroundImage || ""); return m ? hex(m[1]) : null; };
   const first = (stack) => (stack || "").split(",")[0].trim().replace(/^["']|["']$/g, "") || null;
 
   const votes = {};
