@@ -1,10 +1,10 @@
 [
   {
     "winner": "A",
-    "reason": "A's short, punchy lines ('Stop searching for answers and start finishing the work') match Notion's terse declarative rhythm, while B's longer em-dash sentence is wordier than the brand's style."
+    "reason": "A uses short, punchy, parallel lines that echo the real copy's crisp rhythm, such as 'So stop digging for answers and start finishing the work,' while B's longer em-dash sentence is wordier."
   },
   {
     "winner": "A",
-    "reason": "A's 'knows your docs, projects, and wikis — so it can answer questions and do the work, right where you already are' mirrors Notion's calm, context-focused phrasing, while B's 'Stop searching for answers and start finishing the work' is a more generic, pushier imperative."
+    "reason": "A's single declarative explanation of the reader's context (docs, projects, wikis) is closer to Notion's calm, concise lines than B's imperative 'stop digging... start finishing' push and 'AI teammate' framing."
   }
 ]

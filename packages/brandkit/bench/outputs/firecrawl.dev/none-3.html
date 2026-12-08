@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Firecrawl — Introducing Firecrawl Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:#f9f9f9;color:#262626;height:900px;overflow:hidden}
+.grid{position:absolute;inset:0;background-image:linear-gradient(#ececec 1px,transparent 1px),linear-gradient(90deg,#ececec 1px,transparent 1px);background-size:48px 48px;mask-image:radial-gradient(ellipse at 50% 30%,#000 30%,transparent 75%)}
+nav{position:relative;display:flex;align-items:center;justify-content:space-between;padding:20px 64px;border-bottom:1px solid #ededed;background:rgba(249,249,249,.8)}
+.logo{display:flex;align-items:center;gap:8px;font-weight:700;font-size:18px}
+.links{display:flex;gap:32px;font-size:14px;color:#555}
+.nb{display:flex;gap:10px}
+.btn{font-size:14px;font-weight:500;padding:9px 16px;border-radius:10px;text-decoration:none}
+.ghost{color:#262626;border:1px solid #e3e3e3;background:#fff}
+.fire{background:#fa5d19;color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.3) inset,0 4px 14px rgba(250,93,25,.3)}
+main{position:relative;text-align:center;padding-top:72px}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:13px;padding:6px 14px 6px 6px;border:1px solid #f3d6c8;background:#fff;border-radius:999px;color:#555}
+.pill b{background:#fff1eb;color:#fa5d19;font-weight:600;padding:3px 9px;border-radius:999px}
+h1{font-size:72px;line-height:1.04;letter-spacing:-2.5px;font-weight:600;margin:26px auto 20px;max-width:960px}
+h1 span{color:#fa5d19}
+p.sub{font-size:19px;color:#666;max-width:620px;margin:0 auto;line-height:1.5}
+.ctas{display:flex;justify-content:center;gap:12px;margin-top:34px}
+.ctas .btn{font-size:15px;padding:13px 22px}
+.mono{font-family:'Geist Mono',monospace}
+.card{width:820px;margin:48px auto 0;background:#fff;border:1px solid #e8e8e8;border-radius:16px;box-shadow:0 20px 50px rgba(0,0,0,.06);text-align:left;overflow:hidden}
+.bar{display:flex;gap:6px;padding:12px 16px;border-bottom:1px solid #f0f0f0;align-items:center;font-size:12px;color:#999}
+.dot{width:10px;height:10px;border-radius:50%;background:#e6e6e6}
+.body{padding:20px 24px;font-size:14px;display:flex;flex-direction:column;gap:14px}
+.u{align-self:flex-end;background:#f4f4f4;padding:10px 14px;border-radius:12px}
+.a{display:flex;gap:12px;align-items:flex-start;line-height:1.55}
+.tag{font-size:12px;color:#fa5d19;background:#fff5f0;border:1px solid #fde0d2;padding:3px 8px;border-radius:6px;margin-right:6px}
+</style>
+</head>
+<body>
+<div class="grid"></div>
+<nav>
+ <div class="logo"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 0-4-1-6 1-9z" fill="#fa5d19"/></svg>firecrawl</div>
+ <div class="links"><span>Playground</span><span>Docs</span><span>Pricing</span><span>Blog</span><span>Changelog</span></div>
+ <div class="nb"><a class="btn ghost">Log in</a><a class="btn fire">Sign up</a></div>
+</nav>
+<main>
+ <span class="pill"><b>New</b>Introducing Firecrawl Assistant →</span>
+ <h1>Ask the web. <span>Get it done.</span></h1>
+ <p class="sub">Firecrawl Assistant is AI built right into Firecrawl. Ask a question, and it scrapes, crawls and extracts clean data for you — answers and finished work, not just links.</p>
+ <div class="ctas"><a class="btn fire">Try the Assistant</a><a class="btn ghost mono">$ npx firecrawl assistant</a></div>
+ <div class="card">
+  <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="mono" style="margin-left:10px">firecrawl.dev/app/assistant</span></div>
+  <div class="body">
+   <div class="u">Find pricing for the top 5 vector databases and give me a CSV.</div>
+   <div class="a"><svg width="22" height="22" viewBox="0 0 24 24" style="flex:none"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 0-4-1-6 1-9z" fill="#fa5d19"/></svg>
+    <div><span class="tag mono">/search</span><span class="tag mono">/scrape ×5</span><span class="tag mono">/extract</span><br>Done. I pulled current plans from 5 pricing pages and normalized them into <b>vector-db-pricing.csv</b> — 23 rows, ready to download.</div></div>
+  </div>
+ </div>
+</main>
+</body>
+</html>

@@ -5,50 +5,48 @@
 <title>Vercel Assistant</title>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:#000;color:#ededed;font-family:Geist,Inter,system-ui,sans-serif;height:900px;overflow:hidden;-webkit-font-smoothing:antialiased}
-nav{height:64px;display:flex;align-items:center;padding:0 32px;border-bottom:1px solid #1f1f1f;gap:28px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:600;font-size:18px;color:#fff}
-.links{display:flex;gap:22px;font-size:14px;color:#a1a1a1;margin-left:16px}
-.right{margin-left:auto;display:flex;gap:10px}
-.btn{font-size:14px;font-weight:500;padding:0 14px;height:32px;border-radius:6px;display:inline-flex;align-items:center;gap:8px;text-decoration:none}
-.w{background:#ededed;color:#000}
-.g{border:1px solid #333;color:#ededed;background:#0a0a0a}
-.hero{position:relative;text-align:center;padding-top:88px;height:836px;overflow:hidden}
-.grid{position:absolute;inset:0;background-image:linear-gradient(#161616 1px,transparent 1px),linear-gradient(90deg,#161616 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse at 50% 30%,#000 20%,transparent 70%)}
-.glow{position:absolute;left:50%;top:330px;width:900px;height:500px;transform:translateX(-50%);background:conic-gradient(from 180deg,#0070f3,#7928ca,#ff0080,#ff4d4d,#f9cb28,#0070f3);filter:blur(120px);opacity:.28;border-radius:50%}
-.pill{position:relative;display:inline-flex;align-items:center;gap:8px;border:1px solid #2e2e2e;border-radius:999px;padding:5px 14px 5px 6px;font-size:13px;color:#a1a1a1;background:#0a0a0a}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;color:#ededed;font-family:Geist,Inter,-apple-system,sans-serif;height:900px;overflow:hidden;-webkit-font-smoothing:antialiased}
+nav{height:64px;display:flex;align-items:center;padding:0 32px;border-bottom:1px solid #1f1f1f;gap:28px;font-size:14px}
+nav .logo{display:flex;align-items:center;gap:8px;font-weight:600;font-size:18px;color:#fff;margin-right:12px}
+nav a{color:#a1a1a1;text-decoration:none}
+nav .r{margin-left:auto;display:flex;gap:10px}
+.btn{height:32px;padding:0 12px;border-radius:6px;display:inline-flex;align-items:center;font-size:14px;font-weight:500;text-decoration:none}
+.w{background:#fff;color:#000}.g{border:1px solid #2e2e2e;color:#ededed;background:#0a0a0a}
+.hero{position:relative;height:836px;display:flex;flex-direction:column;align-items:center;padding-top:96px}
+.grid{position:absolute;inset:0;background-image:linear-gradient(#141414 1px,transparent 1px),linear-gradient(90deg,#141414 1px,transparent 1px);background-size:80px 80px;mask-image:radial-gradient(ellipse at 50% 30%,#000 20%,transparent 70%)}
+.glow{position:absolute;top:360px;left:50%;width:900px;height:420px;transform:translateX(-50%);background:conic-gradient(from 180deg,#ff4d4d,#f9cb28,#4dd0ff,#7928ca,#ff0080,#ff4d4d);filter:blur(120px);opacity:.28;border-radius:50%}
+.pill{position:relative;font-size:13px;border:1px solid #2e2e2e;border-radius:999px;padding:5px 12px 5px 6px;color:#a1a1a1;background:#0a0a0a;display:flex;gap:8px;align-items:center}
 .pill b{background:#0070f3;color:#fff;font-weight:500;border-radius:999px;padding:2px 8px;font-size:12px}
-h1{position:relative;font-size:76px;line-height:1.02;letter-spacing:-0.05em;font-weight:700;color:#fff;margin:28px auto 22px;max-width:960px}
-p.sub{position:relative;font-size:20px;color:#a1a1a1;max-width:620px;margin:0 auto 36px;line-height:1.5}
-.cta{position:relative;display:flex;gap:12px;justify-content:center}
-.cta .btn{height:48px;padding:0 22px;font-size:15px;border-radius:999px}
-.panel{position:relative;margin:56px auto 0;width:760px;border:1px solid #262626;border-radius:12px;background:rgba(10,10,10,.85);text-align:left;font-size:14px;box-shadow:0 0 0 1px #000,0 30px 80px rgba(0,0,0,.6)}
-.ph{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid #1f1f1f;color:#a1a1a1;font-size:13px}
-.ph kbd{margin-left:auto;font-family:'Geist Mono',monospace;border:1px solid #333;border-radius:4px;padding:1px 6px;font-size:11px}
-.msg{padding:16px 18px;display:flex;gap:12px;line-height:1.55}
-.av{width:24px;height:24px;border-radius:50%;flex:none}
-.mono{font-family:'Geist Mono',monospace;font-size:12.5px}
-.ok{color:#50e3c2}
-.chip{display:inline-block;border:1px solid #2e2e2e;border-radius:6px;padding:2px 8px;margin:8px 6px 0 0;color:#ededed;font-size:12px;background:#111}
+h1{position:relative;font-size:76px;letter-spacing:-.05em;font-weight:600;text-align:center;line-height:1.02;margin-top:28px;color:#fff}
+p.sub{position:relative;font-size:20px;color:#a1a1a1;text-align:center;max-width:620px;margin-top:22px;line-height:1.5}
+.ctas{position:relative;display:flex;gap:12px;margin-top:36px}
+.ctas .btn{height:48px;padding:0 22px;font-size:16px;border-radius:999px;gap:8px}
+.chat{position:relative;margin-top:56px;width:720px;border:1px solid #2e2e2e;border-radius:12px;background:rgba(10,10,10,.85);backdrop-filter:blur(10px);overflow:hidden}
+.bar{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid #1f1f1f;font-size:15px}
+.bar span{color:#a1a1a1;font-family:'Geist Mono',monospace;font-size:12px;margin-left:auto;border:1px solid #2e2e2e;border-radius:4px;padding:1px 6px}
+.msg{padding:16px 18px;font-size:14px;line-height:1.6;color:#d4d4d4}
+.row{display:flex;justify-content:space-between;font-family:'Geist Mono',monospace;font-size:13px;padding:8px 12px;border:1px solid #1f1f1f;border-radius:6px;margin-top:8px}
+.ok{color:#45d483}
 </style>
 </head>
 <body>
 <nav>
-<div class="logo"><svg width="22" height="20" viewBox="0 0 76 65"><path d="M37.5 0L75 65H0z" fill="#fff"/></svg>Vercel</div>
-<div class="links"><span>Products</span><span>Solutions</span><span>Resources</span><span>Enterprise</span><span>Docs</span><span>Pricing</span></div>
-<div class="right"><a class="btn g">Log In</a><a class="btn g">Contact</a><a class="btn w">Sign Up</a></div>
+<div class="logo"><svg width="22" height="20" viewBox="0 0 76 65"><path d="M38 0l38 65H0z" fill="#fff"/></svg>Vercel</div>
+<a href="#">Products</a><a href="#">Solutions</a><a href="#">Resources</a><a href="#">Enterprise</a><a href="#">Docs</a><a href="#">Pricing</a>
+<div class="r"><a class="btn g" href="#">Log In</a><a class="btn w" href="#">Sign Up</a></div>
 </nav>
 <section class="hero">
 <div class="grid"></div><div class="glow"></div>
-<span class="pill"><b>New</b>Introducing Vercel Assistant →</span>
-<h1>Ask anything.<br>Ship everything.</h1>
-<p class="sub">Vercel Assistant knows your projects, deployments, and logs. Get answers, debug failed builds, and roll out fixes without leaving the dashboard.</p>
-<div class="cta"><a class="btn w"><svg width="14" height="12" viewBox="0 0 76 65"><path d="M37.5 0L75 65H0z"/></svg>Try Vercel Assistant</a><a class="btn g">Read the announcement</a></div>
-<div class="panel">
-<div class="ph"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#a1a1a1" stroke-width="2"><path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></svg>Assistant · acme/storefront<kbd>⌘ K</kbd></div>
-<div class="msg"><div class="av" style="background:#333"></div><div>Why did my last production deploy fail?</div></div>
-<div class="msg" style="border-top:1px solid #1a1a1a"><div class="av" style="background:linear-gradient(135deg,#0070f3,#ff0080)"></div><div style="color:#a1a1a1">Build <span class="mono" style="color:#ededed">dpl_8fK2x</span> failed: <span style="color:#ededed">NEXT_PUBLIC_API_URL</span> is missing in Production. It's set in Preview. I can copy it over and redeploy.<br><span class="chip">Add env var &amp; redeploy</span><span class="chip">View build logs</span><br><span class="mono ok" style="display:block;margin-top:10px">✓ Ready · storefront.vercel.app · 34s</span></div></div>
+<div class="pill"><b>New</b>Introducing Vercel Assistant →</div>
+<h1>Ask Vercel.<br>Then ship it.</h1>
+<p class="sub">An AI assistant built into your dashboard. It knows your deployments, logs, and config—so it can answer the question and do the work.</p>
+<div class="ctas"><a class="btn w" href="#">▲ Try Assistant</a><a class="btn g" href="#">Read the announcement</a></div>
+<div class="chat">
+<div class="bar">✦ Why did my last deploy fail? <span>⌘ K</span></div>
+<div class="msg">The build for <b style="color:#fff">acme-web</b> failed: <code style="font-family:'Geist Mono'">NEXT_PUBLIC_API_URL</code> is missing in Production. I added it from Preview and redeployed.
+<div class="row"><span>acme-web · main · 4f2a91c</span><span class="ok">● Ready in 38s</span></div>
+</div>
 </div>
 </section>
 </body>

@@ -1,0 +1,13 @@
+{
+  "turns": 2,
+  "toolCalls": [
+    {
+      "name": "brand_prompt",
+      "args": {
+        "domain": "gtmcofounder.com"
+      }
+    }
+  ],
+  "contextChars": 4505,
+  "usd": 0.09493599999999999
+}

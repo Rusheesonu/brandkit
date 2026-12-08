@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Discord: Meet Discord Assistant</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1440px;height:900px;overflow:hidden}
+  body{
+    font-family:"Abcgintodiscord",sans-serif;color:#ffffff;
+    background:#1a2081;
+    background-image:
+      radial-gradient(ellipse 900px 600px at 78% 60%, rgba(88,101,242,.55), transparent 70%),
+      radial-gradient(ellipse 700px 500px at 10% 110%, rgba(88,101,242,.35), transparent 70%),
+      linear-gradient(180deg,#0f1352 0%,#1a2081 55%,#2a33b8 100%);
+    position:relative;
+  }
+  .stars{position:absolute;inset:0;pointer-events:none}
+  nav{position:relative;z-index:5;height:80px;padding:0 64px;display:flex;align-items:center;justify-content:space-between}
+  .logo{display:flex;align-items:center;gap:10px;font-family:"Abcgintodiscordnord",Arial,sans-serif;font-weight:800;font-size:22px;letter-spacing:.5px}
+  .links{display:flex;gap:36px;font-weight:500;font-size:16px}
+  .links span{display:flex;align-items:center;gap:6px}
+  .login{background:#fff;color:#000;border-radius:40px;padding:10px 18px;font-weight:500;font-size:14px}
+  .hero{position:relative;z-index:3;display:flex;padding:40px 64px 0;height:820px}
+  .copy{width:600px;padding-top:70px}
+  .tag{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.35);border-radius:40px;padding:6px 14px;font-size:14px;font-weight:500;margin-bottom:28px}
+  .tag b{background:#5865f2;border-radius:20px;padding:2px 8px;font-size:12px;letter-spacing:.5px}
+  h1{font-family:"Abcgintodiscordnord",Arial,sans-serif;font-weight:800;font-size:56px;line-height:1.05;text-transform:uppercase;letter-spacing:.5px;margin-bottom:24px}
+  p.sub{font-size:20px;line-height:1.4;max-width:520px;margin-bottom:40px}
+  .ctas{display:flex;gap:16px}
+  .btn{display:inline-flex;align-items:center;gap:10px;height:56px;padding:0 30px;border-radius:12px;font-size:18px;font-weight:500;text-decoration:none}
+  .primary{background:#5865f2;color:#fff}
+  .ghost{border:2px solid rgba(255,255,255,.7);color:#fff}
+  .note{margin-top:20px;color:#b3b3b3;font-size:14px}
+  .art{flex:1;position:relative}
+  .window{position:absolute;left:90px;top:40px;width:600px;height:470px;background:#000;border-radius:12px;transform:rotate(-4deg);overflow:hidden;border:1px solid rgba(255,255,255,.12)}
+  .wbar{height:44px;background:#111;display:flex;align-items:center;padding:0 18px;gap:10px;color:#b3b3b3;font-size:14px}
+  .wbar b{color:#fff}
+  .msgs{padding:20px 22px;display:flex;flex-direction:column;gap:18px}
+  .m{display:flex;gap:12px}
+  .av{width:40px;height:40px;border-radius:50%;flex:none}
+  .name{font-weight:500;font-size:15px;margin-bottom:4px}
+  .name small{color:#b3b3b3;font-weight:400;margin-left:6px;font-size:12px}
+  .bot{background:#5865f2;font-size:10px;border-radius:4px;padding:1px 5px;margin-left:6px;vertical-align:middle}
+  .txt{font-size:15px;line-height:1.4;color:#e6e6e6}
+  .card{margin-top:8px;background:#1b1d2e;border-left:4px solid #5865f2;border-radius:8px;padding:12px 14px;font-size:14px;line-height:1.55}
+  .card div{display:flex;justify-content:space-between;color:#b3b3b3}
+  .card div span:last-child{color:#fff}
+  code{font-family:"Source Code Pro",monospace;background:#22243a;padding:1px 5px;border-radius:4px;font-size:13px}
+  .input{position:absolute;bottom:16px;left:22px;right:22px;height:46px;background:#1b1d2e;border-radius:10px;display:flex;align-items:center;padding:0 16px;color:#b3b3b3;font-size:14px}
+  .robot{position:absolute;right:-10px;bottom:150px;width:250px}
+  .blur{position:absolute;filter:blur(6px);opacity:.8}
+</style>
+</head>
+<body>
+<svg class="stars" width="1440" height="900">
+  <g fill="#fff">
+    <circle cx="120" cy="140" r="1.5"/><circle cx="480" cy="110" r="1"/><circle cx="700" cy="200" r="1.5"/>
+    <circle cx="1020" cy="120" r="1"/><circle cx="1300" cy="180" r="1.5"/><circle cx="260" cy="760" r="1"/>
+    <circle cx="640" cy="820" r="1.5"/><circle cx="1380" cy="640" r="1"/><circle cx="60" cy="520" r="1"/>
+    <path d="M760 130l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" opacity=".9"/>
+    <path d="M1360 380l2 7 7 2-7 2-2 7-2-7-7-2 7-2z" opacity=".8"/>
+    <path d="M560 700l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" opacity=".7"/>
+  </g>
+</svg>
+
+<nav>
+  <div class="logo">
+    <svg width="36" height="28" viewBox="0 0 36 28"><rect x="1" y="3" width="34" height="22" rx="11" fill="#fff"/><circle cx="12" cy="14" r="3" fill="#1a2081"/><circle cx="24" cy="14" r="3" fill="#1a2081"/></svg>
+    Discord
+  </div>
+  <div class="links">
+    <span>Download</span><span>Nitro</span><span>Discover</span><span>Safety</span>
+    <span>Support <svg width="10" height="6"><path d="M1 1l4 4 4-4" stroke="#fff" fill="none" stroke-width="1.5"/></svg></span>
+    <span>Blog</span>
+  </div>
+  <div class="login">Log In</div>
+</nav>
+
+<section class="hero">
+  <div class="copy">
+    <div class="tag"><b>NEW</b> Discord Assistant is here</div>
+    <h1>Ask anything.<br>Get stuff done.<br>Keep playing.</h1>
+    <p class="sub">Discord Assistant lives right in your server. It answers questions, sums up the 400 messages you missed, and sets up game night, so you can stay in the voice channel. (It won't carry your ranked matches though. Sorry.)</p>
+    <div class="ctas">
+      <a class="btn primary" href="#">
+        <svg width="20" height="20" viewBox="0 0 20 20"><path d="M10 1l2.2 6.3L18.5 10l-6.3 2.2L10 19l-2.2-6.8L1.5 10l6.3-2.7z" fill="#fff"/></svg>
+        Try Discord Assistant
+      </a>
+      <a class="btn ghost" href="#">See what it can do</a>
+    </div>
+    <div class="note">Free on desktop and mobile. Type <code>@Assistant</code> in any chat to start.</div>
+  </div>
+
+  <div class="art">
+    <svg class="blur" style="left:20px;top:520px" width="90" height="90"><circle cx="45" cy="45" r="32" fill="#5865f2"/></svg>
+    <svg class="blur" style="right:40px;top:10px" width="70" height="70"><path d="M10 50l8-34 17 18 17-18 8 34z" fill="#f5c542"/></svg>
+
+    <div class="window">
+      <div class="wbar"># <b>game-night</b> · The Squad</div>
+      <div class="msgs">
+        <div class="m">
+          <div class="av" style="background:#eb459e"></div>
+          <div><div class="name">mochi_main<small>Today at 7:42 PM</small></div>
+          <div class="txt"><code>@Assistant</code> catch me up and find a time everyone's free this week</div></div>
+        </div>
+        <div class="m">
+          <div class="av" style="background:#5865f2;display:flex;align-items:center;justify-content:center">
+            <svg width="22" height="22" viewBox="0 0 20 20"><path d="M10 1l2.2 6.3L18.5 10l-6.3 2.2L10 19l-2.2-6.8L1.5 10l6.3-2.7z" fill="#fff"/></svg></div>
+          <div style="flex:1"><div class="name">Assistant<span class="bot">APP</span><small>Today at 7:42 PM</small></div>
+          <div class="txt">Got you. Short version: Jun picked the map, Rae brought snacks, and nobody agrees on the pizza.</div>
+          <div class="card">
+            <div><span>🎮 Squad night</span><span>Fri, 9:00 PM</span></div>
+            <div><span>Who's in</span><span>5 of 5 friends</span></div>
+            <div><span>Voice channel</span><span>#lobby</span></div>
+          </div></div>
+        </div>
+        <div class="m">
+          <div class="av" style="background:#57f287"></div>
+          <div><div class="name">rae.exe<small>Today at 7:43 PM</small></div>
+          <div class="txt">ok this thing is goated 🔥</div></div>
+        </div>
+      </div>
+      <div class="input">Message #game-night</div>
+    </div>
+
+    <!-- original robot mascot -->
+    <svg class="robot" viewBox="0 0 250 300">
+      <defs>
+        <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b95ff"/><stop offset="1" stop-color="#4752c4"/></linearGradient>
+      </defs>
+      <line x1="125" y1="20" x2="125" y2="55" stroke="#fff" stroke-width="5"/>
+      <circle cx="125" cy="18" r="11" fill="#f5c542"/>
+      <rect x="40" y="55" width="170" height="130" rx="50" fill="url(#g)"/>
+      <rect x="62" y="82" width="126" height="76" rx="34" fill="#0f1352"/>
+      <ellipse cx="100" cy="120" rx="11" ry="15" fill="#fff"/>
+      <ellipse cx="150" cy="120" rx="11" ry="15" fill="#fff"/>
+      <path d="M112 142q13 10 26 0" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <rect x="75" y="192" width="100" height="80" rx="34" fill="url(#g)"/>
+      <circle cx="125" cy="230" r="14" fill="#fff" opacity=".9"/>
+      <rect x="28" y="200" width="44" height="22" rx="11" fill="#8b95ff" transform="rotate(-30 50 211)"/>
+      <rect x="178" y="200" width="44" height="22" rx="11" fill="#8b95ff" transform="rotate(30 200 211)"/>
+      <ellipse cx="80" cy="75" rx="18" ry="8" fill="#fff" opacity=".35"/>
+    </svg>
+  </div>
+</section>
+</body>
+</html>

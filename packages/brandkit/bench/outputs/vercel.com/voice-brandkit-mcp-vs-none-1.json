@@ -1,10 +1,10 @@
 [
   {
     "winner": "A",
-    "reason": "A's headline 'Ask your infrastructure, it ships the answer' mirrors the real lines' pattern of infrastructure personified with verb-led claims, while B's 'Ask anything. Ship everything.' is a more generic slogan."
+    "reason": "A uses terse, declarative fragments and customer-logo social proof that match Vercel's punchy, confident rhythm, while B is wordier and more explanatory."
   },
   {
     "winner": "B",
-    "reason": "B's headline \"Ask your infrastructure, it ships the answer\" echoes the real lines' pattern of infrastructure-as-actor phrasing (\"infrastructure that thinks like them\") and their terse declarative rhythm, while A's \"Ask anything. Ship everything.\" is a more generic slogan."
+    "reason": "B's clipped, declarative fragments and logo strip of named customers echo Vercel's terse headline-plus-proof rhythm, while A uses longer explanatory sentences and em-dash asides."
   }
 ]

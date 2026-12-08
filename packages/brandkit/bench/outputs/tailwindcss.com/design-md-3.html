@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Tailwind CSS Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;color:#030712;background:#fff;height:900px;overflow:hidden}
+.mono{font-family:'IBM Plex Mono',monospace}
+.wrap{position:relative;height:900px;background:repeating-linear-gradient(45deg,#fff 0 6px,#F3F4F6 6px 7px)}
+.col{position:absolute;left:120px;right:120px;top:0;bottom:0;background:#fff;border-left:1px solid #E5E7EB;border-right:1px solid #E5E7EB}
+.row{border-bottom:1px solid #F3F4F6;padding:0 40px}
+nav{height:64px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #E5E7EB;padding:0 24px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:600;font-size:19px;letter-spacing:-.02em}
+.pill{background:#F3F4F6;border-radius:99px;font-size:12px;padding:2px 8px;font-weight:500;color:#374151}
+.links{display:flex;gap:28px;align-items:center;font-size:14px;font-weight:500}
+.search{border:1px solid #E5E7EB;border-radius:99px;padding:6px 12px;color:#6B7280;width:180px;display:flex;justify-content:space-between;font-size:13px}
+.ann{font-size:12px;color:#D1D5DB;padding:6px 40px}
+h1{font-size:88px;font-weight:500;letter-spacing:-.05em;line-height:1;text-wrap:balance;padding:14px 40px}
+.lead{font-size:18px;font-weight:500;max-width:720px;line-height:1.6;padding:16px 40px}
+code{color:#0284C7;font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:16px}
+.btn{background:#030712;color:#fff;border-radius:99px;padding:10px 18px;font-size:14px;font-weight:600;display:inline-block}
+.term{margin:28px 40px 0;background:#030712;border-radius:14px;padding:18px 22px;font-size:14px;color:#E5E7EB;line-height:1.8}
+.dots span{display:inline-block;width:11px;height:11px;border-radius:50%;background:#374151;margin-right:6px}
+</style></head><body><div class="wrap"><div class="col">
+<nav><div class="logo"><svg width="34" height="20" viewBox="0 0 54 33"><path fill="#38BDF8" fill-rule="evenodd" d="M27 0c-7.2 0-11.7 3.6-13.5 10.8 2.7-3.6 5.85-4.95 9.45-4.05 2.054.513 3.522 2.004 5.147 3.653C30.744 13.09 33.808 16.2 40.5 16.2c7.2 0 11.7-3.6 13.5-10.8-2.7 3.6-5.85 4.95-9.45 4.05-2.054-.513-3.522-2.004-5.147-3.653C36.756 3.11 33.692 0 27 0zM13.5 16.2C6.3 16.2 1.8 19.8 0 27c2.7-3.6 5.85-4.95 9.45-4.05 2.054.514 3.522 2.004 5.147 3.653C17.244 29.29 20.308 32.4 27 32.4c7.2 0 11.7-3.6 13.5-10.8-2.7 3.6-5.85 4.95-9.45 4.05-2.054-.513-3.522-2.004-5.147-3.653C23.256 19.31 20.192 16.2 13.5 16.2z"/></svg>tailwindcss <span class="pill">v4.3</span></div>
+<div class="links"><div class="search">Quick search… <span class="mono">⌘K</span></div><span>Docs</span><span>Blog</span><span>Showcase</span><span style="color:#0284C7">Assistant</span><span>Plus</span>
+<svg width="20" height="20" viewBox="0 0 24 24" fill="#6B7280"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg></div></nav>
+<div style="height:56px;border-bottom:1px solid #F3F4F6"></div>
+<div class="row mono" style="font-size:13px;letter-spacing:.12em;color:#6B7280;padding:10px 40px">NEW — TAILWIND CSS ASSISTANT</div>
+<div class="ann mono" style="border-bottom:1px solid #F3F4F6">text-8xl text-gray-950 tracking-tighter text-balance</div>
+<div class="row" style="padding:0"><h1>Ask questions. Ship&nbsp;the&nbsp;markup.</h1></div>
+<div class="ann mono" style="border-bottom:1px solid #F3F4F6">text-lg font-medium</div>
+<div class="row" style="padding:0"><p class="lead">An AI assistant built right into Tailwind CSS. It knows the difference between <code>gap-4</code> and <code>space-x-4</code>, writes the component, and doesn't ask you to schedule a sync about it.</p></div>
+<div class="row" style="padding:20px 40px;display:flex;gap:18px;align-items:center"><span class="btn">Try the Assistant</span><span style="font-size:14px;font-weight:600">Read the docs →</span><span class="mono" style="font-size:13px;color:#6B7280">or press ⌘I in any docs page</span></div>
+<div class="term mono"><div class="dots" style="margin-bottom:10px"><span></span><span></span><span></span></div>
+<div><span style="color:#6B7280">you ›</span> center this div. vertically. please.</div>
+<div><span style="color:#38BDF8">assistant ›</span> Throw <span style="color:#7DD3FC">flex items-center justify-center</span> on the parent. That's it. That was the whole trick.</div>
+<div><span style="color:#F472B6">&lt;div</span> <span style="color:#9CA3AF">class</span>=<span style="color:#7DD3FC">"flex min-h-screen items-center justify-center"</span><span style="color:#F472B6">&gt;</span>…<span style="color:#F472B6">&lt;/div&gt;</span></div></div>
+</div></div></body></html>

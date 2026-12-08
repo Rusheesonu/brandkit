@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Duolingo Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#fff;color:#3c3c3c;font-family:"duolingo-sans","Nunito",sans-serif;font-size:17px;line-height:1.41}
+h1,.wm,.btn,.tag{font-family:"feather","Nunito",sans-serif}
+header{height:88px;max-width:1080px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
+.wm{color:#58cc02;font-weight:900;font-size:34px;letter-spacing:-1px}
+.lang{font-size:14px;font-weight:700;color:#777;text-transform:uppercase;letter-spacing:.6px}
+main{height:652px;max-width:1080px;margin:0 auto;display:flex;align-items:center;gap:72px}
+.art{flex:0 0 500px;height:460px}
+.copy{flex:1;text-align:center;max-width:470px}
+.tag{display:inline-block;background:#ddf4ff;color:#1cb0f6;font-weight:800;font-size:14px;text-transform:uppercase;letter-spacing:1px;padding:6px 14px;border-radius:12px;margin-bottom:22px}
+h1{font-size:48px;font-weight:700;line-height:1.15;margin-bottom:18px}
+p{color:#777;margin-bottom:32px}
+.btn{display:block;width:340px;margin:0 auto 14px;padding:15px;border-radius:12px;font-weight:800;font-size:15px;letter-spacing:.8px;text-transform:uppercase;text-decoration:none}
+.p{background:#58cc02;color:#3c3c3c;box-shadow:0 4px 0 #46a302}
+.s{background:#fff;color:#1cb0f6;border:2px solid #e5e5e5;box-shadow:0 4px 0 #e5e5e5}
+footer{border-top:2px solid #e5e5e5;height:160px}
+.strip{max-width:1080px;margin:0 auto;height:76px;display:flex;align-items:center;justify-content:space-between;font-size:14px;font-weight:700;color:#777;text-transform:uppercase;letter-spacing:.6px}
+.strip span{display:flex;align-items:center;gap:10px}
+.i{width:30px;height:22px;border-radius:6px;display:inline-block}
+</style></head><body>
+<header><div class="wm">duolingo</div><div class="lang">Site language: English ▾</div></header>
+<main>
+<svg class="art" viewBox="0 0 500 460" aria-hidden="true">
+ <circle cx="250" cy="240" r="190" fill="#ddf4ff"/>
+ <!-- original assistant character: friendly chat bubble -->
+ <path d="M140 130h220a40 40 0 0 1 40 40v130a40 40 0 0 1-40 40H230l-60 50 10-50h-40a40 40 0 0 1-40-40V170a40 40 0 0 1 40-40z" fill="#58cc02"/>
+ <path d="M140 320h220a40 40 0 0 0 40-20v0a40 40 0 0 1-40 40H140a40 40 0 0 1-40-40 40 40 0 0 0 40 20z" fill="#46a302"/>
+ <circle cx="205" cy="220" r="34" fill="#fff"/><circle cx="295" cy="220" r="34" fill="#fff"/>
+ <circle cx="212" cy="226" r="16" fill="#3c3c3c"/><circle cx="288" cy="226" r="16" fill="#3c3c3c"/>
+ <circle cx="217" cy="220" r="5" fill="#fff"/><circle cx="293" cy="220" r="5" fill="#fff"/>
+ <path d="M225 280q25 22 50 0" stroke="#3c3c3c" stroke-width="9" fill="none" stroke-linecap="round"/>
+ <path d="M250 130v-34" stroke="#46a302" stroke-width="10" stroke-linecap="round"/><circle cx="250" cy="88" r="16" fill="#ffc800"/>
+ <!-- floating bits -->
+ <rect x="30" y="70" width="120" height="54" rx="16" fill="#1cb0f6"/><text x="90" y="104" font-family="Nunito" font-weight="900" font-size="22" fill="#fff" text-anchor="middle">¿qué?</text>
+ <rect x="370" y="50" width="104" height="54" rx="16" fill="#100f3e"/><text x="422" y="84" font-family="Nunito" font-weight="900" font-size="22" fill="#fff" text-anchor="middle">done ✓</text>
+ <circle cx="430" cy="370" r="26" fill="#ffc800"/><circle cx="430" cy="370" r="15" fill="#ffde59"/>
+ <circle cx="70" cy="380" r="20" fill="#ffc800"/><circle cx="70" cy="380" r="11" fill="#ffde59"/>
+ <path d="M440 220l8 18 18 8-18 8-8 18-8-18-18-8 18-8z" fill="#1cb0f6"/>
+ <path d="M50 230l6 13 13 6-13 6-6 13-6-13-13-6 13-6z" fill="#58cc02"/>
+</svg>
+<div class="copy">
+ <div class="tag">new · duolingo assistant</div>
+ <h1>Got a question? Your new study buddy has answers.</h1>
+ <p>Duolingo Assistant is AI built right into your lessons. It explains grammar, drafts that message, plans your next challenge, and keeps your streak going. Ask anything, anytime!</p>
+ <a class="btn p" href="#">Meet your assistant</a>
+ <a class="btn s" href="#">See what it can do</a>
+</div>
+</main>
+<footer><div class="strip">
+ <span>‹</span>
+ <span><i class="i" style="background:#1cb0f6"></i>Spanish</span>
+ <span><i class="i" style="background:#ff4b4b"></i>French</span>
+ <span><i class="i" style="background:#ffc800"></i>German</span>
+ <span><i class="i" style="background:#58cc02"></i>Italian</span>
+ <span><i class="i" style="background:#100f3e"></i>Math</span>
+ <span><i class="i" style="background:#ce82ff"></i>Music</span>
+ <span>›</span>
+</div></footer>
+</body></html>

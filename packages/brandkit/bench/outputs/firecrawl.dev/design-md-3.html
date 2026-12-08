@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Firecrawl — Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,sans-serif;background:#F9F9F9;color:#262626;height:900px;overflow:hidden;position:relative}
+.mono{font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;color:#8A8A8A;letter-spacing:.04em}
+.bar{margin:8px 8px 0;background:#FF4C00;color:#fff;border-radius:10px;text-align:center;font-size:14px;padding:9px;font-weight:500}
+.grid{position:absolute;inset:110px 0 0;background-image:linear-gradient(#E8E8E8 1px,transparent 1px),linear-gradient(90deg,#E8E8E8 1px,transparent 1px);background-size:100px 100px;background-position:20px 0;-webkit-mask:radial-gradient(ellipse 60% 70% at 50% 40%,#000 30%,transparent 80%);mask:radial-gradient(ellipse 60% 70% at 50% 40%,#000 30%,transparent 80%)}
+nav{position:relative;width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:500;font-size:19px}
+.links{display:flex;gap:28px;font-size:14px;color:#3D3D3D}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:8px;padding:10px 16px;font-size:14px;font-weight:500;text-decoration:none}
+.p{background:#FF4C00;color:#fff}.s{background:#EDEDED;color:#262626}
+.hero{position:relative;text-align:center;margin-top:52px}
+.pill{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid #E8E8E8;border-radius:99px;padding:5px 6px 5px 14px;font-size:13px;color:#3D3D3D}
+.pill i{width:22px;height:22px;border-radius:50%;background:#262626;color:#fff;font-style:normal;display:grid;place-items:center;font-size:12px}
+h1{font-size:60px;font-weight:500;letter-spacing:-.02em;line-height:1.05;margin:24px auto 18px;width:820px}
+h1 em{font-style:normal;color:#FF4C00}
+.sub{font-size:17px;line-height:1.5;color:#3D3D3D;width:560px;margin:0 auto}
+.ctas{margin-top:28px;display:flex;gap:12px;justify-content:center}
+.card{width:720px;margin:44px auto 0;background:#fff;border:1px solid #E8E8E8;border-radius:18px;box-shadow:0 20px 50px rgba(0,0,0,.05);text-align:left;overflow:hidden}
+.tabs{display:flex;gap:20px;padding:14px 20px;border-bottom:1px solid #E8E8E8;font-size:13px;color:#8A8A8A}
+.tabs b{color:#262626;font-weight:500}
+.msg{padding:18px 20px;font-size:15px;color:#3D3D3D;display:flex;gap:12px;align-items:flex-start}
+.ans{margin:0 20px;padding:14px;background:#F9F9F9;border-radius:12px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#3D3D3D;line-height:1.7}
+.inp{display:flex;align-items:center;justify-content:space-between;padding:14px 14px 14px 20px;color:#8A8A8A;font-size:15px}
+.go{width:36px;height:36px;border-radius:9px;background:#FF4C00;color:#fff;display:grid;place-items:center;font-size:18px}
+.spark{position:absolute;width:34px;height:34px;border:1px solid #E8E8E8;border-radius:50%;display:grid;place-items:center;background:#F9F9F9}
+.ascii{position:absolute;font-family:'JetBrains Mono',monospace;font-size:12px;line-height:1.2;color:#cfcfcf;white-space:pre}
+.ascii span{color:#FF4C00}
+</style></head><body>
+<div class="bar">Introducing Firecrawl Assistant — ask it anything, hand it the work →</div>
+<div class="grid"></div>
+<svg width="0" height="0"><defs><path id="st" d="M8 0C8.6 5 11 7.4 16 8C11 8.6 8.6 11 8 16C7.4 11 5 8.6 0 8C5 7.4 7.4 5 8 0Z" fill="#FF4C00"/></defs></svg>
+<div class="spark" style="left:203px;top:293px"><svg width="14" height="14" viewBox="0 0 16 16"><use href="#st"/></svg></div>
+<div class="spark" style="right:203px;top:493px"><svg width="14" height="14" viewBox="0 0 16 16"><use href="#st"/></svg></div>
+<div class="ascii" style="left:40px;top:520px">:+:.  .:+*X*+:
+ .:+*<span>X</span>*+:. :+:
+:+*X*+:.  .:+<span>*</span>
+ .:+:  :+*X*+:.</div>
+<div class="ascii" style="right:40px;top:200px">+*X*+:.  .:+
+:. .:+*<span>X</span>*+:.
+ .:+*X*+:. :+*
+:+:  .:+*<span>*</span>+:</div>
+<nav>
+<div class="logo"><svg width="20" height="24" viewBox="0 0 20 24"><path d="M10 0C11 5 17 8 17 15a7 7 0 0 1-14 0c0-3 1.5-5 3-6 0 3 1.5 4 3 4C8 9 8 4 10 0Z" fill="#FF4C00"/></svg>Firecrawl</div>
+<div class="links"><span>Playground</span><span>Docs</span><span>Pricing</span><span>Blog</span><span>Alexandria</span></div>
+<div style="display:flex;gap:8px"><a class="btn s">Log in</a><a class="btn p">Sign up</a></div>
+</nav>
+<section class="hero">
+<span class="pill"><span class="mono" style="color:#FF4C00">[ NEW ]</span> Firecrawl Assistant is live <i>→</i></span>
+<h1>Ask the web. Your assistant <em>handles</em> the rest.</h1>
+<p class="sub">Firecrawl Assistant is built right into Firecrawl. It answers questions from the live web and Alexandria, then scrapes, maps and crawls for you.</p>
+<div class="ctas"><a class="btn p">Start for free</a><a class="btn s">Learn more</a></div>
+<div class="card">
+<div class="tabs"><b>✦ Assistant</b><span>Search</span><span>Scrape</span><span>Map</span><span>Crawl</span><span class="mono" style="margin-left:auto">[ 200 OK ]</span></div>
+<div class="msg"><span class="mono" style="padding-top:3px">YOU</span>Find every pricing page on stripe.com and give me the plans as JSON.</div>
+<div class="ans">→ mapped 1,284 urls · 6 pricing pages found<br>→ scraped 6/6 <span style="color:#8A8A8A">[ .JSON ]</span> · 2.1s · light on tokens</div>
+<div class="inp">Ask anything, or tell it what to do…<span class="go">↑</span></div>
+</div>
+</section>
+</body></html>

@@ -2,59 +2,56 @@
 <html lang="en"><head><meta charset="utf-8"><title>Allbirds Assistant</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{width:1440px;height:900px;overflow:hidden;background:#ece9e2;color:#000;font-family:Geograph,"Helvetica Neue",Arial,sans-serif;font-size:14px;line-height:1.5}
-.promo{background:#000;color:#ece9e2;text-align:center;font-size:11px;letter-spacing:.12em;padding:8px;font-weight:500}
-nav{display:flex;align-items:center;justify-content:space-between;padding:0 40px;height:64px;background:#fff;border-bottom:1px solid #d6d2c8}
-nav .l,nav .r{display:flex;gap:28px;font-size:12px;font-weight:500;letter-spacing:.1em;flex:1}
-nav .r{justify-content:flex-end}
-.logo{font-size:26px;font-weight:500;letter-spacing:-.02em}
-.hero{display:grid;grid-template-columns:1fr 1fr;height:792px}
-.left{padding:120px 80px 0 80px}
-.tag{font-family:"Akkurat Mono",ui-monospace,monospace;font-size:11px;letter-spacing:.14em;display:inline-block;border:1px solid #000;padding:4px 10px;margin-bottom:32px}
-h1{font-size:72px;line-height:1.02;font-weight:500;letter-spacing:-.03em;margin-bottom:28px}
-h1 em{font-style:normal;color:#9c0f0f}
-.sub{font-size:19px;color:#52525b;max-width:460px;margin-bottom:40px}
-.ctas{display:flex;gap:12px}
-.btn{font-size:12px;font-weight:700;letter-spacing:.12em;padding:18px 32px;border:1.5px solid #000;text-decoration:none}
-.p{background:#000;color:#ece9e2}.s{color:#000}
-.note{margin-top:28px;font-size:12px;color:#52525b}
-.right{background:#d9d3c6;display:flex;align-items:center;justify-content:center;position:relative}
-.chat{width:440px;background:#fff;border:1px solid #000}
-.ch{display:flex;justify-content:space-between;padding:14px 18px;border-bottom:1px solid #000;font-size:11px;font-weight:700;letter-spacing:.12em}
-.msgs{padding:22px 18px;display:flex;flex-direction:column;gap:14px}
-.u{align-self:flex-end;background:#000;color:#ece9e2;padding:10px 14px;max-width:80%}
-.a{align-self:flex-start;background:#ece9e2;padding:10px 14px;max-width:85%}
-.card{display:flex;gap:12px;align-items:center;border:1px solid #d6d2c8;padding:10px;margin-top:8px;background:#fff}
-.card b{display:block;font-size:13px}.card span{font-size:12px;color:#52525b}
-.inp{border-top:1px solid #000;padding:14px 18px;color:#52525b;display:flex;justify-content:space-between}
-.mat{position:absolute;bottom:32px;left:40px;font-family:"Akkurat Mono",monospace;font-size:11px;letter-spacing:.12em}
+body{width:1440px;height:900px;overflow:hidden;background:#ece9e2;color:#000;font-family:"Geograph",system-ui,sans-serif}
+.bar{height:36px;background:#212121;color:#ece9e2;font-size:12px;display:flex;align-items:center;justify-content:center;letter-spacing:.04em}
+.wrap{position:relative;margin:12px 20px 0;height:836px;border-radius:24px;overflow:hidden;background:linear-gradient(160deg,#ddd6c8 0%,#cfc6b4 100%)}
+nav{position:absolute;top:18px;left:18px;right:18px;height:60px;background:#ece9e2;border-radius:40px;display:flex;align-items:center;justify-content:space-between;padding:0 30px;z-index:3}
+.logo{font-size:26px;font-style:italic;font-weight:500;letter-spacing:-.02em}
+.links{display:flex;gap:34px;font-size:12px;letter-spacing:.12em;font-weight:500}
+.icons{display:flex;gap:20px}
+.orb{position:absolute;border-radius:50%;background:radial-gradient(circle,#fff8e8 0%,rgba(255,248,232,0) 70%);opacity:.7}
+.copy{position:absolute;left:72px;bottom:96px;width:620px}
+.eye{font-family:"Akkurat Mono",ui-monospace,monospace;font-size:13px;letter-spacing:.14em;color:#52525b;display:flex;align-items:center;gap:10px}
+.eye i{width:8px;height:8px;border-radius:50%;background:#9c0f0f;display:inline-block}
+h1{font-weight:500;font-size:76px;line-height:1.02;letter-spacing:-.025em;margin:22px 0 24px}
+p.sub{font-size:20px;line-height:1.5;color:#52525b;max-width:500px}
+.btns{display:flex;gap:12px;margin-top:36px}
+.b{font-size:13px;letter-spacing:.12em;font-weight:500;padding:18px 34px;border-radius:40px;text-decoration:none}
+.p{background:#212121;color:#ece9e2}
+.s{border:1px solid #212121;color:#000}
+.chat{position:absolute;right:90px;top:150px;width:520px;background:#fff;padding:28px;}
+.chat h3{font-family:"Akkurat Mono",ui-monospace,monospace;font-size:11px;letter-spacing:.14em;color:#52525b;font-weight:400;display:flex;justify-content:space-between;margin-bottom:22px}
+.msg{font-size:15px;line-height:1.5;padding:14px 18px;margin-bottom:12px;max-width:82%}
+.me{background:#ece9e2;margin-left:auto;border-radius:18px 18px 4px 18px}
+.ai{background:#fff;border:1px solid #ddd8cc;border-radius:18px 18px 18px 4px}
+.card{display:flex;gap:14px;align-items:center;border:1px solid #ddd8cc;padding:12px;margin:4px 0 14px;width:82%}
+.thumb{width:72px;height:56px;background:#d8cfbe;display:flex;align-items:center;justify-content:center}
+.small{font-size:12px;color:#52525b}
+.input{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #ece9e2;padding-top:16px;color:#52525b;font-size:14px}
+.send{width:34px;height:34px;border-radius:50%;background:#212121;display:flex;align-items:center;justify-content:center}
 </style></head><body>
-<div class="promo">MEET ALLBIRDS ASSISTANT — ASK US ANYTHING, ANYTIME</div>
-<nav><div class="l"><span>MEN</span><span>WOMEN</span><span>NEW ARRIVALS</span><span>SALE</span></div>
-<div class="logo">allbirds</div>
-<div class="r"><span>ASSISTANT</span><span>SUSTAINABILITY</span><span>ACCOUNT</span><span>CART (0)</span></div></nav>
-<section class="hero">
-<div class="left">
-<div class="tag">NEW · ALLBIRDS ASSISTANT</div>
-<h1>Ask away.<br>We'll do the <em>legwork.</em></h1>
-<p class="sub">Find your size, track an order, or start a return. Allbirds Assistant answers fast and handles the rest—so you can get back to the comfy stuff.</p>
-<div class="ctas"><a class="btn p" href="#">TRY THE ASSISTANT</a><a class="btn s" href="#">SEE HOW IT WORKS</a></div>
-<p class="note">Easy to use. Always on. Free, of course.</p>
+<div class="bar">Meet Allbirds Assistant — ask it anything, comfy questions included.</div>
+<div class="wrap">
+<div class="orb" style="width:320px;height:320px;left:640px;top:80px"></div>
+<div class="orb" style="width:200px;height:200px;left:900px;top:600px"></div>
+<div class="orb" style="width:140px;height:140px;left:120px;top:150px"></div>
+<nav><div class="logo">allbirds</div>
+<div class="links"><span>MEN</span><span>WOMEN</span><span>NEW ARRIVALS</span><span>ASSISTANT</span></div>
+<div class="icons"><svg width="20" height="20" fill="none" stroke="#000" stroke-width="1.4"><circle cx="9" cy="9" r="6"/><path d="M14 14l4 4"/></svg><svg width="20" height="20" fill="none" stroke="#000" stroke-width="1.4"><path d="M4 7h12l-1 11H5z"/><path d="M7 7a3 3 0 016 0"/></svg></div></nav>
+<div class="copy">
+<div class="eye"><i></i>NEW · ALLBIRDS ASSISTANT</div>
+<h1>Ask away. We'll do the legwork.</h1>
+<p class="sub">Our new assistant finds your size, tracks your order, and sets up returns. Quick answers, zero hold music.</p>
+<div class="btns"><a class="b p" href="#">TRY THE ASSISTANT</a><a class="b s" href="#">SEE HOW IT WORKS</a></div>
 </div>
-<div class="right">
 <div class="chat">
-<div class="ch"><span>ALLBIRDS ASSISTANT</span><span>● ONLINE</span></div>
-<div class="msgs">
-<div class="u">I need shoes for a rainy trip to Seattle. Size 10.</div>
-<div class="a">Good call. The Mizzle is water-repellent and made with wool to keep you warm. Size 10 is in stock.
-<div class="card"><svg width="64" height="40" viewBox="0 0 64 40"><path d="M4 30 Q6 14 22 14 L34 10 Q44 18 58 24 Q62 30 58 34 L6 34 Z" fill="#9c0f0f"/><rect x="4" y="33" width="56" height="4" fill="#ece9e2"/></svg>
-<div><b>Men's Wool Runner Mizzle</b><span>Natural Black · Size 10</span></div></div></div>
-<div class="u">Perfect. Add it to my cart?</div>
-<div class="a">Done. ✓ Ready when you are.</div>
+<h3><span>ALLBIRDS ASSISTANT</span><span>● ONLINE</span></h3>
+<div class="msg me">Do Tree Runners run small? I'm usually a 10.</div>
+<div class="msg ai">They fit true to size — go with a 10. Breathable eucalyptus fiber, great for warm-weather walks.</div>
+<div class="card"><div class="thumb"><svg width="54" height="28" viewBox="0 0 54 28" fill="none" stroke="#212121" stroke-width="1.3"><path d="M3 22c0-6 4-10 10-11l10-6c4 6 12 8 20 10 6 1 8 4 8 7z"/><path d="M3 22h48"/></svg></div><div><div style="font-size:14px;font-weight:500">Tree Runner · Size 10</div><div class="small">Added to bag. Free returns, always.</div></div></div>
+<div class="msg me">Perfect. Can you also return my old pair?</div>
+<div class="msg ai">Done. Your return label is in your inbox.</div>
+<div class="input"><span>Ask about sizes, orders, care…</span><span class="send"><svg width="14" height="14" fill="none" stroke="#ece9e2" stroke-width="1.6"><path d="M2 7h10M8 3l4 4-4 4"/></svg></span></div>
 </div>
-<div class="inp"><span>Ask about sizing, orders, returns…</span><span>→</span></div>
 </div>
-<div class="mat">WOOL · TREE FIBER · SUGARCANE · NOW WITH ANSWERS</div>
-</div>
-</section>
 </body></html>

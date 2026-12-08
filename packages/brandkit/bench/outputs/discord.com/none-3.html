@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Discord — Meet Discord Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Noto+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1440px;height:900px;overflow:hidden;font-family:'Noto Sans',sans-serif;background:#404eed;color:#fff;position:relative}
+.bg{position:absolute;inset:0;background:radial-gradient(circle at 80% 30%,#5865f2 0,transparent 50%),radial-gradient(circle at 10% 90%,#3a3fd0 0,transparent 45%),#404eed}
+nav{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;padding:28px 80px}
+.logo{display:flex;align-items:center;gap:10px;font-family:'Lilita One',sans-serif;font-size:26px;letter-spacing:.5px}
+.links{display:flex;gap:36px;font-weight:700;font-size:16px}
+.login{background:#fff;color:#23272a;padding:9px 18px;border-radius:40px;font-weight:600;font-size:14px}
+.hero{position:relative;z-index:2;display:flex;padding:60px 80px 0;gap:40px}
+.left{width:640px;padding-top:30px}
+.badge{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.15);padding:6px 14px;border-radius:30px;font-weight:700;font-size:14px;margin-bottom:28px}
+.badge b{background:#eb459e;padding:2px 8px;border-radius:20px;font-size:12px}
+h1{font-family:'Lilita One',sans-serif;font-weight:400;font-size:84px;line-height:.98;text-transform:uppercase;margin-bottom:28px}
+h1 span{color:#fee75c}
+p{font-size:20px;line-height:1.6;max-width:560px;margin-bottom:40px}
+.ctas{display:flex;gap:20px}
+.btn{padding:18px 34px;border-radius:40px;font-size:19px;font-weight:600;display:flex;align-items:center;gap:10px}
+.w{background:#fff;color:#23272a}
+.d{background:#23272a;color:#fff}
+.app{width:620px;height:520px;background:#313338;border-radius:16px;box-shadow:0 30px 60px rgba(0,0,0,.35);display:flex;overflow:hidden;transform:rotate(1.5deg);margin-top:10px}
+.rail{width:72px;background:#1e1f22;padding:12px;display:flex;flex-direction:column;gap:8px;align-items:center}
+.sv{width:48px;height:48px;border-radius:50%;background:#313338}
+.sv.a{background:#5865f2;border-radius:16px}
+.ch{width:170px;background:#2b2d31;padding:16px 10px;font-size:14px;color:#949ba4}
+.ch h4{color:#f2f3f5;font-size:15px;margin-bottom:16px}
+.ch div{padding:6px 8px;border-radius:4px;margin-bottom:2px}
+.ch .on{background:#404249;color:#fff}
+.chat{flex:1;padding:20px;display:flex;flex-direction:column;gap:18px;font-size:14px}
+.m{display:flex;gap:12px}
+.av{width:40px;height:40px;border-radius:50%;flex:none}
+.n{font-weight:700;margin-bottom:3px}
+.t{color:#dbdee1;line-height:1.45}
+.bot{font-size:10px;background:#5865f2;padding:1px 5px;border-radius:3px;margin-left:5px}
+.card{background:#2b2d31;border-left:4px solid #57f287;border-radius:6px;padding:10px 12px;margin-top:8px;color:#dbdee1;line-height:1.6}
+.input{margin-top:auto;background:#383a40;border-radius:8px;padding:13px;color:#6d6f78}
+</style>
+</head>
+<body>
+<div class="bg"></div>
+<nav>
+<div class="logo"><svg width="34" height="26" viewBox="0 0 34 26"><rect x="2" y="2" width="30" height="22" rx="10" fill="#fff"/><circle cx="12" cy="13" r="3" fill="#404eed"/><circle cx="22" cy="13" r="3" fill="#404eed"/></svg>Discord</div>
+<div class="links"><span>Download</span><span>Nitro</span><span>Discover</span><span>Safety</span><span>Quests</span><span>Support</span><span>Blog</span></div>
+<div class="login">Open Discord</div>
+</nav>
+<section class="hero">
+<div class="left">
+<div class="badge"><b>NEW</b> Discord Assistant is here</div>
+<h1>Your server just got a <span>brain</span></h1>
+<p>Ask anything, catch up on the 400 messages you missed, plan the raid, or wrangle the group project. Discord Assistant lives right where you hang out — just @ it.</p>
+<div class="ctas">
+<div class="btn w">✦ Try Discord Assistant</div>
+<div class="btn d">See what it can do</div>
+</div>
+</div>
+<div class="app">
+<div class="rail"><div class="sv a"></div><div class="sv" style="background:#eb459e"></div><div class="sv" style="background:#57f287"></div><div class="sv" style="background:#fee75c"></div><div class="sv"></div></div>
+<div class="ch"><h4>Friday Night Crew</h4><div># general</div><div class="on"># raid-planning</div><div># memes</div><div># homework-help</div><div>🔊 Lounge</div></div>
+<div class="chat">
+<div class="m"><div class="av" style="background:#eb459e"></div><div><div class="n">pixelpanda</div><div class="t">@Assistant what did I miss? and when's everyone free this weekend</div></div></div>
+<div class="m"><div class="av" style="background:#5865f2"></div><div><div class="n">Discord Assistant<span class="bot">AI</span></div><div class="t">Here's the quick version 👇
+<div class="card">• Raid moved to the new dungeon<br>• Jun is bringing snacks (again)<br>• Most folks are free <b>Sat 8pm</b> — want me to make an event?</div></div></div></div>
+<div class="m"><div class="av" style="background:#57f287"></div><div><div class="n">junebug</div><div class="t">ok this is kinda goated</div></div></div>
+<div class="input">Message #raid-planning — type @Assistant to ask</div>
+</div>
+</div>
+</section>
+</body>
+</html>

@@ -1,0 +1,10 @@
+[
+  {
+    "winner": "B",
+    "reason": "B's copy uses compact, feature-listing sentences like 'knows your schema, your policies and your Postgres' that closely match Supabase's plain developer tone, while A adds terse fragmented taglines ('Never locked in.', 'Drafted, then applied by you.') that feel less like the real lines."
+  },
+  {
+    "winner": "A",
+    "reason": "A keeps Supabase's lean, declarative product phrasing (feature lists, 'right where you build') with fewer extra taglines, while B adds stylized fragments like 'Never locked in.' and 'Drafted, then applied by you.' that drift from the brand's plainer rhythm."
+  }
+]

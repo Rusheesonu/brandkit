@@ -1,59 +1,64 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Supabase Assistant</title>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600&family=Inter:wght@400;500&family=Source+Code+Pro:wght@450;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Inter:wght@400;500&family=Source+Code+Pro:wght@450;500&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{width:1440px;height:900px;overflow:hidden;background:#fdfdfd;color:#030303;font-family:Inter,sans-serif;font-size:14px;line-height:1.5}
-nav{height:64px;border-bottom:1px solid #ededed;display:flex;align-items:center;padding:0 120px;gap:32px}
-.logo{display:flex;align-items:center;gap:8px;font-family:Manrope;font-weight:600;font-size:19px}
-nav ul{display:flex;gap:24px;list-style:none;color:#3d3d3d}
-.r{margin-left:auto;display:flex;gap:8px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:5.33px;border:1px solid #dcdcdc;background:#fff;color:#030303;text-decoration:none;font-weight:500}
-.btn.p{background:#3ecf8e;border-color:#34b27b}
-.hero{position:relative;text-align:center;padding-top:88px}
-.glow{position:absolute;left:50%;top:-120px;transform:translateX(-50%);width:1100px;height:600px;background:radial-gradient(ellipse at center,rgba(62,207,142,.18),transparent 65%);pointer-events:none}
-.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid #dcdcdc;border-radius:999px;padding:4px 12px 4px 4px;font-size:13px;color:#525252;background:#fff}
-.pill b{background:#e6f8ef;color:#1f7a52;border-radius:999px;padding:1px 8px;font-weight:500}
-h1{font-family:Manrope;font-weight:500;font-size:64px;line-height:1.05;letter-spacing:-1.5px;margin-top:24px}
-h1 span{color:#3ecf8e}
-.sub{color:#696969;font-size:18px;max-width:600px;margin:20px auto 0}
-.ctas{margin-top:32px;display:flex;justify-content:center;gap:10px}
-.ctas .btn{padding:9px 18px;font-size:14px}
-.win{position:relative;margin:48px auto 0;width:880px;border:1px solid #e2e2e2;border-radius:8px;background:#fff;text-align:left;overflow:hidden}
-.bar{height:36px;border-bottom:1px solid #ededed;display:flex;align-items:center;padding:0 14px;gap:8px;font-size:12px;color:#696969}
-.d{width:9px;height:9px;border-radius:50%;background:#e2e2e2}
-.body{display:grid;grid-template-columns:1fr 1fr}
-.chat{padding:18px;border-right:1px solid #ededed;display:flex;flex-direction:column;gap:12px}
-.u{align-self:flex-end;background:#f4f4f4;border-radius:6px;padding:8px 12px;max-width:85%}
-.a{display:flex;gap:10px}
-.av{width:22px;height:22px;border-radius:5px;background:#3ecf8e;flex:none}
-pre{font-family:'Source Code Pro',monospace;font-size:12.5px;padding:18px;background:#fafafa;line-height:1.7;color:#333}
-.k{color:#1f7a52}.s{color:#b45309}.c{color:#9a9a9a}
+body{width:1440px;height:900px;overflow:hidden;background:#fff;color:#030303;font-family:"Inter",system-ui,"Helvetica Neue",Helvetica,Arial;line-height:1.5}
+.bar{height:36px;border-bottom:1px solid #ececec;display:flex;align-items:center;justify-content:center;font-size:13px;color:#696969;gap:10px}
+.bar b{color:#0e7e4e;font-weight:500}
+nav{height:64px;border-bottom:1px solid #ececec;display:flex;align-items:center;padding:0 64px;gap:40px;font-size:14px}
+nav .links{display:flex;gap:28px;color:#030303}
+nav .r{margin-left:auto;display:flex;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:5.33px;font-size:14px;font-weight:500;padding:8px 16px;text-decoration:none;border:1px solid #dcdcdc;color:#030303;background:#fff}
+.btn.p{background:#0e7e4e;border-color:#0e7e4e;color:#fff}
+.btn.s{padding:5px 12px;font-size:13px}
+.hero{padding:72px 64px 0;display:grid;grid-template-columns:1.25fr 1fr;gap:64px;align-items:end;position:relative}
+.grid{position:absolute;inset:0;height:800px;background-image:linear-gradient(#f2f2f2 1px,transparent 1px),linear-gradient(90deg,#f2f2f2 1px,transparent 1px);background-size:48px 48px;mask-image:radial-gradient(ellipse at 80% 20%,#000,transparent 70%);-webkit-mask-image:radial-gradient(ellipse at 80% 20%,#000,transparent 70%);z-index:-1}
+.tag{font-family:"Source Code Pro",monospace;font-size:13px;color:#0e7e4e;border:1px solid #cfe6db;border-radius:99px;padding:3px 12px;display:inline-block;margin-bottom:24px;background:#fff}
+h1{font-family:"Manrope",system-ui,"Helvetica Neue",Helvetica,Arial;font-weight:450;font-size:68px;line-height:1.05;letter-spacing:-1.5px}
+h1 span{color:#0e7e4e}
+.side p{color:#696969;font-size:18px;max-width:440px;margin-bottom:28px}
+.ctas{display:flex;gap:10px}
+.cards{margin:56px 64px 0;display:grid;grid-template-columns:1.6fr 1fr;gap:16px}
+.card{border:1px solid #e4e4e4;border-radius:8px;background:#fff;padding:20px}
+.chat{font-size:14px}
+.q{background:#f6f6f6;border:1px solid #ececec;border-radius:6px;padding:10px 14px;width:fit-content;margin-left:auto;margin-bottom:14px}
+.a{display:flex;gap:12px}
+.dot{width:26px;height:26px;border-radius:6px;background:#0e7e4e;flex:none;display:grid;place-items:center}
+pre{font-family:"Source Code Pro",monospace;font-size:13px;background:#fafafa;border:1px solid #ececec;border-radius:6px;padding:12px 14px;margin-top:10px;color:#030303}
+pre i{color:#0e7e4e;font-style:normal}
+.ok{margin-top:10px;font-size:13px;color:#0e7e4e}
+.h{font-size:14px;font-weight:500;display:flex;gap:8px;align-items:center;margin-bottom:6px}
+.m{color:#696969;font-size:14px}
+ul{list-style:none;margin-top:14px;font-size:13px;font-family:"Source Code Pro",monospace}
+li{border-top:1px solid #f0f0f0;padding:8px 0;display:flex;justify-content:space-between}
+li em{font-style:normal;color:#696969}
 </style></head><body>
+<div class="bar"><b>New</b> Supabase Assistant is live in every project dashboard →</div>
 <nav>
-<div class="logo"><svg width="22" height="22" viewBox="0 0 109 113"><path d="M63.7 110.3c-2.9 3.6-8.7 1.6-8.7-3V45h45.3c8.2 0 12.8 9.5 7.7 15.9z" fill="#3ecf8e"/><path d="M45.3 2.1c2.9-3.6 8.7-1.6 8.7 3V68H9.2C1 68-3.6 58.5 1.5 52.1z" fill="#3ecf8e"/></svg>supabase</div>
-<ul><li>Product</li><li>Developers</li><li>Solutions</li><li>Pricing</li><li>Docs</li><li>Blog</li></ul>
-<div class="r"><a class="btn">Sign in</a><a class="btn p">Start your project</a></div>
+<svg width="130" height="26" viewBox="0 0 130 26"><path d="M13 1L3 15h9l-1 10 10-14h-9z" fill="#0e7e4e"/><text x="28" y="19" font-family="Manrope" font-weight="600" font-size="19" fill="#030303">supabase</text></svg>
+<div class="links"><span>Product</span><span>Developers</span><span>Solutions</span><span>Pricing</span><span>Docs</span><span>Blog</span></div>
+<div class="r"><a class="btn s">Sign in</a><a class="btn p s">Start your project</a></div>
 </nav>
-<section class="hero"><div class="glow"></div>
-<span class="pill"><b>New</b>Supabase Assistant is now in the Dashboard →</span>
-<h1>Ask your database.<br><span>Get it done.</span></h1>
-<p class="sub">Supabase Assistant knows your schema. Ask questions, write SQL, add RLS policies, deploy Edge Functions. You review every change.</p>
-<div class="ctas"><a class="btn p">Try Supabase Assistant</a><a class="btn">Read the docs</a></div>
-<div class="win">
-<div class="bar"><span class="d"></span><span class="d"></span><span class="d"></span>&nbsp; my-project / SQL Editor</div>
-<div class="body">
-<div class="chat">
-<div class="u">Only let users read their own orders.</div>
-<div class="a"><span class="av"></span><div>Yes. I'll enable RLS on <code>orders</code> and add a select policy tied to <code>auth.uid()</code>. Review and run.</div></div>
-</div>
-<pre><span class="c">-- Generated by Supabase Assistant</span>
-<span class="k">alter table</span> orders
-  <span class="k">enable row level security</span>;
-
-<span class="k">create policy</span> <span class="s">"Users read own orders"</span>
-<span class="k">on</span> orders <span class="k">for select</span>
-<span class="k">using</span> (auth.uid() = user_id);</pre>
-</div></div>
+<section class="hero"><div class="grid"></div>
+<div><div class="tag">● Supabase Assistant</div>
+<h1>Ask your database.<br><span>Ship the answer.</span></h1></div>
+<div class="side"><p>An AI assistant built into your dashboard. It knows your Postgres schema. Ask a question, write SQL, add Row Level Security, debug Edge Functions. You review every change.</p>
+<div class="ctas"><a class="btn p">Try Supabase Assistant</a><a class="btn">Read the docs</a></div></div>
 </section>
+<div class="cards">
+<div class="card chat">
+<div class="q">Add RLS so users only see their own todos</div>
+<div class="a"><div class="dot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></svg></div>
+<div style="flex:1">Done. Here's the policy for <code>public.todos</code>. Run it?
+<pre><i>alter table</i> todos <i>enable row level security</i>;
+<i>create policy</i> "Own todos" <i>on</i> todos
+  <i>for select using</i> (auth.uid() = user_id);</pre>
+<div class="ok">✓ Applied to production · 1 policy, 0 errors</div></div></div>
+</div>
+<div class="card">
+<div class="h"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#030303" stroke-width="1.5"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>Knows your project</div>
+<p class="m">Schema, policies, logs and functions. Context in, not copy-paste.</p>
+<ul><li>tables <em>24</em></li><li>policies <em>31</em></li><li>edge functions <em>6</em></li><li>slow queries fixed <em>3</em></li></ul>
+</div></div>
 </body></html>

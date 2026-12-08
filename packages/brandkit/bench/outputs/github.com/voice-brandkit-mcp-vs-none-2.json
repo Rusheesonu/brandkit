@@ -1,0 +1,10 @@
+[
+  {
+    "winner": "B",
+    "reason": "B mirrors GitHub's real voice: terse, developer-centric lines mixed with concrete activity-feed details like repo names, PR numbers, and check statuses, much like the real feed lines, while A reads as more generic marketing copy with pricing details."
+  },
+  {
+    "winner": "A",
+    "reason": "A echoes GitHub's terse, developer-centric voice with concrete repo/activity-style details like octo-org/payments, #4182, and checks passed, while B leans on generic pricing and marketing copy."
+  }
+]

@@ -1,10 +1,10 @@
 [
   {
     "winner": "A",
-    "reason": "A's terse, punchy fragments ('Answers from your stack.' 'Actions, not suggestions.') and customer-logo proof points mirror Vercel's short declarative taglines more closely than B's longer, more conversational explanatory copy."
+    "reason": "A's terse, punchy fragments (\"Answers in context.\" \"Acts with permission.\") and customer-logo proof echo Vercel's clipped declarative style, while B's longer explanatory sentence with an em dash reads more conversational."
   },
   {
     "winner": "B",
-    "reason": "B uses Vercel's terse declarative fragments, mentions agents, and adds a customer logo strip, which sits closer to the real lines' punchy, infrastructure-confident cadence than A's more conversational explanatory copy."
+    "reason": "B uses terse, declarative fragments ('Answers in context.' 'Built for your agents.'), agent-focused framing, and customer logos, which mirrors Vercel's clipped, infrastructure-confident cadence more closely than A's more explanatory, conversational phrasing."
   }
 ]

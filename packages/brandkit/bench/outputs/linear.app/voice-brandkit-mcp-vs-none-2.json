@@ -1,0 +1,10 @@
+[
+  {
+    "winner": "A",
+    "reason": "A's terse, technical issue titles, its declarative 'then does the work' agentic framing, and its concise action-confirmation lines ('✓ Assigned ENG-2127') more closely mirror Linear's real snippets of agent work logs and engineering detail, while B's 'without leaving the flow' reads more generic."
+  },
+  {
+    "winner": "B",
+    "reason": "B's dense, technical issue titles (sync engine, cold start, linked PRs) and terse agent-style status lines like '✓ Assigned ENG-2127' mirror Linear's engineering-log voice more closely than A's slightly more generic product phrasing."
+  }
+]

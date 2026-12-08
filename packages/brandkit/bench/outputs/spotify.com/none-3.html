@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Spotify Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1440px;height:900px;overflow:hidden;background:#000;font-family:"Figtree","Circular",Helvetica,Arial,sans-serif;color:#fff}
+.top{height:64px;display:flex;align-items:center;padding:0 24px;gap:16px}
+.logo{display:flex;align-items:center}
+.home{width:48px;height:48px;border-radius:50%;background:#1f1f1f;display:flex;align-items:center;justify-content:center}
+.search{width:474px;height:48px;border-radius:24px;background:#1f1f1f;display:flex;align-items:center;padding:0 16px;gap:12px;color:#b3b3b3;font-size:16px}
+.right{margin-left:auto;display:flex;align-items:center;gap:24px;font-weight:700;color:#b3b3b3;font-size:16px}
+.btn-w{background:#fff;color:#000;padding:14px 32px;border-radius:999px;font-weight:700}
+.main{margin:0 8px;height:820px;border-radius:8px;background:linear-gradient(160deg,#1e3264 0%,#122046 35%,#121212 75%);position:relative;overflow:hidden;display:flex;align-items:center;padding:0 72px}
+.glow{position:absolute;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,#1ed76055,transparent 65%);right:-60px;top:40px}
+.left{width:640px;position:relative;z-index:2}
+.tag{display:inline-flex;align-items:center;gap:8px;background:#ffffff1a;padding:6px 14px;border-radius:999px;font-size:14px;font-weight:700;margin-bottom:28px}
+.dot{width:8px;height:8px;border-radius:50%;background:#1ed760}
+h1{font-size:92px;font-weight:900;line-height:.98;letter-spacing:-3px;margin-bottom:28px}
+h1 span{color:#1ed760}
+p{font-size:21px;line-height:1.45;color:#cfd3dc;max-width:520px;margin-bottom:40px}
+.ctas{display:flex;gap:16px;align-items:center}
+.cta{background:#1ed760;color:#000;font-weight:800;font-size:17px;padding:18px 40px;border-radius:999px}
+.ghost{border:1px solid #7c7c7c;padding:17px 32px;border-radius:999px;font-weight:700;font-size:17px}
+.fine{margin-top:22px;font-size:13px;color:#a7a7a7}
+.chat{position:absolute;right:90px;top:110px;width:520px;z-index:2}
+.card{background:#181818ee;border-radius:12px;padding:20px;margin-bottom:14px;box-shadow:0 16px 40px #0008}
+.user{background:#2a2a2a;border-radius:18px 18px 4px 18px;padding:14px 18px;margin-left:110px;font-size:16px;margin-bottom:14px}
+.ai{display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.45;color:#e8e8e8}
+.av{width:32px;height:32px;flex:none;border-radius:50%;background:#1ed760;display:flex;align-items:center;justify-content:center}
+.row{display:flex;align-items:center;gap:14px;padding:8px;border-radius:6px}
+.row:hover{background:#2a2a2a}
+.art{width:48px;height:48px;border-radius:4px}
+.t{font-size:15px;font-weight:600}.s{font-size:13px;color:#a7a7a7}
+.done{display:flex;align-items:center;gap:10px;font-size:14px;color:#1ed760;font-weight:700;margin-top:10px}
+.input{background:#242424;border-radius:999px;padding:14px 20px;color:#8a8a8a;font-size:15px;display:flex;justify-content:space-between;align-items:center}
+.send{width:34px;height:34px;border-radius:50%;background:#1ed760;display:flex;align-items:center;justify-content:center}
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="logo"><svg width="32" height="32" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M6 9.2c4-1.2 8.6-.8 12 1.2M6.6 12.4c3.3-.9 7-.5 9.8 1.1M7.2 15.4c2.6-.7 5.4-.4 7.6.9" stroke="#000" stroke-width="1.7" fill="none" stroke-linecap="round"/></svg></div>
+  <div class="home"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M12 3 3 10v11h6v-6h6v6h6V10z" fill="#fff"/></svg></div>
+  <div class="search"><svg width="22" height="22" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" stroke="#b3b3b3" stroke-width="2" fill="none"/><path d="m15.5 15.5 5 5" stroke="#b3b3b3" stroke-width="2"/></svg>What do you want to play?</div>
+  <div class="right"><span>Premium</span><span>Support</span><span>Download</span><span style="color:#555">|</span><span>Sign up</span><span class="btn-w">Log in</span></div>
+</div>
+<div class="main">
+  <div class="glow"></div>
+  <div class="left">
+    <div class="tag"><span class="dot"></span>New · Spotify Assistant</div>
+    <h1>Just ask.<br><span>We'll press play.</span></h1>
+    <p>Meet Spotify Assistant, built right into your app. Ask it anything about music and podcasts, and let it build the playlist, find the episode, or plan the queue for you.</p>
+    <div class="ctas"><span class="cta">Try Spotify Assistant</span><span class="ghost">See how it works</span></div>
+    <div class="fine">Available for Premium and Free listeners in select markets.</div>
+  </div>
+  <div class="chat">
+    <div class="card">
+      <div class="user">Make me a 40-minute run mix that builds up to something big.</div>
+      <div class="ai"><div class="av"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z" fill="#000"/></svg></div>
+        <div style="flex:1">On it. Starts at 150 BPM and climbs to a final sprint.
+          <div style="margin-top:12px">
+            <div class="row"><div class="art" style="background:linear-gradient(135deg,#e8115b,#ff9e3d)"></div><div><div class="t">Sprint Season</div><div class="s">Playlist · 12 songs · 41 min</div></div></div>
+            <div class="row"><div class="art" style="background:linear-gradient(135deg,#509bf5,#1e3264)"></div><div><div class="t">Cooldown Coast</div><div class="s">Added to end of queue</div></div></div>
+          </div>
+          <div class="done">✓ Saved to Your Library</div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="user" style="margin-left:60px">Who produced the album I played most last month?</div>
+      <div class="ai"><div class="av"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z" fill="#000"/></svg></div><div>Here's the full credits list, plus three more records they worked on.</div></div>
+    </div>
+    <div class="input">Ask Spotify anything…<span class="send"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6" stroke="#000" stroke-width="2.5" fill="none"/></svg></span></div>
+  </div>
+</div>
+</body>
+</html>

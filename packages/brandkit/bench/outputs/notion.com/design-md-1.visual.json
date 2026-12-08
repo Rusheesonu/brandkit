@@ -1,4 +1,4 @@
 {
   "score": 8,
-  "reason": "Image 2 closely mirrors the real page: the announcement bar, centered logo nav, huge bold centered headline, black and soft-gray pill buttons, and a product mockup on a painterly gradient panel. It differs in using an Inter-like font instead of Notion's custom sans with its tighter tracking, a generic boxed-N logo, and a simpler, emoji-led UI mockup."
+  "reason": "Image 2 closely mirrors Notion's structure: the announcement bar with a black 'New' pill, the split nav with a centered logo, the huge bold centered headline, and black plus light-gray pill CTAs over a green-framed product mock. The differences are a generic Inter-like font instead of Notion's custom face, a plainer logo, centered sidebar items and a flatter gradient, which make it slightly less authentic."
 }

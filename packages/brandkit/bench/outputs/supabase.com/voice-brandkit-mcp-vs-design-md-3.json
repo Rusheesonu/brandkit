@@ -1,0 +1,10 @@
+[
+  {
+    "winner": "B",
+    "reason": "B's plain, declarative feature sentences (\"It knows your schema, writes SQL, sets up Row Level Security policies\") and its RLS-focused example mirror Supabase's straightforward capability listing, while A leans on clipped taglines like \"Never locked in\" and \"Gets work done\"."
+  },
+  {
+    "winner": "B",
+    "reason": "B mirrors Supabase's terse, fragment-driven feature lists ('Policies, migrations, functions.', 'Never locked in.') and short punchy rhythm more closely, while A reads more like straightforward explanatory prose."
+  }
+]

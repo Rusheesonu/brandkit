@@ -6,7 +6,7 @@ brandkit renders a brand's site in a real browser and turns it into structured J
 
 Two things it does that a snapshot can't:
 
-- **[BrandBench](#brandbench-does-brand-context-make-agents-on-brand)** measures whether brand context actually makes an agent's work on-brand: the same model and brief, with no context, a design.md, or brandkit over MCP, rendered and scored against independent labels.
+- **[BrandBench](#brandbench-does-brand-context-make-agents-on-brand)** measures whether brand context actually makes an agent's work on-brand: the same model and brief, with no context, a design.md, or brandkit over MCP, rendered and scored against independent labels. **brandkit pages got 95% of colors and fonts right, vs 63% with a design.md and 46% with nothing.**
 - **[Conflict reports](#conflicts-when-the-site-and-the-repo-disagree)** line up what a site renders with the design tokens its public repos declare, and cite both sides.
 
 **Site:** [rusheesonu.github.io/brandkit](https://rusheesonu.github.io/brandkit/)
@@ -242,21 +242,57 @@ The question every brand tool for agents has to answer. For each of 24 brands (t
 
 Each page is rendered in Chromium with the network closed except Google Fonts, then scored three ways:
 
-1. **What it renders**, measured by code: the first call-to-action's fill, the background, the heading color, and the declared fonts, against gold labels made from the live sites by labellers who never saw brandkit's output. Same ΔE tolerance as the extraction eval; font families matched strictly ("Mona Sans Mono" is not "Mona Sans").
+1. **What it renders**, measured by code: the main call-to-action fills, the background, the heading color, and the declared fonts, against gold labels taken from the live sites independently of brandkit. Same ΔE tolerance as the extraction eval; font families matched strictly ("Mona Sans Mono" is not "Mona Sans").
 2. **Does it look like the brand?** A vision judge compares it with the real homepage, blind to the condition.
 3. **Does it sound like the brand?** A pairwise judge picks which of two pages sounds more like real lines from the site, **in both orders**. If it flips with the order, the pair counts as a tie, and the consistency rate is reported.
 
 Brands are split by whether the model already knew the color or typeface when asked cold, since context should matter most for brands it doesn't know. Intervals are 95% bootstrap over brands.
 
 ```bash
-npm run bench -w brandkit                  # live: 24 brands × 3 conditions × 2 runs, estimated ~$20 on Opus 5.5
+npm run bench -w brandkit                  # live: 24 brands × 3 conditions × 3 runs, about $23 on Opus 5.5
 npm run bench -w brandkit -- --dry         # the whole pipeline with scripted models, free (the tests use this)
 npm run bench -w brandkit -- --score-only  # re-render and re-score saved pages, no model calls
 ```
 
 Every page, verdict and cost is written to disk as it's produced, so a run that hits `--max-usd` resumes where it stopped.
 
-**Results:** the live run is pending; they will be published here and at [rusheesonu.github.io/brandkit/bench](https://rusheesonu.github.io/brandkit/bench/) with every generated page beside the real homepage.
+### Results
+
+24 brands × 3 conditions × 3 runs = 216 pages. Generator and judges: Claude Opus 5.5. Every page is on the [results page](https://rusheesonu.github.io/brandkit/bench/), beside the real homepage.
+
+| | No brand context | design.md | brandkit over MCP |
+|---|:-:|:-:|:-:|
+| **On-brand fields** (rendered colors and fonts match gold) | 46% <sub>35–56%</sub> | 63% <sub>53–73%</sub> | **95%** <sub>91–98%</sub> |
+| &nbsp;&nbsp;Primary color | 49% | 71% | **89%** |
+| &nbsp;&nbsp;Background | 54% | 88% | **96%** |
+| &nbsp;&nbsp;Text color | 56% | 75% | **96%** |
+| &nbsp;&nbsp;Heading font | 29% | 33% | **100%** |
+| &nbsp;&nbsp;Body font | 42% | 49% | **94%** |
+| **On-brand fields, brands the model didn't know** (4) | 27% | 43% | **95%** |
+| **Looks like the brand** (blind visual judge, 1–10) | 6.4 | **8.1** | 7.7 |
+| **Sounds like the brand** (pairwise win rate) | 20% | 64% | **65%** |
+
+**What it says.**
+
+- **Structured context wins where a brand is exact.** Hex values and font families are the facts a screenshot-derived design.md gets wrong. Its heading font is right a third of the time, because it can only guess the typeface from pixels.
+- **The gap is widest where it matters.** On the four brands the model didn't know (Rainbrand, Letter, Autumn, The GTM Co-Founder), design.md got 43% and brandkit got 95%. On rainbrand.com itself, design.md scored 0% and brandkit 100%.
+- **design.md still wins on looks, narrowly: 8.1 vs 7.7.** It's written from the screenshot and carries layout and imagery. brandkit's visual pass describes layout too, but the agent gets values, not a picture.
+- **Voice is a tie** (65% vs 64%).
+- **The voice judge was consistent** in 82% of order swaps.
+
+**How it got here.** The first run scored brandkit 78%. Most misses came from the measurement, not the agent:
+- It read a nav button as the call to action.
+- It read transparent gradient text as black.
+- It read `rgb(…, 0)` as transparent.
+
+The rest came from wrong kits and from the agent ignoring correct ones:
+- The kit bugs are the ones in [Evals](#evals).
+- When the agent ignored a correct kit, it was usually by building a dark hero for a light brand. That was fixed by telling it how to apply the values, not just what they are ([`applyRules`](packages/brandkit/src/prompt.ts)).
+- The bench had also been building kits without a screenshot, so brandkit's visual pass never ran while design.md was written from one. Both now see the same image.
+
+Every fix was checked on 2–3 brands before the full run.
+
+**Caveat.** 20 of these 24 brands are the extraction dev set I tuned on, so the kits here are better than average. For a site brandkit hasn't seen, the extraction eval's held-out score (89%) is the honest estimate. The full run cost about $23 (estimated: it was resumed once to finish faster, and only the second half's $13.99 was logged).
 
 ## Cost
 

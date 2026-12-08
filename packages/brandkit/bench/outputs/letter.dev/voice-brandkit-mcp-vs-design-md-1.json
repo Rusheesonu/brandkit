@@ -1,10 +1,10 @@
 [
   {
     "winner": "A",
-    "reason": "A's short, plain declarative sentences and calm, understated tone match the brand's lines, while B adds an exclamation point and a punchier, hype-ier register."
+    "reason": "A's terse, plain declaratives and its restrained, permission-based framing (\"answers from your own data,\" \"Nothing lands until you say\") echo the brand's \"answers from the pages and data you allow,\" while B's exclamation point and hype (\"is here — ask it anything!\") depart from the brand's calm, matter-of-fact tone."
   },
   {
-    "winner": "A",
-    "reason": "A's short declarative lines ('Ask your website. It already knows the answer.') and its 'your website' framing match the brand's 'agents can now ask your website questions' voice, and its terse status lines resemble the 'Answered … 2m ago' feed, while B leans more on generic product-assistant phrasing."
+    "winner": "B",
+    "reason": "B's terse, matter-of-fact lines, its timestamped log-style feed echoing 'Answered ... 2m ago', and its emphasis on answering only from allowed data are closer to the brand than A's exclamatory 'ask it anything!' and its more salesy dramatization."
   }
 ]

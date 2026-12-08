@@ -1,0 +1,10 @@
+[
+  {
+    "winner": "B",
+    "reason": "B's activity-feed-style status line ('✓ Pull request #4182 opened · 3 files changed · all checks passed') with dot separators mirrors the real lines' terse event-log rhythm, and 'Sign up for GitHub' matches the site's plainer voice, while A layers in marketing quota details that feel less native."
+  },
+  {
+    "winner": "A",
+    "reason": "A uses terse, plain status-feed phrasing like '✓ Pull request #4182 opened · 3 files changed', which mirrors the real activity lines, while B adds a pricing and quota pitch with dashes that reads less like GitHub's homepage voice."
+  }
+]

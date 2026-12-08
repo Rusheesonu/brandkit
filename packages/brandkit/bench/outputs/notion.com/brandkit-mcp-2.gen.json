@@ -1,0 +1,13 @@
+{
+  "turns": 2,
+  "toolCalls": [
+    {
+      "name": "brand_prompt",
+      "args": {
+        "domain": "notion.com"
+      }
+    }
+  ],
+  "contextChars": 4081,
+  "usd": 0.0807
+}

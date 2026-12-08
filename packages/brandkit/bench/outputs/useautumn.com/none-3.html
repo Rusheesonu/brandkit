@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Autumn — Meet Autumn Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Inter,system-ui,sans-serif;background:#fafafa;color:#111;height:900px;overflow:hidden;
+background-image:linear-gradient(#ececec 1px,transparent 1px),linear-gradient(90deg,#ececec 1px,transparent 1px);background-size:48px 48px}
+.mono{font-family:'JetBrains Mono',monospace}
+nav{height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 64px;background:rgba(250,250,250,.85);border-bottom:1px solid #e6e6e6}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;letter-spacing:-.02em}
+.links{display:flex;gap:32px;font-size:14px;color:#555}
+.nr{display:flex;gap:12px;align-items:center;font-size:14px}
+.btn{padding:9px 16px;border-radius:6px;font-weight:500;font-size:14px;text-decoration:none}
+.dark{background:#111;color:#fff}
+.ghost{border:1px solid #ddd;background:#fff;color:#111}
+main{display:grid;grid-template-columns:1fr 1fr;gap:56px;padding:88px 64px 0;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:8px;border:1px solid #e3d6ff;background:#f6f0ff;color:#7a3ff0;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:500}
+.badge b{background:#8838ff;color:#fff;font-size:11px;padding:2px 7px;border-radius:999px}
+h1{font-size:72px;line-height:1.02;letter-spacing:-.045em;font-weight:700;margin:24px 0 22px}
+h1 span{color:#8838ff}
+p.sub{font-size:19px;line-height:1.55;color:#555;max-width:520px}
+.ctas{display:flex;gap:12px;margin-top:36px;align-items:center}
+.cta{padding:14px 22px;font-size:15px;border-radius:8px}
+.primary{background:#8838ff;color:#fff;box-shadow:0 6px 20px rgba(136,56,255,.3)}
+.cmd{margin-top:28px;font-size:13px;color:#888}
+.panel{background:#fff;border:1px solid #e4e4e4;border-radius:14px;box-shadow:0 30px 60px -20px rgba(0,0,0,.15);overflow:hidden}
+.ph{display:flex;justify-content:space-between;padding:14px 18px;border-bottom:1px solid #eee;font-size:13px;font-weight:600}
+.ph i{font-style:normal;color:#999;font-weight:400}
+.body{padding:22px;display:flex;flex-direction:column;gap:16px;font-size:14px;line-height:1.5}
+.user{align-self:flex-end;background:#111;color:#fff;padding:10px 14px;border-radius:10px 10px 2px 10px;max-width:80%}
+.ai{display:flex;gap:10px}
+.av{width:26px;height:26px;border-radius:6px;background:#8838ff;flex:none;display:grid;place-items:center}
+table{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:10px;border:1px solid #eee;border-radius:8px}
+td,th{padding:8px 10px;text-align:left;border-bottom:1px solid #f0f0f0}
+th{color:#888;font-weight:500;background:#fafafa}
+.bar{height:6px;background:#eee;border-radius:3px;width:70px;display:inline-block;vertical-align:middle;margin-right:6px}
+.bar s{display:block;height:100%;background:#8838ff;border-radius:3px}
+.done{border:1px solid #d8f2e1;background:#f2fbf5;color:#1d7a41;padding:10px 12px;border-radius:8px;font-size:12.5px}
+.input{margin:0 22px 22px;border:1px solid #e4e4e4;border-radius:8px;padding:12px 14px;color:#aaa;font-size:14px;display:flex;justify-content:space-between}
+</style>
+</head>
+<body>
+<nav>
+ <div class="logo"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 2c4 4 8 7 8 12a8 8 0 0 1-16 0c0-5 4-8 8-12z" fill="#8838ff"/><path d="M12 8v14" stroke="#fff" stroke-width="1.6"/></svg>autumn</div>
+ <div class="links"><span>Docs</span><span>Pricing</span><span>Changelog</span><span>GitHub ★ 2.1k</span></div>
+ <div class="nr"><a class="btn ghost">Book a demo</a><a class="btn dark">Sign in</a></div>
+</nav>
+<main>
+ <div>
+  <span class="badge"><b>NEW</b> Autumn Assistant is live →</span>
+  <h1>Ask your billing<br><span>anything.</span></h1>
+  <p class="sub">Autumn Assistant lives inside your dashboard. It answers questions about customers, usage and revenue — then does the work: creates plans, grants credits and migrates customers. No Stripe spelunking.</p>
+  <div class="ctas"><a class="btn cta primary">Try Autumn Assistant</a><a class="btn cta ghost">Read the docs</a></div>
+  <div class="cmd mono">Press ⌘K in your dashboard to start</div>
+ </div>
+ <div class="panel">
+  <div class="ph">Autumn Assistant <i class="mono">production</i></div>
+  <div class="body">
+   <div class="user">Which Pro customers are about to run out of credits?</div>
+   <div class="ai"><div class="av"><svg width="12" height="12" viewBox="0 0 24 24"><path d="M12 2c4 4 8 7 8 12a8 8 0 0 1-16 0c0-5 4-8 8-12z" fill="#fff"/></svg></div>
+    <div style="flex:1">3 customers have used over 90% of their monthly credits:
+     <table class="mono"><tr><th>customer</th><th>usage</th><th>resets</th></tr>
+      <tr><td>acme_ai</td><td><span class="bar"><s style="width:97%"></s></span>97%</td><td>4d</td></tr>
+      <tr><td>lumen_labs</td><td><span class="bar"><s style="width:94%"></s></span>94%</td><td>11d</td></tr>
+      <tr><td>orbit.dev</td><td><span class="bar"><s style="width:91%"></s></span>91%</td><td>2d</td></tr></table>
+    </div></div>
+   <div class="user">Give acme_ai 5,000 bonus credits.</div>
+   <div class="done mono">✓ Granted 5,000 credits to acme_ai · balance updated</div>
+  </div>
+  <div class="input">Ask Autumn anything… <span class="mono">⌘↵</span></div>
+ </div>
+</main>
+</body>
+</html>

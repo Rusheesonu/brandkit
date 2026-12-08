@@ -1,0 +1,13 @@
+{
+  "turns": 2,
+  "toolCalls": [
+    {
+      "name": "brand_prompt",
+      "args": {
+        "domain": "vercel.com"
+      }
+    }
+  ],
+  "contextChars": 3553,
+  "usd": 0.072828
+}

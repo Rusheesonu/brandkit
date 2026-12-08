@@ -1,68 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <title>Tailwind CSS Assistant</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Inter,system-ui,sans-serif;background:#030712;color:#fff;height:900px;overflow:hidden;position:relative}
-.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse at 50% 30%,#000 30%,transparent 75%)}
-.glow{position:absolute;top:-200px;left:50%;transform:translateX(-50%);width:1100px;height:600px;background:radial-gradient(closest-side,rgba(56,189,248,.25),rgba(99,102,241,.12),transparent)}
-nav{position:relative;display:flex;align-items:center;justify-content:space-between;padding:20px 48px;border-bottom:1px solid rgba(255,255,255,.08)}
-.logo{display:flex;align-items:center;gap:10px;font-weight:600;font-size:18px}
-.links{display:flex;gap:32px;font-size:14px;color:#cbd5e1;align-items:center}
-.links span.v{font-size:12px;background:rgba(255,255,255,.06);padding:4px 10px;border-radius:999px;font-family:'IBM Plex Mono'}
-main{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:56px;padding:72px 48px 0;max-width:1360px;margin:0 auto}
-.pill{display:inline-flex;gap:8px;align-items:center;font-size:13px;color:#7dd3fc;background:rgba(56,189,248,.1);border:1px solid rgba(56,189,248,.25);padding:6px 14px;border-radius:999px;font-family:'IBM Plex Mono'}
-h1{font-size:68px;line-height:1.04;letter-spacing:-.04em;font-weight:800;margin:28px 0 24px}
-h1 em{font-style:normal;background:linear-gradient(90deg,#38bdf8,#818cf8);-webkit-background-clip:text;color:transparent}
-p.lead{font-size:19px;line-height:1.6;color:#94a3b8;max-width:540px}
-p.lead code{font-family:'IBM Plex Mono';color:#e2e8f0;font-size:16px}
-.cta{display:flex;gap:16px;margin-top:40px;align-items:center}
-.btn{padding:14px 24px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none}
-.p{background:#fff;color:#030712}
-.s{color:#fff;border:1px solid rgba(255,255,255,.15);font-family:'IBM Plex Mono';font-weight:400;font-size:14px}
-.s b{color:#38bdf8}
-.win{background:rgba(15,23,42,.85);border:1px solid rgba(255,255,255,.1);border-radius:16px;box-shadow:0 30px 80px -20px rgba(56,189,248,.3);overflow:hidden}
-.bar{display:flex;gap:7px;padding:14px 16px;border-bottom:1px solid rgba(255,255,255,.07);align-items:center}
-.bar i{width:11px;height:11px;border-radius:50%;background:#334155}
-.bar span{margin-left:12px;font-size:12px;color:#64748b;font-family:'IBM Plex Mono'}
-.chat{padding:24px;display:flex;flex-direction:column;gap:16px;font-size:14px}
-.u{align-self:flex-end;background:#0ea5e9;padding:11px 16px;border-radius:14px 14px 4px 14px;max-width:80%}
+body{font-family:Inter,system-ui,sans-serif;background:#fff;color:#0f172a;width:1440px;height:900px;overflow:hidden;position:relative}
+.grid{position:absolute;inset:0;background-image:linear-gradient(#0f172a0a 1px,transparent 1px),linear-gradient(90deg,#0f172a0a 1px,transparent 1px);background-size:40px 40px;mask-image:linear-gradient(to bottom,#000 30%,transparent 90%)}
+.glow{position:absolute;top:-200px;left:50%;transform:translateX(-50%);width:1100px;height:600px;background:radial-gradient(closest-side,#38bdf833,#a78bfa22,transparent);filter:blur(20px)}
+nav{position:relative;display:flex;align-items:center;justify-content:space-between;padding:20px 48px;border-bottom:1px solid #0f172a0d}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px}
+.links{display:flex;gap:32px;font-size:14px;font-weight:500;color:#334155;align-items:center}
+.search{border:1px solid #e2e8f0;border-radius:999px;padding:6px 14px;color:#94a3b8;font-size:13px;width:200px}
+main{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:56px;padding:80px 48px 0;max-width:1360px;margin:0 auto}
+.pill{display:inline-flex;gap:8px;align-items:center;font-size:13px;font-weight:500;color:#0369a1;background:#f0f9ff;border:1px solid #bae6fd;border-radius:999px;padding:4px 12px 4px 4px}
+.pill b{background:#0ea5e9;color:#fff;border-radius:999px;padding:2px 8px;font-size:12px}
+h1{font-size:68px;line-height:1.02;letter-spacing:-.04em;font-weight:800;margin:28px 0 24px}
+h1 span{color:#0ea5e9}
+p.lead{font-size:20px;line-height:1.6;color:#475569;max-width:520px}
+p.lead code{font-family:'JetBrains Mono';font-size:17px;color:#0f172a;font-weight:500}
+.ctas{display:flex;gap:16px;margin-top:40px;align-items:center}
+.btn{background:#0f172a;color:#fff;border-radius:999px;padding:14px 26px;font-weight:600;font-size:15px}
+.ghost{font-family:'JetBrains Mono';font-size:14px;border:1px solid #e2e8f0;border-radius:999px;padding:13px 22px;color:#334155;background:#fff}
+.ghost i{color:#94a3b8;font-style:normal}
+.win{background:#0f172a;border-radius:16px;box-shadow:0 30px 80px -20px #0f172a66,0 0 0 1px #ffffff1a inset;overflow:hidden;font-size:14px}
+.bar{display:flex;gap:8px;padding:14px 16px;border-bottom:1px solid #ffffff12;align-items:center}
+.bar i{width:12px;height:12px;border-radius:50%;background:#334155}
+.bar span{margin-left:12px;color:#94a3b8;font-size:12px}
+.body{padding:24px;display:flex;flex-direction:column;gap:16px}
+.q{align-self:flex-end;background:#0ea5e9;color:#fff;padding:10px 16px;border-radius:14px 14px 4px 14px;max-width:80%}
 .a{color:#cbd5e1;line-height:1.6}
-.a b{color:#fff}
-pre{font-family:'IBM Plex Mono';font-size:13px;background:#020617;border:1px solid rgba(255,255,255,.07);padding:16px;border-radius:10px;line-height:1.7;color:#e2e8f0;white-space:pre-wrap}
-.t{color:#f472b6}.at{color:#7dd3fc}.st{color:#a5f3fc}
-.prev{display:flex;align-items:center;gap:12px;background:#fff;color:#0f172a;padding:14px;border-radius:12px}
-.av{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#38bdf8,#6366f1)}
-.done{font-family:'IBM Plex Mono';font-size:12px;color:#4ade80}
+pre{font-family:'JetBrains Mono';font-size:13px;background:#1e293b;border-radius:10px;padding:16px;color:#e2e8f0;line-height:1.7;white-space:pre-wrap}
+.t{color:#7dd3fc}.s{color:#f9a8d4}.c{color:#a5b4fc}
+.input{margin-top:6px;border:1px solid #ffffff1f;border-radius:10px;padding:12px 14px;color:#64748b;display:flex;justify-content:space-between}
+.kbd{font-family:'JetBrains Mono';font-size:11px;border:1px solid #334155;padding:1px 6px;border-radius:4px}
+.preview{display:flex;gap:10px;align-items:center;background:#fff;border-radius:10px;padding:12px;color:#0f172a}
 </style>
 </head>
 <body>
 <div class="grid"></div><div class="glow"></div>
 <nav>
-<div class="logo"><svg width="36" height="22" viewBox="0 0 54 33"><path fill="#38bdf8" d="M27 0c-7.2 0-11.7 3.6-13.5 10.8 2.7-3.6 5.85-4.95 9.45-4.05 2.054.513 3.522 2.004 5.147 3.653C30.744 13.09 33.808 16.2 40.5 16.2c7.2 0 11.7-3.6 13.5-10.8-2.7 3.6-5.85 4.95-9.45 4.05-2.054-.513-3.522-2.004-5.147-3.653C36.756 3.11 33.692 0 27 0zM13.5 16.2C6.3 16.2 1.8 19.8 0 27c2.7-3.6 5.85-4.95 9.45-4.05 2.054.514 3.522 2.004 5.147 3.653C17.244 29.29 20.308 32.4 27 32.4c7.2 0 11.7-3.6 13.5-10.8-2.7 3.6-5.85 4.95-9.45 4.05-2.054-.513-3.522-2.004-5.147-3.653C23.256 19.31 20.192 16.2 13.5 16.2z"/></svg>tailwindcss <span class="v" style="font-size:12px;color:#94a3b8;font-weight:400">v4</span></div>
-<div class="links"><span>Docs</span><span>Blog</span><span>Showcase</span><span>Assistant</span><span>Plus</span></div>
+<div class="logo"><svg width="34" height="22" viewBox="0 0 54 33"><path fill="#38bdf8" fill-rule="evenodd" d="M27 0c-7.2 0-11.7 3.6-13.5 10.8 2.7-3.6 5.85-4.95 9.45-4.05 2.054.513 3.522 2.004 5.147 3.653C30.744 13.09 33.808 16.2 40.5 16.2c7.2 0 11.7-3.6 13.5-10.8-2.7 3.6-5.85 4.95-9.45 4.05-2.054-.513-3.522-2.004-5.147-3.653C36.756 3.11 33.692 0 27 0zM13.5 16.2C6.3 16.2 1.8 19.8 0 27c2.7-3.6 5.85-4.95 9.45-4.05 2.054.514 3.522 2.004 5.147 3.653C17.244 29.29 20.308 32.4 27 32.4c7.2 0 11.7-3.6 13.5-10.8-2.7 3.6-5.85 4.95-9.45 4.05-2.054-.513-3.522-2.004-5.147-3.653C23.256 19.31 20.192 16.2 13.5 16.2z"/></svg>tailwindcss <span style="font-size:11px;color:#64748b;background:#f1f5f9;padding:2px 8px;border-radius:999px;font-weight:500">v4</span></div>
+<div class="links"><div class="search">Quick search… ⌘K</div><span>Docs</span><span>Blog</span><span>Showcase</span><span style="color:#0ea5e9">Assistant</span><span>Plus</span></div>
 </nav>
 <main>
 <section>
-<span class="pill">✦ New · Tailwind CSS Assistant</span>
-<h1>Ask anything.<br>Ship it with <em>utility classes.</em></h1>
-<p class="lead">An AI assistant built right into Tailwind CSS. It knows every utility, every variant, and your <code>@theme</code> — so it can answer questions, refactor markup, and build UI without ever leaving your project.</p>
-<div class="cta">
-<a class="btn p" href="#">Try the Assistant</a>
-<a class="btn s" href="#"><b>$</b> npx @tailwindcss/assistant</a>
-</div>
+<span class="pill"><b>New</b> Introducing Tailwind CSS Assistant →</span>
+<h1>Ask anything.<br>Ship <span>everything.</span></h1>
+<p class="lead">An AI assistant built right into Tailwind CSS. It knows every utility, reads your theme, and turns “make this card feel more premium” into <code>shadow-xl ring-1 ring-slate-900/5</code> — without ever leaving your editor.</p>
+<div class="ctas"><span class="btn">Try the Assistant</span><span class="ghost"><i>$</i> npx @tailwindcss/assistant</span></div>
 </section>
 <section class="win">
-<div class="bar"><i></i><i></i><i></i><span>assistant — profile-card.html</span></div>
-<div class="chat">
-<div class="u">Make this card stack on mobile and add a dark mode.</div>
-<div class="a"><b>Done.</b> Added responsive and <code>dark:</code> variants using your theme colors:</div>
-<pre>&lt;<span class="t">div</span> <span class="at">class</span>=<span class="st">"flex flex-col sm:flex-row items-center gap-4 rounded-xl bg-white p-6 shadow-lg dark:bg-slate-800 dark:ring-1 dark:ring-white/10"</span>&gt;</pre>
-<div class="prev"><div class="av"></div><div><div style="font-weight:600">Erin Lindford</div><div style="font-size:13px;color:#64748b">Product Engineer</div></div></div>
-<div class="done">✓ 2 files updated · 0 lines of custom CSS</div>
+<div class="bar"><i></i><i></i><i></i><span>Tailwind CSS Assistant</span></div>
+<div class="body">
+<div class="q">Center this card and give it a dark mode</div>
+<div class="a">Done — I updated <span style="color:#7dd3fc">ProfileCard.jsx</span> using your theme's <span style="color:#f9a8d4">--color-brand</span>:</div>
+<pre>&lt;<span class="t">div</span> <span class="c">class</span>=<span class="s">"mx-auto flex max-w-sm items-center gap-x-4 rounded-xl bg-white p-6 shadow-lg outline outline-black/5 dark:bg-slate-800 dark:outline-white/10"</span>&gt;</pre>
+<div class="preview"><div style="width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#38bdf8,#818cf8)"></div><div><div style="font-weight:600">ChitChat</div><div style="color:#64748b;font-size:13px">You have a new message!</div></div></div>
+<div class="input">Ask a question or describe a change… <span class="kbd">⌘ I</span></div>
 </div>
 </section>
 </main>

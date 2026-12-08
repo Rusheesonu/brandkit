@@ -5,7 +5,7 @@
   "name": "Coinbase",
   "url": "https://www.coinbase.com/en-in",
   "description": "Coinbase India is a secure online platform for buying, selling, transferring, and storing cryptocurrency.",
-  "extractedAt": "2026-12-08T16:30:31.725Z",
+  "extractedAt": "2026-12-08T17:24:01.188Z",
   "contentHash": "c3824c0b587e6e00808470594f2461be",
   "pages": [
     {
@@ -33,13 +33,20 @@
       {
         "hex": "#0052ff",
         "role": "primary",
-        "score": 35.1,
+        "score": 75.1,
         "usage": [
+          "button background",
           "link text",
           "body text"
         ],
-        "confidence": 0.57,
+        "confidence": 0.69,
         "evidence": [
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "div.flex-ff5rfy6._2-_s3s3vx > div.kLcYPx > div.glYwpe > a.flex-ff5rfy6.fgInverse-f1sdlwjn",
+            "detail": "background-color of button \"Sign up\""
+          },
           {
             "source": "https://www.coinbase.com/en-in/about",
             "method": "computed-style",
@@ -62,11 +69,11 @@
       {
         "hex": "#ffffff",
         "role": "background",
-        "score": 339.72,
+        "score": 313.92,
         "usage": [
           "section background",
-          "button text",
           "body text",
+          "button text",
           "screenshot"
         ],
         "confidence": 0.97,
@@ -85,28 +92,35 @@
           {
             "source": "https://www.coinbase.com/en-in",
             "method": "computed-style",
-            "selector": "div.flex-ff5rfy6._2-_s3s3vx > div.kLcYPx > div.doPhVU > button.flex-ff5rfy6.fgInverse-f1sdlwjn",
-            "detail": "color of button \"󰝊\""
+            "selector": "main > div.CvcBS > section.flex-ff5rfy6.column-c1fk6aoh > div.flex-ff5rfy6.relative-rmdk4io",
+            "detail": "card background"
           },
           {
             "source": "https://www.coinbase.com/en-in",
             "method": "computed-style",
-            "selector": "main > div.CvcBS > section.flex-ff5rfy6.column-c1fk6aoh > div.flex-ff5rfy6.relative-rmdk4io",
-            "detail": "card background"
+            "selector": "div.flex-ff5rfy6._3-_1d2qff5 > div.flex-ff5rfy6._3-_1d2qff5 > div.inline-i1d5xt2g.fg-f1sorag4 > h2.cNzzFV.dzvjyM",
+            "detail": "color of h2"
           }
         ]
       },
       {
         "hex": "#eef0f3",
         "role": "surface",
-        "score": 78.14,
+        "score": 150.14,
         "usage": [
+          "button background",
           "section background",
           "screenshot",
           "card background"
         ],
-        "confidence": 0.81,
+        "confidence": 0.93,
         "evidence": [
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "div.flex-ff5rfy6._2-_s3s3vx > div.kLcYPx > div.doPhVU > button.flex-ff5rfy6.fgInverse-f1sdlwjn",
+            "detail": "background-color of button \"󰝊\""
+          },
           {
             "source": "https://www.coinbase.com/en-in",
             "method": "computed-style",
@@ -129,15 +143,21 @@
       {
         "hex": "#0a0b0d",
         "role": "text",
-        "score": 136.15,
+        "score": 211.65,
         "usage": [
+          "button background",
           "heading text",
           "body text",
-          "button text",
-          "card background"
+          "button text"
         ],
         "confidence": 0.97,
         "evidence": [
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "a#\\36 UVPIRm98N5gbkYXWyH1Jx",
+            "detail": "background-color of button \"See more assets\""
+          },
           {
             "source": "https://www.coinbase.com/en-in",
             "method": "computed-style",
@@ -155,19 +175,13 @@
             "method": "computed-style",
             "selector": "div.flex-ff5rfy6._3-_1d2qff5 > div.block-bvmbflj.width-ws51euf > div.coinbase.dark > div.flex-ff5rfy6.bg-bp7gg31",
             "detail": "card background"
-          },
-          {
-            "source": "https://www.coinbase.com/en-in",
-            "method": "computed-style",
-            "selector": "a#\\34 CxXjrMkEj5xGD1F1UB2c0",
-            "detail": "color of button \"Trade Options\""
           }
         ]
       },
       {
         "hex": "#5b616e",
         "role": "muted",
-        "score": 276.41,
+        "score": 100.91,
         "usage": [
           "link text",
           "body text"
@@ -177,14 +191,14 @@
           {
             "source": "https://www.coinbase.com/en-in",
             "method": "computed-style",
-            "selector": "div.flex-ff5rfy6.column-c1fk6aoh > div.flex-ff5rfy6._1-_4wf66 > div.flex-ff5rfy6 > a.jAlaFt",
-            "detail": "color of link \"About\""
-          },
-          {
-            "source": "https://www.coinbase.com/en-in",
-            "method": "computed-style",
             "selector": "div.flex-ff5rfy6._10-_1pqyx3q > div.flex-ff5rfy6._1-_4wf66 > div.inline-i1d5xt2g.fgMuted-fqraqpo > p.cNzzFV.gpNcsr",
             "detail": "text color"
+          },
+          {
+            "source": "https://www.coinbase.com/en-in/about",
+            "method": "computed-style",
+            "selector": "div.flex-ff5rfy6.column-c1fk6aoh > div.inline-i1d5xt2g.fgMuted-fqraqpo > p.cNzzFV.gpNcsr > a.dmTSem",
+            "detail": "color of link \"assets\""
           }
         ]
       },
@@ -280,6 +294,23 @@
             "source": "https://www.coinbase.com/en-in",
             "method": "screenshot",
             "detail": "4.0% of first viewport"
+          }
+        ]
+      },
+      {
+        "hex": "#282b31",
+        "role": "other",
+        "score": 10,
+        "usage": [
+          "button background"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://www.coinbase.com/en-in",
+            "method": "computed-style",
+            "selector": "div.flex-ff5rfy6.relative-rmdk4io > div.tabContainerCss-tscl7hw > div.iiDdam > button.flex-ff5rfy6.fgInverse-f1sdlwjn",
+            "detail": "background-color of button \"Tradable\""
           }
         ]
       },
@@ -382,10 +413,10 @@
   "typography": {
     "fonts": [
       {
-        "family": "CoinbaseSans",
+        "family": "CoinbaseDisplay",
         "role": "heading",
         "weights": [
-          600
+          400
         ],
         "fallbacks": [
           "-apple-system",
@@ -395,27 +426,27 @@
         ],
         "source": {
           "kind": "self-hosted",
-          "url": "https://www.coinbase.com/assets/sw-cache/a_BybxolpF.woff2"
+          "url": "https://www.coinbase.com/assets/sw-cache/a_BDyAm2xz.woff2"
         },
-        "confidence": 0.86,
+        "confidence": 0.81,
         "evidence": [
           {
             "source": "https://www.coinbase.com/en-in",
             "method": "computed-style",
-            "selector": "div.flex-ff5rfy6._10-_1pqyx3q > div.flex-ff5rfy6._1-_4wf66 > div.inline-i1d5xt2g.fg-f1sorag4 > h3.cNzzFV.iZEFUm",
-            "detail": "font-family: CoinbaseSans, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe "
+            "selector": "div.flex-ff5rfy6._3-_1d2qff5 > div.flex-ff5rfy6._3-_1d2qff5 > div.inline-i1d5xt2g.fg-f1sorag4 > h1.cNzzFV.vRtMS",
+            "detail": "font-family: CoinbaseDisplay, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Seg"
           },
           {
-            "source": "https://www.coinbase.com/en-in/about",
+            "source": "https://www.coinbase.com/en-in",
             "method": "computed-style",
-            "selector": "div.flex-ff5rfy6._3-_1d2qff5 > div.flex-ff5rfy6._1-_4wf66 > div.inline-i1d5xt2g.fg-f1sorag4 > h3.cNzzFV.iZEFUm",
-            "detail": "font-family: CoinbaseSans, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe "
+            "selector": "div.flex-ff5rfy6._3-_1d2qff5 > div.flex-ff5rfy6._3-_1d2qff5 > div.inline-i1d5xt2g.fg-f1sorag4 > h2.cNzzFV.dzvjyM",
+            "detail": "font-family: CoinbaseDisplay, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Seg"
           },
           {
-            "source": "https://www.coinbase.com/en-in/about",
+            "source": "https://www.coinbase.com/en-in",
             "method": "computed-style",
-            "selector": "div#\\32 mI3TmhctetB8i68y2EcM1 > div.flex-ff5rfy6._3-_1d2qff5 > div.inline-i1d5xt2g.fg-f1sorag4 > h3.cNzzFV.iZEFUm",
-            "detail": "font-family: CoinbaseSans, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe "
+            "selector": "div.flex-ff5rfy6.width-ws51euf > div.flex-ff5rfy6._3-_1d2qff5 > div.inline-i1d5xt2g.fg-f1sorag4 > h2.cNzzFV.dzvjyM",
+            "detail": "font-family: CoinbaseDisplay, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Seg"
           }
         ]
       },
@@ -454,44 +485,6 @@
             "method": "computed-style",
             "selector": "div.flex-ff5rfy6._2-_s3s3vx > div.flex-ff5rfy6.flex-end-ftqfdtf > div.flex-ff5rfy6._1-_4wf66 > span.inline-i1d5xt2g.fgPositive-fbpyopb",
             "detail": "font-family: CoinbaseText, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe "
-          }
-        ]
-      },
-      {
-        "family": "CoinbaseDisplay",
-        "role": "display",
-        "weights": [
-          400
-        ],
-        "fallbacks": [
-          "-apple-system",
-          "system-ui",
-          "Segoe UI",
-          "Roboto"
-        ],
-        "source": {
-          "kind": "self-hosted",
-          "url": "https://www.coinbase.com/assets/sw-cache/a_BDyAm2xz.woff2"
-        },
-        "confidence": 0.95,
-        "evidence": [
-          {
-            "source": "https://www.coinbase.com/en-in",
-            "method": "computed-style",
-            "selector": "div.flex-ff5rfy6._3-_1d2qff5 > div.flex-ff5rfy6._3-_1d2qff5 > div.inline-i1d5xt2g.fg-f1sorag4 > h1.cNzzFV.vRtMS",
-            "detail": "font-family: CoinbaseDisplay, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Seg"
-          },
-          {
-            "source": "https://www.coinbase.com/en-in",
-            "method": "computed-style",
-            "selector": "div.flex-ff5rfy6._3-_1d2qff5 > div.flex-ff5rfy6._3-_1d2qff5 > div.inline-i1d5xt2g.fg-f1sorag4 > h2.cNzzFV.dzvjyM",
-            "detail": "font-family: CoinbaseDisplay, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Seg"
-          },
-          {
-            "source": "https://www.coinbase.com/en-in",
-            "method": "computed-style",
-            "selector": "div.flex-ff5rfy6.width-ws51euf > div.flex-ff5rfy6._3-_1d2qff5 > div.inline-i1d5xt2g.fg-f1sorag4 > h2.cNzzFV.dzvjyM",
-            "detail": "font-family: CoinbaseDisplay, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Seg"
           }
         ]
       },
@@ -622,66 +615,66 @@
   },
   "voice": {
     "source": "llm",
-    "summary": "Coinbase sounds like a confident, regulated financial institution that keeps crypto plain and reassuring, pairing big future-of-finance claims with concrete proof points about trust, security, and compliance.",
+    "summary": "Coinbase sounds like a confident, plainspoken financial institution that sells crypto through trust, scale, and compliance, pairing short reassuring lines with hard numbers and regulatory proof.",
     "traits": [
       {
         "trait": "Trust-obsessed",
-        "description": "Nearly every section circles back to trust, security, or compliance, with lines like \"The most trusted crypto assets exchange\" and \"See why millions of users trust us.\""
+        "description": "Nearly every section circles back to trust, security, and compliance, with \"most trusted\" repeated as a headline claim."
       },
       {
         "trait": "Proof over promise",
-        "description": "Claims get backed by hard specifics: \"$377B\" in assets, \"245,000 ecosystem partners,\" the April 2021 listing, FIU registration, SEC filings."
+        "description": "Claims are backed by specifics like \"$377B,\" \"245,000 ecosystem partners,\" SEC filings, and named regulators such as FIU."
       },
       {
         "trait": "Plainspoken reassurance",
-        "description": "Short, almost conversational lines that calm the reader, such as \"Your crypto is your crypto. It’s that simple.\""
+        "description": "Short, almost conversational lines like \"Your crypto is your crypto. It’s that simple.\" calm the reader before the detail arrives."
       },
       {
-        "trait": "Bold, mission-level ambition",
-        "description": "Headlines make sweeping statements like \"The future of finance is here.\" and \"increase economic freedom in the world.\""
+        "trait": "Institutional ambition",
+        "description": "Big framing like \"The future of finance is here\" and \"increase economic freedom\" positions crypto as mainstream finance, not a fringe bet."
       },
       {
-        "trait": "Fluent for traders",
-        "description": "Product copy drops jargon without apology, including maker fees, order books, Stop Limit, MACD, and Bollinger Bands, for the advanced audience."
+        "trait": "Feature-literate for traders",
+        "description": "Advanced sections drop jargon such as maker fees, order books, MACD, and RSI without explanation, speaking peer to peer with serious traders."
       }
     ],
     "do": [
-      "Open with a short declarative headline that states a big idea or a benefit",
-      "Back every trust claim with a number, date, regulator, or filing",
-      "Use verb lists to show breadth, as in \"buy, sell, and manage\" or \"invest, spend, save, earn\"",
+      "Lead with a short declarative headline, then back it with a concrete number or credential",
+      "Use verb lists like \"buy, sell, and manage\" or \"invest, spend, save, earn\"",
       "Pair \"simply\" or \"easily\" with \"securely\" when describing actions",
-      "Speak directly to the reader about their assets with \"your crypto\" and \"your account\"",
-      "Add risk disclaimers and asterisks plainly where regulation calls for them"
+      "Address the reader as \"you\" and \"your assets\" when talking about safety",
+      "Cite regulators, filings, or dates to substantiate trust claims",
+      "Include risk disclaimers plainly alongside product claims"
     ],
     "dont": [
       "Don't hype price gains or promise returns",
-      "Don't use slang, memes, or crypto-bro tone",
-      "Don't make a security claim without naming the mechanism or the regulator",
-      "Don't write long abstract paragraphs without a concrete fact",
-      "Don't over-explain advanced trading terms in the trader-facing copy"
+      "Don't use meme-coin slang or crypto-bro bravado",
+      "Don't make a trust claim without a fact behind it",
+      "Don't write long, winding marketing paragraphs in headlines",
+      "Don't sound rebellious or anti-bank; frame crypto as the future of finance"
     ],
     "vocabulary": {
       "prefer": [
-        "trust",
         "trusted",
         "securely",
         "simply",
         "the future of finance",
-        "your crypto",
+        "your assets",
         "platform",
         "compliance",
+        "crypto economy",
         "economic freedom",
-        "hundreds of"
+        "deep liquidity"
       ],
       "avoid": [
         "moon",
         "HODL",
-        "guaranteed returns",
         "revolutionary",
         "disrupt",
+        "guaranteed",
         "synergy",
-        "get rich",
-        "lambo"
+        "cutting-edge",
+        "to the moon"
       ]
     },
     "sentenceStyle": {
@@ -689,7 +682,7 @@
       "person": "mixed",
       "readingGrade": 8.6,
       "headlineCase": "mixed",
-      "notes": "Headlines are short declaratives, often with a period, and body copy runs to brief sentences of 10–15 words that lean on comma-separated verb lists. Asterisks link claims to disclosures, and an occasional two-beat punch like \"It’s that simple.\" lands the reassurance."
+      "notes": "Headlines are short and declarative, often ending in a period; body copy runs one to three medium sentences, mixing punchy fragments with fuller explanatory lines. Comma lists of verbs, em dashes for elaboration, and asterisked footnotes for legal qualification are common."
     },
     "examples": [
       {
@@ -697,23 +690,23 @@
         "source": "https://www.coinbase.com/en-in"
       },
       {
-        "quote": "Buy, sell and trade crypto on a platform you can trust.",
+        "quote": "Your crypto is your crypto. It’s that simple.",
         "source": "https://www.coinbase.com/en-in"
       },
       {
-        "quote": "Your crypto is your crypto. It’s that simple.",
+        "quote": "Buy, sell and trade crypto on a platform you can trust.",
         "source": "https://www.coinbase.com/en-in"
       }
     ],
     "rewrite": {
       "generic": "We offer a wide range of solutions to help your business grow and succeed.",
-      "onBrand": "Trade, pay, and build with crypto on one trusted platform made to help your business grow."
+      "onBrand": "Trade, pay, and build on a platform 245,000 partners trust to help their businesses grow."
     },
     "confidence": 0.7000000000000001
   },
   "visual": {
-    "source": "heuristic",
-    "imagery": null,
+    "source": "vision",
+    "imagery": "Clean product UI mockup of a mobile app screen showing balances, sparkline charts and crypto prices, set inside a large soft light-gray rounded panel with no photography.",
     "density": "balanced",
     "cornerRadius": {
       "px": 56,
@@ -721,37 +714,49 @@
     },
     "shadows": "none",
     "gradients": false,
-    "iconography": null,
-    "motifs": [],
-    "confidence": 0.5,
+    "iconography": "Thin line icons in UI, filled circular coin logos",
+    "motifs": [
+      "Pill-shaped blue buttons",
+      "Large rounded light-gray containers",
+      "Small sparkline price charts",
+      "Bright blue accent on white"
+    ],
+    "layout": [
+      "Split hero: left-aligned text column, right large rounded gray card holding a phone UI mockup",
+      "Headline very large, regular-to-medium weight, sentence case, near-black, tight leading over two lines",
+      "Short one-line subhead in dark gray below, then a single solid blue pill CTA",
+      "Top nav white with thin bottom border, gray pill Sign in and blue pill Sign up at right",
+      "Next section begins with a full-width near-black band"
+    ],
+    "confidence": 0.75,
     "evidence": [
       {
         "source": "https://www.coinbase.com/en-in",
         "method": "computed-style",
         "selector": "div.flex-ff5rfy6._2-_s3s3vx > div.kLcYPx > div.doPhVU > button.flex-ff5rfy6.fgInverse-f1sdlwjn",
         "detail": "border-radius: 56px"
+      },
+      {
+        "source": "https://www.coinbase.com/en-in",
+        "method": "vision",
+        "detail": "homepage first viewport, 1440x900"
       }
     ]
   },
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 11816,
+    "durationMs": 12008,
     "partial": false,
-    "skipped": [
-      {
-        "section": "visual",
-        "reason": "no screenshot (fetcher does not render pages)"
-      }
-    ],
+    "skipped": [],
     "warnings": [
       "voice: dropped 2 example quote(s) the model returned that do not appear verbatim on the site"
     ],
     "cost": {
-      "usd": 0.0448,
-      "inputTokens": 5992,
-      "outputTokens": 1043,
-      "modelCalls": 1,
+      "usd": 0.0601,
+      "inputTokens": 8409,
+      "outputTokens": 1325,
+      "modelCalls": 2,
       "cached": false
     },
     "model": "claude-opus-5-5"

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Allbirds — Meet Allbirds Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&family=Pacifico&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#F5F3EF;font-family:Inter,sans-serif;color:#212121}
+.bar{height:32px;background:#212121;color:#fff;display:flex;align-items:center;justify-content:center;gap:40px;font-size:13px}
+.bar u{text-underline-offset:3px}
+.bar span{opacity:.7;font-size:14px}
+.hero{position:absolute;top:42px;left:10px;right:10px;bottom:10px;border-radius:16px;overflow:hidden;background:linear-gradient(160deg,#8E9A86 0%,#7d8a76 45%,#5A4E48 100%)}
+nav{position:absolute;top:16px;left:16px;right:16px;height:48px;background:#fff;border-radius:12px;display:flex;align-items:center;justify-content:space-between;padding:0 24px;z-index:3}
+.logo{font-family:Pacifico,cursive;font-size:22px;width:120px}
+.links{display:flex;gap:32px;font-size:13px;font-weight:500;letter-spacing:.02em}
+.icons{display:flex;gap:20px;width:120px;justify-content:flex-end}
+.copy{position:absolute;right:64px;bottom:64px;width:460px;color:#fff;z-index:2}
+.eye{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.1em;margin-bottom:16px;display:flex;align-items:center;gap:8px}
+h1{font-size:32px;font-weight:500;line-height:1.2;margin-bottom:16px}
+p{font-size:16px;line-height:1.45;opacity:.92;margin-bottom:24px}
+.btns{display:flex;gap:8px}
+.b{padding:14px 24px;border-radius:999px;font-size:13px;font-weight:700;letter-spacing:.02em;background:#fff;color:#212121}
+.b2{background:rgba(255,255,255,.18);color:#fff;border:1px solid rgba(255,255,255,.5)}
+.chat{position:absolute;left:96px;top:190px;width:520px;z-index:2}
+.msg{background:#fff;border-radius:16px;padding:16px 20px;font-size:15px;line-height:1.45;margin-bottom:12px;box-shadow:0 8px 30px rgba(0,0,0,.08)}
+.me{background:#F5F3EF;margin-left:80px;border-radius:16px 16px 4px 16px}
+.ai{border-radius:16px 16px 16px 4px}
+.ai small{display:block;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.1em;color:#8E9A86;margin-bottom:6px}
+.input{background:#fff;border-radius:999px;padding:14px 20px;font-size:14px;color:#888;display:flex;justify-content:space-between;align-items:center;margin-top:20px}
+.chip{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);background:#fff;border-radius:999px;padding:12px 22px;font-size:13px;font-weight:700;letter-spacing:.02em;z-index:2}
+</style>
+</head>
+<body>
+<div class="bar"><span>‹</span><u>Free shipping on orders over $75. Easy returns, too.</u><span>›</span></div>
+<div class="hero">
+<nav>
+<div class="logo">allbirds</div>
+<div class="links"><span>NEW ARRIVALS</span><span>SHOP ALL</span><span>MEN</span><span>WOMEN</span><span>ASSISTANT</span></div>
+<div class="icons">
+<svg width="20" height="20" fill="none" stroke="#212121" stroke-width="1.5"><circle cx="9" cy="9" r="6"/><path d="M13.5 13.5L18 18"/></svg>
+<svg width="20" height="20" fill="none" stroke="#212121" stroke-width="1.5"><path d="M4 7h12l-1 11H5z"/><path d="M7 7a3 3 0 016 0"/></svg>
+</div>
+</nav>
+<div class="chat">
+<div class="msg me">I walk about 10 miles a day in the city. Which pair won't quit on me?</div>
+<div class="msg ai"><small>✦ ALLBIRDS ASSISTANT</small>Go with the Tree Runner Go — breathable tree fiber, a bouncy sugarcane sole, and machine washable for when the city gets on them. Want me to find your size in Stony Beige?</div>
+<div class="msg me" style="margin-left:220px">Yes please. And start a return on my old Loungers.</div>
+<div class="msg ai"><small>✦ ALLBIRDS ASSISTANT</small>Done and done. Size 9 is in your bag, and your return label is in your inbox.</div>
+<div class="input">Ask about fit, materials, orders…<svg width="18" height="18" fill="none" stroke="#212121" stroke-width="1.5"><path d="M9 2l1.8 5.2L16 9l-5.2 1.8L9 16l-1.8-5.2L2 9l5.2-1.8z"/></svg></div>
+</div>
+<div class="copy">
+<div class="eye">✦ NEW · ALLBIRDS ASSISTANT</div>
+<h1>Ask us anything. We'll handle the legwork.</h1>
+<p>Our new assistant answers your questions, finds your fit, and takes care of orders and returns—so you can get back to being comfortable.</p>
+<div class="btns"><span class="b">TRY THE ASSISTANT</span><span class="b b2">HOW IT WORKS</span></div>
+</div>
+<div class="chip">SHOP BEST SELLERS</div>
+</div>
+</body>
+</html>

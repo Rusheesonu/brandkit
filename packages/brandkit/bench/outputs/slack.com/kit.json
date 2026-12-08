@@ -5,7 +5,7 @@
   "name": "Slack",
   "url": "https://slack.com/intl/en-in/",
   "description": "Boost productivity and save time with Slack‌ – ‌the AI work platform for managing projects, automating workflows and connecting teams securely. Start working smarter today.",
-  "extractedAt": "2026-12-08T16:23:53.878Z",
+  "extractedAt": "2026-12-08T17:14:25.930Z",
   "contentHash": "d683a6f8c4f02005c49d4f19e5908815",
   "pages": [
     {
@@ -31,7 +31,7 @@
   ],
   "colors": {
     "roles": {
-      "primary": "#481a54",
+      "primary": "#730394",
       "secondary": "#0b5cab",
       "accent": null,
       "background": "#ffffff",
@@ -41,34 +41,34 @@
     },
     "palette": [
       {
-        "hex": "#481a54",
+        "hex": "#730394",
         "role": "primary",
-        "name": "--article-theme-primary",
-        "score": 48,
+        "score": 184.02,
         "usage": [
-          "section background",
+          "button background",
           "button text",
-          "brand CSS variable",
+          "badge",
           "gradient"
         ],
-        "confidence": 0.97,
+        "confidence": 0.93,
         "evidence": [
           {
             "source": "https://slack.com/intl/en-in/",
             "method": "computed-style",
-            "selector": "main#main > section.o-section.o-section--feature",
-            "detail": "section background"
-          },
-          {
-            "source": "https://slack.com/intl/en-in/",
-            "method": "css-variable",
-            "detail": "--article-theme-primary: #481a54"
+            "selector": "div.c-nav__row.o-nav--primary > nav.c-nav__list.templates_layout > div.c-nav--signed-out > a.c-button.v--primary",
+            "detail": "background-color of button \"GET STARTED\""
           },
           {
             "source": "https://slack.com/intl/en-in/",
             "method": "computed-style",
-            "selector": "section.c-billboard.asset-text-carousel > div.o-content-container > div.c-billboard__icon.asset-text-carousel__text > button.c-billboard__icon-text",
-            "detail": "color of button \"Close deals\""
+            "selector": "div.c-nav__row.o-nav--primary > nav.c-nav__list.templates_layout > div.c-nav--signed-out > a.c-button.v--secondary",
+            "detail": "color of button \"REQUEST A DEMO\""
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "nav.c-switcher-nav > div.c-switcher-nav-item.asset-text-carousel__text > button > span.c-switcher-nav-item__new-badge",
+            "detail": "badge text"
           },
           {
             "source": "https://slack.com/intl/en-in/",
@@ -82,7 +82,7 @@
         "hex": "#0b5cab",
         "role": "secondary",
         "name": "--sidebar-highlight-color",
-        "score": 28.37,
+        "score": 24.62,
         "usage": [
           "link text"
         ],
@@ -105,7 +105,7 @@
         "hex": "#ffffff",
         "role": "background",
         "name": "--article-theme-secondary",
-        "score": 176.53,
+        "score": 156.13,
         "usage": [
           "section background",
           "button text",
@@ -128,14 +128,14 @@
           {
             "source": "https://slack.com/intl/en-in/",
             "method": "computed-style",
-            "selector": "div.c-nav__row.o-nav--primary > nav.c-nav__list.templates_layout > div.c-nav--signed-out > a.c-button.v--primary",
-            "detail": "color of button \"GET STARTED\""
+            "selector": "main#main > section.o-section.o-section--feature > div.o-content-container > h2.c-dark-ai-headline",
+            "detail": "color of h2"
           },
           {
             "source": "https://slack.com/intl/en-in/",
             "method": "computed-style",
-            "selector": "main#main > section.o-section.o-section--feature > div.o-content-container > h2.c-dark-ai-headline",
-            "detail": "color of h2"
+            "selector": "main#main > section.o-section.c-cta > div.o-content-container > a.c-button.v--secondary",
+            "detail": "color of button \"REQUEST A DEMO\""
           }
         ]
       },
@@ -173,7 +173,7 @@
         "hex": "#000000",
         "role": "text",
         "name": "--attachment-color",
-        "score": 422.64,
+        "score": 419.64,
         "usage": [
           "body text",
           "button text",
@@ -249,7 +249,7 @@
       {
         "hex": "#5c5c5c",
         "role": "other",
-        "score": 411.04,
+        "score": 133.54,
         "usage": [
           "link text",
           "button text",
@@ -267,12 +267,6 @@
           {
             "source": "https://slack.com/intl/en-in/",
             "method": "computed-style",
-            "selector": "li#link_watch_demo_exp_footer > a",
-            "detail": "color of link \"Watch demo\""
-          },
-          {
-            "source": "https://slack.com/intl/en-in/",
-            "method": "computed-style",
             "selector": "footer.c-nav.c-nav--expanded-footer > div > small.c-nav__legal-text",
             "detail": "text color"
           },
@@ -281,44 +275,50 @@
             "method": "computed-style",
             "selector": "div.o-block-grid.v--four > a.s-card.s-card--tall > header.s-card-copy > span.s-card-copy_eyebrow",
             "detail": "badge text"
-          }
-        ]
-      },
-      {
-        "hex": "#730394",
-        "role": "other",
-        "score": 48.02,
-        "usage": [
-          "button text",
-          "badge",
-          "gradient",
-          "body text"
-        ],
-        "confidence": 0.93,
-        "evidence": [
-          {
-            "source": "https://slack.com/intl/en-in/",
-            "method": "computed-style",
-            "selector": "div.c-nav__row.o-nav--primary > nav.c-nav__list.templates_layout > div.c-nav--signed-out > a.c-button.v--secondary",
-            "detail": "color of button \"REQUEST A DEMO\""
           },
           {
             "source": "https://slack.com/intl/en-in/",
             "method": "computed-style",
-            "selector": "nav.c-switcher-nav > div.c-switcher-nav-item.asset-text-carousel__text > button > span.c-switcher-nav-item__new-badge",
-            "detail": "badge text"
+            "selector": "li#link_watch_demo_exp_footer > a",
+            "detail": "color of link \"Watch demo\""
+          }
+        ]
+      },
+      {
+        "hex": "#481a54",
+        "role": "other",
+        "name": "--article-theme-primary",
+        "score": 48,
+        "usage": [
+          "section background",
+          "button text",
+          "brand CSS variable",
+          "gradient"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "main#main > section.o-section.o-section--feature",
+            "detail": "section background"
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "css-variable",
+            "detail": "--article-theme-primary: #481a54"
+          },
+          {
+            "source": "https://slack.com/intl/en-in/",
+            "method": "computed-style",
+            "selector": "section.c-billboard.asset-text-carousel > div.o-content-container > div.c-billboard__icon.asset-text-carousel__text > button.c-billboard__icon-text",
+            "detail": "color of button \"Close deals\""
           },
           {
             "source": "https://slack.com/intl/en-in/",
             "method": "computed-style",
             "selector": "div > div > div > div",
             "detail": "background gradient stop"
-          },
-          {
-            "source": "https://slack.com/intl/en-in/pricing",
-            "method": "computed-style",
-            "selector": "div > div.u-margin-top--small.ai_feature > div.ai_feature > span.u-margin-bottom--flush",
-            "detail": "text color"
           }
         ]
       },
@@ -464,17 +464,17 @@
         "aaa": true
       },
       {
-        "foreground": "#481a54",
+        "foreground": "#730394",
         "background": "#ffffff",
-        "ratio": 13.54,
+        "ratio": 9.68,
         "aa": true,
         "aaLarge": true,
         "aaa": true
       },
       {
         "foreground": "#ffffff",
-        "background": "#481a54",
-        "ratio": 13.54,
+        "background": "#730394",
+        "ratio": 9.68,
         "aa": true,
         "aaLarge": true,
         "aaa": true
@@ -690,67 +690,67 @@
   },
   "voice": {
     "source": "llm",
-    "summary": "Slack sounds like a confident, friendly coworker who explains what the product does in short, plain, benefit-first sentences, often with a light twist or wordplay.",
+    "summary": "Slack sounds like a friendly, plain-spoken teammate that turns product capabilities into short, concrete promises about simpler work, with people and AI working side by side.",
     "traits": [
       {
-        "trait": "Plainspoken and concrete",
-        "description": "Features are described by what they do for you, such as 'Catch up on channels in just a click,' rather than in abstract claims."
+        "trait": "Plainly concrete",
+        "description": "Features are described by what they do in one line, like \"HTML files now render as live, interactive pages right on your phone.\""
       },
       {
-        "trait": "Quietly witty",
-        "description": "Uses parallel twists and wordplay like 'All the features of Slack work together so you can too' and 'We're in the business of growing businesses.'"
+        "trait": "Lightly playful",
+        "description": "Small twists and wordplay surface in headlines, such as \"We’re in the business of growing businesses\" and \"All the features of Slack work together so you can too.\""
       },
       {
-        "trait": "Reader-centered",
-        "description": "Speaks directly to 'you' and 'your team,' with imperative verbs that open most lines."
+        "trait": "Optimistic about work",
+        "description": "It keeps returning to making work \"simpler, more pleasant and more productive\" and casts AI as a teammate rather than a threat."
       },
       {
-        "trait": "Unified, all-in-one framing",
-        "description": "Returns again and again to bringing people, apps and work together 'in one place' or 'under one roof.'"
+        "trait": "Reader-centred and practical",
+        "description": "It speaks to \"you\" and \"your team\" with imperative verbs like Catch up, Find, Build and Automate."
       },
       {
-        "trait": "Upbeat but grounded",
-        "description": "Optimism is tied to specifics (numbers, named tools, time saved) instead of hype."
+        "trait": "Confident without hype",
+        "description": "Claims lean on numbers and specifics (200K+, 2,600 apps, 150+ countries), not superlatives."
       }
     ],
     "do": [
-      "Open feature lines with an action verb such as Catch up, Find, Build, Automate or Collaborate.",
-      "Name the concrete outcome or the specific tool, for example Salesforce, Jira, huddles or canvas.",
-      "Use a short two-beat contrast like 'not just a preview' or 'no coding required.'",
-      "Echo a word inside the sentence for a light wink, as in 'work together so you can too.'",
-      "Write headlines in sentence case with no trailing hype punctuation.",
-      "Use 'together,' 'one place' or 'your team' to frame the product as connective."
+      "Lead feature lines with an action verb: Catch up, Find, Build, Automate",
+      "Use \"now\" to frame what has changed: \"Your apps now live inside Slack\"",
+      "Pair people and AI as collaborators: teammates, agents, Slackbot",
+      "Close the gap between feature and benefit in one sentence, often using a dash or \"no coding required\"",
+      "Use a balanced two-beat line for headlines: \"Slack connects your team. Slackbot multiplies what they can do.\"",
+      "Anchor credibility with specific numbers and named tools"
     ],
     "dont": [
-      "Don't stack vague adjectives like 'robust, cutting-edge solutions.'",
-      "Don't write long sentences with multiple clauses in feature copy.",
-      "Don't use exclamation marks except in rare, casual asides.",
-      "Don't talk about Slack in a cold, third-person corporate register when 'you' works.",
-      "Don't overpromise without anchoring the claim in a number or a named capability.",
-      "Don't use jargon without a plain explanation right after it."
+      "Don't stack adjectives like cutting-edge, revolutionary or world-class",
+      "Don't use title case or exclamation-heavy headlines",
+      "Don't explain features abstractly without saying what changes for the user",
+      "Don't frame AI as replacing people",
+      "Don't write long, clause-heavy sentences outside legal fine print",
+      "Don't sound stiff or corporate when a casual phrase like \"through the roof\" fits"
     ],
     "vocabulary": {
       "prefer": [
-        "together",
+        "work together",
+        "simpler, more pleasant and more productive",
         "in one place",
-        "your team",
         "catch up",
         "in just a click",
         "no coding required",
-        "simpler, more pleasant and more productive",
-        "work alongside",
-        "bring",
-        "not just"
+        "teammate",
+        "now lives inside",
+        "get the job done",
+        "under one roof"
       ],
       "avoid": [
-        "solutions",
-        "leverage",
         "synergy",
+        "leverage",
+        "solutions",
         "best-in-class",
-        "revolutionary",
-        "utilize",
-        "empower",
-        "world-class"
+        "revolutionize",
+        "seamless",
+        "world-class",
+        "empower"
       ]
     },
     "sentenceStyle": {
@@ -758,7 +758,7 @@
       "person": "second",
       "readingGrade": 7.8,
       "headlineCase": "sentence",
-      "notes": "Short declarative sentences of about 8 to 15 words, often in pairs, with en dashes or commas setting up a quick clarifying tail ('– no more asking every user...'). Lists run in threes without heavy punctuation, and headlines use sentence case."
+      "notes": "Sentences are short to medium, often split into two parallel beats, with sentence-case headlines and en dashes used to tack on a payoff (\"– no more asking every user\"). The tone is conversational and direct, with an occasional clever turn but never jokey."
     },
     "examples": [
       {
@@ -766,23 +766,23 @@
         "source": "https://slack.com/intl/en-in/"
       },
       {
-        "quote": "All the features of Slack work together so you can too.",
-        "source": "https://slack.com/intl/en-in/features"
+        "quote": "Your CRM meetings now write their own notes, and their own to-do list.",
+        "source": "https://slack.com/intl/en-in/"
       },
       {
-        "quote": "We’re in the business of growing businesses",
-        "source": "https://slack.com/intl/en-in/"
+        "quote": "All the features of Slack work together so you can too.",
+        "source": "https://slack.com/intl/en-in/features"
       }
     ],
     "rewrite": {
       "generic": "We offer a wide range of solutions to help your business grow and succeed.",
-      "onBrand": "Whatever your team needs to grow, you'll find it in Slack, all in one place."
+      "onBrand": "Whatever your team needs to grow, you can do it in Slack – all in one place."
     },
     "confidence": 0.7000000000000001
   },
   "visual": {
-    "source": "heuristic",
-    "imagery": null,
+    "source": "vision",
+    "imagery": "Clean product UI screenshot of the Slack desktop app in an aubergine purple window frame, set over a soft white-to-lavender gradient background.",
     "density": "balanced",
     "cornerRadius": {
       "px": 4,
@@ -790,9 +790,21 @@
     },
     "shadows": "subtle",
     "gradients": true,
-    "iconography": null,
-    "motifs": [],
-    "confidence": 0.5,
+    "iconography": "Thin line icons, rounded strokes",
+    "motifs": [
+      "Deep aubergine purple accents",
+      "Rainbow gradient glow outline on input field",
+      "Colorful multi-hued Slackbot mascot face",
+      "Grayscale customer logo strip"
+    ],
+    "layout": [
+      "Centered hero: massive bold black sans-serif headline in sentence case over two lines, short regular-weight subline beneath",
+      "Two side-by-side buttons: solid purple filled and white with purple outline, slightly squared 4px corners, uppercase tracked labels",
+      "Muted grayscale 'trusted by' logo row centered under buttons",
+      "Large centered product UI mockup with purple sidebar rising from bottom, cropped by fold",
+      "Sections separated by whitespace and a subtle lavender gradient wash at bottom"
+    ],
+    "confidence": 0.75,
     "evidence": [
       {
         "source": "https://slack.com/intl/en-in/",
@@ -805,28 +817,28 @@
         "method": "computed-style",
         "selector": "div.c-nav__row.o-nav--primary > nav.c-nav__list.templates_layout > div.c-nav--signed-out > a.c-button.v--secondary",
         "detail": "box-shadow: rgb(115, 3, 148) 0px 0px 0px 1.10942px inset"
+      },
+      {
+        "source": "https://slack.com/intl/en-in/",
+        "method": "vision",
+        "detail": "homepage first viewport, 1440x900"
       }
     ]
   },
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 12522,
+    "durationMs": 11746,
     "partial": false,
-    "skipped": [
-      {
-        "section": "visual",
-        "reason": "no screenshot (fetcher does not render pages)"
-      }
-    ],
+    "skipped": [],
     "warnings": [
       "voice: dropped 2 example quote(s) the model returned that do not appear verbatim on the site"
     ],
     "cost": {
-      "usd": 0.0438,
-      "inputTokens": 5900,
-      "outputTokens": 1010,
-      "modelCalls": 1,
+      "usd": 0.0606,
+      "inputTokens": 8317,
+      "outputTokens": 1366,
+      "modelCalls": 2,
       "cached": false
     },
     "model": "claude-opus-5-5"

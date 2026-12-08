@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Rainbrand — Meet Rainbrand Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;font-family:Inter,system-ui,sans-serif;background:#0B1830;color:#EAF1FB;position:relative}
+.rain{position:absolute;inset:0;opacity:.5}
+.glow{position:absolute;width:900px;height:900px;right:-200px;top:-150px;background:radial-gradient(circle,rgba(86,160,255,.28),transparent 60%)}
+nav{position:relative;display:flex;align-items:center;justify-content:space-between;padding:28px 72px}
+.logo{display:flex;align-items:center;gap:10px;font-family:Fraunces,serif;font-size:24px;font-weight:600;letter-spacing:-.3px}
+.links{display:flex;gap:36px;font-size:15px;color:#A9BBD6}
+.navr{display:flex;gap:20px;align-items:center;font-size:15px}
+.navr a{color:#EAF1FB;text-decoration:none}
+.btn{background:#5AA8FF;color:#06122A!important;padding:12px 22px;border-radius:999px;font-weight:600}
+main{position:relative;display:grid;grid-template-columns:1fr 560px;gap:64px;padding:70px 72px 0;align-items:center}
+.tag{display:inline-flex;gap:10px;align-items:center;border:1px solid rgba(90,168,255,.4);background:rgba(90,168,255,.08);border-radius:999px;padding:7px 16px 7px 8px;font-size:14px;color:#BFD8FF}
+.tag b{background:#5AA8FF;color:#06122A;border-radius:999px;padding:3px 10px;font-size:12px}
+h1{font-family:Fraunces,serif;font-weight:400;font-size:84px;line-height:1.02;letter-spacing:-2px;margin:30px 0 26px}
+h1 em{font-style:italic;color:#7FBCFF}
+p.lead{font-size:20px;line-height:1.55;color:#A9BBD6;max-width:560px}
+.ctas{display:flex;gap:16px;margin-top:40px;align-items:center}
+.cta{background:#5AA8FF;color:#06122A;font-weight:600;font-size:17px;padding:18px 30px;border-radius:999px;text-decoration:none;box-shadow:0 10px 40px rgba(90,168,255,.4)}
+.ghost{color:#EAF1FB;font-size:17px;padding:18px 24px;text-decoration:none;border:1px solid rgba(234,241,251,.25);border-radius:999px}
+.note{margin-top:22px;font-size:14px;color:#7287A6}
+.panel{background:rgba(16,34,64,.85);border:1px solid rgba(127,188,255,.2);border-radius:24px;padding:26px;box-shadow:0 40px 80px rgba(0,0,0,.4)}
+.ph{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;padding-bottom:18px;border-bottom:1px solid rgba(127,188,255,.12)}
+.ph span{margin-left:auto;font-size:12px;color:#7FBCFF;font-weight:500}
+.q{margin:22px 0 16px auto;background:#1D3A66;padding:14px 18px;border-radius:18px 18px 4px 18px;width:fit-content;max-width:80%;font-size:15px}
+.a{background:#0E2140;border:1px solid rgba(127,188,255,.15);padding:18px;border-radius:18px 18px 18px 4px;font-size:15px;line-height:1.55;color:#CFDDF2}
+.task{display:flex;gap:10px;align-items:center;margin-top:12px;font-size:14px;color:#A9BBD6}
+.task i{width:18px;height:18px;border-radius:50%;background:#3FCF9A;display:inline-block;position:relative}
+.task i.p{background:none;border:2px solid #5AA8FF}
+.input{margin-top:20px;border:1px solid rgba(127,188,255,.25);border-radius:14px;padding:14px 16px;color:#6F84A3;font-size:15px;display:flex;justify-content:space-between}
+</style>
+</head>
+<body>
+<svg class="rain" width="1440" height="900"><defs><linearGradient id="d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FBCFF" stop-opacity="0"/><stop offset="1" stop-color="#7FBCFF" stop-opacity=".5"/></linearGradient></defs>
+<g stroke="url(#d)" stroke-width="1.2"><line x1="120" y1="0" x2="120" y2="90"/><line x1="340" y1="420" x2="340" y2="520"/><line x1="610" y1="120" x2="610" y2="180"/><line x1="790" y1="640" x2="790" y2="760"/><line x1="980" y1="40" x2="980" y2="130"/><line x1="1250" y1="760" x2="1250" y2="860"/><line x1="1380" y1="300" x2="1380" y2="380"/><line x1="40" y1="600" x2="40" y2="700"/><line x1="520" y1="780" x2="520" y2="860"/><line x1="1120" y1="200" x2="1120" y2="250"/></g></svg>
+<div class="glow"></div>
+<nav>
+ <div class="logo"><svg width="26" height="30" viewBox="0 0 26 30"><path d="M13 1C13 1 2 13 2 19a11 11 0 0 0 22 0C24 13 13 1 13 1z" fill="#5AA8FF"/><path d="M8 19a5 5 0 0 0 5 5" stroke="#06122A" stroke-width="2" fill="none" stroke-linecap="round"/></svg>Rainbrand</div>
+ <div class="links"><span>Product</span><span>Assistant</span><span>Customers</span><span>Pricing</span><span>Resources</span></div>
+ <div class="navr"><a href="#">Sign in</a><a class="btn" href="#">Start free</a></div>
+</nav>
+<main>
+ <div>
+  <div class="tag"><b>New</b> Introducing Rainbrand Assistant</div>
+  <h1>Ask once.<br>Watch the work <em>pour in.</em></h1>
+  <p class="lead">Rainbrand Assistant is built right into Rainbrand. It answers questions from your team's own docs, data and projects — then takes the next step and gets it done.</p>
+  <div class="ctas"><a class="cta" href="#">Try Rainbrand Assistant →</a><a class="ghost" href="#">▶ Watch the 2‑min demo</a></div>
+  <div class="note">Included in every Rainbrand plan · No setup required</div>
+ </div>
+ <div class="panel">
+  <div class="ph"><svg width="18" height="20" viewBox="0 0 26 30"><path d="M13 1C13 1 2 13 2 19a11 11 0 0 0 22 0C24 13 13 1 13 1z" fill="#5AA8FF"/></svg>Rainbrand Assistant<span>● Working</span></div>
+  <div class="q">What's blocking the Q3 launch, and can you fix what you can?</div>
+  <div class="a">Two things: the pricing page is waiting on legal review, and 3 design tasks have no owner.
+   <div class="task"><i></i>Assigned design tasks to Maya, Jon and Priya</div>
+   <div class="task"><i></i>Sent legal a review request, due Thursday</div>
+   <div class="task"><i class="p"></i>Drafting a status update for #launch…</div>
+  </div>
+  <div class="input">Ask Rainbrand anything…<span>⌘ K</span></div>
+ </div>
+</main>
+</body>
+</html>

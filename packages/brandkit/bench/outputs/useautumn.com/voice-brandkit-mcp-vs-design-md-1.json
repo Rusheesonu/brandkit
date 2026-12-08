@@ -1,10 +1,10 @@
 [
   {
     "winner": "A",
-    "reason": "A's terse, clipped fragments ('Ask your billing. It answers.', 'Every change shows a diff first.') and plain technical nouns match Autumn's short, declarative, developer-facing rhythm more closely than B's slightly more conventional marketing framing."
+    "reason": "Copy A echoes the brand's own vocabulary ('credits, quotas and entitlements', millisecond access checks) and uses the same terse, technical declarative rhythm, while B is close in style but more generic and leans on social proof."
   },
   {
     "winner": "B",
-    "reason": "B matches Autumn's terse, technical, developer-facing rhythm (credits, quotas, real time, short declaratives), while A is similar but slightly more generic and salesy (\"Trusted by fast-growing AI teams\", \"Get a demo\")."
+    "reason": "B reuses the brand's own vocabulary, such as \"credits, quotas and entitlements\" and millisecond checks, and keeps the same terse, technical, declarative rhythm, so it sits closer to Autumn's voice than A does."
   }
 ]

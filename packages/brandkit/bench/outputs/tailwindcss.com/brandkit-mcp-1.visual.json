@@ -1,4 +1,4 @@
 {
-  "score": 8,
-  "reason": "The page closely matches Tailwind's look: the logo, a tight Inter-style giant headline, black pill CTA beside an outlined pill, a dark code window with traffic-light dots and sky-blue syntax, and a faint grid background, but the monospace body copy, the two-column hero, and the uniform grid that replaces the hatched guide lines make it feel slightly off-brand."
+  "score": 9,
+  "reason": "Image 2 closely reproduces Tailwind's signature look: hairline grid lines with diagonal-hatched gutters, huge tight-tracked black headline, sky-blue inline code tokens, black pill CTA beside a rounded search input, a dark code panel, and a mono annotation line; only minor deviations hold it back, such as a bolder headline weight, the pink Assistant nav link and a slightly heavier wordmark."
 }

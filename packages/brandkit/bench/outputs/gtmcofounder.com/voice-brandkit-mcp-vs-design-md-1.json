@@ -1,10 +1,10 @@
 [
   {
-    "winner": "A",
-    "reason": "A mirrors the brand's plain, direct technical phrasing ('the agent you already use', 'MIT-licensed and free', 'real repo, market and roadmap') with restrained tone, while B adds playful desktop gimmicks and emoji that drift from the brand's sober voice."
+    "winner": "B",
+    "reason": "B echoes the brand's blunt, 'says what your team won't' edge with lines like 'It will disagree with you. That's the feature.' and 'Two are too polite.' It also keeps the real lines' short declarative rhythm and 'still free, still MIT-licensed' cadence more closely than A's flatter explanatory tone."
   },
   {
     "winner": "B",
-    "reason": "B mirrors the brand's plain, direct phrasing ('inside the agent you already use', 'real market', 'Free, MIT-licensed') and its short declarative rhythm, while A leans on a playful retro-desktop gimmick that is absent from the real lines."
+    "reason": "B echoes the brand's own phrasing (inside the agent you already code in, five answers, free and MIT-licensed) and its plain, blunt, short declarative style, while A adds more theatrical flourishes like 'That's the feature' and 'Two are too polite'."
   }
 ]

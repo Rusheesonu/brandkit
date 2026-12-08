@@ -5,7 +5,7 @@
   "name": "Letter",
   "url": "https://letter.dev/",
   "description": "Letter lets AI agents ask your website directly, answers with evidence from your own data, and ships every other change as a pull request.",
-  "extractedAt": "2026-12-08T16:16:38.856Z",
+  "extractedAt": "2026-12-08T17:24:18.992Z",
   "contentHash": "a0d44fd8c2d8c71d11ee31d7b9bfa7b2",
   "pages": [
     {
@@ -26,9 +26,9 @@
   ],
   "colors": {
     "roles": {
-      "primary": "#a9c0ff",
-      "secondary": "#4ade80",
-      "accent": null,
+      "primary": "#201e1f",
+      "secondary": "#a9c0ff",
+      "accent": "#4ade80",
       "background": "#ffffff",
       "surface": "#f7f7f7",
       "text": "#201e1f",
@@ -36,8 +36,47 @@
     },
     "palette": [
       {
-        "hex": "#a9c0ff",
+        "hex": "#201e1f",
         "role": "primary",
+        "name": "--ink",
+        "score": 317.58,
+        "usage": [
+          "heading text",
+          "button background",
+          "body text",
+          "button text"
+        ],
+        "confidence": 0.93,
+        "evidence": [
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "section > nav > div.launch_topRight__3ivO_ > a",
+            "detail": "background-color of button \"Sign in\""
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "main > section > div.launch_heroCenter___Q1z_ > h1",
+            "detail": "color of h1"
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "div.launch_heroCenter___Q1z_ > div > span > button.launch_ghost___HduD",
+            "detail": "color of button \"Install via agent\""
+          },
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "section#agentsite > p > a",
+            "detail": "color of link \"Set up your Agent Site →\""
+          }
+        ]
+      },
+      {
+        "hex": "#a9c0ff",
+        "role": "secondary",
         "score": 7.41,
         "usage": [
           "link text",
@@ -66,7 +105,7 @@
       },
       {
         "hex": "#4ade80",
-        "role": "secondary",
+        "role": "accent",
         "score": 10.5,
         "usage": [
           "badge"
@@ -85,12 +124,12 @@
         "hex": "#ffffff",
         "role": "background",
         "name": "--paper",
-        "score": 158.57,
+        "score": 145.67,
         "usage": [
           "section background",
           "screenshot",
-          "button text",
-          "card background"
+          "card background",
+          "button text"
         ],
         "confidence": 0.97,
         "evidence": [
@@ -114,8 +153,8 @@
           {
             "source": "https://letter.dev/",
             "method": "computed-style",
-            "selector": "section > nav > div.launch_topRight__3ivO_ > a",
-            "detail": "color of button \"Sign in\""
+            "selector": "main > section > div > div",
+            "detail": "card background"
           }
         ]
       },
@@ -123,12 +162,12 @@
         "hex": "#f7f7f7",
         "role": "surface",
         "name": "--chip-bg",
-        "score": 38.71,
+        "score": 35.71,
         "usage": [
           "body text",
           "section background",
-          "button text",
-          "badge"
+          "badge",
+          "button text"
         ],
         "confidence": 0.93,
         "evidence": [
@@ -141,12 +180,6 @@
           {
             "source": "https://letter.dev/",
             "method": "computed-style",
-            "selector": "div > div > div > button",
-            "detail": "color of button \"Queries\""
-          },
-          {
-            "source": "https://letter.dev/",
-            "method": "computed-style",
             "selector": "div > div > div > p",
             "detail": "badge background"
           },
@@ -155,44 +188,11 @@
             "method": "computed-style",
             "selector": "section > div.repo-context_stage__2U_W1 > div > div",
             "detail": "card background"
-          }
-        ]
-      },
-      {
-        "hex": "#201e1f",
-        "role": "text",
-        "name": "--ink",
-        "score": 231.58,
-        "usage": [
-          "heading text",
-          "body text",
-          "button text",
-          "link text"
-        ],
-        "confidence": 0.97,
-        "evidence": [
-          {
-            "source": "https://letter.dev/",
-            "method": "computed-style",
-            "selector": "main > section > div.launch_heroCenter___Q1z_ > h1",
-            "detail": "color of h1"
           },
           {
             "source": "https://letter.dev/",
             "method": "computed-style",
-            "selector": "div.launch_heroCenter___Q1z_ > div > span > button.launch_ghost___HduD",
-            "detail": "color of button \"Install via agent\""
-          },
-          {
-            "source": "https://letter.dev/",
-            "method": "computed-style",
-            "selector": "section#agentsite > p > a",
-            "detail": "color of link \"Set up your Agent Site →\""
-          },
-          {
-            "source": "https://letter.dev/",
-            "method": "computed-style",
-            "selector": "div.launch_heroCenter___Q1z_ > div > div > p",
+            "selector": "div > div > ul > li.agent-app_row__y__Dc",
             "detail": "text color"
           }
         ]
@@ -200,11 +200,11 @@
       {
         "hex": "#7e7c7d",
         "role": "muted",
-        "score": 135.04,
+        "score": 94.54,
         "usage": [
-          "link text",
           "body text",
           "button text",
+          "link text",
           "badge"
         ],
         "confidence": 0.93,
@@ -218,12 +218,6 @@
           {
             "source": "https://letter.dev/",
             "method": "computed-style",
-            "selector": "footer > div > p > a",
-            "detail": "color of link \"agents.letter.dev\""
-          },
-          {
-            "source": "https://letter.dev/",
-            "method": "computed-style",
             "selector": "main > section > p",
             "detail": "text color"
           },
@@ -232,6 +226,12 @@
             "method": "computed-style",
             "selector": "div.stage_slot__zVuj_ > div > div > p.stage_label__K_qNS",
             "detail": "badge text"
+          },
+          {
+            "source": "https://letter.dev/pricing",
+            "method": "computed-style",
+            "selector": "section.pricing_plans__8X_A_ > div > div.pricing_included___dvkY > h3",
+            "detail": "color of h3"
           }
         ]
       },
@@ -335,6 +335,23 @@
         ]
       },
       {
+        "hex": "#0b0b0b",
+        "role": "other",
+        "score": 20,
+        "usage": [
+          "button background"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://letter.dev/",
+            "method": "computed-style",
+            "selector": "div > div > div > button",
+            "detail": "background-color of button \"Queries\""
+          }
+        ]
+      },
+      {
         "hex": "#1f2328",
         "role": "other",
         "score": 15.72,
@@ -417,23 +434,6 @@
             "detail": "--press: #EE724A"
           }
         ]
-      },
-      {
-        "hex": "#91908e",
-        "role": "other",
-        "score": 5.97,
-        "usage": [
-          "body text"
-        ],
-        "confidence": 0.47,
-        "evidence": [
-          {
-            "source": "https://letter.dev/",
-            "method": "computed-style",
-            "selector": "div > div > div > p",
-            "detail": "text color"
-          }
-        ]
       }
     ],
     "contrast": [
@@ -454,20 +454,12 @@
         "aaa": false
       },
       {
-        "foreground": "#a9c0ff",
-        "background": "#ffffff",
-        "ratio": 1.8,
-        "aa": false,
-        "aaLarge": false,
-        "aaa": false
-      },
-      {
         "foreground": "#ffffff",
-        "background": "#a9c0ff",
-        "ratio": 1.8,
-        "aa": false,
-        "aaLarge": false,
-        "aaa": false
+        "background": "#201e1f",
+        "ratio": 16.58,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
       },
       {
         "foreground": "#201e1f",
@@ -478,12 +470,12 @@
         "aaa": true
       },
       {
-        "foreground": "#201e1f",
-        "background": "#a9c0ff",
-        "ratio": 9.21,
-        "aa": true,
-        "aaLarge": true,
-        "aaa": true
+        "foreground": "#4ade80",
+        "background": "#ffffff",
+        "ratio": 1.74,
+        "aa": false,
+        "aaLarge": false,
+        "aaa": false
       }
     ],
     "cssVariables": [
@@ -549,7 +541,7 @@
           "kind": "self-hosted",
           "url": "https://letter.dev/_next/static/media/b585d78f6acc1f11-s.woff2"
         },
-        "confidence": 0.8,
+        "confidence": 0.9,
         "evidence": [
           {
             "source": "https://letter.dev/",
@@ -587,7 +579,7 @@
           "kind": "self-hosted",
           "url": "https://letter.dev/_next/static/media/7ab938503e4547a1-s.woff2"
         },
-        "confidence": 0.82,
+        "confidence": 0.91,
         "evidence": [
           {
             "source": "https://letter.dev/",
@@ -754,66 +746,66 @@
   },
   "voice": {
     "source": "llm",
-    "summary": "Letter speaks like a precise, plainspoken engineer: short declarative sentences that state exactly what the product does, backed by real numbers, product names and terminal-style detail, with the agentic internet as the stakes.",
+    "summary": "Letter speaks like a precise, plain-spoken engineer explaining an agent-native website product: short declarative sentences, concrete numbers and paths, and a steady promise that nothing ships until you say so.",
     "traits": [
       {
-        "trait": "Literal and mechanical",
-        "description": "Describes features as concrete actions (\"opens the pull request\", \"answers from the pages and data you allow\") rather than benefits or adjectives."
+        "trait": "Plainly literal",
+        "description": "Says exactly what happens, step by step, as in \"Letter answers from the pages and data you allow.\""
       },
       {
         "trait": "Evidence-obsessed",
-        "description": "Leans on counted figures, prices and token math (\"About 433 pull requests\", \"model's cost plus 20%\") and frames proof over claims as the core idea."
+        "description": "Backs claims with counts, prices, timestamps and file paths instead of adjectives, like \"About 433 pull requests\"."
       },
       {
         "trait": "Developer-native",
-        "description": "Drops in ⌘L, npm commands, AGENTS.md, MCP and CLI transcripts as if the reader already lives in a repo."
+        "description": "Uses pull requests, ⌘L, CLI commands, MCP and repo files as everyday vocabulary, without explaining them."
       },
       {
-        "trait": "Calmly confident",
-        "description": "Makes bold claims flatly, without hype words: \"Most teams pay for a tool per job. Letter does all of them.\""
+        "trait": "Calmly reassuring about control",
+        "description": "Repeats that you review and approve every change: \"Nothing lands until you say.\""
       },
       {
-        "trait": "Control-reassuring",
-        "description": "Repeatedly reminds you that nothing ships without you: \"Nothing lands until you say.\""
+        "trait": "Agent-first worldview",
+        "description": "Treats AI agents as real visitors and buyers who need proof, not persuasion."
       }
     ],
     "do": [
-      "Name the exact action Letter takes, using verbs like answers, counts, opens, merges, posts.",
-      "Back claims with a specific number, price or time range.",
-      "Use a short two-beat structure: a tension sentence, then \"Letter does X.\"",
-      "Refer to pull requests, previews and repos to show the reader stays in control.",
-      "Name real tools and agents (ChatGPT, Claude, Slack, Semrush) instead of vague categories.",
-      "Write in plain words a grade-schooler could follow, even about technical things."
+      "Lead with a short declarative claim, then one sentence explaining the mechanism.",
+      "Use real numbers, prices, paths and timestamps (e.g. /pricing, $1,000/month, 9:12).",
+      "Name the concrete artifact: pull request, live preview, Slack ping, llms.txt.",
+      "State what you control: review, merge, spend cap, \"when you say\".",
+      "Write headlines in sentence case, often as two short sentences.",
+      "Frame benefits around agents asking, checking and trusting."
     ],
     "dont": [
-      "Don't use marketing superlatives like revolutionary or seamless.",
-      "Don't promise outcomes without saying how they're counted.",
-      "Don't write long compound sentences stacked with clauses.",
-      "Don't hide pricing or limits behind vague language.",
-      "Don't call agents bots or users; they're agents, and they have their own needs.",
-      "Don't use exclamation points outside of rare announcements."
+      "Don't use hype adjectives like \"revolutionary\" or \"seamless\".",
+      "Don't make claims without a source or count behind them.",
+      "Don't write long compound sentences with stacked clauses.",
+      "Don't explain developer terms the reader already knows.",
+      "Don't hide pricing or limits behind vague phrasing.",
+      "Don't use exclamation points outside a launch banner."
     ],
     "vocabulary": {
       "prefer": [
         "agents trust",
         "pull request",
+        "live preview",
         "evidence",
         "counted from your own data",
+        "the pages and data you allow",
         "verified facts",
-        "the agentic internet",
-        "live preview",
-        "in plain words",
-        "Nothing lands until you say",
-        "your own site"
+        "agentic internet",
+        "when you say",
+        "in plain words"
       ],
       "avoid": [
         "solutions",
-        "leverage",
         "seamless",
         "cutting-edge",
+        "leverage",
         "empower",
+        "world-class",
         "synergy",
-        "best-in-class",
         "unlock"
       ]
     },
@@ -822,7 +814,7 @@
       "person": "second",
       "readingGrade": 3.9,
       "headlineCase": "sentence",
-      "notes": "Short, sentence-case declaratives, often paired: a problem statement then a flat answer starting with \"Letter.\" Periods do the work; commas build tidy lists, colons introduce specifics, and headings sometimes end with a period (\"Why.\")."
+      "notes": "Short, flat declaratives around eight words, often paired as claim then mechanism; periods do the work, with colons and middle dots (·) for lists and status lines. Numbers are written as digits, and fragments like \"Why.\" serve as headings."
     },
     "examples": [
       {
@@ -830,7 +822,7 @@
         "source": "https://letter.dev/"
       },
       {
-        "quote": "Most teams pay for a tool per job. Letter does all of them.",
+        "quote": "Write the answer once. Every agent gets it next time.",
         "source": "https://letter.dev/"
       },
       {
@@ -845,8 +837,8 @@
     "confidence": 0.7000000000000001
   },
   "visual": {
-    "source": "heuristic",
-    "imagery": null,
+    "source": "vision",
+    "imagery": "Abstract generative mosaics of tiny geometric shapes (squares, circles, half-circles, quarter-circles) in pastel blue, yellow, coral, mint and black, scattered densely at the left and right edges and dissolving toward the center over a subtle paper-textured off-white background.",
     "density": "balanced",
     "cornerRadius": {
       "px": 8,
@@ -854,9 +846,21 @@
     },
     "shadows": "subtle",
     "gradients": false,
-    "iconography": null,
-    "motifs": [],
-    "confidence": 0.5,
+    "iconography": "Minimal line icons (checkmark, chevron, copy) in small monochrome",
+    "motifs": [
+      "pixel-grid geometric confetti",
+      "half-circle and quarter-circle tiles",
+      "monospace terminal chat transcript",
+      "grayscale logo wall"
+    ],
+    "layout": [
+      "Centered hero framed by dense geometric shape fields fading in from both side edges; logo centered top, black Sign in button top right",
+      "Small outlined pill badge above a large two-line serif headline, regular weight, sentence case, near-black",
+      "Below headline a borderless monospace chat/terminal transcript with muted labels left, faint timestamps right, fading out",
+      "Paired buttons: solid black filled and white outlined with chevron, 8px radius; beneath, small inline code chip with copy icon",
+      "Small gray caption introduces three rows of grayscale customer logos, edges faded, no hard section dividers"
+    ],
+    "confidence": 0.75,
     "evidence": [
       {
         "source": "https://letter.dev/",
@@ -869,28 +873,28 @@
         "method": "computed-style",
         "selector": "main > section > div.launch_heroCenter___Q1z_ > a",
         "detail": "box-shadow: rgba(32, 30, 31, 0.1) 0px 0px 0px 1px inset"
+      },
+      {
+        "source": "https://letter.dev/",
+        "method": "vision",
+        "detail": "homepage first viewport, 1440x900"
       }
     ]
   },
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 15630,
+    "durationMs": 11605,
     "partial": false,
-    "skipped": [
-      {
-        "section": "visual",
-        "reason": "no screenshot (fetcher does not render pages)"
-      }
-    ],
+    "skipped": [],
     "warnings": [
       "voice: dropped 2 example quote(s) the model returned that do not appear verbatim on the site"
     ],
     "cost": {
-      "usd": 0.0446,
-      "inputTokens": 5933,
-      "outputTokens": 1042,
-      "modelCalls": 1,
+      "usd": 0.0609,
+      "inputTokens": 8351,
+      "outputTokens": 1375,
+      "modelCalls": 2,
       "cached": false
     },
     "model": "claude-opus-5-5"

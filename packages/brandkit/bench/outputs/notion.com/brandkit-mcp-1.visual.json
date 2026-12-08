@@ -1,4 +1,4 @@
 {
-  "score": 6,
-  "reason": "Image 2 captures Notion's white minimal layout, huge tight black centered headline, and an app-UI mockup with a warm-gray sidebar, but its bright blue rectangular buttons replace Notion's black and light-gray pill buttons, and its left-aligned logo nav with Helvetica-like type reads as Notion's older style rather than the current homepage."
+  "score": 8,
+  "reason": "Closely mirrors Notion's structure (gray announcement bar, centered logo nav, giant bold black centered headline, black pill plus light-gray pill CTAs, rounded gradient frame around an app mockup), but the generic Inter-like typography, blue accent links and badge, and simplified logo lockup and mockup feel slightly off-brand."
 }

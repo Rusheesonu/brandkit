@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Slack Assistant | Slack</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Inter",system-ui,sans-serif;background:#4A154B;color:#fff;width:1440px;height:900px;overflow:hidden;position:relative}
+nav{display:flex;align-items:center;height:76px;padding:0 56px;gap:34px;position:relative;z-index:2}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:27px;letter-spacing:-.8px}
+.links{display:flex;gap:28px;font-size:15px;font-weight:500;opacity:.92}
+.right{margin-left:auto;display:flex;gap:14px;align-items:center;font-size:14px;font-weight:600}
+.btn{border-radius:6px;padding:14px 22px;font-weight:700;font-size:14px;letter-spacing:.4px;text-transform:uppercase;text-decoration:none;display:inline-block}
+.ghost{border:1px solid #fff;color:#fff}
+.solid{background:#fff;color:#4A154B}
+.hero{display:grid;grid-template-columns:600px 1fr;gap:56px;padding:64px 56px 0 96px;position:relative;z-index:2}
+.pill{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:7px 14px;border-radius:999px;font-size:13px;font-weight:600;margin-bottom:28px}
+.pill b{background:#ECB22E;color:#4A154B;border-radius:999px;padding:2px 8px;font-size:11px;letter-spacing:.5px}
+h1{font-size:76px;line-height:1.02;font-weight:800;letter-spacing:-2.6px;margin-bottom:26px}
+h1 span{color:#36C5F0}
+.sub{font-size:21px;line-height:1.5;opacity:.88;max-width:520px;margin-bottom:38px}
+.ctas{display:flex;gap:14px;margin-bottom:22px}
+.big{padding:20px 30px;font-size:15px}
+.note{font-size:14px;opacity:.75}
+.note u{text-decoration-color:rgba(255,255,255,.5)}
+.app{background:#fff;color:#1d1c1d;border-radius:14px;box-shadow:0 40px 80px rgba(0,0,0,.35);display:grid;grid-template-columns:170px 1fr 290px;height:560px;overflow:hidden;font-size:13px}
+.side{background:#3F0E40;color:#d9c7da;padding:16px 12px}
+.side h4{color:#fff;font-size:15px;margin-bottom:16px}
+.side div{padding:5px 8px;border-radius:5px;margin-bottom:2px}
+.side .on{background:#1164A3;color:#fff}
+.side small{display:block;margin:14px 8px 6px;font-size:12px;opacity:.7}
+.chan{padding:16px 18px;border-right:1px solid #e8e8e8}
+.chan h5{font-size:15px;padding-bottom:12px;border-bottom:1px solid #eee;margin-bottom:14px}
+.msg{display:flex;gap:10px;margin-bottom:16px}
+.av{width:34px;height:34px;border-radius:7px;flex:none}
+.msg b{font-size:13.5px}.msg p{line-height:1.45;color:#333;margin-top:2px}
+.ai{background:linear-gradient(180deg,#F8F4FB,#fff);padding:16px}
+.ai h5{display:flex;align-items:center;gap:8px;font-size:15px;margin-bottom:14px}
+.q{background:#4A154B;color:#fff;padding:10px 12px;border-radius:10px 10px 2px 10px;margin-left:30px;margin-bottom:12px;line-height:1.4}
+.a{background:#fff;border:1px solid #e6dcea;padding:12px;border-radius:10px 10px 10px 2px;line-height:1.5;margin-bottom:10px}
+.a li{margin-left:16px;margin-bottom:4px}
+.chip{display:inline-block;border:1px solid #cfc2d4;border-radius:999px;padding:5px 10px;font-size:12px;margin:3px 3px 0 0;color:#4A154B;font-weight:600}
+.blob{position:absolute;border-radius:50%;filter:blur(2px);z-index:1}
+</style>
+</head>
+<body>
+<div class="blob" style="width:520px;height:520px;background:#611f69;right:-120px;top:-160px"></div>
+<div class="blob" style="width:300px;height:300px;background:#2EB67D;opacity:.25;left:-110px;bottom:-120px"></div>
+
+<nav>
+  <div class="logo">
+    <svg width="30" height="30" viewBox="0 0 30 30"><rect x="11" y="2" width="5" height="13" rx="2.5" fill="#36C5F0"/><rect x="15" y="11" width="13" height="5" rx="2.5" fill="#2EB67D"/><rect x="14" y="15" width="5" height="13" rx="2.5" fill="#ECB22E"/><rect x="2" y="14" width="13" height="5" rx="2.5" fill="#E01E5A"/></svg>
+    slack
+  </div>
+  <div class="links"><span>Features</span><span>Solutions</span><span>Enterprise</span><span>Resources</span><span>Pricing</span></div>
+  <div class="right"><span>Sign in</span><a class="btn ghost">Talk to sales</a><a class="btn solid">Get started</a></div>
+</nav>
+
+<section class="hero">
+  <div>
+    <div class="pill"><b>NEW</b> Meet Slack Assistant →</div>
+    <h1>Ask anything. <span>Get it done</span> right in Slack.</h1>
+    <p class="sub">Slack Assistant knows your channels, threads and files, so it can answer questions, catch you up and handle the busywork — without you ever leaving the conversation.</p>
+    <div class="ctas"><a class="btn solid big">Try Slack Assistant</a><a class="btn ghost big">Watch the demo</a></div>
+    <p class="note">Available on paid plans. <u>Learn how we keep your data secure.</u></p>
+  </div>
+
+  <div class="app">
+    <div class="side">
+      <h4>Acme Co. ▾</h4>
+      <div>💬 Threads</div><div>🔔 Activity</div>
+      <div class="on">✨ Assistant</div>
+      <small>Channels</small>
+      <div># general</div><div># launch-q3</div><div># design-crit</div><div># sales-wins</div>
+    </div>
+    <div class="chan">
+      <h5># launch-q3</h5>
+      <div class="msg"><div class="av" style="background:#E01E5A"></div><div><b>Priya Shah</b> <span style="color:#999;font-size:11px">9:41 AM</span><p>Copy deck is final 🎉 Pushing to review now.</p></div></div>
+      <div class="msg"><div class="av" style="background:#36C5F0"></div><div><b>Marcus Lee</b> <span style="color:#999;font-size:11px">9:52 AM</span><p>Legal flagged two lines in the pricing FAQ — fix by Thursday?</p></div></div>
+      <div class="msg"><div class="av" style="background:#ECB22E"></div><div><b>Dana Ortiz</b> <span style="color:#999;font-size:11px">10:15 AM</span><p>Ads go live Monday. Need the final hero image by EOD Fri.</p></div></div>
+      <div class="msg"><div class="av" style="background:#2EB67D"></div><div><b>Sam Kim</b> <span style="color:#999;font-size:11px">10:30 AM</span><p>Customer webinar moved to the 18th 📅</p></div></div>
+    </div>
+    <div class="ai">
+      <h5><span style="background:#4A154B;color:#fff;border-radius:6px;padding:3px 6px">✨</span> Slack Assistant</h5>
+      <div class="q">What did I miss in #launch-q3 this morning?</div>
+      <div class="a"><b>Here's your catch-up:</b><ul style="margin-top:6px"><li>Copy deck is final</li><li>Pricing FAQ fixes due <b>Thu</b></li><li>Hero image due <b>Fri EOD</b></li><li>Webinar moved to the 18th</li></ul></div>
+      <span class="chip">Draft a reply</span><span class="chip">Create a to-do list</span><span class="chip">Add to calendar</span>
+    </div>
+  </div>
+</section>
+</body>
+</html>

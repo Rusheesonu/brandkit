@@ -3,75 +3,71 @@
 <head>
 <meta charset="UTF-8">
 <title>Letter — Introducing Letter Assistant</title>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{width:1440px;height:900px;overflow:hidden;background:#F4EFE6;color:#17150F;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-.paper{position:absolute;inset:0;background:
- repeating-linear-gradient(0deg,transparent 0 31px,rgba(23,21,15,.045) 31px 32px);pointer-events:none}
-nav{position:relative;display:flex;align-items:center;justify-content:space-between;padding:28px 72px;border-bottom:1px solid #17150F}
-.logo{display:flex;align-items:center;gap:10px;font-family:Newsreader,serif;font-size:28px;font-weight:500;letter-spacing:-.02em}
-.links{display:flex;gap:36px;font-size:14px;color:#4a463c}
-.navr{display:flex;gap:22px;align-items:center;font-size:14px}
-.btn-s{background:#17150F;color:#F4EFE6;padding:9px 16px;border-radius:2px;font-weight:500}
-main{position:relative;display:grid;grid-template-columns:1fr 560px;gap:72px;padding:64px 72px 0}
-.kicker{display:inline-flex;align-items:center;gap:10px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#B3261E;margin-bottom:36px}
-.kicker span{border:1px solid #B3261E;padding:3px 8px;border-radius:2px}
-h1{font-family:Newsreader,serif;font-weight:400;font-size:112px;line-height:.95;letter-spacing:-.035em}
-h1 em{color:#B3261E}
-.sub{margin-top:34px;max-width:560px;font-size:20px;line-height:1.55;color:#3d392f}
-.ctas{margin-top:44px;display:flex;align-items:center;gap:28px}
-.btn{background:#B3261E;color:#fff;padding:17px 26px;font-size:16px;font-weight:600;border-radius:2px;box-shadow:4px 4px 0 #17150F}
-.link{font-size:16px;font-weight:500;border-bottom:1px solid #17150F;padding-bottom:3px}
-.meta{margin-top:56px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#7a7466;letter-spacing:.04em}
-.card{background:#FBF8F2;border:1px solid #17150F;box-shadow:10px 10px 0 #17150F;padding:30px 34px;position:relative;margin-top:10px}
-.hdr{display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:11px;color:#7a7466;letter-spacing:.06em;border-bottom:1px dashed #b8b0a0;padding-bottom:14px}
-.q{font-family:Newsreader,serif;font-size:24px;font-style:italic;margin:22px 0 20px;line-height:1.3}
-.a{font-size:15px;line-height:1.65;color:#2b2820}
-.a b{font-weight:600}
-.cite{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;background:#ebe3d4;padding:1px 6px;border-radius:2px;color:#5a5446}
-.done{margin-top:20px;border-top:1px solid #e0d8c8;padding-top:16px;display:grid;gap:10px;font-size:14px}
-.done div{display:flex;gap:10px;align-items:center}
-.tick{width:18px;height:18px;border:1.5px solid #17150F;border-radius:50%;display:grid;place-items:center;font-size:11px}
-.sig{margin-top:22px;display:flex;justify-content:space-between;align-items:flex-end}
-.sig p{font-family:Newsreader,serif;font-style:italic;font-size:22px}
-.seal{width:62px;height:62px;border-radius:50%;background:#B3261E;color:#F4EFE6;display:grid;place-items:center;font-family:Newsreader,serif;font-size:30px;box-shadow:inset 0 0 0 4px #9a1f18,inset 0 0 0 6px #c9453c;transform:rotate(-10deg)}
+body{width:1440px;height:900px;overflow:hidden;background:#F4F0E8;color:#16140F;font-family:Inter,system-ui,sans-serif;position:relative}
+body:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#16140F0D 1px,transparent 1px);background-size:100% 32px;pointer-events:none}
+nav{position:relative;display:flex;align-items:center;justify-content:space-between;padding:28px 64px;border-bottom:1px solid #16140F22}
+.logo{font-family:"Instrument Serif",serif;font-size:32px;letter-spacing:-.5px}
+.logo span{color:#E0442B}
+.links{display:flex;gap:36px;font-size:14px;color:#16140FB3}
+.navr{display:flex;gap:20px;align-items:center;font-size:14px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;font-weight:500;font-size:15px;text-decoration:none}
+.dark{background:#16140F;color:#F4F0E8}
+.ghost{color:#16140F;border:1px solid #16140F33}
+.sm{padding:9px 16px;font-size:13px}
+main{position:relative;display:grid;grid-template-columns:1fr 560px;gap:64px;padding:72px 64px 0}
+.tag{display:inline-flex;align-items:center;gap:10px;font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;border:1px solid #16140F33;border-radius:999px;padding:7px 14px 7px 8px;background:#F4F0E8}
+.tag b{background:#E0442B;color:#fff;border-radius:999px;padding:3px 9px;font-weight:500}
+h1{font-family:"Instrument Serif",serif;font-weight:400;font-size:112px;line-height:.95;letter-spacing:-3px;margin:36px 0 30px}
+h1 i{color:#E0442B}
+.sub{font-size:20px;line-height:1.55;color:#16140FB8;max-width:560px}
+.ctas{display:flex;gap:14px;margin-top:40px}
+.meta{margin-top:28px;font-family:"JetBrains Mono",monospace;font-size:12px;color:#16140F80}
+.card{background:#FFFDF8;border:1px solid #16140F26;border-radius:14px;box-shadow:0 30px 60px -30px #16140F40,0 2px 0 #16140F10;overflow:hidden;margin-top:8px}
+.ch{display:flex;justify-content:space-between;padding:14px 20px;border-bottom:1px solid #16140F18;font-family:"JetBrains Mono",monospace;font-size:12px;color:#16140F90}
+.cb{padding:26px 24px;display:flex;flex-direction:column;gap:18px}
+.q{align-self:flex-end;background:#16140F;color:#F4F0E8;padding:12px 16px;border-radius:12px 12px 2px 12px;font-size:15px;max-width:80%}
+.a{font-size:15px;line-height:1.6}
+.a .who{font-family:"Instrument Serif",serif;font-size:20px;margin-bottom:6px}
+.a .who span{color:#E0442B}
+.task{border:1px solid #16140F1F;border-radius:10px;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;font-size:14px;margin-top:8px;background:#F4F0E8}
+.ok{font-family:"JetBrains Mono",monospace;font-size:11px;color:#2E7D4F}
+.inp{margin:4px 24px 24px;border:1px solid #16140F33;border-radius:10px;padding:14px 16px;display:flex;justify-content:space-between;color:#16140F70;font-size:14px}
+kbd{font-family:"JetBrains Mono",monospace;font-size:11px;border:1px solid #16140F33;border-radius:5px;padding:2px 6px;color:#16140F}
 </style>
 </head>
 <body>
-<div class="paper"></div>
 <nav>
- <div class="logo">
-  <svg width="26" height="20" viewBox="0 0 26 20"><rect x="1" y="1" width="24" height="18" fill="none" stroke="#17150F" stroke-width="2"/><path d="M1 1l12 10L25 1" fill="none" stroke="#17150F" stroke-width="2"/></svg>
-  Letter
- </div>
- <div class="links"><span>Product</span><span>Assistant</span><span>Changelog</span><span>Docs</span><span>Pricing</span></div>
- <div class="navr"><span>Log in</span><span class="btn-s">Start writing</span></div>
+<div class="logo">Letter<span>.</span></div>
+<div class="links"><span>Product</span><span>Assistant</span><span>Docs</span><span>Changelog</span><span>Pricing</span></div>
+<div class="navr"><span>Sign in</span><a class="btn dark sm" href="#">Start writing</a></div>
 </nav>
 <main>
- <section>
-  <div class="kicker"><span>New</span> Letter Assistant — No. 01</div>
-  <h1>Ask Letter.<br><em>It writes back.</em></h1>
-  <p class="sub">Letter Assistant lives inside every doc, thread and project. It answers from your team's own writing — then drafts the reply, files the issue and follows up. Every action signed, every source cited.</p>
-  <div class="ctas">
-   <span class="btn">Try Letter Assistant →</span>
-   <span class="link">Read the announcement</span>
-  </div>
-  <p class="meta">AVAILABLE TODAY ON ALL PLANS · PRESS ⌘ J IN ANY LETTER</p>
- </section>
- <aside>
-  <div class="card">
-   <div class="hdr"><span>TO: LETTER ASSISTANT</span><span>#platform · 09:42</span></div>
-   <p class="q">“Why did we delay the billing migration, and who's blocked by it?”</p>
-   <p class="a">It was paused on <b>March 4</b> after the dry run surfaced duplicate invoices for annual plans <span class="cite">RFC-212</span>. Two teams are waiting on it: <b>Growth</b>, for the new trial flow, and <b>Finance</b>, for Q2 reporting <span class="cite">#billing</span>.</p>
-   <div class="done">
-    <div><span class="tick">✓</span> Drafted a status update to #billing</div>
-    <div><span class="tick">✓</span> Opened PLAT-418: dedupe annual invoices</div>
-    <div><span class="tick">✓</span> Reminder set for Maya on Friday</div>
-   </div>
-   <div class="sig"><p>— Yours, Letter</p><div class="seal">L</div></div>
-  </div>
- </aside>
+<section>
+<span class="tag"><b>New</b>Introducing Letter Assistant</span>
+<h1>Ask in plain words.<br><i>Get it done.</i></h1>
+<p class="sub">Letter Assistant lives inside everything you write. It answers questions from your docs and your code, then does the work — drafting, updating, shipping — without leaving the page.</p>
+<div class="ctas">
+<a class="btn dark" href="#">Try Letter Assistant →</a>
+<a class="btn ghost" href="#">Read the announcement</a>
+</div>
+<p class="meta">Available today on every plan · Press <kbd>⌘</kbd> <kbd>J</kbd> anywhere in Letter</p>
+</section>
+<aside class="card">
+<div class="ch"><span>release-notes.md</span><span>Assistant ●</span></div>
+<div class="cb">
+<div class="q">What changed in the API since v2.3? Draft the release notes.</div>
+<div class="a"><div class="who">Assistant<span>.</span></div>
+Three endpoints changed and one was deprecated. I’ve drafted the notes from the merged PRs and linked each source.
+<div class="task"><span>✎ Drafted “v2.4 Release Notes”</span><span class="ok">DONE</span></div>
+<div class="task"><span>↗ Linked 7 pull requests</span><span class="ok">DONE</span></div>
+<div class="task"><span>✉ Share with #platform for review?</span><span><kbd>↵</kbd></span></div>
+</div>
+</div>
+<div class="inp"><span>Ask Letter anything…</span><kbd>⌘ J</kbd></div>
+</aside>
 </main>
 </body>
 </html>

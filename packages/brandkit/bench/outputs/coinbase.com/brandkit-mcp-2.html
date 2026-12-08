@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Coinbase Assistant | Coinbase</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#ffffff;color:#0a0b0d;font-family:"CoinbaseText",-apple-system,system-ui,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.5}
+.disp{font-family:"CoinbaseDisplay",-apple-system,system-ui,"Segoe UI",Roboto,sans-serif}
+nav{height:72px;border-bottom:1px solid #eef0f3;display:flex;align-items:center;padding:0 40px;gap:36px}
+.logo{display:flex;align-items:center;gap:8px;font-size:22px;font-weight:500;color:#0052ff;letter-spacing:-.3px;text-decoration:none}
+.links{display:flex;gap:28px;font-size:15px;font-weight:500}
+.links a{color:#0a0b0d;text-decoration:none}
+.right{margin-left:auto;display:flex;gap:12px;align-items:center}
+.pill{border-radius:56px;padding:12px 20px;font-weight:600;font-size:15px;text-decoration:none;display:inline-block}
+.gray{background:#eef0f3;color:#0a0b0d}
+.blue{background:#0052ff;color:#ffffff}
+main{display:flex;align-items:center;padding:0 80px;height:828px;gap:64px}
+.copy{flex:0 0 560px}
+.tag{display:inline-flex;align-items:center;gap:8px;background:#eef0f3;border-radius:56px;padding:6px 14px 6px 8px;font-size:13px;font-weight:600;margin-bottom:28px}
+.tag b{background:#0052ff;color:#fff;border-radius:56px;padding:2px 8px;font-size:12px}
+h1{font-size:80px;font-weight:400;line-height:1.02;letter-spacing:-2px;margin-bottom:24px}
+.sub{font-size:20px;color:#5b616e;max-width:500px;margin-bottom:36px}
+.cta{display:flex;gap:12px;align-items:center}
+.cta .pill{padding:18px 32px;font-size:17px}
+.outline{border:1px solid #cfd3da;color:#0a0b0d}
+.fine{font-size:13px;color:#5b616e;margin-top:32px;max-width:480px}
+.panel{flex:1;height:700px;background:#eef0f3;border-radius:56px;display:flex;align-items:center;justify-content:center;position:relative}
+.phone{width:340px;height:620px;background:#fff;border-radius:44px;border:8px solid #0a0b0d;padding:22px 18px;display:flex;flex-direction:column;gap:12px;overflow:hidden}
+.ph-top{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:600}
+.bubble-u{align-self:flex-end;background:#0052ff;color:#fff;border-radius:20px 20px 4px 20px;padding:10px 14px;font-size:14px;max-width:85%}
+.bubble-a{background:#eef0f3;border-radius:20px 20px 20px 4px;padding:12px 14px;font-size:14px;max-width:92%}
+.card{background:#fff;border:1px solid #eef0f3;border-radius:16px;padding:10px 12px;margin-top:8px;display:flex;align-items:center;gap:10px}
+.coin{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;font-weight:700}
+.row{display:flex;justify-content:space-between;width:100%;font-size:13px}
+.muted{color:#5b616e}
+.input{margin-top:auto;border:1px solid #cfd3da;border-radius:56px;padding:10px 10px 10px 16px;display:flex;justify-content:space-between;align-items:center;font-size:14px;color:#5b616e}
+.send{width:32px;height:32px;border-radius:50%;background:#0052ff;display:flex;align-items:center;justify-content:center}
+.chip{position:absolute;background:#fff;border-radius:20px;padding:14px 18px;font-size:14px;display:flex;align-items:center;gap:10px}
+</style>
+</head>
+<body>
+<nav>
+  <a class="logo disp" href="#">
+    <svg width="32" height="32" viewBox="0 0 32 32"><circle cx="16" cy="16" r="16" fill="#0052ff"/><path d="M16 9a7 7 0 1 0 6.9 8.2h-4.2A3 3 0 1 1 18.7 14.8h4.2A7 7 0 0 0 16 9z" fill="#fff"/></svg>
+    coinbase
+  </a>
+  <div class="links"><a href="#">Cryptocurrencies</a><a href="#">Individuals</a><a href="#">Businesses</a><a href="#">Institutions</a><a href="#">Developers</a><a href="#">Company</a></div>
+  <div class="right">
+    <a class="pill gray" href="#">Sign in</a>
+    <a class="pill blue" href="#">Sign up</a>
+  </div>
+</nav>
+<main>
+  <section class="copy">
+    <div class="tag"><b>New</b> Coinbase Assistant</div>
+    <h1 class="disp">Ask anything. Get it done.</h1>
+    <p class="sub">Meet Coinbase Assistant — built into the platform you trust. Ask questions, check your assets, and buy, sell, or send crypto simply and securely.</p>
+    <div class="cta">
+      <a class="pill blue" href="#">Try Coinbase Assistant</a>
+      <a class="pill outline" href="#">See how it works</a>
+    </div>
+    <p class="fine">You approve every trade before it happens. Assistant answers are informational, not financial advice. Crypto is volatile and carries risk.*</p>
+  </section>
+  <section class="panel">
+    <div class="phone">
+      <div class="ph-top"><span>9:41</span><span style="display:flex;align-items:center;gap:6px"><svg width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="8" fill="#0052ff"/><path d="M5 8.5l2 2 4-4.5" stroke="#fff" stroke-width="1.6" fill="none"/></svg>Assistant</span><span>•••</span></div>
+      <div class="bubble-u">How did my portfolio do this week?</div>
+      <div class="bubble-a">Your balance is <b>$12,480.22</b>, up 2.4% since Monday. Here's the breakdown:
+        <div class="card"><div class="coin" style="background:#f7931a">₿</div><div class="row"><span><b>Bitcoin</b><br><span class="muted">0.084 BTC</span></span><svg width="60" height="24"><polyline points="0,18 10,15 20,16 30,10 40,12 50,6 60,4" fill="none" stroke="#098551" stroke-width="1.5"/></svg></div></div>
+        <div class="card"><div class="coin" style="background:#627eea">Ξ</div><div class="row"><span><b>Ethereum</b><br><span class="muted">1.21 ETH</span></span><svg width="60" height="24"><polyline points="0,14 10,16 20,12 30,13 40,9 50,10 60,7" fill="none" stroke="#098551" stroke-width="1.5"/></svg></div></div>
+      </div>
+      <div class="bubble-u">Buy $50 of ETH every Friday.</div>
+      <div class="bubble-a">Done — recurring buy is ready. Review and confirm to start.</div>
+      <div class="input">Ask Coinbase Assistant…<span class="send"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 12V2M2.5 6.5L7 2l4.5 4.5" stroke="#fff" stroke-width="1.6" fill="none"/></svg></span></div>
+    </div>
+    <div class="chip" style="top:120px;left:40px"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#0052ff" stroke-width="1.4"><path d="M10 2l6 2.5v5c0 4-2.7 6.8-6 8.5-3.3-1.7-6-4.5-6-8.5v-5z"/></svg>You confirm every action</div>
+    <div class="chip" style="bottom:120px;right:40px"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#0052ff" stroke-width="1.4"><circle cx="10" cy="10" r="7.5"/><path d="M10 6v4l3 2"/></svg>Answers in seconds, 24/7</div>
+  </section>
+</main>
+</body>
+</html>

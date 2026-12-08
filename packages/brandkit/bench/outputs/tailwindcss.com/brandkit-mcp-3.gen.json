@@ -1,0 +1,13 @@
+{
+  "turns": 2,
+  "toolCalls": [
+    {
+      "name": "brand_prompt",
+      "args": {
+        "domain": "tailwindcss.com"
+      }
+    }
+  ],
+  "contextChars": 4184,
+  "usd": 0.083444
+}

@@ -5,7 +5,7 @@
   "name": "Tailwind CSS",
   "url": "https://tailwindcss.com/",
   "description": "Tailwind CSS is a utility-first CSS framework for rapidly building modern websites without ever leaving your HTML.",
-  "extractedAt": "2026-12-08T16:26:01.066Z",
+  "extractedAt": "2026-12-08T17:19:24.976Z",
   "contentHash": "8423b6821fc3591984946d900b440b0f",
   "pages": [
     {
@@ -16,9 +16,9 @@
   ],
   "colors": {
     "roles": {
-      "primary": "#00bcff",
-      "secondary": null,
-      "accent": null,
+      "primary": "#000000",
+      "secondary": "#00bcff",
+      "accent": "#f6339a",
       "background": "#ffffff",
       "surface": "#cbfbf1",
       "text": "#030712",
@@ -26,8 +26,45 @@
     },
     "palette": [
       {
-        "hex": "#00bcff",
+        "hex": "#000000",
         "role": "primary",
+        "name": "--color-black",
+        "score": 33.95,
+        "usage": [
+          "button background",
+          "button text",
+          "logo"
+        ],
+        "confidence": 0.76,
+        "evidence": [
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div > div.mt-4.sm\\:mt-10 > div.flex.gap-4 > a.z-1.max-sm\\:hidden",
+            "detail": "background-color of button \"Get started\""
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.bg-white.dark\\:bg-gray-950 > div.flex.h-14 > div.flex.items-center > button.inline-flex.items-center",
+            "detail": "color of button \"⌘K\""
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "html",
+            "selector": "div.flex.h-14 > div.flex.items-center > a.shrink-0 > svg.h-5.text-black",
+            "detail": "logo fill"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "css-variable",
+            "detail": "--color-black: #000"
+          }
+        ]
+      },
+      {
+        "hex": "#00bcff",
+        "role": "secondary",
         "name": "--color-sky-400",
         "score": 15.72,
         "usage": [
@@ -62,15 +99,45 @@
         ]
       },
       {
+        "hex": "#f6339a",
+        "role": "accent",
+        "name": "--color-pink-500",
+        "score": 10.79,
+        "usage": [
+          "button background",
+          "body text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.flex.flex-1 > div.grid.grid-cols-1 > div > button.w-full.rounded-lg",
+            "detail": "background-color of button \"Check availability\""
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.grid.gap-24 > div.relative.max-w-full > div.\\32 xl\\:before\\:hidden.\\32 xl\\:after\\:hidden > p.text-pink-500.dark\\:text-pink-400",
+            "detail": "text color"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "css-variable",
+            "detail": "--color-pink-500: lab(56.9303% 76.8162 -8.07021)"
+          }
+        ]
+      },
+      {
         "hex": "#ffffff",
         "role": "background",
         "name": "--color-white",
-        "score": 154.46,
+        "score": 149.06,
         "usage": [
           "card background",
           "section background",
-          "button text",
-          "screenshot"
+          "screenshot",
+          "button text"
         ],
         "confidence": 0.93,
         "evidence": [
@@ -88,14 +155,14 @@
           {
             "source": "https://tailwindcss.com/",
             "method": "computed-style",
-            "selector": "div > div.mt-4.sm\\:mt-10 > div.flex.gap-4 > a.z-1.max-sm\\:hidden",
-            "detail": "color of button \"Get started\""
+            "selector": "div.relative.max-w-full > div.mt-16.relative > div.grid.w-full > div.\\@container.isolate",
+            "detail": "card background"
           },
           {
             "source": "https://tailwindcss.com/",
             "method": "computed-style",
-            "selector": "div.relative.max-w-full > div.mt-16.relative > div.grid.w-full > div.\\@container.isolate",
-            "detail": "card background"
+            "selector": "div.flex.flex-col > div.isolate.flex > div.sticky.top-0 > button.isolate.rounded-sm",
+            "detail": "color of button \"index.html\""
           }
         ]
       },
@@ -103,7 +170,7 @@
         "hex": "#030712",
         "role": "text",
         "name": "--color-gray-950",
-        "score": 158.48,
+        "score": 144.98,
         "usage": [
           "link text",
           "body text",
@@ -333,66 +400,6 @@
         ]
       },
       {
-        "hex": "#364153",
-        "role": "other",
-        "name": "--color-gray-700",
-        "score": 8.11,
-        "usage": [
-          "body text",
-          "link text"
-        ],
-        "confidence": 0.59,
-        "evidence": [
-          {
-            "source": "https://tailwindcss.com/",
-            "method": "computed-style",
-            "selector": "div.px-2.pt-10 > div.mx-auto.flex > div.flex.flex-col > a.hover\\:underline",
-            "detail": "color of link \"Trademark Policy\""
-          },
-          {
-            "source": "https://tailwindcss.com/",
-            "method": "computed-style",
-            "selector": "div.h-112.p-4 > div.-mt-27.-mr-124 > div.flex.flex-col > p.text-lg\\/7.font-medium",
-            "detail": "text color"
-          },
-          {
-            "source": "https://tailwindcss.com/",
-            "method": "css-variable",
-            "detail": "--color-gray-700: lab(27.1134% -.956401 -12.3224)"
-          }
-        ]
-      },
-      {
-        "hex": "#000000",
-        "role": "other",
-        "name": "--color-black",
-        "score": 7.95,
-        "usage": [
-          "button text",
-          "logo"
-        ],
-        "confidence": 0.64,
-        "evidence": [
-          {
-            "source": "https://tailwindcss.com/",
-            "method": "computed-style",
-            "selector": "div.bg-white.dark\\:bg-gray-950 > div.flex.h-14 > div.flex.items-center > button.inline-flex.items-center",
-            "detail": "color of button \"⌘K\""
-          },
-          {
-            "source": "https://tailwindcss.com/",
-            "method": "html",
-            "selector": "div.flex.h-14 > div.flex.items-center > a.shrink-0 > svg.h-5.text-black",
-            "detail": "logo fill"
-          },
-          {
-            "source": "https://tailwindcss.com/",
-            "method": "css-variable",
-            "detail": "--color-black: #000"
-          }
-        ]
-      },
-      {
         "hex": "#cccccc",
         "role": "other",
         "score": 7.56,
@@ -458,20 +465,20 @@
         "aaa": true
       },
       {
-        "foreground": "#00bcff",
+        "foreground": "#000000",
         "background": "#ffffff",
-        "ratio": 2.18,
-        "aa": false,
-        "aaLarge": false,
-        "aaa": false
+        "ratio": 21,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
       },
       {
         "foreground": "#ffffff",
-        "background": "#00bcff",
-        "ratio": 2.18,
-        "aa": false,
-        "aaLarge": false,
-        "aaa": false
+        "background": "#000000",
+        "ratio": 21,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
       },
       {
         "foreground": "#030712",
@@ -482,12 +489,12 @@
         "aaa": true
       },
       {
-        "foreground": "#030712",
-        "background": "#00bcff",
-        "ratio": 9.24,
-        "aa": true,
+        "foreground": "#f6339a",
+        "background": "#ffffff",
+        "ratio": 3.58,
+        "aa": false,
         "aaLarge": true,
-        "aaa": true
+        "aaa": false
       }
     ],
     "cssVariables": [
@@ -1013,8 +1020,46 @@
         ]
       },
       {
-        "family": "plexMono",
+        "family": "inter",
         "role": "body",
+        "weights": [
+          400,
+          500,
+          600,
+          700
+        ],
+        "fallbacks": [
+          "system-ui"
+        ],
+        "source": {
+          "kind": "self-hosted",
+          "url": "https://tailwindcss.com/_next/static/media/InterVariable-s.p.0r27kd5h06n72.woff2"
+        },
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "button#headlessui-menu-button-_R_ualudb_",
+            "detail": "font-family: inter, \"inter Fallback\", system-ui"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.bg-white.dark\\:bg-gray-950 > div.flex.h-14 > div.flex.items-center > button.inline-flex.items-center",
+            "detail": "font-family: inter, \"inter Fallback\", system-ui"
+          },
+          {
+            "source": "https://tailwindcss.com/",
+            "method": "computed-style",
+            "selector": "div.bg-white.dark\\:bg-gray-950 > div.flex.h-14 > div.flex.items-center > a.text-sm\\/6.text-gray-950",
+            "detail": "font-family: inter, \"inter Fallback\", system-ui"
+          }
+        ]
+      },
+      {
+        "family": "plexMono",
+        "role": "mono",
         "weights": [
           400,
           600
@@ -1026,7 +1071,7 @@
           "kind": "self-hosted",
           "url": "https://tailwindcss.com/_next/static/media/IBMPlexMono_Regular-s.p.182ynbf68e-7x.woff2"
         },
-        "confidence": 0.8,
+        "confidence": 0.95,
         "evidence": [
           {
             "source": "https://tailwindcss.com/",
@@ -1151,66 +1196,67 @@
   },
   "voice": {
     "source": "llm",
-    "summary": "Tailwind talks like a confident, slightly cheeky senior developer showing you a tool they love: concrete class names, casual asides, and self-aware jokes that undercut marketing hype.",
+    "summary": "Tailwind talks like a senior front-end dev showing a friend a tool they love: technically precise, casually irreverent, and always pointing at the exact class or feature that does the job.",
     "traits": [
       {
-        "trait": "Show, don't claim",
-        "description": "Copy names real utilities (flex, pt-4, dark:, rotate-90) and real numbers (less than 10kB) instead of abstract benefits."
+        "trait": "Wry and self-aware",
+        "description": "Jokes undercut hype, as in \"Okay, it’s not exactly cutting edge\" and designers begging you to \"please, please stop.\""
       },
       {
-        "trait": "Wry and self-deprecating",
-        "description": "Lines like \"Okay, it’s not exactly cutting edge\" and \"until your designer asks you to please, please stop\" puncture their own hype."
+        "trait": "Concrete and code-literal",
+        "description": "Names real utilities like flex, pt-4, dark: and rotate-90 instead of describing features abstractly."
       },
       {
-        "trait": "Casual developer-to-developer",
-        "description": "Uses \"just throw,\" \"stick,\" \"you're in business\" — spoken shorthand a coworker would use."
+        "trait": "Effortless-sounding",
+        "description": "Frames hard CSS problems as trivial with phrases like \"just stick,\" \"just throw,\" and \"a few utility classes.\""
       },
       {
-        "trait": "Pain-relief framing",
-        "description": "Features are pitched as removing hassles: specificity issues, gradient syntax, RTL nightmares, retina burning."
+        "trait": "Confidently opinionated",
+        "description": "Owns its stance (\"unapologetically modern\") and backs claims with specifics like \"less than 10kB of CSS.\""
       },
       {
-        "trait": "Unapologetically confident",
-        "description": "Short declarative headlines (\"Built for the modern web.\" \"Ship faster and smaller.\") state the position without hedging."
+        "trait": "Developer-to-developer",
+        "description": "Speaks to \"you\" as a peer and admits pain points like specificity, gradient syntax and RTL being \"a nightmare.\""
       }
     ],
     "do": [
-      "Name the exact class, syntax, or number that proves the point",
-      "Frame each feature as a chore the reader no longer has to do",
-      "Add one dry, self-aware aside per section to deflate the hype",
-      "Use casual verbs like throw, stick, stack, ship",
-      "Keep headlines short, declarative, and end them with a period",
-      "Speak directly to \"you\" as a working developer"
+      "Name the actual class, variant or syntax whenever you describe a feature",
+      "Use 'just' and 'a few' to show how little effort something takes",
+      "Name the old pain point, then dismiss it in the same sentence",
+      "Add one dry, self-deprecating aside per section",
+      "Back up performance claims with hard numbers",
+      "Keep headlines short and declarative, ending with a period"
     ],
     "dont": [
-      "Don't use vague enterprise benefit language like solutions or synergy",
-      "Don't over-explain concepts developers already know",
-      "Don't stack adjectives without a concrete example behind them",
-      "Don't sound corporate or reverential about the product",
-      "Don't write headlines in title case"
+      "Don't use enterprise buzzwords like 'empowering' or 'next-generation'",
+      "Don't explain CSS concepts the reader already knows",
+      "Don't hedge or over-qualify; say what it does",
+      "Don't use exclamation marks for excitement",
+      "Don't write abstract benefit statements without a concrete example",
+      "Don't take the brand too seriously"
     ],
     "vocabulary": {
       "prefer": [
         "just throw",
+        "just stick",
+        "a few utilities",
         "directly in your markup",
         "without ever leaving your HTML",
-        "no need to",
         "you're in business",
-        "ship",
-        "utility-first",
-        "unapologetically modern",
+        "no longer a nightmare",
+        "Ship faster and smaller",
         "so you don’t have to worry about",
-        "build whatever you want"
+        "utility-first"
       ],
       "avoid": [
         "solutions",
-        "empower",
-        "leverage",
+        "empowering",
         "synergy",
-        "best-in-class",
+        "leverage",
         "seamless",
-        "unlock",
-        "journey"
+        "best-in-class",
+        "revolutionary",
+        "unlock"
       ]
     },
     "sentenceStyle": {
@@ -1218,7 +1264,7 @@
       "person": "second",
       "readingGrade": 9,
       "headlineCase": "sentence",
-      "notes": "Mostly one- or two-sentence paragraphs mixing a crisp claim with a conversational follow-up; em dashes join the problem to the fix, and headlines are terse sentence-case statements ending in periods."
+      "notes": "Short punchy headlines that end in periods, followed by one- or two-sentence explanations that often turn on a casual aside after a comma or em dash. Contractions are everywhere, and the tone stays conversational even when the detail is technical."
     },
     "examples": [
       {
@@ -1236,13 +1282,13 @@
     ],
     "rewrite": {
       "generic": "We offer a wide range of solutions to help your business grow and succeed.",
-      "onBrand": "Whatever you're building, just grab the pieces you need and get back to shipping — no sales call required."
+      "onBrand": "Just grab the pieces you need, stack them however you like, and you're in business."
     },
     "confidence": 0.6175
   },
   "visual": {
-    "source": "heuristic",
-    "imagery": null,
+    "source": "vision",
+    "imagery": "Product UI: a dark code-editor window with syntax-highlighted HTML beside a live-rendered card preview containing duotone-tinted (pink, amber, cyan) band photography.",
     "density": "dense",
     "cornerRadius": {
       "px": 4,
@@ -1250,37 +1296,49 @@
     },
     "shadows": "none",
     "gradients": false,
-    "iconography": null,
-    "motifs": [],
-    "confidence": 0.5,
+    "iconography": "minimal line icons (search, GitHub mark)",
+    "motifs": [
+      "thin hairline grid guides spanning the page",
+      "diagonal hatched side gutters",
+      "monospace class-name annotations above text",
+      "cyan inline code highlights"
+    ],
+    "layout": [
+      "Left-aligned hero inside a bordered column framed by hatched gutters, each text block sitting in its own hairline-ruled row",
+      "Massive near-black sans headline, tight tracking, sentence case, two lines spanning most of the width",
+      "Gray-950 medium subtext with sky-blue monospace inline code tokens",
+      "Black pill 'Get started' button beside a wide outlined pill search field with ⌘K hint",
+      "Below, a split demo: dark rounded code editor on left, live component preview on hatched panel right"
+    ],
+    "confidence": 0.75,
     "evidence": [
       {
         "source": "https://tailwindcss.com/",
         "method": "computed-style",
         "selector": "div.flex.flex-col > div.isolate.flex > div.sticky.top-0 > button.isolate.rounded-sm",
         "detail": "border-radius: 4px"
+      },
+      {
+        "source": "https://tailwindcss.com/",
+        "method": "vision",
+        "detail": "homepage first viewport, 1440x900"
       }
     ]
   },
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 11858,
+    "durationMs": 11536,
     "partial": false,
-    "skipped": [
-      {
-        "section": "visual",
-        "reason": "no screenshot (fetcher does not render pages)"
-      }
-    ],
+    "skipped": [],
     "warnings": [
       "voice: dropped 2 example quote(s) the model returned that do not appear verbatim on the site"
     ],
     "cost": {
-      "usd": 0.0299,
-      "inputTokens": 2351,
-      "outputTokens": 1025,
-      "modelCalls": 1,
+      "usd": 0.0471,
+      "inputTokens": 4769,
+      "outputTokens": 1403,
+      "modelCalls": 2,
       "cached": false
     },
     "model": "claude-opus-5-5"

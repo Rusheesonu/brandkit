@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Duolingo Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"DIN Round","Nunito","Varela Round",sans-serif;background:#fff;color:#4B4B4B;height:900px;overflow:hidden;display:flex;flex-direction:column}
+header{height:72px;display:flex;align-items:center;justify-content:space-between;max-width:990px;width:100%;margin:0 auto}
+.logo{font-family:"Feather Bold","Nunito",sans-serif;font-weight:900;font-size:32px;color:#58CC02;letter-spacing:-1px}
+.lang{font-size:15px;font-weight:800;color:#777;text-transform:uppercase;letter-spacing:.8px}
+main{flex:1;display:flex;align-items:center;justify-content:center;gap:72px;max-width:990px;margin:0 auto;width:100%}
+.art{width:440px;height:440px}
+.copy{width:440px;text-align:center}
+.tag{display:inline-block;background:#F2FCE8;color:#58A700;font-weight:800;font-size:13px;letter-spacing:.8px;text-transform:uppercase;padding:6px 14px;border-radius:12px;margin-bottom:16px}
+h1{font-size:34px;font-weight:800;line-height:1.3;margin-bottom:16px}
+p{font-size:18px;color:#777;line-height:1.5;margin-bottom:32px;font-weight:600}
+.btn{display:block;width:330px;margin:0 auto 12px;padding:14px;border-radius:16px;font-size:15px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;text-decoration:none}
+.p{background:#58CC02;color:#fff;border-bottom:4px solid #58A700}
+.s{background:#fff;color:#1CB0F6;border:2px solid #E5E5E5;border-bottom-width:4px}
+footer{border-top:2px solid #E5E5E5;height:76px;display:flex;align-items:center;justify-content:center;gap:40px;color:#777;font-weight:800;font-size:15px;letter-spacing:.8px}
+.f{display:flex;align-items:center;gap:10px}
+.f i{width:32px;height:24px;border-radius:6px;display:block}
+</style>
+</head>
+<body>
+<header><div class="logo">duolingo</div><div class="lang">site language: English ▾</div></header>
+<main>
+<svg class="art" viewBox="0 0 440 440">
+ <circle cx="220" cy="230" r="180" fill="#F2FCE8"/>
+ <rect x="40" y="70" width="150" height="60" rx="20" fill="#1CB0F6"/>
+ <rect x="60" y="92" width="80" height="10" rx="5" fill="#fff"/><rect x="60" y="108" width="50" height="8" rx="4" fill="#DDF4FF"/>
+ <rect x="270" y="50" width="140" height="56" rx="20" fill="#CE82FF"/>
+ <rect x="290" y="72" width="90" height="10" rx="5" fill="#fff"/>
+ <rect x="290" y="330" width="120" height="52" rx="18" fill="#FF9600"/>
+ <path d="M318 356l10 10 22-22" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+ <rect x="120" y="150" width="200" height="170" rx="60" fill="#58CC02"/>
+ <path d="M150 300l-20 50 60-34z" fill="#58CC02"/>
+ <rect x="130" y="290" width="180" height="30" rx="15" fill="#58A700" opacity=".35"/>
+ <circle cx="185" cy="220" r="26" fill="#fff"/><circle cx="255" cy="220" r="26" fill="#fff"/>
+ <circle cx="190" cy="224" r="12" fill="#4B4B4B"/><circle cx="250" cy="224" r="12" fill="#4B4B4B"/>
+ <circle cx="194" cy="219" r="4" fill="#fff"/><circle cx="254" cy="219" r="4" fill="#fff"/>
+ <path d="M200 268q20 18 40 0" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/>
+ <line x1="220" y1="150" x2="220" y2="118" stroke="#58A700" stroke-width="8" stroke-linecap="round"/>
+ <circle cx="220" cy="110" r="14" fill="#FFC800"/>
+ <path d="M60 230l8-18 8 18 18 8-18 8-8 18-8-18-18-8z" fill="#FFC800"/>
+ <path d="M370 200l6-12 6 12 12 6-12 6-6 12-6-12-12-6z" fill="#FF86D0"/>
+</svg>
+<div class="copy">
+ <span class="tag">New! Duolingo Assistant</span>
+ <h1>Got a question? Just ask. Your new study buddy is here!</h1>
+ <p>Duolingo Assistant explains tricky grammar, plans your practice, and gets things done, right inside your lessons.</p>
+ <a class="btn p" href="#">Try the assistant</a>
+ <a class="btn s" href="#">See what it can do</a>
+</div>
+</main>
+<footer>
+ <span>‹</span>
+ <div class="f"><i style="background:#FF4B4B"></i>ENGLISH</div>
+ <div class="f"><i style="background:#FFC800"></i>SPANISH</div>
+ <div class="f"><i style="background:#1CB0F6"></i>FRENCH</div>
+ <div class="f"><i style="background:#4B4B4B"></i>GERMAN</div>
+ <div class="f"><i style="background:#CE82FF"></i>JAPANESE</div>
+ <div class="f"><i style="background:#00CD9C"></i>CHESS</div>
+ <span>›</span>
+</footer>
+</body>
+</html>

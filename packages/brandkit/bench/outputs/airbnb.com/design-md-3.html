@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<title>Airbnb – Meet Airbnb Assistant</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#fff;color:#222;font-family:"Airbnb Cereal",Circular,-apple-system,"Helvetica Neue",sans-serif}
+header{background:#F7F7F7;border-bottom:1px solid #DDD;padding:0 48px 24px}
+.row{height:80px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:6px;color:#FF385C;font-weight:700;font-size:24px;letter-spacing:-.5px;width:300px}
+.tabs{display:flex;gap:32px}
+.tab{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:500;color:#6A6A6A;padding-bottom:6px}
+.tab.on{color:#222;border-bottom:2px solid #222}
+.ic{width:36px;height:36px;border-radius:50%}
+.right{display:flex;align-items:center;gap:12px;width:300px;justify-content:flex-end;font-size:14px;font-weight:500}
+.circ{width:40px;height:40px;border-radius:50%;background:#EBEBEB;display:flex;align-items:center;justify-content:center}
+.search{margin:4px auto 0;width:850px;height:66px;background:#fff;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.12);display:flex;align-items:center;padding:0 8px 0 32px}
+.f{flex:1;padding:0 20px;border-right:1px solid #DDD}
+.f:first-child{padding-left:0}.f:nth-child(3){border:none}
+.f b{display:block;font-size:12px;font-weight:600}.f span{font-size:14px;color:#6A6A6A}
+.go{width:48px;height:48px;border-radius:50%;background:#FF385C;display:flex;align-items:center;justify-content:center}
+main{padding:48px 48px 0;display:flex;gap:48px;align-items:center}
+.copy{flex:1}
+.badge{display:inline-block;background:#fff;border:1px solid #DDD;border-radius:999px;padding:6px 14px;font-size:12px;font-weight:600;margin-bottom:24px}
+.badge i{color:#FF385C;font-style:normal}
+h1{font-size:56px;line-height:1.08;font-weight:600;letter-spacing:-1.5px;margin-bottom:20px}
+p.sub{font-size:18px;line-height:1.5;color:#6A6A6A;max-width:520px;margin-bottom:32px}
+.cta{display:flex;gap:12px;align-items:center}
+.btn{background:#FF385C;color:#fff;border-radius:999px;padding:16px 28px;font-size:16px;font-weight:600}
+.btn2{border:1px solid #222;border-radius:999px;padding:15px 26px;font-size:16px;font-weight:500}
+.note{font-size:13px;color:#6A6A6A;margin-top:20px}
+.panel{width:560px;height:520px;border-radius:16px;background:linear-gradient(160deg,#ffe3d1,#f8b88b 45%,#c9714a);position:relative;overflow:hidden}
+.sun{position:absolute;right:60px;top:50px;width:110px;height:110px;border-radius:50%;background:#fff3dc;opacity:.8}
+.chat{position:absolute;left:32px;right:32px;bottom:32px;background:#fff;border-radius:16px;box-shadow:0 6px 20px rgba(0,0,0,.2);padding:20px}
+.hd{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;margin-bottom:16px}
+.me{margin-left:auto;background:#F7F7F7;border-radius:16px 16px 4px 16px;padding:10px 14px;font-size:14px;max-width:80%;width:fit-content;margin-bottom:12px}
+.ai{font-size:14px;line-height:1.45;margin-bottom:12px}
+.card{display:flex;gap:12px;align-items:center;border:1px solid #DDD;border-radius:12px;padding:10px}
+.th{width:52px;height:52px;border-radius:8px;background:linear-gradient(135deg,#7fb07a,#3f7550)}
+.card b{font-size:14px;font-weight:500;display:block}.card span{font-size:13px;color:#6A6A6A}
+.ask{margin-top:14px;border:1px solid #DDD;border-radius:999px;padding:10px 16px;font-size:14px;color:#6A6A6A;display:flex;justify-content:space-between;align-items:center}
+.dot{width:28px;height:28px;border-radius:50%;background:#FF385C}
+</style>
+</head>
+<body>
+<header>
+ <div class="row">
+  <div class="logo"><svg width="30" height="32" viewBox="0 0 32 34" fill="none" stroke="#FF385C" stroke-width="3"><path d="M16 30c-4-4-12-11-12-17a5 5 0 0 1 9-3l3 6 3-6a5 5 0 0 1 9 3c0 6-8 13-12 17z"/><circle cx="16" cy="20" r="4"/></svg>airbnb</div>
+  <div class="tabs">
+   <div class="tab"><div class="ic" style="background:radial-gradient(circle at 35% 30%,#ffd9a8,#e07a3f)"></div>Homes</div>
+   <div class="tab"><div class="ic" style="background:radial-gradient(circle at 35% 30%,#ffe7f0,#ff6b8a)"></div>Experiences</div>
+   <div class="tab on"><div class="ic" style="background:radial-gradient(circle at 35% 30%,#fff,#FF385C)"></div>Assistant</div>
+  </div>
+  <div class="right">Become a host<div class="circ"><svg width="16" height="16" fill="none" stroke="#222" stroke-width="2"><circle cx="8" cy="8" r="6.5"/><path d="M1.5 8h13M8 1.5c3 3 3 10 0 13M8 1.5c-3 3-3 10 0 13"/></svg></div><div class="circ"><svg width="16" height="16" stroke="#222" stroke-width="2"><path d="M2 4h12M2 8h12M2 12h12"/></svg></div></div>
+ </div>
+ <div class="search">
+  <div class="f"><b>Where</b><span>Search destinations</span></div>
+  <div class="f"><b>When</b><span>Add dates</span></div>
+  <div class="f"><b>Who</b><span>Add guests</span></div>
+  <div class="go"><svg width="16" height="16" fill="none" stroke="#fff" stroke-width="2.5"><circle cx="7" cy="7" r="5"/><path d="M11 11l4 4"/></svg></div>
+ </div>
+</header>
+<main>
+ <div class="copy">
+  <span class="badge"><i>New</i> · Airbnb Assistant</span>
+  <h1>Ask anything.<br>We’ll take it<br>from here.</h1>
+  <p class="sub">Airbnb Assistant answers your questions, finds the right stay and handles the details – from changing dates to messaging your host.</p>
+  <div class="cta"><span class="btn">Try Airbnb Assistant</span><span class="btn2">See how it works</span></div>
+  <p class="note">Available in the Airbnb app and on airbnb.co.in</p>
+ </div>
+ <div class="panel">
+  <div class="sun"></div>
+  <div class="chat">
+   <div class="hd"><span class="dot" style="width:22px;height:22px"></span>Airbnb Assistant</div>
+   <div class="me">A quiet home near the hills for 4, next month, under ₹10,000 a night?</div>
+   <div class="ai">Here’s a guest favourite in Coonoor, available next month. Prices include all fees. Want me to check if pets are allowed?</div>
+   <div class="card"><div class="th"></div><div><b>Cottage in Coonoor</b><span>₹8,940 a night · ★ 4.97 · Guest favourite</span></div></div>
+   <div class="ask">Ask Airbnb Assistant<span class="dot"></span></div>
+  </div>
+ </div>
+</main>
+</body>
+</html>

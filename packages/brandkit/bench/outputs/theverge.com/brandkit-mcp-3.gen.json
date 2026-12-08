@@ -1,0 +1,13 @@
+{
+  "turns": 2,
+  "toolCalls": [
+    {
+      "name": "brand_prompt",
+      "args": {
+        "domain": "theverge.com"
+      }
+    }
+  ],
+  "contextChars": 4120,
+  "usd": 0.084132
+}

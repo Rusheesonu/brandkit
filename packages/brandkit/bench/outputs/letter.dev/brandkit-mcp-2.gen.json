@@ -1,0 +1,13 @@
+{
+  "turns": 2,
+  "toolCalls": [
+    {
+      "name": "brand_prompt",
+      "args": {
+        "domain": "letter.dev"
+      }
+    }
+  ],
+  "contextChars": 4423,
+  "usd": 0.063604
+}

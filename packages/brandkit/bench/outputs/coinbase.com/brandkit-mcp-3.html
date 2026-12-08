@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Coinbase Assistant | Coinbase</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ffffff;color:#0a0b0d;font-family:"CoinbaseText",-apple-system,system-ui,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.5;width:1440px;height:900px;overflow:hidden}
+.disp{font-family:"CoinbaseDisplay",-apple-system,system-ui,"Segoe UI",Roboto,sans-serif}
+nav{height:72px;border-bottom:1px solid #eef0f3;display:flex;align-items:center;padding:0 40px;gap:32px}
+nav a{color:#0a0b0d;text-decoration:none;font-weight:500;font-size:15px}
+.links{display:flex;gap:28px;margin-left:12px}
+.right{margin-left:auto;display:flex;gap:12px;align-items:center}
+.pill{border-radius:56px;padding:12px 20px;font-weight:600;font-size:15px;display:inline-block}
+.gray{background:#eef0f3}
+.blue{background:#0052ff;color:#fff!important}
+main{display:flex;align-items:center;padding:40px 40px 0 80px;gap:64px;height:828px}
+.left{flex:1;max-width:600px}
+.tag{display:inline-flex;align-items:center;gap:8px;background:#eef0f3;border-radius:56px;padding:6px 14px 6px 8px;font-size:13px;font-weight:600;margin-bottom:28px}
+.tag span{background:#0052ff;color:#fff;border-radius:56px;padding:2px 8px;font-size:12px}
+h1{font-size:80px;font-weight:400;line-height:1.02;letter-spacing:-1.5px;margin-bottom:24px}
+.sub{font-size:20px;color:#5b616e;margin-bottom:36px;max-width:520px}
+.ctas{display:flex;gap:12px;align-items:center}
+.ctas .pill{padding:18px 32px;font-size:17px;text-decoration:none}
+.outline{border:1px solid #d5d9e0;color:#0a0b0d}
+.fine{margin-top:28px;font-size:13px;color:#5b616e;max-width:500px}
+.panel{flex:1;height:740px;background:#eef0f3;border-radius:40px;display:flex;align-items:center;justify-content:center;position:relative}
+.phone{width:340px;height:660px;background:#fff;border-radius:44px;border:10px solid #0a0b0d;padding:24px 20px;display:flex;flex-direction:column;gap:14px;overflow:hidden}
+.ph-top{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#5b616e}
+.q{align-self:flex-end;background:#0052ff;color:#fff;border-radius:20px 20px 4px 20px;padding:10px 14px;font-size:14px;max-width:85%}
+.a{background:#eef0f3;border-radius:20px 20px 20px 4px;padding:12px 14px;font-size:14px;max-width:92%}
+.row{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #dfe2e8;font-size:13px}
+.row:first-of-type{border-top:none}
+.coin{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:12px}
+.chip{border:1px solid #0052ff;color:#0052ff;border-radius:56px;padding:6px 12px;font-size:13px;font-weight:600;display:inline-block;margin:6px 6px 0 0}
+.input{margin-top:auto;border:1px solid #d5d9e0;border-radius:56px;padding:12px 16px;font-size:14px;color:#5b616e;display:flex;justify-content:space-between;align-items:center}
+.float{position:absolute;background:#fff;border-radius:20px;padding:14px 18px;font-size:13px}
+</style>
+</head>
+<body>
+<nav>
+  <svg width="32" height="32" viewBox="0 0 32 32" aria-label="Coinbase"><circle cx="16" cy="16" r="16" fill="#0052ff"/><path d="M16 23.5a7.5 7.5 0 1 1 7.4-8.7h-4.6a3.2 3.2 0 1 0 0 2.4h4.6a7.5 7.5 0 0 1-7.4 6.3z" fill="#fff"/></svg>
+  <div class="links"><a href="#">Cryptocurrencies</a><a href="#">Individuals</a><a href="#">Businesses</a><a href="#">Institutions</a><a href="#">Developers</a><a href="#">Company</a></div>
+  <div class="right"><a class="pill gray" href="#">Sign in</a><a class="pill blue" href="#">Sign up</a></div>
+</nav>
+<main>
+  <section class="left">
+    <div class="tag"><span>New</span>Coinbase Assistant</div>
+    <h1 class="disp">Ask. Act.<br>All in Coinbase.</h1>
+    <p class="sub">Coinbase Assistant answers your questions and gets work done. It can explain, compare, buy, and send, and it always asks you before anything moves.</p>
+    <div class="ctas"><a class="pill blue" href="#">Try Coinbase Assistant</a><a class="pill outline" href="#">How it works</a></div>
+    <p class="fine">You approve every transaction. The Assistant works inside the same trusted, regulated platform that protects your assets today.* <br>*Crypto is volatile. Assistant responses are not financial advice.</p>
+  </section>
+  <section class="panel">
+    <div class="phone">
+      <div class="ph-top"><strong style="color:#0a0b0d;font-size:15px">Assistant</strong><span>● Secure session</span></div>
+      <div class="q">Why is my portfolio down today?</div>
+      <div class="a">Your balance is down 2.1%, mostly from ETH. Here's the breakdown:
+        <div style="margin-top:8px">
+          <div class="row"><div class="coin" style="background:#627eea">Ξ</div><div style="flex:1"><b>Ethereum</b><br><span style="color:#5b616e">$4,210.88</span></div>
+            <svg width="56" height="20"><polyline points="0,4 10,6 20,5 30,10 40,12 56,16" fill="none" stroke="#cf202f" stroke-width="2"/></svg></div>
+          <div class="row"><div class="coin" style="background:#f7931a">₿</div><div style="flex:1"><b>Bitcoin</b><br><span style="color:#5b616e">$6,980.12</span></div>
+            <svg width="56" height="20"><polyline points="0,12 10,10 20,11 30,8 40,9 56,6" fill="none" stroke="#098551" stroke-width="2"/></svg></div>
+        </div>
+      </div>
+      <div class="q">Set a recurring $50 BTC buy every Friday.</div>
+      <div class="a">Ready to set it up. Review the details before you confirm.
+        <div><span class="chip">Review &amp; confirm</span><span class="chip">Edit</span></div>
+      </div>
+      <div class="input">Ask Coinbase anything…<svg width="28" height="28"><circle cx="14" cy="14" r="14" fill="#0052ff"/><path d="M14 19V9M10 13l4-4 4 4" stroke="#fff" stroke-width="2" fill="none"/></svg></div>
+    </div>
+    <div class="float" style="top:120px;left:48px"><b>You stay in control</b><br><span style="color:#5b616e">Nothing moves without your OK</span></div>
+    <div class="float" style="bottom:110px;right:44px"><b>Built into Coinbase</b><br><span style="color:#5b616e">Your account, your context</span></div>
+  </section>
+</main>
+</body>
+</html>

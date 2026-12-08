@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Stripe | Stripe Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"Söhne",Inter,system-ui,sans-serif;background:#fff;color:#0A2540;width:1440px;height:900px;overflow:hidden;position:relative}
+.gutters{position:absolute;inset:0;pointer-events:none;z-index:1}
+.gutters span{position:absolute;top:0;bottom:0;width:1px;background:#E6EBF1}
+nav{position:relative;z-index:5;height:76px;border-bottom:1px solid #E6EBF1;background:rgba(255,255,255,.85)}
+.wrap{width:1250px;margin:0 auto;position:relative}
+nav .wrap{display:flex;align-items:center;height:76px}
+.links{display:flex;gap:30px;margin-left:56px;font-size:15px;font-weight:500}
+.links a{color:#0A2540;text-decoration:none}
+.right{margin-left:auto;display:flex;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:6px;font-size:15px;font-weight:500;padding:12px 24px;border-radius:5px;text-decoration:none}
+.primary{background:#533AFD;color:#fff}
+.secondary{background:#fff;color:#533AFD;border:1px solid #E6EBF1}
+.ribbon{position:absolute;right:-120px;top:-40px;width:900px;height:760px;z-index:0}
+.hero{position:relative;z-index:3;padding-top:96px}
+.hero .wrap{padding-left:40px}
+.pill{display:inline-flex;gap:8px;align-items:center;font-size:13px;font-weight:500;color:#533AFD;background:#F4F2FF;padding:6px 12px;border-radius:20px;margin-bottom:28px}
+.pill b{background:#533AFD;color:#fff;font-weight:500;padding:2px 8px;border-radius:12px}
+h1{font-size:52px;font-weight:500;line-height:1.15;letter-spacing:-.02em;max-width:640px}
+h1 .b{color:#533AFD}h1 .s{color:#425466}
+p.lead{font-size:18px;line-height:1.55;color:#425466;max-width:540px;margin:26px 0 36px}
+.ctas{display:flex;gap:12px}
+.card{position:absolute;z-index:4;left:800px;top:250px;width:470px;background:#fff;border-radius:12px;box-shadow:0 30px 60px -12px rgba(50,50,93,.25),0 18px 36px -18px rgba(0,0,0,.3);font-size:14px;overflow:hidden}
+.ch{display:flex;align-items:center;gap:8px;padding:14px 18px;border-bottom:1px solid #E6EBF1;font-weight:500}
+.dot{width:8px;height:8px;border-radius:50%;background:#533AFD}
+.cb{padding:18px}
+.q{background:#F6F9FC;border-radius:8px;padding:10px 14px;color:#0A2540;margin-bottom:14px;margin-left:60px}
+.a{color:#425466;line-height:1.5;margin-bottom:12px}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-bottom:14px}
+td{padding:7px 0;border-bottom:1px solid #E6EBF1}
+td:last-child{text-align:right;color:#0A2540;font-weight:500}
+.muted{color:#64748D}
+.act{display:flex;justify-content:space-between;align-items:center;border:1px solid #E6EBF1;border-radius:8px;padding:10px 14px}
+.act span{color:#533AFD;font-weight:500}
+.stats{position:absolute;z-index:3;bottom:0;left:95px;right:95px;border-top:1px solid #E6EBF1;display:flex}
+.stats div{flex:1;padding:24px 40px;border-right:1px solid #E6EBF1}
+.stats strong{display:block;font-size:22px;font-weight:500}
+.stats small{font-size:13px;color:#64748D}
+</style>
+</head>
+<body>
+<div class="gutters"><span style="left:95px"></span><span style="left:407px"></span><span style="left:720px"></span><span style="left:1032px"></span><span style="left:1345px"></span></div>
+<svg class="ribbon" viewBox="0 0 900 760">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F96BEE"/><stop offset=".3" stop-color="#FF8A3D"/><stop offset=".5" stop-color="#FFB547"/><stop offset=".75" stop-color="#A8C8FF"/><stop offset="1" stop-color="#7A5CFA"/></linearGradient>
+<filter id="f"><feGaussianBlur stdDeviation="18"/></filter></defs>
+<g filter="url(#f)" opacity=".85">
+<path d="M120 0 C300 180 260 380 520 460 S860 520 920 760 L920 0Z" fill="url(#g)"/>
+<path d="M300 0 C420 200 520 300 700 330 S900 420 920 500 L920 0Z" fill="#F96BEE" opacity=".5"/>
+</g></svg>
+<nav><div class="wrap">
+<svg width="62" height="26" viewBox="0 0 62 26"><text x="0" y="21" font-family="Inter,sans-serif" font-weight="700" font-size="25" letter-spacing="-1" fill="#0A2540">stripe</text></svg>
+<div class="links"><a>Products</a><a>Solutions</a><a>Developers</a><a>Resources</a><a>Pricing</a></div>
+<div class="right"><a class="btn secondary">Sign in ›</a><a class="btn primary">Contact sales ›</a></div>
+</div></nav>
+<section class="hero"><div class="wrap">
+<div class="pill"><b>New</b>Stripe Assistant is now in preview ›</div>
+<h1>Ask anything about <span class="b">your business.</span> <span class="s">Stripe Assistant answers in seconds and handles the work.</span></h1>
+<p class="lead">Built into the Dashboard and grounded in your live payments, billing, and risk data. Find answers, issue refunds, and adjust subscriptions, with every action reviewed by you.</p>
+<div class="ctas"><a class="btn primary">Try Stripe Assistant ›</a><a class="btn secondary">Read the docs ›</a></div>
+</div></section>
+<div class="card">
+<div class="ch"><span class="dot"></span>Stripe Assistant<span class="muted" style="margin-left:auto;font-weight:400">Acme Inc.</span></div>
+<div class="cb">
+<div class="q">Why did MRR dip last week?</div>
+<div class="a">MRR fell 2.4% to US$184,920. Most of the drop came from failed renewals on cards issued in the EU.</div>
+<table>
+<tr><td class="muted">Failed renewals</td><td>37</td></tr>
+<tr><td class="muted">Revenue at risk</td><td>US$4,412.00</td></tr>
+<tr><td class="muted">Recoverable with Smart Retries</td><td>81%</td></tr>
+</table>
+<div class="act">Enable Smart Retries for these 37 invoices<span>Review ›</span></div>
+</div></div>
+<div class="stats">
+<div><strong>99.999%</strong><small>historical uptime</small></div>
+<div><strong>US$1.9tn</strong><small>payments volume processed</small></div>
+<div><strong>135+</strong><small>currencies supported</small></div>
+<div><strong>Every action</strong><small>logged and reversible</small></div>
+</div>
+</body>
+</html>

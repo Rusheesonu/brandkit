@@ -1,10 +1,10 @@
 [
   {
     "winner": "A",
-    "reason": "A stays on Rainbrand's brand-centric, plain-spoken voice, with lines like 'on-brand', 'nobody waits on design', and its references to tools teams already use, while B drifts into generic productivity-assistant language like 'quietly gets the work done' and task nudging."
+    "reason": "A keeps Rainbrand's brand-centric, plain, short-sentence voice (your brand, tools you already use, nobody waits on design), while B reads like a generic project-management tool with 'forecast stays clear' and task-assignment language."
   },
   {
     "winner": "B",
-    "reason": "B echoes Rainbrand's plain, brand-focused voice (\"on-brand,\" \"nobody waits on design,\" \"current templates\") and its practical, short declarative sentences, while A reads like a generic productivity-assistant voice with slogan-y lines such as \"Consider it done\" and \"quietly.\""
+    "reason": "B echoes Rainbrand's voice: brand-centric framing, 'tools you already use', all-caps labels, short plain sentences, and the design-bottleneck theme, while A reads like a generic project-management tool."
   }
 ]

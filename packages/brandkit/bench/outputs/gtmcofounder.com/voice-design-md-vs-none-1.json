@@ -1,10 +1,10 @@
 [
   {
     "winner": "A",
-    "reason": "A keeps the brand's blunt, plainspoken, developer-native voice (free, MIT-licensed, runs in your terminal, 'tells you straight'), while B reads like generic SaaS marketing with pricing plans and polished sales-y phrasing."
+    "reason": "A matches the brand's blunt, developer-native voice (free, MIT-licensed, npx command, 'it will disagree with you'), while B reads like generic SaaS marketing with pricing, login, workspaces, and demo-video language."
   },
   {
     "winner": "B",
-    "reason": "B matches the brand's voice: plain, blunt, developer-native lines like \"tells you straight,\" \"Still free. Still MIT-licensed,\" and files and npx, while A reads like generic SaaS sales copy built on pricing plans and pipeline dashboards."
+    "reason": "B matches the brand's blunt, developer-centric, open-source voice (free, MIT-licensed, runs in your tools, 'says what your team won't' echoed by 'It will disagree with you'), while A reads like generic SaaS sales copy with pricing and login."
   }
 ]

@@ -1,0 +1,10 @@
+[
+  {
+    "winner": "A",
+    "reason": "A keeps the brand's terse, developer-facing, blunt voice (free, MIT, runs in your terminal/agent, says hard truths), while B reads like generic SaaS sales copy with pricing, plans, and 'less busywork, more revenue' slogans."
+  },
+  {
+    "winner": "B",
+    "reason": "B matches the brand's open-source, developer-tool voice: free, MIT-licensed, runs in your terminal, blunt answers like 'Your SaaS list is too early.' A reads like generic SaaS sales copy with pricing, plans, and 'More revenue.'"
+  }
+]

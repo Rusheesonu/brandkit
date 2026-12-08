@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Verge Assistant — The Verge</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#ffffff;color:#131313;font-family:"polySans",Helvetica,Arial,sans-serif;line-height:1.3}
+.mono{font-family:"polySansMono","SFMono-Regular",Menlo,monospace}
+.wrap{display:grid;grid-template-columns:120px 1fr 420px;height:900px}
+.rail{position:relative;border-right:1px solid #131313;overflow:hidden}
+.rail span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-90deg);font-weight:800;font-size:150px;letter-spacing:-6px;white-space:nowrap;color:#131313}
+.main{padding:28px 48px 40px 48px;display:flex;flex-direction:column}
+.nav{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #131313;padding-bottom:14px}
+.nav .links{font-size:15px;font-weight:500}
+.nav .links i{font-style:normal;color:#4a4a4a;margin:0 10px}
+.nav .r{display:flex;gap:16px;align-items:center;font-size:11px;letter-spacing:1px}
+.tag{background:#5200ff;color:#fff;padding:5px 9px;font-weight:700}
+.kicker{margin-top:40px;display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:1.5px}
+.kicker .new{background:#3cffd0;color:#131313;padding:4px 8px;font-weight:700}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;margin-top:22px;flex:1}
+h1{font-size:92px;font-weight:700;letter-spacing:-3px;line-height:.95}
+.dek{margin-top:26px;font-size:22px;color:#4a4a4a;max-width:520px;font-family:Georgia,serif}
+.ctas{margin-top:34px;display:flex;gap:14px;align-items:center}
+.btn{background:#5200ff;color:#fff;font-weight:700;font-size:17px;padding:18px 28px;text-decoration:none}
+.ghost{border:1px solid #131313;color:#131313;font-weight:500;font-size:17px;padding:17px 24px;text-decoration:none}
+.fine{margin-top:18px;font-size:11px;letter-spacing:1px;color:#4a4a4a}
+.art{position:relative;background:#ff4b1f;overflow:hidden}
+.art .big{position:absolute;right:-10px;bottom:-40px;font-family:"manuka",Impact,sans-serif;font-weight:900;font-size:260px;color:#131313;line-height:1;letter-spacing:-8px}
+.side{border-left:1px dashed #131313;padding:28px 32px}
+.pills{display:flex;font-size:11px;letter-spacing:1px;font-weight:600}
+.pills span{padding:8px 14px;background:#f6f6f6;color:#4a4a4a}
+.pills span.on{background:#5200ff;color:#fff}
+.q{padding:20px 0;border-bottom:1px solid #e2e2e2}
+.q .by{font-size:11px;letter-spacing:1px;color:#5200ff;font-weight:700}
+.q h3{font-size:19px;font-weight:700;margin:6px 0}
+.q p{font-family:Georgia,serif;color:#4a4a4a;font-size:15px}
+.q .t{font-size:11px;color:#4a4a4a;margin-top:8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="rail"><span>THE VERGE</span></div>
+
+  <div class="main">
+    <div class="nav">
+      <div class="links">Tech<i>/</i>Reviews<i>/</i>Science<i>/</i>Entertainment<i>/</i>AI<i>/</i>Assistant</div>
+      <div class="r mono"><span>SIGN IN</span><span class="tag">SUBSCRIBE</span></div>
+    </div>
+
+    <div class="kicker mono"><span class="new">NEW</span><span>THE VERGE ASSISTANT</span><span style="color:#4a4a4a">/ LIVE NOW</span></div>
+
+    <div class="hero">
+      <div>
+        <h1>We built an AI assistant. It’s actually read the reviews.</h1>
+        <p class="dek">Ask about anything we’ve covered since 2011. It answers with sources and gets the boring work done — and it’ll tell you when the answer is “don’t buy it.”</p>
+        <div class="ctas">
+          <a class="btn" href="#">Ask the Assistant →</a>
+          <a class="ghost" href="#">How it works</a>
+        </div>
+        <p class="fine mono">FREE FOR SUBSCRIBERS · LINKS TO EVERY SOURCE</p>
+      </div>
+
+      <div class="art">
+        <svg width="100%" height="100%" viewBox="0 0 520 560" preserveAspectRatio="xMidYMid slice" style="position:absolute;inset:0">
+          <defs>
+            <filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .35 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+          </defs>
+          <rect width="520" height="560" fill="#ff4b1f"/>
+          <g fill="none" stroke="#131313" stroke-width="3">
+            <rect x="60" y="80" width="110" height="110"/><rect x="72" y="92" width="86" height="80"/>
+            <rect x="190" y="80" width="110" height="110"/><rect x="202" y="92" width="86" height="80"/>
+            <rect x="320" y="80" width="110" height="110"/><rect x="332" y="92" width="86" height="80"/>
+            <path d="M80 250 h300 a30 30 0 0 1 30 30 v80 a30 30 0 0 1 -30 30 h-200 l-50 40 v-40 h-50 a30 30 0 0 1 -30 -30 v-80 a30 30 0 0 1 30 -30z"/>
+            <line x1="100" y1="295" x2="360" y2="295"/><line x1="100" y1="325" x2="300" y2="325"/><line x1="100" y1="355" x2="230" y2="355"/>
+          </g>
+          <g font-family="Helvetica,Arial,sans-serif" font-weight="700" font-size="44" fill="#131313">
+            <text x="100" y="150">A</text><text x="230" y="150">S</text><text x="362" y="150">K</text>
+          </g>
+          <rect x="360" y="342" width="14" height="22" fill="#3cffd0"/>
+          <rect width="520" height="560" fill="#ff4b1f" filter="url(#g)"/>
+        </svg>
+        <div class="big">Ask</div>
+      </div>
+    </div>
+  </div>
+
+  <aside class="side">
+    <div class="pills mono"><span class="on">ASKED TODAY</span><span>TOP</span><span>SAVED</span></div>
+    <div class="q">
+      <div class="by mono">ASKED BY A READER</div>
+      <h3>Is the new iPad worth it if I have an M1?</h3>
+      <p>Short answer: no. Long answer has three reviews and a price chart.</p>
+      <div class="t mono">2 MIN AGO</div>
+    </div>
+    <div class="q">
+      <div class="by mono">ASKED BY A READER</div>
+      <h3>Summarize every Twitter / X policy change this year</h3>
+      <p>There were a lot. It made a timeline, with links.</p>
+      <div class="t mono">9 MIN AGO</div>
+    </div>
+    <div class="q">
+      <div class="by mono">ASKED BY A READER</div>
+      <h3>Which streaming service raised prices again?</h3>
+      <p>Pick one. It’s probably that one.</p>
+      <div class="t mono">14 MIN AGO</div>
+    </div>
+    <div class="q" style="border:none">
+      <div class="by mono">ASKED BY A READER</div>
+      <h3>Draft an email canceling my gym, politely</h3>
+      <p>Done. It’s not just for gadgets.</p>
+      <div class="t mono">21 MIN AGO</div>
+    </div>
+    <p class="mono" style="font-size:11px;letter-spacing:1px;color:#4a4a4a;margin-top:6px"><span style="background:#3cffd0;color:#131313;padding:2px 6px">●</span> 112,408 QUESTIONS SO FAR</p>
+  </aside>
+</div>
+</body>
+</html>

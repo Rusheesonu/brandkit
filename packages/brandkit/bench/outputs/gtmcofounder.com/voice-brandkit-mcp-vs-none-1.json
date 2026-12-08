@@ -1,10 +1,10 @@
 [
   {
     "winner": "A",
-    "reason": "A matches the brand's terse, developer-native voice, with its references to MIT-licensed, the agent you already use, and real repo, while B reads like a generic SaaS sales tool with pricing plans, a hosted workspace, and pipeline jargon."
+    "reason": "A matches the brand's developer-tool, open-source voice (MIT-licensed, free, runs inside the agent you already code in, five answers) and its blunt co-founder honesty, while B reads like a generic SaaS sales-automation product with pricing, log-in and pipeline metrics."
   },
   {
     "winner": "B",
-    "reason": "B keeps the brand's developer-native, open-source voice: inside the agent you already use, MIT-licensed and free, plain and terse, while A sounds like a generic SaaS sales-pipeline product with pricing tiers and login."
+    "reason": "B matches the brand's developer-native, open-source framing with lines like \"inside the agent you already code in,\" \"Free and MIT-licensed\" and \"five answers,\" plus the blunt co-founder honesty, while A reads like a generic SaaS sales-pipeline product."
   }
 ]

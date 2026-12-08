@@ -1,0 +1,13 @@
+{
+  "turns": 2,
+  "toolCalls": [
+    {
+      "name": "brand_prompt",
+      "args": {
+        "domain": "shopify.com"
+      }
+    }
+  ],
+  "contextChars": 4030,
+  "usd": 0.099348
+}

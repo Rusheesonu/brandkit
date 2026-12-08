@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Allbirds — Meet Allbirds Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fraunces:opsz,wght@9..144,400;9..144,500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1440px;height:900px;overflow:hidden;font-family:Inter,Helvetica,Arial,sans-serif;background:#f5f1ea;color:#212121}
+.promo{height:36px;background:#212121;color:#f5f1ea;font-size:13px;letter-spacing:.04em;display:flex;align-items:center;justify-content:center}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;background:#fff;border-bottom:1px solid #e6e1d8}
+nav .links{display:flex;gap:28px;font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.logo{font-family:Fraunces,serif;font-size:30px;font-weight:500;letter-spacing:-.01em}
+.hero{display:grid;grid-template-columns:1fr 1fr;height:792px}
+.copy{padding:120px 72px 0 96px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#6b6457;display:flex;align-items:center;gap:10px}
+.dot{width:8px;height:8px;border-radius:50%;background:#7d9b76}
+h1{font-family:Fraunces,serif;font-weight:400;font-size:76px;line-height:1.02;letter-spacing:-.02em;margin:28px 0 28px}
+h1 em{font-style:italic;color:#4e6b4a}
+p.sub{font-size:20px;line-height:1.55;color:#4a4540;max-width:500px}
+.ctas{display:flex;gap:16px;margin-top:44px}
+.btn{padding:18px 34px;font-size:14px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;border:2px solid #212121;text-decoration:none}
+.dark{background:#212121;color:#fff}
+.light{color:#212121}
+.note{margin-top:28px;font-size:13px;color:#857e72}
+.visual{background:#dfe5d6;position:relative;overflow:hidden}
+.chat{position:absolute;left:90px;top:110px;width:500px;background:#fff;border-radius:22px;box-shadow:0 30px 60px rgba(60,70,50,.18);padding:28px}
+.head{display:flex;align-items:center;gap:12px;font-weight:600;font-size:15px;padding-bottom:18px;border-bottom:1px solid #eee}
+.av{width:34px;height:34px;border-radius:50%;background:#4e6b4a;display:flex;align-items:center;justify-content:center}
+.msg{margin-top:18px;font-size:15px;line-height:1.5;padding:14px 18px;border-radius:16px;max-width:85%}
+.u{background:#f0ece4;margin-left:auto;border-bottom-right-radius:4px}
+.a{background:#eef2ea;border-bottom-left-radius:4px}
+.card{display:flex;gap:14px;align-items:center;margin-top:14px;border:1px solid #e6e1d8;border-radius:14px;padding:12px}
+.card .img{width:72px;height:56px;background:#f5f1ea;border-radius:10px;display:flex;align-items:center;justify-content:center}
+.card b{font-size:14px;display:block}
+.card span{font-size:13px;color:#6b6457}
+.input{margin-top:20px;border:1px solid #ddd;border-radius:30px;padding:13px 18px;font-size:14px;color:#9a9388;display:flex;justify-content:space-between}
+.tag{position:absolute;right:56px;bottom:60px;background:#f5f1ea;border-radius:40px;padding:12px 20px;font-size:13px;font-weight:500}
+</style>
+</head>
+<body>
+<div class="promo">Free shipping on orders over $75 · Easy 30-day returns</div>
+<nav>
+<div class="links"><span>Men</span><span>Women</span><span>New Arrivals</span></div>
+<div class="logo">allbirds</div>
+<div class="links"><span>Sustainability</span><span>Stores</span><span>Cart</span></div>
+</nav>
+<section class="hero">
+<div class="copy">
+<div class="eyebrow"><span class="dot"></span>New · Allbirds Assistant</div>
+<h1>Ask anything.<br>Tread <em>lightly.</em></h1>
+<p class="sub">Meet Allbirds Assistant — a friendly guide built right in. It finds your fit, tracks your order, sorts out returns and even tells you the carbon footprint of what you're wearing. Comfortably simple.</p>
+<div class="ctas">
+<a class="btn dark" href="#">Try the Assistant</a>
+<a class="btn light" href="#">Learn More</a>
+</div>
+<div class="note">Available now on web and the Allbirds app.</div>
+</div>
+<div class="visual">
+<svg style="position:absolute;right:-80px;top:-60px" width="420" height="420"><circle cx="210" cy="210" r="200" fill="#cfd8c3"/></svg>
+<div class="chat">
+<div class="head"><div class="av"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M4 14c3-7 10-9 16-8-2 6-7 11-14 10z" fill="#f5f1ea"/></svg></div>Allbirds Assistant</div>
+<div class="msg u">I wear a 10 in Tree Runners. Will the Wool Dashers fit the same?</div>
+<div class="msg a">Great question! Dashers run true to size, so a 10 is your fit. Want me to add them to your bag?</div>
+<div class="card"><div class="img"><svg width="56" height="30" viewBox="0 0 56 30"><path d="M3 22c0-6 4-10 10-11 8-1 14-8 20-8 4 0 6 5 10 8 5 3 10 5 10 9v4H3z" fill="#8a9a7b"/><rect x="3" y="24" width="50" height="4" rx="2" fill="#fff" stroke="#ccc"/></svg></div><div><b>Wool Dasher Mizzle · Size 10</b><span>$135 · 4.5 kg CO₂e</span></div></div>
+<div class="input">Ask about sizing, orders, materials…<span>↑</span></div>
+</div>
+<div class="tag">🌿 Made with natural curiosity</div>
+</div>
+</section>
+</body>
+</html>

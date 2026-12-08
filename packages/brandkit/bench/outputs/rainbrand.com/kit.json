@@ -5,7 +5,7 @@
   "name": "Rainbrand",
   "url": "https://www.rainbrand.com/",
   "description": "Brand infrastructure for teams and their agents. We connect to the brand sources you already have, so there's nothing to migrate.",
-  "extractedAt": "2026-12-08T16:32:10.757Z",
+  "extractedAt": "2026-12-08T17:24:18.184Z",
   "contentHash": "a7285271b377207d4f12cc520c26e520",
   "pages": [
     {
@@ -29,15 +29,21 @@
         "hex": "#0a0a0a",
         "role": "primary",
         "name": "--color-primary",
-        "score": 192.39,
+        "score": 206.99,
         "usage": [
           "body text",
+          "button background",
           "heading text",
-          "link text",
           "section background"
         ],
         "confidence": 0.88,
         "evidence": [
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "div.relative.h-\\(--rb-nav-h\\) > div.mx-auto.flex > div.flex.shrink-0 > a.inline-flex.shrink-0",
+            "detail": "background-color of button \"Sign in\""
+          },
           {
             "source": "https://www.rainbrand.com/",
             "method": "screenshot",
@@ -54,12 +60,6 @@
             "method": "computed-style",
             "selector": "form#apply > div.flex.flex-col > h2.text-\\[28px\\].leading-8",
             "detail": "color of h2"
-          },
-          {
-            "source": "https://www.rainbrand.com/",
-            "method": "computed-style",
-            "selector": "div.intercom-lightweight-app > div.intercom-launcher",
-            "detail": "color of button \"\""
           }
         ]
       },
@@ -67,12 +67,12 @@
         "hex": "#ffffff",
         "role": "background",
         "name": "--color-white",
-        "score": 101.37,
+        "score": 96.57,
         "usage": [
           "section background",
           "card background",
           "heading text",
-          "button text"
+          "screenshot"
         ],
         "confidence": 0.93,
         "evidence": [
@@ -105,12 +105,12 @@
         "hex": "#d9d9d9",
         "role": "surface",
         "name": "--color-rb-grey",
-        "score": 46.78,
+        "score": 56.78,
         "usage": [
           "section background",
           "card background",
-          "screenshot",
-          "link text"
+          "button background",
+          "screenshot"
         ],
         "confidence": 0.83,
         "evidence": [
@@ -122,6 +122,12 @@
           },
           {
             "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "div.relative.isolate > div.relative.h-full > div.flex.min-h-\\[520px\\] > a.inline-flex.shrink-0",
+            "detail": "background-color of button \"Apply\""
+          },
+          {
+            "source": "https://www.rainbrand.com/",
             "method": "screenshot",
             "detail": "23.9% of first viewport"
           },
@@ -130,12 +136,6 @@
             "method": "computed-style",
             "selector": "div.px-\\[14px\\].pt-12 > div.grid.gap-12 > div.relative.z-10 > a.inline-flex.items-center",
             "detail": "color of link \"BACKED BY Y COMBINATOR (OPENS IN A NEW T\""
-          },
-          {
-            "source": "https://www.rainbrand.com/",
-            "method": "computed-style",
-            "selector": "div.relative.isolate > div.flex.flex-col > div.flex.flex-col > div.w-full.max-w-\\[560px\\]",
-            "detail": "card background"
           }
         ]
       },
@@ -167,6 +167,28 @@
             "method": "computed-style",
             "selector": "details#home-brand-infrastructure > div.cursor-pointer.overflow-hidden > p.max-w-\\[684px\\].pr-3\\.5",
             "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#0e0e0e",
+        "role": "other",
+        "score": 16.29,
+        "usage": [
+          "button background"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "div.intercom-lightweight-app > div.intercom-launcher",
+            "detail": "background-color of button \"\""
+          },
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "screenshot",
+            "detail": "0.7% of first viewport"
           }
         ]
       },
@@ -277,30 +299,6 @@
         ]
       },
       {
-        "hex": "#6c6c6c",
-        "role": "other",
-        "score": 4.63,
-        "usage": [
-          "link text",
-          "body text"
-        ],
-        "confidence": 0.47,
-        "evidence": [
-          {
-            "source": "https://www.rainbrand.com/",
-            "method": "computed-style",
-            "selector": "div.relative.rounded-rb-window > div.mt-10.flex > div.flex.gap-6 > a.hover\\:text-rb-black",
-            "detail": "color of link \"TERMS\""
-          },
-          {
-            "source": "https://www.rainbrand.com/",
-            "method": "computed-style",
-            "selector": "div.mx-auto.max-w-\\[1360px\\] > div.relative.rounded-rb-window > div.mt-10.flex > span",
-            "detail": "text color"
-          }
-        ]
-      },
-      {
         "hex": "#000000",
         "role": "other",
         "name": "--primary-dark",
@@ -364,6 +362,30 @@
             "method": "computed-style",
             "selector": "div.relative.mx-auto > div.mx-auto.flex > ul.text-\\[28px\\].leading-\\[34px\\] > li",
             "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#6c6c6c",
+        "role": "other",
+        "score": 1.63,
+        "usage": [
+          "link text",
+          "body text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "div.mx-auto.max-w-\\[1360px\\] > div.relative.rounded-rb-window > div.mt-10.flex > span",
+            "detail": "text color"
+          },
+          {
+            "source": "https://www.rainbrand.com/",
+            "method": "computed-style",
+            "selector": "div.relative.rounded-rb-window > div.mt-10.flex > div.flex.gap-6 > a.hover\\:text-rb-black",
+            "detail": "color of link \"TERMS\""
           }
         ]
       },
@@ -923,7 +945,7 @@
           "kind": "self-hosted",
           "url": "https://www.rainbrand.com/_next/static/immutable/media/host_grotesk_latin_wght_normal-s.p.330og4cehcy0k.woff2"
         },
-        "confidence": 0.9,
+        "confidence": 0.86,
         "evidence": [
           {
             "source": "https://www.rainbrand.com/",
@@ -960,7 +982,7 @@
           "kind": "self-hosted",
           "url": "https://www.rainbrand.com/_next/static/immutable/media/host_grotesk_latin_wght_normal-s.p.330og4cehcy0k.woff2"
         },
-        "confidence": 0.88,
+        "confidence": 0.95,
         "evidence": [
           {
             "source": "https://www.rainbrand.com/",
@@ -1143,66 +1165,66 @@
   },
   "voice": {
     "source": "llm",
-    "summary": "Rainbrand speaks in short, plain, confident sentences that name the brand bottleneck bluntly and promise infrastructure that keeps every team and agent on-brand without waiting on design.",
+    "summary": "Rainbrand sounds like a calm, plainspoken founder explaining brand infrastructure in short, concrete sentences that name the bottleneck, then remove it.",
     "traits": [
       {
-        "trait": "Plainspoken and blunt",
-        "description": "Answers start with \"No.\" or \"You can, and some teams have.\" and state the problem without softening: \"But brand is the bottleneck.\""
+        "trait": "Plainspoken and direct",
+        "description": "Answers start with \"No.\" or \"You can, and some teams have.\" and then give the reason without hedging."
       },
       {
-        "trait": "Calmly confident",
-        "description": "Makes claims as flat facts with no hype words, like \"Rainbrand is software.\" and \"We'll build yours.\""
+        "trait": "Problem-first",
+        "description": "Copy names the real friction (\"brand is the bottleneck\", \"Work queues behind a small design team\") before offering the fix."
       },
       {
-        "trait": "Empathetic to messy reality",
-        "description": "Admits the reader's situation is normal: \"No, that's most teams.\" and \"They never do.\""
+        "trait": "Quietly confident",
+        "description": "Claims stay modest and factual (\"Rainbrand is software.\", \"We'll build yours.\") and lean on investors and customers for the hype."
       },
       {
-        "trait": "Concrete and tool-literate",
-        "description": "Names real tools and artifacts (Figma, Notion, DAM, decks, landing pages, design.md) instead of abstractions."
+        "trait": "Team-and-agent fluent",
+        "description": "It always treats people and AI agents as equal users (\"teams and their agents\") and grounds that pairing in tools they know, like Figma, Notion and the DAM."
       },
       {
-        "trait": "Teams-and-agents framing",
-        "description": "Always treats people and AI agents as co-workers drawing on the same current brand."
+        "trait": "Empathetic realism",
+        "description": "It admits how messy things really are (\"No, that's most teams.\", \"They never do.\") rather than pretending it's tidy."
       }
     ],
     "do": [
-      "Open FAQ-style answers with a one-word verdict, then explain in one or two short sentences",
-      "Name the specific tools and outputs: Figma, Notion, your DAM, decks, landing pages",
-      "Use \"so\" clauses to tie the mechanism to the payoff",
-      "Pair teams with agents when describing who benefits",
-      "Use contrast pairs like \"hours, not days\" or \"isn't building it, it's keeping it up to date\"",
-      "Write sentence-case headlines that end with a period"
+      "Open FAQ answers with a one-word verdict, then explain in one or two short sentences",
+      "Name specific tools (Figma, Notion, your DAM, your codebase) instead of abstract 'platforms'",
+      "Pair 'teams' with 'agents' when describing who uses the brand",
+      "Use contrast pairs like 'in hours, not days' and 'without the retainer'",
+      "Write headings as short past-participle fragments: 'Your whole brand, connected.'",
+      "State outcomes as plain facts: 'Designers get their time back.'"
     ],
     "dont": [
-      "Don't use hype adjectives or superlatives",
-      "Don't promise vague \"solutions\" or \"growth\"",
-      "Don't write long compound sentences stacked with clauses",
-      "Don't sound salesy or urgent, since the brand applies rather than pushes",
-      "Don't blame the reader's messy files or gaps"
+      "Don't use exclamation marks or hype adjectives about Rainbrand itself",
+      "Don't promise vague growth or success; describe the concrete change",
+      "Don't pretend the reader's files or guidelines are in good shape",
+      "Don't call Rainbrand a platform, agency or service; it is software or infrastructure",
+      "Don't write long compound sentences stacked with jargon"
     ],
     "vocabulary": {
       "prefer": [
-        "brand infrastructure",
         "on-brand",
-        "always current",
-        "stays in sync",
-        "teams and their agents",
-        "tools they already use",
-        "nobody waits on design",
-        "make more",
+        "brand infrastructure",
+        "stays current",
+        "the tools they already use",
         "bottleneck",
-        "keeps it current"
+        "teams and their agents",
+        "make more",
+        "nobody waits on design",
+        "connected",
+        "keeps it up to date"
       ],
       "avoid": [
         "solutions",
-        "leverage",
-        "seamless",
         "revolutionary",
-        "cutting-edge",
+        "seamless",
         "empower",
+        "leverage",
         "synergy",
-        "best-in-class"
+        "cutting-edge",
+        "unlock"
       ]
     },
     "sentenceStyle": {
@@ -1210,7 +1232,7 @@
       "person": "second",
       "readingGrade": 5.7,
       "headlineCase": "sentence",
-      "notes": "Short declaratives of 5 to 15 words, often in two-beat fragments like \"Your whole brand, connected.\" Headlines end with periods, contrasts use commas, and colons introduce lists."
+      "notes": "Sentences are short and declarative, often two clauses joined by a comma and 'so' ('…so everyone knows what your designers know'). Headings and fragments end with periods, use sentence case or small-caps labels, and use the Oxford-free comma lists."
     },
     "examples": [
       {
@@ -1222,19 +1244,19 @@
         "source": "https://www.rainbrand.com/"
       },
       {
-        "quote": "Marketing ships in hours, not days.",
+        "quote": "No, that’s most teams. Rainbrand works out which version is the latest, flags conflicts, and you decide what counts.",
         "source": "https://www.rainbrand.com/"
       }
     ],
     "rewrite": {
       "generic": "We offer a wide range of solutions to help your business grow and succeed.",
-      "onBrand": "Your brand stays current in every tool, so your whole team makes more, all on-brand."
+      "onBrand": "Rainbrand keeps your brand current in every tool, so your whole team makes more, on-brand."
     },
     "confidence": 0.6050000000000001
   },
   "visual": {
-    "source": "heuristic",
-    "imagery": null,
+    "source": "vision",
+    "imagery": "Abstract blurred light-trail gradients in red, pink and violet-blue glowing across a near-black, fine-grain noise background, like long-exposure neon smears.",
     "density": "balanced",
     "cornerRadius": {
       "px": 20,
@@ -1242,9 +1264,21 @@
     },
     "shadows": "none",
     "gradients": false,
-    "iconography": null,
-    "motifs": [],
-    "confidence": 0.5,
+    "iconography": "Minimal line arrows (↗, →) only",
+    "motifs": [
+      "blurred red-to-violet light streaks",
+      "ticket-style card with notched inverted corners",
+      "monospace uppercase micro-labels",
+      "grainy black panel on light gray page"
+    ],
+    "layout": [
+      "Light gray page with wordmark top-left and black pill 'Sign in' button top-right; hero sits in a large black notched-corner card inset from page edges",
+      "Split hero: left column has small monospace uppercase badge, large white sans headline (sentence case, regular weight, tight leading) and light gray subcopy",
+      "Right column: white rounded card with form (monospace uppercase field labels, thin-outlined rounded inputs) and black pill CTA with arrow plus underlined text link",
+      "Customer logo row in white at bottom-left under a monospace uppercase label, over the gradient glow",
+      "Sections separated by the card's ticket-notch edge and a thin centered connector line below"
+    ],
+    "confidence": 0.75,
     "evidence": [
       {
         "source": "https://www.rainbrand.com/",
@@ -1257,28 +1291,28 @@
         "method": "computed-style",
         "selector": "div.intercom-lightweight-app > div.intercom-launcher",
         "detail": "box-shadow: rgba(0, 0, 0, 0.06) 0px 1px 6px 0px, rgba(0, 0, 0, 0.16) 0px 2px 32px 0px"
+      },
+      {
+        "source": "https://www.rainbrand.com/",
+        "method": "vision",
+        "detail": "homepage first viewport, 1440x900"
       }
     ]
   },
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 10608,
+    "durationMs": 11516,
     "partial": false,
-    "skipped": [
-      {
-        "section": "visual",
-        "reason": "no screenshot (fetcher does not render pages)"
-      }
-    ],
+    "skipped": [],
     "warnings": [
       "voice: dropped 2 example quote(s) the model returned that do not appear verbatim on the site"
     ],
     "cost": {
-      "usd": 0.0326,
-      "inputTokens": 3007,
-      "outputTokens": 1030,
-      "modelCalls": 1,
+      "usd": 0.0506,
+      "inputTokens": 5425,
+      "outputTokens": 1445,
+      "modelCalls": 2,
       "cached": false
     },
     "model": "claude-opus-5-5"

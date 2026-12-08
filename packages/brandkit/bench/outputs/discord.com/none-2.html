@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Discord Assistant — Discord</title>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@800;900&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;font-family:"Noto Sans",sans-serif;color:#fff;background:#23272A}
+.hero{position:relative;height:900px;background:radial-gradient(ellipse at 75% 40%,#5865F2 0%,#404EED 30%,#2B2D8F 65%,#1b1c4f 100%);overflow:hidden}
+.stars span{position:absolute;width:4px;height:4px;border-radius:50%;background:#fff;opacity:.6}
+nav{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;padding:24px 80px}
+.logo{display:flex;align-items:center;gap:10px;font-family:Rubik;font-weight:900;font-size:24px;letter-spacing:.5px}
+.links{display:flex;gap:36px;font-weight:700;font-size:16px}
+.links a{color:#fff;text-decoration:none}
+.links a.new{position:relative}
+.links a.new:after{content:"NEW";position:absolute;top:-12px;right:-30px;font-size:9px;background:#EB459E;padding:2px 5px;border-radius:8px}
+.login{background:#fff;color:#23272A;padding:9px 18px;border-radius:40px;font-weight:600;font-size:14px;text-decoration:none}
+.content{position:relative;z-index:2;display:flex;padding:70px 80px 0;gap:60px}
+.left{width:640px}
+.pill{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:7px 14px 7px 8px;border-radius:40px;font-size:14px;font-weight:600;margin-bottom:28px}
+.pill b{background:#57F287;color:#0b3d1f;font-size:11px;padding:3px 8px;border-radius:20px}
+h1{font-family:Rubik;font-weight:900;font-size:76px;line-height:.98;text-transform:uppercase;letter-spacing:-1px;margin-bottom:28px}
+h1 em{font-style:normal;color:#FEE75C}
+p.sub{font-size:20px;line-height:1.6;max-width:540px;margin-bottom:40px;color:#eef0ff}
+.ctas{display:flex;gap:18px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:18px 32px;border-radius:40px;font-size:19px;font-weight:600;text-decoration:none;transition:.2s}
+.btn.w{background:#fff;color:#23272A;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.btn.d{background:#23272A;color:#fff}
+.right{position:relative;flex:1}
+.win{position:absolute;top:10px;left:20px;width:600px;background:#313338;border-radius:16px;box-shadow:0 30px 60px rgba(0,0,0,.45);overflow:hidden}
+.bar{background:#2B2D31;padding:14px 18px;font-weight:700;font-size:15px;color:#dbdee1;border-bottom:1px solid #1e1f22}
+.bar span{color:#80848E}
+.msgs{padding:20px 18px 10px}
+.m{display:flex;gap:14px;margin-bottom:20px}
+.av{width:42px;height:42px;border-radius:50%;flex:none}
+.n{font-weight:600;font-size:15px;margin-bottom:3px}
+.n small{font-weight:400;font-size:11px;color:#949BA4;margin-left:6px}
+.tag{background:#5865F2;font-size:10px;padding:1px 5px;border-radius:3px;margin-left:6px;vertical-align:2px}
+.t{font-size:14.5px;line-height:1.45;color:#dbdee1}
+.at{background:rgba(88,101,242,.3);color:#c9cdfb;padding:0 3px;border-radius:3px}
+.card{margin-top:8px;background:#2B2D31;border-left:4px solid #5865F2;border-radius:4px;padding:12px 14px;font-size:13.5px;color:#dbdee1}
+.card div{margin:4px 0}
+.chk{color:#57F287;font-weight:700}
+.input{margin:0 18px 18px;background:#383A40;border-radius:8px;padding:13px 16px;color:#80848E;font-size:14px}
+.blob{position:absolute;right:-10px;bottom:-40px}
+.float{position:absolute;background:#fff;color:#23272A;font-weight:700;font-size:14px;padding:10px 16px;border-radius:30px;box-shadow:0 10px 25px rgba(0,0,0,.3)}
+.hills{position:absolute;bottom:-1px;left:0;width:100%;z-index:1}
+</style>
+</head>
+<body>
+<section class="hero">
+<div class="stars">
+<span style="top:120px;left:300px"></span><span style="top:200px;left:900px"></span><span style="top:90px;left:1200px"></span><span style="top:600px;left:150px"></span><span style="top:520px;left:760px;width:6px;height:6px"></span><span style="top:330px;left:60px"></span><span style="top:160px;left:700px;width:3px;height:3px"></span>
+</div>
+<nav>
+<div class="logo">
+<svg width="34" height="26" viewBox="0 0 34 26"><rect x="1" y="3" width="32" height="20" rx="10" fill="#fff"/><circle cx="12" cy="13" r="3" fill="#404EED"/><circle cx="22" cy="13" r="3" fill="#404EED"/></svg>
+Discord</div>
+<div class="links"><a href="#">Download</a><a href="#">Nitro</a><a class="new" href="#">Assistant</a><a href="#">Discover</a><a href="#">Safety</a><a href="#">Support</a><a href="#">Blog</a></div>
+<a class="login" href="#">Open Discord</a>
+</nav>
+<div class="content">
+<div class="left">
+<div class="pill"><b>NEW</b> Meet Discord Assistant — now in beta</div>
+<h1>Ask anything.<br>Get it done.<br><em>Without leaving the server.</em></h1>
+<p class="sub">Discord Assistant lives right where your friends do. Catch up on 400 unread messages, plan game night, settle the trivia debate, or draft the event post — just @ it in any chat.</p>
+<div class="ctas">
+<a class="btn w" href="#">
+<svg width="20" height="20" viewBox="0 0 24 24"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z" fill="#5865F2"/></svg>
+Try Discord Assistant</a>
+<a class="btn d" href="#">Open Discord in your browser</a>
+</div>
+</div>
+<div class="right">
+<div class="win">
+<div class="bar"><span>#</span> squad-chat <span style="font-weight:400;margin-left:8px">· Friday Night Crew</span></div>
+<div class="msgs">
+<div class="m"><div class="av" style="background:#EB459E"></div><div><div class="n">mossy_toast <small>Today at 6:42 PM</small></div><div class="t"><span class="at">@Assistant</span> what did I miss?? also can we play tonight</div></div></div>
+<div class="m"><div class="av" style="background:#5865F2;display:grid;place-items:center"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z" fill="#fff"/></svg></div><div><div class="n" style="color:#a5adff">Assistant<span class="tag">✦ AI</span><small>Today at 6:42 PM</small></div><div class="t">Quick recap of 412 messages: Jules got the new map, Dev's pizza oven caught fire (everyone's fine 🔥), and the crew voted for co-op night.</div>
+<div class="card"><div><span class="chk">✓</span> Event created: <b>Co-op Night · 9:00 PM</b></div><div><span class="chk">✓</span> 5 friends said they're in</div><div><span class="chk">✓</span> Voice channel <b>🔊 Lounge</b> reserved</div></div></div></div>
+</div>
+<div class="input">Message #squad-chat — try “@Assistant summarize”</div>
+</div>
+<div class="float" style="top:-10px;right:30px">⚡ 412 msgs → 3 lines</div>
+<div class="float" style="top:470px;left:-30px;background:#57F287">🎮 Game night: sorted</div>
+<svg class="blob" width="170" height="170" viewBox="0 0 170 170">
+<ellipse cx="85" cy="100" rx="62" ry="58" fill="#FEE75C"/>
+<circle cx="65" cy="92" r="9" fill="#23272A"/><circle cx="105" cy="92" r="9" fill="#23272A"/>
+<circle cx="68" cy="89" r="3" fill="#fff"/><circle cx="108" cy="89" r="3" fill="#fff"/>
+<path d="M70 116 q15 14 30 0" stroke="#23272A" stroke-width="5" fill="none" stroke-linecap="round"/>
+<line x1="85" y1="42" x2="85" y2="20" stroke="#FEE75C" stroke-width="5"/><path d="M85 4l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#fff"/>
+</svg>
+</div>
+</div>
+<svg class="hills" height="150" viewBox="0 0 1440 150" preserveAspectRatio="none"><path d="M0 90 Q180 40 360 85 T720 80 T1080 70 T1440 60 V150 H0Z" fill="#3a44c9" opacity=".7"/><path d="M0 120 Q240 80 480 115 T960 110 T1440 100 V150 H0Z" fill="#23272A"/></svg>
+</section>
+</body>
+</html>

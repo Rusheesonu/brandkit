@@ -1,10 +1,10 @@
 [
   {
     "winner": "A",
-    "reason": "A matches Spotify's clipped, fragment-heavy UI rhythm (short imperative bursts, song · artist listings) more closely, while B adds conversational flourishes like 'half remember' and 'Want me to add a few podcasts too?' that drift from the terse real lines."
+    "reason": "A's terse, clipped fragments ('Done. 11 songs, 41 min.', 'Free and Premium.') match Spotify's short, plain utility lines more closely than B's chattier, longer 'we'll'-heavy phrasing."
   },
   {
     "winner": "A",
-    "reason": "A keeps Spotify's plain, friendly, conversational UI voice with natural sentences, while B chops the copy into clipped fragments that feel more ad-like than Spotify's own lines."
+    "reason": "A's casual, friendly phrasing ('It's easy, we'll help you', 'Just say the vibe') matches Spotify's warm, conversational UI voice, while B's clipped fragments ('It gets it done.', 'Right where you listen.') feel terser and more ad-like than the real lines."
   }
 ]

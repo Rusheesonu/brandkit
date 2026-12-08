@@ -1,10 +1,10 @@
 [
   {
     "winner": "A",
-    "reason": "A echoes the brand's terse phrasing like 'real jobs', 'live web', Alexandria, and open source, while B leans on more generic marketing wording such as 'LLM-ready data from a single prompt'."
+    "reason": "A echoes the brand's own vocabulary and its terse, punchy rhythm, with lines like 'live web', 'Alexandria', 'open source' and 'Your assistant does the work', while B leans on more generic phrasing like 'LLM-ready answers' and 'plain English'."
   },
   {
     "winner": "B",
-    "reason": "B echoes the brand's own phrasing ('real jobs', 'live web', Alexandria, open source) and its terse, confident rhythm, while A leans on generic 'LLM-ready data' phrasing."
+    "reason": "B echoes the brand's own vocabulary (live web, Alexandria, open source) and its short, declarative fragments, while A leans more on generic \"LLM-ready\" marketing phrasing."
   }
 ]

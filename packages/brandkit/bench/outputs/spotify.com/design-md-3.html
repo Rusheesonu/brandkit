@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Spotify – Meet Spotify Assistant</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#000;color:#fff;font-family:"Circular","Spotify Mix","Helvetica Neue",Arial,sans-serif;width:1440px;height:900px;overflow:hidden}
+.top{height:64px;display:flex;align-items:center;padding:0 16px 0 24px;gap:16px}
+.round{width:48px;height:48px;border-radius:999px;background:#1F1F1F;display:flex;align-items:center;justify-content:center}
+.search{width:474px;height:48px;border-radius:999px;background:#1F1F1F;display:flex;align-items:center;gap:12px;padding:0 16px;color:#B3B3B3;font-size:16px}
+.nav{margin-left:auto;display:flex;align-items:center;gap:24px;font-size:14px;font-weight:700;color:#B3B3B3}
+.btn{border:none;border-radius:999px;font-weight:700;font-size:16px;padding:14px 32px;font-family:inherit}
+.white{background:#fff;color:#000}
+.shell{display:flex;gap:8px;padding:0 8px;height:calc(900px - 64px - 8px)}
+.side{width:320px;background:#121212;border-radius:8px;padding:16px}
+.side h3{font-size:16px;padding:8px}
+.card{background:#1F1F1F;border-radius:8px;padding:20px;margin-top:16px}
+.card b{display:block;font-size:16px}.card p{font-size:14px;color:#fff;margin:8px 0 20px}
+.sm{padding:8px 16px;font-size:14px}
+.main{flex:1;background:#121212;border-radius:8px;overflow:hidden;position:relative}
+.hero{height:520px;padding:56px 48px;display:flex;gap:48px;background:linear-gradient(180deg,#1d3b2a 0%,#121212 100%)}
+.copy{flex:1;padding-top:24px}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:#1ED760;margin-bottom:20px}
+h1{font-size:64px;line-height:1.05;letter-spacing:-2px;font-weight:800}
+.sub{font-size:18px;color:#B3B3B3;line-height:1.5;margin:24px 0 32px;max-width:500px}
+.ctas{display:flex;gap:12px;align-items:center}
+.ghost{background:transparent;color:#fff;border:1px solid #7c7c7c}
+.note{font-size:12px;color:#B3B3B3;margin-top:20px}
+.chat{width:400px;background:#1F1F1F;border-radius:8px;padding:20px;box-shadow:0 16px 40px rgba(0,0,0,.5);align-self:flex-start}
+.q{background:#2A2A2A;border-radius:16px 16px 4px 16px;padding:12px 16px;font-size:14px;margin-left:56px}
+.a{font-size:14px;color:#fff;margin:16px 0 12px;line-height:1.5}
+.row{display:flex;align-items:center;gap:12px;padding:8px;border-radius:4px}
+.row:hover{background:#2A2A2A}
+.art{width:44px;height:44px;border-radius:4px}
+.row b{font-size:14px;font-weight:500;display:block}.row span{font-size:12px;color:#B3B3B3}
+.play{margin-left:auto;width:32px;height:32px;border-radius:999px;background:#1ED760;display:flex;align-items:center;justify-content:center}
+.ask{margin-top:14px;height:40px;border-radius:999px;background:#121212;display:flex;align-items:center;padding:0 16px;font-size:13px;color:#B3B3B3}
+.sec{padding:0 48px}
+.sec h2{font-size:24px;letter-spacing:-.5px;display:flex;justify-content:space-between}
+.sec h2 a{font-size:14px;color:#B3B3B3;font-weight:700}
+.cards{display:flex;gap:24px;margin-top:16px}
+.c{width:170px;flex:none}.c div{width:170px;height:170px;border-radius:6px;box-shadow:0 8px 20px rgba(0,0,0,.4)}
+.c b{display:block;font-size:16px;font-weight:500;margin-top:8px}.c span{font-size:14px;color:#B3B3B3}
+</style></head><body>
+<div class="top">
+<svg width="32" height="32" viewBox="0 0 32 32"><circle cx="16" cy="16" r="16" fill="#fff"/><path d="M8 12.5c5.5-1.6 11.5-1 16 1.6M9 17c4.5-1.2 9.5-.7 13.2 1.4M10 21.2c3.6-.9 7.4-.5 10.3 1.1" stroke="#000" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>
+<div class="round" style="margin-left:16px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M3 11l9-7 9 7v9h-6v-6H9v6H3z"/></svg></div>
+<div class="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B3B3B3" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>What do you want to play?</div>
+<div class="nav"><span>Premium</span><span>Support</span><span>Download</span><span style="color:#fff">Sign up</span><button class="btn white">Log in</button></div>
+</div>
+<div class="shell">
+<aside class="side"><h3>Your Library</h3>
+<div class="card"><b>Create your first playlist</b><p>It's easy, we'll help you</p><button class="btn white sm">Create playlist</button></div>
+<div class="card"><b>Not sure what to play?</b><p>Ask Spotify Assistant. It'll pick something for you.</p><button class="btn white sm">Try it</button></div></aside>
+<main class="main">
+<section class="hero"><div class="copy">
+<div class="tag"><svg width="16" height="16" viewBox="0 0 24 24" fill="#1ED760"><path d="M12 2l2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2z"/></svg>New in Spotify</div>
+<h1>Just ask.<br>Spotify Assistant<br>has you covered.</h1>
+<p class="sub">Get answers about the music you love, build playlists in seconds and sort your library — all without leaving Spotify.</p>
+<div class="ctas"><button class="btn white">Try Spotify Assistant</button><button class="btn ghost">See how it works</button></div>
+<p class="note">Free with your Spotify account. You can turn it off anytime.</p></div>
+<div class="chat">
+<div class="q">Make me a playlist for a slow Sunday morning, nothing too loud</div>
+<p class="a">Here's a start — soft acoustic and mellow soul. Want me to save it to your library?</p>
+<div class="row"><div class="art" style="background:linear-gradient(135deg,#f6b26b,#c0504d)"></div><div><b>Morning Light</b><span>Acoustic · 24 songs</span></div><div class="play"><svg width="12" height="12" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#000"/></svg></div></div>
+<div class="row"><div class="art" style="background:linear-gradient(135deg,#6fa8dc,#274e9c)"></div><div><b>Quiet Coffee</b><span>Soul · 18 songs</span></div></div>
+<div class="row"><div class="art" style="background:linear-gradient(135deg,#93c47d,#2f6b3a)"></div><div><b>Slow Start</b><span>Indie folk · 30 songs</span></div></div>
+<div class="ask">Ask anything…</div></div></section>
+<section class="sec"><h2>Try asking <a>Show all</a></h2>
+<div class="cards">
+<div class="c"><div style="background:linear-gradient(135deg,#AF2896,#509BF5)"></div><b>Songs like this one</b><span>Find your next favorite</span></div>
+<div class="c"><div style="background:linear-gradient(135deg,#e8115b,#f59b23)"></div><b>Clean up my library</b><span>Sort and tidy playlists</span></div>
+<div class="c"><div style="background:linear-gradient(135deg,#1ED760,#0d5b2b)"></div><b>Who sampled this?</b><span>Stories behind tracks</span></div>
+<div class="c"><div style="background:linear-gradient(135deg,#8d67ab,#27856a)"></div><b>Plan a road trip mix</b><span>Built for 3 hours</span></div>
+<div class="c"><div style="background:linear-gradient(135deg,#477d95,#1e3264)"></div><b>Podcasts for my commute</b><span>Under 30 minutes</span></div>
+<div class="c"><div style="background:linear-gradient(135deg,#ba5d07,#e1118c)"></div><b>New releases for me</b><span>Updated every Friday</span></div>
+</div></section>
+</main></div>
+</body></html>

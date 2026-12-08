@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Tailwind CSS Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#fff;color:#030712;font-family:"inter","Inter",system-ui;}
+.mono{font-family:"plexMono","IBM Plex Mono",ui-monospace,monospace}
+.hatch{background:repeating-linear-gradient(315deg,rgba(3,7,18,.06) 0 1px,transparent 1px 10px)}
+.wrap{display:grid;grid-template-columns:80px 1fr 80px;height:900px}
+.col{border-left:1px solid rgba(3,7,18,.08);border-right:1px solid rgba(3,7,18,.08)}
+.row{border-bottom:1px solid rgba(3,7,18,.08);padding:0 40px}
+nav{display:flex;align-items:center;justify-content:space-between;height:60px}
+nav a{color:#4a5565;text-decoration:none;font-size:14px;margin-left:28px;font-weight:500}
+.tag{font-size:12px;color:#4a5565;padding:14px 40px}
+h1{font-size:88px;font-weight:600;letter-spacing:-.045em;line-height:1;padding:18px 40px}
+.sub{font-size:18px;line-height:2;color:#030712;max-width:820px;padding:16px 40px}
+code{font-family:"IBM Plex Mono",monospace;color:#0084d1;background:rgba(0,188,255,.1);padding:2px 6px;border-radius:4px;font-size:15px;font-weight:600}
+.cta{display:flex;gap:14px;align-items:center;padding:20px 40px}
+.btn{background:#000;color:#fff;border-radius:999px;padding:12px 22px;font-weight:600;font-size:15px;text-decoration:none}
+.search{width:340px;border:1px solid rgba(3,7,18,.15);border-radius:999px;padding:11px 18px;color:#4a5565;font-size:14px;display:flex;justify-content:space-between}
+.demo{display:grid;grid-template-columns:1fr 1fr}
+.editor{background:#0b1020;border-radius:12px;margin:24px 0 24px 40px;padding:20px;font-size:13px;line-height:1.9;color:#cbd5e1}
+.panel{margin:24px 40px 24px 24px;border-radius:12px;border:1px solid rgba(3,7,18,.08);padding:24px;display:flex;align-items:center;justify-content:center}
+.card{background:#fff;border:1px solid rgba(3,7,18,.1);border-radius:12px;padding:20px;width:400px}
+</style></head><body>
+<div class="wrap">
+<div class="hatch"></div>
+<div class="col">
+ <div class="row"><nav>
+  <svg width="170" height="22" viewBox="0 0 170 22"><path d="M17 3c-4.5 0-7.3 2.2-8.5 6.7 1.7-2.2 3.7-3.1 6-2.5 1.3.3 2.2 1.3 3.2 2.3 1.6 1.7 3.5 3.6 7.6 3.6 4.5 0 7.3-2.2 8.5-6.7-1.7 2.2-3.7 3.1-6 2.5-1.3-.3-2.2-1.3-3.2-2.3C23 5 21.1 3 17 3zM8.5 12.3C4 12.3 1.2 14.5 0 19c1.7-2.2 3.7-3.1 6-2.5 1.3.3 2.2 1.3 3.2 2.3 1.6 1.7 3.5 3.6 7.6 3.6 4.5 0 7.3-2.2 8.5-6.7-1.7 2.2-3.7 3.1-6 2.5-1.3-.3-2.2-1.3-3.2-2.3-1.6-1.7-3.5-3.6-7.6-3.6z" fill="#00bcff"/><text x="44" y="17" font-family="Inter" font-weight="600" font-size="17" fill="#030712">tailwindcss</text></svg>
+  <div><a>Docs</a><a>Blog</a><a>Showcase</a><a>Plus</a><a style="color:#030712">Assistant</a></div>
+ </nav></div>
+ <div class="row tag mono">new — <span style="color:#f6339a">assistant:</span>enabled · ask it anything, it already read the docs</div>
+ <div class="row" style="padding:0"><h1>Ask it anything.<br>It writes the classes.</h1></div>
+ <div class="row sub">Tailwind CSS Assistant lives right in your editor, so you can stop guessing whether it's <code>gap-x-6</code> or <code>space-x-6</code>. It just answers, then refactors the markup — and yes, it knows <code>@container</code> better than you do.</div>
+ <div class="row cta"><a class="btn">Try the Assistant</a><div class="search"><span>⌕ &nbsp;Ask “center this div, please”</span><span class="mono" style="font-size:12px">⌘K</span></div></div>
+ <div class="demo hatch">
+  <div class="editor mono">
+   <div style="color:#64748b">// you: make this card dark-mode friendly</div>
+   <div>&lt;<span style="color:#f472b6">div</span> <span style="color:#7dd3fc">class</span>=<span style="color:#86efac">"rounded-xl bg-white <b style="color:#00bcff">dark:bg-gray-900</b> p-6"</span>&gt;</div>
+   <div>&nbsp;&nbsp;&lt;<span style="color:#f472b6">h3</span> <span style="color:#7dd3fc">class</span>=<span style="color:#86efac">"font-semibold <b style="color:#00bcff">dark:text-white</b>"</span>&gt;</div>
+   <div>&nbsp;&nbsp;&nbsp;&nbsp;Done. Two utilities, no config.</div>
+   <div>&nbsp;&nbsp;&lt;/<span style="color:#f472b6">h3</span>&gt;</div>
+  </div>
+  <div class="panel"><div class="card">
+   <div class="mono" style="font-size:12px;color:#f6339a;margin-bottom:8px">assistant</div>
+   <div style="font-size:15px;font-weight:600">Added 2 <code>dark:</code> variants.</div>
+   <div style="font-size:14px;color:#4a5565;line-height:1.7;margin-top:6px">Your CSS bundle grew by 38 bytes. We'll let it slide.</div>
+  </div></div>
+ </div>
+</div>
+<div class="hatch"></div>
+</div>
+</body></html>

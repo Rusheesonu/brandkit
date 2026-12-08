@@ -5,102 +5,96 @@
 <title>Discord | Meet Discord Assistant</title>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@800;900&family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
+*{margin:0;padding:0;box-sizing:border-box}
 body{width:1440px;height:900px;overflow:hidden;font-family:"gg sans","Noto Sans",Helvetica,Arial,sans-serif;color:#fff;
-background:radial-gradient(ellipse 700px 520px at 1060px 470px,#161CBB 0%,rgba(22,28,187,0) 70%),linear-gradient(180deg,#0B0D3A 0%,#23279F 100%);position:relative}
-nav{height:80px;display:flex;align-items:center;padding:0 40px;position:relative;z-index:5}
-.logo{display:flex;align-items:center;gap:10px;font-family:Unbounded,sans-serif;font-weight:800;font-size:20px;height:24px}
-.links{position:absolute;left:50%;transform:translateX(-50%);display:flex;gap:36px;font-weight:600;font-size:16px}
-.links span{display:flex;align-items:center;gap:6px}
-.login{margin-left:auto;background:#fff;color:#23272A;font-weight:600;font-size:16px;padding:10px 20px;border-radius:999px}
-.hero{position:absolute;left:100px;top:170px;width:620px;z-index:4}
-.tag{display:inline-flex;align-items:center;gap:8px;background:rgba(88,101,242,.25);border:1px solid #5865F2;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:700;letter-spacing:.06em;margin-bottom:28px}
-.tag i{width:8px;height:8px;border-radius:50%;background:#EB459E;box-shadow:0 0 10px #EB459E}
-h1{font-family:"Ginto Nord",Unbounded,sans-serif;font-weight:900;font-size:58px;line-height:.98;text-transform:uppercase;letter-spacing:-.01em}
+background:radial-gradient(ellipse 700px 520px at 1040px 420px,#161CBB 0%,rgba(22,28,187,0) 70%),linear-gradient(180deg,#0B0D3A 0%,#23279F 100%);position:relative}
+nav{height:80px;display:flex;align-items:center;justify-content:space-between;padding:0 40px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:22px;letter-spacing:-.5px}
+.links{display:flex;gap:36px;font-size:16px;font-weight:600}
+.links span svg{margin-left:4px;vertical-align:middle}
+.login{background:#fff;color:#23272A;border-radius:40px;padding:10px 18px;font-weight:600;font-size:14px}
+.copy{position:absolute;left:100px;top:170px;width:620px}
+.tag{display:inline-flex;align-items:center;gap:8px;background:rgba(88,101,242,.25);border:1px solid rgba(165,180,252,.4);color:#A5B4FC;padding:6px 14px;border-radius:40px;font-size:14px;font-weight:700;letter-spacing:.5px;margin-bottom:24px}
+h1{font-family:"Ginto Nord",Unbounded,sans-serif;font-weight:900;font-size:60px;line-height:.98;text-transform:uppercase;letter-spacing:-1px}
 h1 em{font-style:normal;color:#A5B4FC}
 p{font-size:20px;line-height:1.3;max-width:500px;margin-top:28px}
-.btns{display:flex;gap:24px;margin-top:44px}
-.btn{height:64px;padding:0 24px;border-radius:8px;display:flex;align-items:center;gap:12px;font-size:20px}
-.b1{background:#5865F2;box-shadow:0 8px 30px rgba(88,101,242,.5)}
-.b2{background:#fff;color:#23272A}
-.small{font-size:14px;opacity:.7;margin-top:18px}
-.spark{position:absolute;color:#A5B4FC;font-weight:700}
-.device{position:absolute;left:800px;top:190px;width:540px;height:400px;background:#313338;border-radius:18px;border:10px solid #1E1F22;box-shadow:0 40px 90px rgba(0,0,0,.5);transform:rotate(-4deg);overflow:hidden;z-index:2}
-.side{position:absolute;left:0;top:0;bottom:0;width:62px;background:#1E1F22;display:flex;flex-direction:column;align-items:center;gap:10px;padding-top:14px}
-.side b{width:38px;height:38px;border-radius:50%;background:#5865F2;display:block}
-.side b:nth-child(2){background:#EB459E;border-radius:12px}.side b:nth-child(3){background:#3BA55C}.side b:nth-child(4){background:#FAA61A}
-.chat{position:absolute;left:62px;right:0;top:0;bottom:0;padding:16px 20px;font-size:14px}
-.ch{color:#B5BAC1;font-weight:700;padding-bottom:10px;border-bottom:1px solid #26282c;margin-bottom:14px}
-.msg{display:flex;gap:12px;margin-bottom:16px}
-.av{width:36px;height:36px;border-radius:50%;flex:none}
-.nm{font-weight:700;margin-bottom:3px}
-.nm small{background:#5865F2;font-size:10px;padding:1px 5px;border-radius:4px;margin-left:6px;vertical-align:2px}
-.tx{color:#DBDEE1;line-height:1.35}
-.card{background:#2B2D31;border-left:4px solid #5865F2;border-radius:6px;padding:10px 12px;margin-top:6px;color:#DBDEE1}
-.input{position:absolute;left:20px;right:20px;bottom:16px;background:#383A40;border-radius:8px;padding:12px;color:#949BA4}
-.bot{position:absolute;left:1180px;top:500px;z-index:3}
+.ctas{position:absolute;left:0;right:0;top:700px;display:flex;justify-content:center;gap:24px}
+.btn{height:64px;display:flex;align-items:center;gap:10px;padding:0 28px;border-radius:8px;font-size:20px}
+.white{background:#fff;color:#23272A}
+.blurple{background:#5865F2;color:#fff;box-shadow:0 8px 30px rgba(88,101,242,.5)}
+.art{position:absolute;right:70px;top:120px}
+.star{position:absolute;color:#A5B4FC;font-weight:700}
 </style>
 </head>
 <body>
-<span class="spark" style="left:740px;top:130px;font-size:26px">+</span>
-<span class="spark" style="left:1370px;top:150px;font-size:18px">✦</span>
-<span class="spark" style="left:60px;top:640px;font-size:20px">+</span>
-<span class="spark" style="left:770px;top:690px;font-size:16px">✦</span>
-<span class="spark" style="left:1300px;top:780px;font-size:24px">+</span>
-<span class="spark" style="left:560px;top:120px;font-size:12px;opacity:.6">✦</span>
+<span class="star" style="left:60px;top:300px;font-size:22px">+</span>
+<span class="star" style="left:760px;top:140px;font-size:16px">✦</span>
+<span class="star" style="left:690px;top:600px;font-size:26px">+</span>
+<span class="star" style="left:1380px;top:640px;font-size:18px">✦</span>
+<span class="star" style="left:300px;top:820px;font-size:14px">✦</span>
+<span class="star" style="left:1180px;top:90px;font-size:20px">+</span>
 
 <nav>
   <div class="logo">
-    <svg width="30" height="24" viewBox="0 0 30 24"><path d="M5 3c3-1.5 6-2 7-2l1 2h4l1-2c1 0 4 .5 7 2 2.5 4 4 9 4 15-2.5 2.5-6 4-8 4l-2-3c1.5-.4 2.8-1 4-1.8l-1-.7c-5 2.3-11 2.3-16 0l-1 .7c1.2.8 2.5 1.4 4 1.8l-2 3c-2 0-5.5-1.5-8-4 0-6 1.5-11 4-15z" fill="#fff"/><circle cx="10.5" cy="13" r="2.4" fill="#23279F"/><circle cx="19.5" cy="13" r="2.4" fill="#23279F"/></svg>
+    <svg width="32" height="24" viewBox="0 0 32 24"><path fill="#fff" d="M6 3c3-1.6 6-2 7-2l1 2h4l1-2c1 0 4 .4 7 2 3 5 4.5 10 4 16-2.6 2-5.5 3.2-7.5 4l-1.8-2.8c1.2-.4 2.2-1 3.1-1.6l-.8-.6c-4.7 2.2-11.3 2.2-16 0l-.8.6c.9.6 1.9 1.2 3.1 1.6L8.5 23C6.5 22.2 3.6 21 1 19 .5 13 2 8 6 3z"/><circle cx="11" cy="13" r="2.4" fill="#23279F"/><circle cx="21" cy="13" r="2.4" fill="#23279F"/></svg>
     Discord
   </div>
-  <div class="links"><span>Download</span><span>Nitro</span><span>Discover</span><span>Safety ▾</span><span>Quests</span><span>Support</span><span>Blog</span></div>
+  <div class="links">
+    <span>Download</span><span>Nitro</span><span>Discover</span><span>Safety<svg width="12" height="12" viewBox="0 0 12 12"><path d="M3 4.5l3 3 3-3" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg></span><span>Support<svg width="12" height="12" viewBox="0 0 12 12"><path d="M3 4.5l3 3 3-3" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg></span><span>Blog</span><span>Careers</span>
+  </div>
   <div class="login">Log In</div>
 </nav>
 
-<section class="hero">
-  <div class="tag"><i></i>NEW · DISCORD ASSISTANT</div>
-  <h1>Your group chat just got <em>a little too smart</em></h1>
-  <p>Ask it anything, catch up on the 400 messages you missed, or let it plan game night. Discord Assistant lives right in your servers, so you can stop alt-tabbing and get back to hanging out.</p>
-  <div class="btns">
-    <div class="btn b1">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 17l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg>
-      Try Discord Assistant
-    </div>
-    <div class="btn b2">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#23272A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
-      Download for Mac
-    </div>
-  </div>
-  <div class="small">Free to try. It won't judge your 3am questions. Probably.</div>
-</section>
-
-<div class="device">
-  <div class="side"><b></b><b></b><b></b><b></b></div>
-  <div class="chat">
-    <div class="ch"># game-night</div>
-    <div class="msg"><div class="av" style="background:#EB459E"></div><div><div class="nm">mochi_jam</div><div class="tx">ok i was gone for 2 hrs what happened 😭</div></div></div>
-    <div class="msg"><div class="av" style="background:#5865F2"></div><div><div class="nm">Discord Assistant<small>AI</small></div><div class="tx">Quick catch-up:
-      <div class="card">• Game night moved to <b>Friday 8pm</b><br>• Sam's bringing snacks (allegedly)<br>• 3 votes for co-op, 1 for chaos mode</div></div></div></div>
-    <div class="msg"><div class="av" style="background:#3BA55C"></div><div><div class="nm">sam.exe</div><div class="tx">"allegedly" is crazy</div></div></div>
-    <div class="input">Ask Discord Assistant anything…</div>
-  </div>
+<div class="copy">
+  <div class="tag">✦ NEW: DISCORD ASSISTANT</div>
+  <h1>Ask anything. <em>It's already</em> in the chat.</h1>
+  <p>Meet Discord Assistant, the friend in your server who actually knows stuff. Just @ it to get answers, catch up on what you missed, or finally plan Friday's game night.</p>
 </div>
 
-<svg class="bot" width="190" height="210" viewBox="0 0 190 210">
+<svg class="art" width="620" height="540" viewBox="0 0 620 540">
   <defs>
-    <radialGradient id="g" cx="35%" cy="30%"><stop offset="0" stop-color="#A5B4FC"/><stop offset="1" stop-color="#5865F2"/></radialGradient>
-    <radialGradient id="p" cx="35%" cy="30%"><stop offset="0" stop-color="#ff9fd0"/><stop offset="1" stop-color="#EB459E"/></radialGradient>
+    <linearGradient id="bot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A95FF"/><stop offset="1" stop-color="#4752C4"/></linearGradient>
+    <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#313338"/><stop offset="1" stop-color="#2B2D31"/></linearGradient>
+    <filter id="b"><feGaussianBlur stdDeviation="3"/></filter>
   </defs>
-  <ellipse cx="95" cy="200" rx="60" ry="8" fill="#0B0D3A" opacity=".5"/>
-  <line x1="95" y1="30" x2="95" y2="12" stroke="#A5B4FC" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="95" cy="10" r="9" fill="url(#p)"/>
-  <rect x="25" y="30" width="140" height="110" rx="48" fill="url(#g)"/>
-  <rect x="45" y="55" width="100" height="60" rx="28" fill="#0B0D3A"/>
-  <ellipse cx="75" cy="85" rx="9" ry="12" fill="#A5B4FC"/>
-  <path d="M106 86q9-12 18 0" stroke="#A5B4FC" stroke-width="6" fill="none" stroke-linecap="round"/>
-  <rect x="55" y="140" width="80" height="50" rx="22" fill="url(#g)"/>
-  <circle cx="95" cy="163" r="9" fill="url(#p)"/>
+  <!-- device -->
+  <rect x="40" y="40" width="460" height="400" rx="22" fill="#1E1F22"/>
+  <rect x="54" y="54" width="432" height="372" rx="12" fill="url(#scr)"/>
+  <rect x="54" y="54" width="70" height="372" rx="12" fill="#1E1F22"/>
+  <circle cx="89" cy="90" r="20" fill="#5865F2"/><circle cx="89" cy="140" r="20" fill="#EB459E"/><circle cx="89" cy="190" r="20" fill="#3BA55C"/>
+  <text x="144" y="86" fill="#B5BAC1" font-family="Noto Sans" font-size="14" font-weight="700"># game-night</text>
+  <rect x="134" y="100" width="340" height="1" fill="#3F4147"/>
+  <circle cx="160" cy="132" r="16" fill="#EB459E"/>
+  <text x="186" y="128" fill="#fff" font-family="Noto Sans" font-size="14" font-weight="700">mira</text>
+  <text x="186" y="148" fill="#DBDEE1" font-family="Noto Sans" font-size="13">@Assistant when is everyone free this week??</text>
+  <circle cx="160" cy="196" r="16" fill="#5865F2"/>
+  <text x="186" y="192" fill="#fff" font-family="Noto Sans" font-size="14" font-weight="700">Assistant <tspan fill="#fff" font-size="10" dx="4">✦ AI</tspan></text>
+  <rect x="186" y="202" width="270" height="92" rx="8" fill="#2B2D31" stroke="#5865F2" stroke-width="1.5"/>
+  <text x="200" y="226" fill="#DBDEE1" font-family="Noto Sans" font-size="13">Friday 8pm works for all 5 of you 🎮</text>
+  <text x="200" y="248" fill="#DBDEE1" font-family="Noto Sans" font-size="13">Want me to set up an event and</text>
+  <text x="200" y="268" fill="#DBDEE1" font-family="Noto Sans" font-size="13">ping the squad?</text>
+  <rect x="186" y="304" width="60" height="26" rx="6" fill="#5865F2"/><text x="200" y="322" fill="#fff" font-family="Noto Sans" font-size="12" font-weight="700">Yes!</text>
+  <rect x="254" y="304" width="88" height="26" rx="6" fill="#4E5058"/><text x="266" y="322" fill="#fff" font-family="Noto Sans" font-size="12">Maybe later</text>
+  <rect x="134" y="376" width="340" height="36" rx="8" fill="#383A40"/>
+  <text x="150" y="399" fill="#80848E" font-family="Noto Sans" font-size="13">Message #game-night</text>
+  <!-- original bot character -->
+  <ellipse cx="500" cy="510" rx="80" ry="12" fill="#0B0D3A" opacity=".5"/>
+  <rect x="440" y="370" width="120" height="120" rx="40" fill="url(#bot)"/>
+  <rect x="425" y="270" width="150" height="110" rx="48" fill="url(#bot)"/>
+  <rect x="447" y="298" width="106" height="56" rx="26" fill="#0B0D3A"/>
+  <ellipse cx="478" cy="326" rx="9" ry="12" fill="#A5B4FC"/><ellipse cx="522" cy="326" rx="9" ry="12" fill="#A5B4FC"/>
+  <line x1="500" y1="270" x2="500" y2="244" stroke="#8A95FF" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="500" cy="238" r="10" fill="#EB459E"/>
+  <rect x="470" y="410" width="60" height="22" rx="11" fill="#EB459E"/>
+  <!-- props -->
+  <g filter="url(#b)"><path d="M10 470l14-28 14 18 14-18 14 28z" fill="#F0B232"/></g>
+  <path d="M590 140l6 14 14 6-14 6-6 14-6-14-14-6 14-6z" fill="#A5B4FC"/>
+  <path d="M20 120l4 9 9 4-9 4-4 9-4-9-9-4 9-4z" fill="#EB459E"/>
 </svg>
+
+<div class="ctas">
+  <div class="btn white"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#23272A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>Download for Mac</div>
+  <div class="btn blurple">Try Discord Assistant</div>
+</div>
 </body>
 </html>

@@ -1,0 +1,10 @@
+[
+  {
+    "winner": "B",
+    "reason": "B's terse activity-feed lines (\"✓ Read workflow logs\", \"#4821 Restore empty-cart default ● Open\") echo the real site's clipped repo-event log style, and its short paired headline matches the brand's punchy cadence, whereas A leans more on explanatory marketing sentences."
+  },
+  {
+    "winner": "A",
+    "reason": "A echoes GitHub's terse activity-feed style, with lines like '✓ Read workflow logs' and 'Traced regression', and it talks to the developer directly, while B leans toward plans, quotas and marketing hedges that are further from the real lines."
+  }
+]

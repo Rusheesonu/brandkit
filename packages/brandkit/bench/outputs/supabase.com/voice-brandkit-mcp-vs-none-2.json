@@ -1,0 +1,10 @@
+[
+  {
+    "winner": "A",
+    "reason": "A uses terse, declarative fragments like 'Postgres-aware.' and 'Included free on every plan.', which mirror Supabase's clipped feature-list rhythm, while B's 'so you can stay in flow' and decorative symbols drift toward a more generic, softer marketing tone."
+  },
+  {
+    "winner": "B",
+    "reason": "B echoes Supabase's terse, feature-forward fragments (\"Postgres-aware.\" \"Included free on every plan.\") and uses the full \"Row Level Security\" phrasing, while A's \"stay in flow\" and its em-dash rhythm feel more generic."
+  }
+]

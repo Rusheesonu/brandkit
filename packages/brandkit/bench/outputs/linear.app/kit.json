@@ -5,7 +5,7 @@
   "name": "Linear",
   "url": "https://linear.app/",
   "description": "Purpose-built for planning and building products with AI agents.",
-  "extractedAt": "2026-12-08T16:19:41.437Z",
+  "extractedAt": "2026-12-08T17:03:31.025Z",
   "contentHash": "9d30758a3da966f3bf98e82b6e1998b7",
   "pages": [
     {
@@ -27,7 +27,7 @@
   "colors": {
     "roles": {
       "primary": "#5e6ad2",
-      "secondary": null,
+      "secondary": "#e4f222",
       "accent": null,
       "background": "#08090a",
       "surface": "#0f1011",
@@ -58,10 +58,27 @@
         ]
       },
       {
+        "hex": "#e4f222",
+        "role": "secondary",
+        "score": 10,
+        "usage": [
+          "button background"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "section#customers > div > a.I_mUeq_root",
+            "detail": "background-color of button \"Our speed is intense and Linear helps us\""
+          }
+        ]
+      },
+      {
         "hex": "#08090a",
         "role": "background",
         "name": "--color-bg-primary",
-        "score": 190.99,
+        "score": 181.24,
         "usage": [
           "section background",
           "screenshot",
@@ -83,14 +100,14 @@
           },
           {
             "source": "https://linear.app/",
-            "method": "computed-style",
-            "selector": "li.TZTsQG_rightSideWrapper > ul.TZTsQG_buttons > li.TZTsQG_buttonItem.TZTsQG_item > a.I_mUeq_root",
-            "detail": "color of button \"Sign up\""
+            "method": "meta-tag",
+            "detail": "theme-color #08090a"
           },
           {
             "source": "https://linear.app/",
-            "method": "meta-tag",
-            "detail": "theme-color #08090a"
+            "method": "computed-style",
+            "selector": "li.TZTsQG_rightSideWrapper > ul.TZTsQG_buttons > li.TZTsQG_buttonItem.TZTsQG_item > a.I_mUeq_root",
+            "detail": "color of button \"Sign up\""
           }
         ]
       },
@@ -134,7 +151,7 @@
         "hex": "#f7f8f8",
         "role": "text",
         "name": "--color-text-primary",
-        "score": 329.85,
+        "score": 325.35,
         "usage": [
           "body text",
           "heading text",
@@ -212,10 +229,10 @@
         "hex": "#8a8f98",
         "role": "other",
         "name": "--color-text-tertiary",
-        "score": 345.52,
+        "score": 240.52,
         "usage": [
-          "link text",
           "body text",
+          "link text",
           "button text",
           "badge"
         ],
@@ -244,43 +261,6 @@
             "method": "computed-style",
             "selector": "div.KFZpfa_panel > div._1uFtza_viewBar > div.ImRUSq_root.ImRUSq_align-center > div._1uFtza_pillButton.KFZpfa_splitButton",
             "detail": "badge text"
-          }
-        ]
-      },
-      {
-        "hex": "#62666d",
-        "role": "other",
-        "name": "--color-text-quaternary",
-        "score": 118.77,
-        "usage": [
-          "body text",
-          "button text",
-          "link text"
-        ],
-        "confidence": 0.81,
-        "evidence": [
-          {
-            "source": "https://linear.app/",
-            "method": "computed-style",
-            "selector": "nav > div.ImRUSq_root.ImRUSq_align-center > div.ImRUSq_root > button",
-            "detail": "color of button \"\""
-          },
-          {
-            "source": "https://linear.app/",
-            "method": "computed-style",
-            "selector": "div > div.hide-laptop > div.Fzcv4W_inset > a.I_mUeq_root",
-            "detail": "color of link \"Privacy\""
-          },
-          {
-            "source": "https://linear.app/",
-            "method": "computed-style",
-            "selector": "div.KFZpfa_activityList > div.KFZpfa_activityListRow > div.KFZpfa_activityText > span",
-            "detail": "text color"
-          },
-          {
-            "source": "https://linear.app/",
-            "method": "css-variable",
-            "detail": "--color-text-quaternary: #62666d"
           }
         ]
       },
@@ -321,12 +301,49 @@
         ]
       },
       {
+        "hex": "#62666d",
+        "role": "other",
+        "name": "--color-text-quaternary",
+        "score": 109.77,
+        "usage": [
+          "body text",
+          "button text",
+          "link text"
+        ],
+        "confidence": 0.81,
+        "evidence": [
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "nav > div.ImRUSq_root.ImRUSq_align-center > div.ImRUSq_root > button",
+            "detail": "color of button \"\""
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "div.KFZpfa_activityList > div.KFZpfa_activityListRow > div.KFZpfa_activityText > span",
+            "detail": "text color"
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "computed-style",
+            "selector": "div > div.hide-laptop > div.Fzcv4W_inset > a.I_mUeq_root",
+            "detail": "color of link \"Privacy\""
+          },
+          {
+            "source": "https://linear.app/",
+            "method": "css-variable",
+            "detail": "--color-text-quaternary: #62666d"
+          }
+        ]
+      },
+      {
         "hex": "#e5e5e6",
         "role": "other",
         "name": "--color-button-invert-bg",
-        "score": 29.96,
+        "score": 75.46,
         "usage": [
-          "button outline",
+          "button background",
           "button text",
           "body text"
         ],
@@ -336,7 +353,7 @@
             "source": "https://linear.app/",
             "method": "computed-style",
             "selector": "li.TZTsQG_rightSideWrapper > ul.TZTsQG_buttons > li.TZTsQG_buttonItem.TZTsQG_item > a.I_mUeq_root",
-            "detail": "border-color of outline button"
+            "detail": "background-color of button \"Sign up\""
           },
           {
             "source": "https://linear.app/",
@@ -438,35 +455,6 @@
             "source": "https://linear.app/",
             "method": "css-variable",
             "detail": "--color-accent-hover: #828fff"
-          }
-        ]
-      },
-      {
-        "hex": "#2e2e32",
-        "role": "other",
-        "name": "--sx-1uv3w6h",
-        "score": 8.01,
-        "usage": [
-          "button outline",
-          "screenshot"
-        ],
-        "confidence": 0.57,
-        "evidence": [
-          {
-            "source": "https://linear.app/",
-            "method": "computed-style",
-            "selector": "div.KFZpfa_propertiesColumn > div.KFZpfa_category > div.ImRUSq_root > button._1uFtza_labelButton",
-            "detail": "border-color of outline button"
-          },
-          {
-            "source": "https://linear.app/",
-            "method": "screenshot",
-            "detail": "2.0% of first viewport"
-          },
-          {
-            "source": "https://linear.app/",
-            "method": "css-variable",
-            "detail": "--sx-1uv3w6h: #2c2d32"
           }
         ]
       }
@@ -1065,7 +1053,7 @@
           "kind": "self-hosted",
           "url": "https://static.linear.app/fonts/InterVariable.woff2?v=4.1"
         },
-        "confidence": 0.91,
+        "confidence": 0.95,
         "evidence": [
           {
             "source": "https://linear.app/",
@@ -1234,66 +1222,67 @@
   },
   "voice": {
     "source": "llm",
-    "summary": "Linear speaks like a confident, craft-obsessed product team: terse, declarative, and fluent in engineering shorthand, framing itself as the system for a new era where teams and agents build together.",
+    "summary": "Linear sounds like a confident, craft-obsessed product team speaking to builders: short declarative claims, precise engineering vocabulary, and a quiet conviction that they are defining the next era of product development.",
     "traits": [
       {
-        "trait": "Declarative confidence",
-        "description": "Big claims land as flat statements with no hedging: \"A new species of product tool.\" \"Built for the future. Available today.\""
+        "trait": "Declarative conviction",
+        "description": "Big claims stated flatly without hedging, like \"A new species of product tool\" and \"Linear sets a new standard.\""
       },
       {
         "trait": "Builder-native vocabulary",
-        "description": "Uses PRs, PRDs, diffs, triage, cycles, and ships casually, assuming the reader works in product and engineering."
+        "description": "Speaks in PRDs, PRs, diffs, triage, and cycles, assuming the reader ships software."
       },
       {
-        "trait": "Compressed fragments",
-        "description": "Sentences often drop the subject and open on a verb or adjective: \"Purpose-built for planning and building products. Designed for the AI era.\""
-      },
-      {
-        "trait": "Era-defining framing",
-        "description": "Positions the product against a historical shift, with lines like \"inflection point,\" \"next era,\" and \"teams and agents.\""
+        "trait": "Compressed and clipped",
+        "description": "Fragments and two-beat lines (\"Built for the future. Available today.\") strip copy to essentials."
       },
       {
         "trait": "Craft and momentum",
-        "description": "Values focus, speed, and quality together: \"high velocity and focus,\" \"relentless focus, fast execution, and a deep care for software craftsmanship.\""
+        "description": "Values focus, velocity, and quality together: \"restores momentum,\" \"relentless focus,\" \"software craftsmanship.\""
+      },
+      {
+        "trait": "Era-defining framing",
+        "description": "Positions humans and agents working together as the new default, not a feature add-on."
       }
     ],
     "do": [
-      "Open with a verb or past participle fragment like Purpose-built, Designed, or Plan and navigate.",
-      "Pair humans and agents as equal collaborators in workflow descriptions.",
-      "Name concrete artifacts such as PRs, PRDs, issues, diffs, and roadmaps instead of abstract outcomes.",
-      "Use paired short sentences for rhythm, like \"Built for the future. Available today.\"",
-      "Describe workflows as end-to-end arcs, like \"From drafting PRDs to pushing PRs.\"",
-      "Back claims with hard numbers, like 50,000 teams or founded in 2019."
+      "Pair two short sentences or fragments for punch: claim, then proof or timing.",
+      "Name concrete workflow objects (issues, PRs, diffs, roadmaps) instead of abstract benefits.",
+      "Frame AI agents as teammates working alongside humans.",
+      "Use action verbs tied to shipping: plan, build, ship, route, delegate.",
+      "Write changelog-style updates as plain 'You can now…' statements.",
+      "Cite specific proof points like '50,000 product teams' rather than vague scale."
     ],
     "dont": [
-      "Don't use exclamation points or hype adjectives like amazing.",
-      "Don't pad sentences with qualifiers or filler transitions.",
-      "Don't explain basic engineering terms to the reader.",
-      "Don't use title case in headlines.",
-      "Don't speak in vague business-growth language detached from building products."
+      "Don't use exclamation points or hype adjectives.",
+      "Don't write about 'solutions' or 'businesses'; write about products and teams.",
+      "Don't hedge with 'may help' or 'can potentially.'",
+      "Don't stack long benefit lists in one sentence.",
+      "Don't explain basic dev concepts to the reader.",
+      "Don't use Title Case headlines."
     ],
     "vocabulary": {
       "prefer": [
         "purpose-built",
-        "ship",
         "product teams",
+        "plan, build, and ship",
         "teams and agents",
-        "momentum",
         "velocity and focus",
         "craft",
         "new era",
-        "from idea to launch",
-        "streamline"
+        "momentum",
+        "streamline",
+        "end-to-end"
       ],
       "avoid": [
         "solutions",
         "synergy",
         "leverage",
-        "empower",
-        "cutting-edge",
-        "grow your business",
+        "game-changing",
         "seamless",
-        "game-changing"
+        "empower",
+        "best-in-class",
+        "grow your business"
       ]
     },
     "sentenceStyle": {
@@ -1301,7 +1290,7 @@
       "person": "mixed",
       "readingGrade": 7.4,
       "headlineCase": "sentence",
-      "notes": "Short sentences and fragments, often in pairs, with periods carrying the rhythm instead of commas. Uses sentence-case headlines, Oxford commas in triads, and → arrows on links."
+      "notes": "Short sentences averaging about seven words, often fragments, frequently arranged in two-beat pairs separated by periods. Sentence-case headlines, Oxford commas, arrows (→) on links, and minimal punctuation flourish."
     },
     "examples": [
       {
@@ -1309,7 +1298,7 @@
         "source": "https://linear.app/"
       },
       {
-        "quote": "Designed for workflows shared by humans and agents. From drafting PRDs to pushing PRs.",
+        "quote": "Built for the future. Available today.",
         "source": "https://linear.app/"
       },
       {
@@ -1324,8 +1313,8 @@
     "confidence": 0.7000000000000001
   },
   "visual": {
-    "source": "heuristic",
-    "imagery": null,
+    "source": "vision",
+    "imagery": "High-fidelity product UI screenshot of the app in dark mode, rendered flat inside a rounded framed window with subtle border and soft fade into the black background.",
     "density": "dense",
     "cornerRadius": {
       "px": 8,
@@ -1333,9 +1322,21 @@
     },
     "shadows": "subtle",
     "gradients": true,
-    "iconography": null,
-    "motifs": [],
-    "confidence": 0.5,
+    "iconography": "Thin monochrome line icons",
+    "motifs": [
+      "Near-black canvas with hairline gray borders",
+      "Embedded dark app UI panels",
+      "Muted gray text with white emphasis",
+      "Small yellow status accents"
+    ],
+    "layout": [
+      "Left-aligned hero with large white sans-serif headline in sentence case, medium weight, tight tracking, two lines",
+      "Muted gray single-line subhead under headline, with small 'New Documents →' text link aligned right on same row",
+      "Full-width product UI screenshot directly below, framed in a rounded 8px dark container with sidebar, issue view and floating agent chat panel",
+      "Top nav: logo left, gray text links right, ghost 'Log in' and small white pill 'Sign up' button",
+      "Sections separated by hairline borders and generous vertical spacing on black"
+    ],
+    "confidence": 0.75,
     "evidence": [
       {
         "source": "https://linear.app/",
@@ -1348,28 +1349,28 @@
         "method": "computed-style",
         "selector": "li.TZTsQG_rightSideWrapper > ul.TZTsQG_buttons > li.TZTsQG_buttonItem.TZTsQG_item > a.I_mUeq_root",
         "detail": "box-shadow: rgba(0, 0, 0, 0) 0px 8px 2px 0px, rgba(0, 0, 0, 0.01) 0px 5px 2px 0px, rgba(0, 0"
+      },
+      {
+        "source": "https://linear.app/",
+        "method": "vision",
+        "detail": "homepage first viewport, 1440x900"
       }
     ]
   },
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 11065,
+    "durationMs": 11503,
     "partial": false,
-    "skipped": [
-      {
-        "section": "visual",
-        "reason": "no screenshot (fetcher does not render pages)"
-      }
-    ],
+    "skipped": [],
     "warnings": [
       "voice: dropped 2 example quote(s) the model returned that do not appear verbatim on the site"
     ],
     "cost": {
-      "usd": 0.0444,
-      "inputTokens": 5952,
-      "outputTokens": 1031,
-      "modelCalls": 1,
+      "usd": 0.0601,
+      "inputTokens": 8368,
+      "outputTokens": 1333,
+      "modelCalls": 2,
       "cached": false
     },
     "model": "claude-opus-5-5"

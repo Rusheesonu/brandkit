@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Allbirds — Meet Allbirds Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&family=Pacifico&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#F5F3EF;font-family:Inter,Helvetica,Arial,sans-serif;color:#212121}
+.bar{height:32px;background:#212121;color:#fff;display:flex;align-items:center;justify-content:center;gap:40px;font-size:13px}
+.bar a{color:#fff;text-decoration:underline}
+.bar span{opacity:.7;font-size:14px}
+.wrap{padding:12px;height:868px}
+.hero{position:relative;height:100%;border-radius:16px;overflow:hidden;background:linear-gradient(160deg,#a9a593 0%,#8E9A86 45%,#6f7a68 100%)}
+.nav{position:absolute;top:16px;left:16px;right:16px;height:48px;background:#fff;border-radius:12px;display:flex;align-items:center;justify-content:space-between;padding:0 24px;z-index:3}
+.logo{font-family:Pacifico,cursive;font-size:22px;color:#212121}
+.links{display:flex;gap:32px;font-size:13px;font-weight:500;letter-spacing:.02em}
+.icons{display:flex;gap:20px}
+.scene{position:absolute;inset:0}
+.copy{position:absolute;right:56px;bottom:64px;width:440px;color:#fff;z-index:2}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px;display:flex;align-items:center;gap:8px}
+h1{font-size:32px;font-weight:500;line-height:1.2;margin-bottom:12px}
+p{font-size:16px;line-height:1.45;margin-bottom:24px;opacity:.95}
+.ask{background:#fff;border-radius:999px;display:flex;align-items:center;padding:6px 6px 6px 20px;margin-bottom:16px;color:#6b6b6b;font-size:14px}
+.ask span{flex:1}
+.btn{background:#212121;color:#fff;border-radius:999px;padding:12px 20px;font-size:13px;font-weight:700;letter-spacing:.02em}
+.sec{font-size:13px;font-weight:500;letter-spacing:.02em;color:#fff;text-decoration:underline}
+.chip{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);background:#fff;border-radius:999px;padding:12px 22px;font-size:13px;font-weight:700;letter-spacing:.02em;z-index:2}
+.bubble{position:absolute;background:#fff;color:#212121;border-radius:16px;padding:14px 18px;font-size:14px;line-height:1.45;max-width:300px;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+</style>
+</head>
+<body>
+<div class="bar"><span>‹</span><a href="#">Free shipping on orders over $75. Easy returns.</a><span>›</span></div>
+<div class="wrap"><div class="hero">
+ <div class="nav">
+  <div class="logo">allbirds</div>
+  <div class="links"><span>NEW</span><span>SHOP ALL</span><span>MEN</span><span>WOMEN</span><span>ASK ALLBIRDS</span></div>
+  <div class="icons">
+   <svg width="20" height="20" fill="none" stroke="#212121" stroke-width="1.5"><circle cx="9" cy="9" r="6"/><path d="M13.5 13.5 18 18"/></svg>
+   <svg width="20" height="20" fill="none" stroke="#212121" stroke-width="1.5"><path d="M4 7h12l-1 11H5z"/><path d="M7 7a3 3 0 0 1 6 0"/></svg>
+  </div>
+ </div>
+ <svg class="scene" viewBox="0 0 1416 844" preserveAspectRatio="none">
+  <circle cx="1200" cy="120" r="260" fill="#fff" opacity=".06"/>
+  <ellipse cx="480" cy="640" rx="360" ry="50" fill="#000" opacity=".12"/>
+  <!-- wool shoe -->
+  <path d="M200 600 C200 520 300 470 380 460 C420 420 500 400 560 430 C620 460 700 520 760 560 C800 585 790 625 740 630 L240 635 C210 635 200 620 200 600Z" fill="#e9e4da"/>
+  <path d="M200 600 L790 610 L780 640 L215 640Z" fill="#fbfaf7"/>
+  <path d="M390 470 C430 450 480 450 520 470" stroke="#cfc8bb" stroke-width="3" fill="none"/>
+  <g stroke="#d6cfc2" stroke-width="2" fill="none"><path d="M430 500 l40 -20 M445 520 l40 -20 M460 540 l40 -20"/></g>
+  <path d="M240 560 C300 540 360 545 420 560" stroke="#d8d1c4" stroke-width="2" fill="none" stroke-dasharray="4 6"/>
+ </svg>
+ <div class="bubble" style="left:120px;top:150px">Which shoe is best for a rainy walk to work?</div>
+ <div class="bubble" style="left:300px;top:240px;background:#F5F3EF">Try the Wool Runner Mizzles. Water-repellent, cozy, and they'll handle puddles just fine. Want me to check your size?</div>
+ <div class="copy">
+  <div class="eyebrow"><svg width="14" height="14" fill="none" stroke="#fff" stroke-width="1.5"><path d="M7 1v12M1 7h12M3 3l8 8M11 3l-8 8"/></svg>New: Allbirds Assistant</div>
+  <h1>Ask us anything. We'll do the legwork.</h1>
+  <p>Find your fit, track an order, or start a return. Our new assistant answers plainly and gets it done, so you can get back outside.</p>
+  <div class="ask"><span>Ask about sizing, materials, orders…</span><span class="btn">ASK ALLBIRDS</span></div>
+  <a class="sec" href="#">HOW IT WORKS</a>
+ </div>
+ <div class="chip">SHOP BEST SELLERS</div>
+</div></div>
+</body>
+</html>

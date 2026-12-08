@@ -1,0 +1,10 @@
+[
+  {
+    "winner": "B",
+    "reason": "B mirrors GitHub's terse activity-feed style with repo paths like octo-org/payments-api, PR numbers, and check statuses, closer to the real lines' feed-like fragments than A's pricing-focused copy."
+  },
+  {
+    "winner": "A",
+    "reason": "A mirrors GitHub's terse product voice and adds activity-feed-style repo detail (octo-org/payments-api, #4821, checks passed), which matches the real lines' developer-feed texture more closely than B's pricing-focused copy."
+  }
+]

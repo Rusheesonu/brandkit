@@ -1,4 +1,4 @@
 {
   "score": 8,
-  "reason": "Image 2 closely mirrors the real page's purple-and-white palette, header layout with outlined and filled uppercase buttons, centered bold headline, lavender gradient and app mockup, but it slips on details: the logo is simplified, the headline uses a tighter Inter-like face instead of Slack's geometric display type, the purple is slightly duller, the search icon is tiny, and the logo strip is missing."
+  "reason": "Image 2 closely mirrors Slack's layout: the same nav with outlined and solid aubergine uppercase buttons, a centered bold headline, a logo strip, a purple-sidebar app mockup and a lavender gradient fade; it falls short on the plain bolder grotesque headline font instead of Slack's custom face, a slightly off-brand blue selection highlight, and a text-only logo row."
 }

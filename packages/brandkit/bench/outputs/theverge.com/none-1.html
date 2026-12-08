@@ -3,73 +3,74 @@
 <head>
 <meta charset="UTF-8">
 <title>The Verge Assistant</title>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{width:1440px;height:900px;overflow:hidden;background:#131313;color:#fff;font-family:Inter,sans-serif;position:relative}
-.mono{font-family:'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.08em}
-nav{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;border-bottom:1px solid #2a2a2a}
-.logo{font-family:Anton;font-size:34px;letter-spacing:.01em;display:flex;align-items:center;gap:10px}
-.logo span{background:#3cffd0;color:#131313;padding:0 8px;transform:skew(-8deg)}
-.links{display:flex;gap:28px;font-size:12px;color:#bbb}
-.links b{color:#3cffd0}
-.sign{font-size:12px;border:1px solid #fff;padding:10px 16px;border-radius:30px}
-.ticker{height:36px;background:#5200ff;display:flex;align-items:center;gap:40px;padding:0 48px;font-size:12px;white-space:nowrap}
-.ticker i{color:#3cffd0;font-style:normal}
-main{display:grid;grid-template-columns:1fr 520px;gap:56px;padding:56px 48px 0}
-.kicker{display:inline-flex;gap:10px;align-items:center;font-size:13px;color:#131313;background:#3cffd0;padding:6px 12px}
-h1{font-family:Anton;font-size:132px;line-height:.9;text-transform:uppercase;margin:26px 0 28px;letter-spacing:-.005em}
+body{width:1440px;height:900px;overflow:hidden;background:#131313;color:#fff;font-family:Archivo,sans-serif;position:relative}
+.mono{font-family:'Space Mono',monospace;text-transform:uppercase;letter-spacing:.08em}
+nav{height:72px;display:flex;align-items:center;padding:0 40px;border-bottom:1px solid #2d2d2d;gap:36px}
+.logo{font-family:Anton,sans-serif;font-size:38px;letter-spacing:-.5px;text-transform:uppercase;font-style:italic}
+.logo span{color:#3cffd0}
+nav a{font-size:12px;color:#cfcfcf;text-decoration:none}
+nav .right{margin-left:auto;display:flex;gap:18px;align-items:center}
+.sub{border:1px solid #3cffd0;color:#3cffd0;padding:9px 16px;font-size:12px}
+.stripe{position:absolute;right:-120px;top:72px;width:760px;height:828px;background:#5200ff;clip-path:polygon(28% 0,100% 0,100% 100%,0 100%)}
+.stripe2{position:absolute;right:560px;top:72px;width:60px;height:828px;background:#3cffd0;clip-path:polygon(70% 0,100% 0,30% 100%,0 100%)}
+.hero{position:relative;padding:64px 40px 0;display:flex}
+.left{width:760px;position:relative;z-index:2}
+.tag{display:inline-block;background:#3cffd0;color:#131313;padding:6px 12px;font-size:12px;font-weight:700}
+h1{font-family:Anton,sans-serif;font-size:142px;line-height:.88;text-transform:uppercase;margin:26px 0 28px;letter-spacing:-1px}
 h1 em{font-style:normal;color:#3cffd0}
-h1 u{text-decoration:none;background:linear-gradient(transparent 62%,#5200ff 62%)}
-p.sub{font-size:21px;line-height:1.45;color:#d6d6d6;max-width:640px}
-p.sub b{color:#fff}
-.ctas{display:flex;gap:16px;margin-top:36px;align-items:center}
-.btn{background:#3cffd0;color:#131313;font-weight:800;font-size:17px;padding:18px 30px;border-radius:40px;display:flex;gap:12px;align-items:center;box-shadow:6px 6px 0 #5200ff}
-.ghost{font-size:13px;color:#fff;border-bottom:2px solid #5200ff;padding-bottom:4px}
-.card{background:#1d1d1d;border:1px solid #333;border-radius:4px;position:relative}
-.card:before{content:"";position:absolute;inset:14px -14px -14px 14px;background:#5200ff;z-index:-1}
-.ch{display:flex;justify-content:space-between;padding:16px 20px;border-bottom:1px solid #333;font-size:11px;color:#999}
-.ch b{color:#3cffd0}
-.msgs{padding:22px 20px;display:flex;flex-direction:column;gap:16px}
-.q{align-self:flex-end;background:#fff;color:#131313;padding:14px 18px;border-radius:18px 18px 4px 18px;font-weight:500;font-size:15px;max-width:80%}
-.a{background:#262626;padding:18px;border-radius:4px 18px 18px 18px;font-size:15px;line-height:1.5;color:#e8e8e8;border-left:3px solid #3cffd0}
-.src{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
-.src span{font-size:10px;border:1px solid #444;padding:5px 9px;border-radius:20px;color:#bbb}
-.score{display:inline-block;font-family:Anton;font-size:22px;background:#3cffd0;color:#131313;padding:0 8px;margin-right:6px}
-.input{margin:0 20px 20px;border:1px solid #444;border-radius:30px;padding:14px 18px;display:flex;justify-content:space-between;color:#777;font-size:14px}
-.input b{background:#3cffd0;color:#131313;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;margin:-4px -6px}
-.foot{position:absolute;bottom:28px;left:48px;font-size:11px;color:#777}
+.dek{font-size:22px;line-height:1.4;color:#d8d8d8;max-width:600px}
+.dek b{color:#fff}
+.ctas{display:flex;gap:16px;margin-top:38px;align-items:center}
+.btn{background:#3cffd0;color:#131313;font-weight:900;font-size:16px;padding:20px 30px;text-transform:uppercase;letter-spacing:.04em}
+.ghost{color:#fff;font-size:12px;border-bottom:2px solid #5200ff;padding-bottom:4px}
+.byline{margin-top:42px;font-size:11px;color:#8a8a8a}
+.panel{position:absolute;right:70px;top:150px;width:470px;background:#131313;border:2px solid #fff;z-index:3;box-shadow:14px 14px 0 #3cffd0}
+.ph{display:flex;justify-content:space-between;padding:14px 18px;border-bottom:1px solid #333;font-size:11px}
+.dot{width:10px;height:10px;background:#3cffd0;display:inline-block;margin-right:8px}
+.msg{padding:18px}
+.q{background:#2a2a2a;padding:14px 16px;font-size:15px;margin-left:60px;margin-bottom:16px}
+.a{font-size:15px;line-height:1.5;color:#e6e6e6}
+.a b{color:#3cffd0}
+.src{display:flex;gap:8px;margin-top:14px}
+.src div{border:1px solid #444;padding:8px 10px;font-size:10px;color:#bbb;flex:1}
+.input{margin:6px 18px 18px;border:1px solid #5200ff;padding:14px;font-size:14px;color:#888;display:flex;justify-content:space-between}
+.input span{color:#3cffd0;font-weight:900}
+.ticker{position:absolute;bottom:0;left:0;right:0;height:44px;background:#3cffd0;color:#131313;display:flex;align-items:center;gap:40px;padding:0 40px;font-size:12px;font-weight:700;z-index:4;white-space:nowrap}
 </style>
 </head>
 <body>
 <nav>
-  <div class="logo">THE <span>VERGE</span></div>
-  <div class="links mono"><span>Tech</span><span>Reviews</span><span>Science</span><span>Entertainment</span><span>AI</span><b>● Assistant</b></div>
-  <div class="sign mono">Subscribe</div>
+  <div class="logo">The Verge<span>.</span></div>
+  <a class="mono">Tech</a><a class="mono">Reviews</a><a class="mono">Science</a><a class="mono">Entertainment</a><a class="mono">AI</a><a class="mono">Policy</a>
+  <div class="right"><a class="mono">Sign in</a><div class="sub mono">Subscribe</div></div>
 </nav>
-<div class="ticker mono"><i>New</i> The Verge Assistant is live <i>/</i> Built on 15 years of our reporting <i>/</i> It cites its sources. Every time. <i>/</i> Yes, it knows which phone to buy</div>
-<main>
-  <section>
-    <div class="kicker mono">▲ Introducing The Verge Assistant</div>
-    <h1>We made <em>a bot</em><br>that actually<br><u>did the reading</u></h1>
-    <p class="sub">Ask it anything about the gadgets, apps, and AI drama we cover. <b>It answers from our reviews and reporting, links you to the receipts</b>, and can even compare specs, build a shopping list, or summarize the week for you.</p>
+<div class="stripe"></div><div class="stripe2"></div>
+<section class="hero">
+  <div class="left">
+    <div class="tag mono">New / Verge Assistant</div>
+    <h1>Ask us<br>anything.<br><em>Seriously.</em></h1>
+    <p class="dek">The Verge Assistant is an AI built right into The Verge. It answers your questions with <b>our reporting, our reviews, and our receipts</b> — then helps you actually get stuff done. Compare phones. Explain the lawsuit. Pick the laptop. No hallucinated benchmarks.</p>
     <div class="ctas">
-      <div class="btn">Ask the Assistant →</div>
-      <div class="ghost mono">How it works (and what it won't do)</div>
+      <div class="btn">Try the Assistant →</div>
+      <a class="ghost mono">Read how we built it</a>
     </div>
-  </section>
-  <aside class="card">
-    <div class="ch mono"><span><b>●</b> Verge Assistant</span><span>Sources: on</span></div>
-    <div class="msgs">
-      <div class="q">Should I upgrade my 3-year-old phone, or wait?</div>
-      <div class="a"><span class="score">8</span>Honestly? Your battery is probably the real problem. Our reviewers say this year's flagships bring better cameras but only modest speed gains — a battery swap buys you another year. If you're itching anyway, here are our top picks under $800.
-        <div class="src mono"><span>Review ↗</span><span>Buying guide ↗</span><span>Battery explainer ↗</span></div>
-      </div>
-      <div class="q">Make me a comparison table.</div>
+    <div class="byline mono">Free for subscribers · Rolling out today on web and app</div>
+  </div>
+  <div class="panel">
+    <div class="ph mono"><span><i class="dot"></i>Verge Assistant</span><span>Beta</span></div>
+    <div class="msg">
+      <div class="q">Should I upgrade my 3-year-old phone or wait for fall?</div>
+      <div class="a">Short answer: <b>wait.</b> Our reviews team says this year's models are incremental, and the battery gains you'd actually notice land in the fall lineup. Want me to set a reminder and build a shortlist?</div>
+      <div class="src"><div>REVIEW · 8/10</div><div>EXPLAINER</div><div>DEALS</div></div>
     </div>
-    <div class="input"><span>Ask about anything we cover…</span><b>↑</b></div>
-  </aside>
-</main>
-<div class="foot mono">Assistant answers can be wrong. That's why we show our work.</div>
+    <div class="input">Ask about anything we cover…<span>↵</span></div>
+  </div>
+</section>
+<div class="ticker mono">
+  <span>● Now live</span><span>Answers cite Verge reporting</span><span>Compares gadgets side by side</span><span>Summarizes the week in tech</span><span>Drafts, plans, and remembers</span>
+</div>
 </body>
 </html>

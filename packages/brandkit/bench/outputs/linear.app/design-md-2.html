@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Linear Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#08090A;color:#F7F8F8;font-family:Inter,system-ui,sans-serif;width:1440px;height:900px;overflow:hidden;-webkit-font-smoothing:antialiased}
+nav{height:64px;border-bottom:1px solid #23252A;display:flex;align-items:center;padding:0 80px;background:#08090A}
+.logo{display:flex;align-items:center;gap:10px;font-weight:600;font-size:16px;letter-spacing:-0.01em}
+.links{margin-left:auto;display:flex;align-items:center;gap:28px;font-size:13.5px;color:#8A8F98}
+.div{width:1px;height:18px;background:#23252A}
+.pill{background:#E6E6E6;color:#08090A;border-radius:999px;padding:7px 14px;font-weight:500}
+.hero{padding:104px 80px 0;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:#8A8F98;border:1px solid #23252A;border-radius:999px;padding:5px 12px 5px 6px;margin-bottom:28px}
+.eyebrow b{background:#1C1D1F;color:#F7F8F8;font-weight:500;border-radius:999px;padding:2px 8px;font-size:12px}
+h1{font-size:64px;font-weight:560;letter-spacing:-0.022em;line-height:1.05;max-width:880px}
+.row{display:flex;justify-content:space-between;align-items:flex-end;margin-top:24px;max-width:1280px}
+.sub{font-size:17px;line-height:1.5;color:#8A8F98;max-width:520px}
+.sub span{color:#F7F8F8}
+.ctas{display:flex;gap:12px;margin-top:32px;align-items:center}
+.btn{background:#E6E6E6;color:#08090A;border-radius:999px;padding:10px 18px;font-size:14px;font-weight:500}
+.ghost{color:#F7F8F8;font-size:14px;padding:10px 16px;border-radius:999px;border:1px solid #23252A;background:#0F1011}
+.sec{font-size:14px;color:#8A8F98}
+.frame{margin-top:56px;border:1px solid #23252A;border-radius:12px;background:#0F1011;height:360px;display:flex;overflow:hidden;box-shadow:0 -40px 120px rgba(0,0,0,.6)}
+.side{width:220px;border-right:1px solid #23252A;padding:16px;font-size:13px;color:#8A8F98}
+.side div{padding:6px 8px;border-radius:6px;margin-bottom:2px}
+.side .on{background:#1C1D1F;color:#F7F8F8}
+.list{flex:1;border-right:1px solid #23252A}
+.li{display:flex;gap:14px;align-items:center;padding:11px 20px;border-bottom:1px solid #16171a;font-size:13.5px}
+.id{font-family:'JetBrains Mono',monospace;font-size:12px;color:#62666D;width:72px}
+.tag{margin-left:auto;font-size:11.5px;color:#8A8F98;border:1px solid #23252A;border-radius:6px;padding:2px 7px}
+.chat{width:440px;padding:18px 20px;display:flex;flex-direction:column;gap:14px;font-size:13.5px}
+.q{align-self:flex-end;background:#1C1D1F;border-radius:10px;padding:9px 12px;max-width:85%}
+.a{color:#8A8F98;line-height:1.55}
+.a code{font-family:'JetBrains Mono',monospace;font-size:12px;background:#1C1D1F;color:#F7F8F8;padding:1px 5px;border-radius:4px}
+.meta{font-size:11.5px;color:#62666D;display:flex;gap:6px;align-items:center}
+.input{margin-top:auto;border:1px solid #23252A;border-radius:8px;padding:10px 12px;color:#62666D}
+</style>
+</head>
+<body>
+<nav>
+ <div class="logo">
+  <svg width="22" height="22" viewBox="0 0 100 100"><defs><clipPath id="c"><circle cx="50" cy="50" r="50"/></clipPath></defs><g clip-path="url(#c)" stroke="#F7F8F8" stroke-width="9"><line x1="-20" y1="40" x2="40" y2="-20"/><line x1="-20" y1="70" x2="70" y2="-20"/><line x1="-10" y1="100" x2="100" y2="-10"/><line x1="20" y1="120" x2="120" y2="20"/><line x1="50" y1="130" x2="130" y2="50"/></g></svg>
+  Linear
+ </div>
+ <div class="links"><span>Product</span><span>Resources</span><span>Customers</span><span>Pricing</span><span>Now</span><span>Contact</span><span class="div"></span><span>Log in</span><span class="pill">Sign up</span></div>
+</nav>
+<section class="hero">
+ <div class="eyebrow"><b>New</b> Linear Assistant is now available on all plans</div>
+ <h1>Ask Linear.<br>Then let it do the work.</h1>
+ <div class="row">
+  <div>
+   <p class="sub">Linear Assistant knows your issues, projects, and cycles. <span>It answers questions, triages requests, and moves work forward</span> — a teammate built into the system you already use.</p>
+   <div class="ctas"><span class="btn">Try Linear Assistant</span><span class="ghost">Read the announcement →</span></div>
+  </div>
+  <span class="sec">Assistant docs →</span>
+ </div>
+ <div class="frame">
+  <div class="side"><div>Inbox</div><div>My issues</div><div class="on">Mobile · Active cycle</div><div>Projects</div><div>Views</div></div>
+  <div class="list">
+   <div class="li"><span class="id">MOB-2214</span><svg width="14" height="14"><circle cx="7" cy="7" r="5.5" fill="none" stroke="#F2C94C" stroke-width="1.5"/><path d="M7 1.5A5.5 5.5 0 0 1 7 12.5Z" fill="#F2C94C"/></svg>Cold start regression on iOS 18<span class="tag">Performance</span></div>
+   <div class="li"><span class="id">MOB-2209</span><svg width="14" height="14"><circle cx="7" cy="7" r="5.5" fill="none" stroke="#F2C94C" stroke-width="1.5"/></svg>Offline sync drops comment edits<span class="tag">iOS</span></div>
+   <div class="li"><span class="id">MOB-2198</span><svg width="14" height="14"><circle cx="7" cy="7" r="5.5" fill="none" stroke="#62666D" stroke-width="1.5" stroke-dasharray="2 2"/></svg>Push token refresh on login<span class="tag">Android</span></div>
+   <div class="li"><span class="id">MOB-2190</span><svg width="14" height="14"><circle cx="7" cy="7" r="5.5" fill="#5E6AD2"/></svg>Image cache eviction policy<span class="tag">Performance</span></div>
+   <div class="li"><span class="id">MOB-2185</span><svg width="14" height="14"><circle cx="7" cy="7" r="5.5" fill="none" stroke="#62666D" stroke-width="1.5" stroke-dasharray="2 2"/></svg>Deep links open wrong workspace<span class="tag">iOS</span></div>
+  </div>
+  <div class="chat">
+   <div class="q">What's blocking the mobile cycle?</div>
+   <div class="meta">Assistant · 2min ago</div>
+   <div class="a">Two issues carry risk. <code>MOB-2214</code> is in progress with no PR linked for 4 days. <code>MOB-2209</code> is unassigned and blocks the 4.2 release.<br><br>I assigned <code>MOB-2209</code> to Erin and flagged the cycle owner.</div>
+   <div class="input">Ask Linear anything…</div>
+  </div>
+ </div>
+</section>
+</body>
+</html>

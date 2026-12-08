@@ -2,73 +2,82 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Mailchimp Assistant</title>
+<title>Mailchimp Assistant | Intuit Mailchimp</title>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Inter,Graphik,Helvetica,Arial,sans-serif;color:#241C15;background:#fff;width:1440px;height:900px;overflow:hidden}
-.fam{background:#241C15;color:#fff;font-size:13px;height:36px;display:flex;align-items:center;gap:24px;padding:0 120px}
-.fam span{opacity:.7}.fam b{font-weight:600}
-nav{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 120px;border-bottom:1px solid #eee}
-.logo{display:flex;align-items:center;gap:10px;font-weight:600;line-height:1.05;font-size:15px}
-.logo i{width:36px;height:36px;border-radius:50%;background:#241C15;display:block}
+body{font-family:Inter,"Helvetica Neue",Arial,sans-serif;color:#241C15;background:#fff;height:900px;overflow:hidden}
+.fam{background:#F6F4EF;height:36px;display:flex;align-items:center;justify-content:center;gap:28px;font-size:13px;color:#6B6B6B}
+.fam b{color:#241C15;font-weight:600}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+nav{height:80px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #eee}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#241C15}
+.logo .lt{line-height:1;font-size:12px}
+.logo .lt strong{display:block;font-family:Fraunces,Georgia,serif;font-size:22px;font-weight:500}
 .links{display:flex;gap:32px;font-size:15px}
-.navr{display:flex;gap:12px;align-items:center}
+.right{display:flex;gap:16px;align-items:center;font-size:15px}
 .btn{display:inline-flex;align-items:center;height:48px;padding:0 28px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;color:#241C15}
-.y{background:#FFE01B}.o{border:1px solid #241C15;background:#fff}
-.sm{height:44px;padding:0 22px;font-size:14px}
-.hero{background:#F6F4EF;height:788px;display:flex;align-items:center;padding:0 120px;gap:64px}
-.txt{flex:1}
-.tag{display:inline-block;background:#fff;border-radius:999px;padding:8px 16px;font-size:14px;font-weight:500;margin-bottom:28px}
-.tag b{color:#007C89}
-h1{font-family:Fraunces,"Means Web",Georgia,serif;font-weight:400;font-size:64px;line-height:1.08;letter-spacing:-1px;margin-bottom:24px}
-h1 u{text-decoration:none;background:linear-gradient(#FFE01B,#FFE01B) 0 92%/100% 10px no-repeat}
-p.s{font-size:20px;line-height:1.5;max-width:500px;margin-bottom:36px}
-.ctas{display:flex;gap:12px}
-.fn{font-size:13px;color:#6B6B6B;margin-top:28px}
-.vis{flex:1;position:relative;height:600px}
-.blob{position:absolute;inset:0;background:#FFE01B;border-radius:56% 44% 48% 52%/52% 46% 54% 48%}
-.card{position:absolute;left:60px;top:70px;width:500px;background:#fff;border-radius:24px;padding:32px;box-shadow:0 20px 50px rgba(36,28,21,.15)}
-.hd{display:flex;align-items:center;gap:10px;font-weight:600;margin-bottom:24px}
-.hd i{width:28px;height:28px;border-radius:50%;background:#241C15;display:grid;place-items:center}
-.q{background:#F6F4EF;border-radius:16px 16px 4px 16px;padding:14px 18px;margin-left:80px;font-size:15px;margin-bottom:16px}
-.a{font-size:15px;line-height:1.5;margin-bottom:16px}
-.met{display:flex;gap:12px;margin-bottom:20px}
-.m{flex:1;border:1px solid #C8C8C8;border-radius:12px;padding:14px}
-.m small{color:#6B6B6B;font-size:12px}.m div{font-size:24px;font-weight:600}.m em{color:#00A85A;font-style:normal;font-size:13px;font-weight:600}
-.act{display:flex;gap:8px}
-.in{margin-top:20px;border:1px solid #C8C8C8;border-radius:4px;padding:12px 14px;color:#6B6B6B;font-size:14px}
+.y{background:#FFE01B}
+.o{background:#fff;border:1px solid #241C15}
+.sm{height:40px;padding:0 20px;font-size:14px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding-top:72px}
+.tag{display:inline-flex;gap:8px;align-items:center;background:#F6F4EF;border-radius:999px;padding:8px 16px;font-size:14px;margin-bottom:24px}
+.tag i{width:8px;height:8px;border-radius:50%;background:#00A85A}
+h1{font-family:Fraunces,Georgia,serif;font-weight:400;font-size:60px;line-height:1.08;letter-spacing:-1px;margin-bottom:24px}
+h1 span{background:linear-gradient(#FFE01B,#FFE01B) 0 88%/100% 8px no-repeat}
+p.lead{font-size:19px;line-height:1.55;max-width:500px;margin-bottom:36px}
+.ctas{display:flex;gap:16px;margin-bottom:24px}
+.fn{font-size:13px;color:#6B6B6B}
+.vis{position:relative;height:600px}
+.blob{position:absolute;inset:10px 0 0 30px;background:#F6F4EF;border-radius:48% 52% 44% 56%/52% 42% 58% 48%}
+.card{position:absolute;background:#fff;border-radius:24px;box-shadow:0 20px 50px rgba(36,28,21,.12)}
+.chat{left:70px;top:70px;width:440px;padding:28px}
+.chat h4{font-size:14px;font-weight:600;display:flex;gap:8px;align-items:center;margin-bottom:20px}
+.me{background:#241C15;color:#fff;border-radius:18px 18px 4px 18px;padding:12px 16px;font-size:15px;margin-left:60px;margin-bottom:16px}
+.ai{background:#F6F4EF;border-radius:18px 18px 18px 4px;padding:14px 16px;font-size:15px;line-height:1.5;margin-right:30px}
+.done{margin-top:16px;display:flex;gap:10px;align-items:center;font-size:14px;border:1px solid #C8C8C8;border-radius:4px;padding:10px 12px}
+.done b{color:#00A85A}
+.stat{right:10px;bottom:70px;width:250px;padding:24px}
+.stat small{color:#6B6B6B;font-size:13px}
+.stat .n{font-family:Fraunces,Georgia,serif;font-size:40px;margin:4px 0}
+.up{color:#00A85A;font-weight:600;font-size:14px}
+.bars{display:flex;gap:8px;align-items:flex-end;height:60px;margin-top:14px}
+.bars div{flex:1;background:#00A85A;border-radius:3px}
 </style>
 </head>
 <body>
-<div class="fam"><span>intuit</span><span>quickbooks</span><b>mailchimp</b></div>
+<div class="fam"><b>intuit</b><span>quickbooks</span><span>credit karma</span><b>mailchimp</b></div>
+<div class="wrap">
 <nav>
-<div class="logo"><i></i><div>Intuit<br>mailchimp</div></div>
-<div class="links"><span>Products</span><span>Solutions</span><span>Resources</span><span>Pricing</span></div>
-<div class="navr"><a class="btn sm o" href="#">Log In</a><a class="btn sm o" href="#">Sign Up</a></div>
+ <a class="logo" href="#"><svg width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#241C15"/><path d="M12 24c2 4 14 4 16 0M14 16h2M24 16h2" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg><span class="lt">INTUIT<strong>mailchimp</strong></span></a>
+ <div class="links"><span>Products</span><span>Solutions</span><span>Resources</span><span>Pricing</span></div>
+ <div class="right"><span>Log In</span><a class="btn y sm" href="#">Sign Up</a></div>
 </nav>
 <section class="hero">
-<div class="txt">
-<div class="tag"><b>New</b> · Meet Mailchimp Assistant</div>
-<h1>Ask anything. <u>Get it done.</u></h1>
-<p class="s">Mailchimp Assistant answers your questions, drafts your emails, and builds your automations—right inside your account. Less busywork, more <b>growing your business</b>.</p>
-<div class="ctas"><a class="btn y" href="#">Try Assistant</a><a class="btn o" href="#">See how it works</a></div>
-<p class="fn">Included on Standard and Premium plans.*</p>
-</div>
-<div class="vis">
-<div class="blob"></div>
-<div class="card">
-<div class="hd"><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FFE01B" stroke-width="2.5"><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/></svg></i>Mailchimp Assistant</div>
-<div class="q">Which campaign did best last month?</div>
-<div class="a">Your "Spring restock" email led the way. Want me to send a follow-up to everyone who clicked?</div>
-<div class="met">
-<div class="m"><small>Revenue</small><div>$3.2K</div><em>▲ 18%</em></div>
-<div class="m"><small>Click rate</small><div>12.2%</div><em>▲ 4.1%</em></div>
-</div>
-<div class="act"><a class="btn sm y" href="#">Draft follow-up</a><a class="btn sm o" href="#">No thank you</a></div>
-<div class="in">Ask Assistant something…</div>
-</div>
-</div>
+ <div>
+  <div class="tag"><i></i>New: Mailchimp Assistant</div>
+  <h1>Ask a question. <span>Get it done.</span></h1>
+  <p class="lead">Mailchimp Assistant lives right inside your account. Ask what's working, and it builds the segment, drafts the email, and schedules the send for you.</p>
+  <div class="ctas"><a class="btn y" href="#">Try Assistant</a><a class="btn o" href="#">See how it works</a></div>
+  <p class="fn">Included on Standard and Premium plans.*</p>
+ </div>
+ <div class="vis">
+  <div class="blob"></div>
+  <div class="card chat">
+   <h4><svg width="22" height="22" viewBox="0 0 22 22"><circle cx="11" cy="11" r="11" fill="#FFE01B"/><path d="M11 5l1.6 4.4L17 11l-4.4 1.6L11 17l-1.6-4.4L5 11l4.4-1.6z" fill="#241C15"/></svg>Mailchimp Assistant</h4>
+   <div class="me">Who hasn't bought in 90 days? Win them back.</div>
+   <div class="ai">You've got <b>1,284</b> lapsed customers. I made a segment and drafted a 15%-off email in your brand style. Want me to send it Thursday at 10am?</div>
+   <div class="done"><b>✓</b> Segment “Lapsed 90 days” created</div>
+   <div class="done"><b>✓</b> Draft “We miss you” ready to review</div>
+  </div>
+  <div class="card stat">
+   <small>Revenue from win-back</small>
+   <div class="n">$3.2K</div>
+   <span class="up">↑ 12.2% vs last month</span>
+   <div class="bars"><div style="height:30%"></div><div style="height:45%"></div><div style="height:40%"></div><div style="height:65%"></div><div style="height:100%"></div></div>
+  </div>
+ </div>
 </section>
+</div>
 </body>
 </html>

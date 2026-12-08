@@ -1,0 +1,10 @@
+[
+  {
+    "winner": "B",
+    "reason": "B uses terse, technical feature-label lines like 'Answers from live data' and 'Fully logged. Who asked, what changed, when.', which closely mirror Autumn's clipped, spec-like phrasing such as 'Parent and child hierarchies', while A leans on a more conversational agent narrative."
+  },
+  {
+    "winner": "A",
+    "reason": "A's terse, declarative fragments ('Fully logged', 'Drafts real changes', 'Answers from live data') and its feature-label style match Autumn's clipped, technical voice more closely than B's chattier 'Agents do the work' framing."
+  }
+]

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Supabase Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Code+Pro:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#121212;color:#ededed;font-family:Inter,system-ui,sans-serif}
+nav{height:64px;display:flex;align-items:center;padding:0 160px;border-bottom:1px solid #242424}
+.logo{display:flex;align-items:center;gap:8px;font-weight:600;font-size:19px}
+.links{display:flex;gap:28px;margin-left:48px;font-size:14px;color:#a0a0a0}
+.right{margin-left:auto;display:flex;gap:10px;align-items:center}
+.btn{font-size:13px;padding:6px 12px;border-radius:6px;border:1px solid #2e2e2e;color:#ededed;text-decoration:none}
+.green{background:#006239;border-color:#3ecf8e80}
+.hero{text-align:center;padding-top:72px;position:relative}
+.glow{position:absolute;left:50%;top:-40px;width:900px;height:500px;transform:translateX(-50%);background:radial-gradient(ellipse at center,#3ecf8e22,transparent 65%);pointer-events:none}
+.pill{display:inline-flex;gap:8px;align-items:center;font-size:13px;color:#a0a0a0;border:1px solid #2e2e2e;border-radius:99px;padding:5px 14px 5px 6px;background:#1a1a1a}
+.pill b{background:#3ecf8e1f;color:#3ecf8e;font-weight:500;padding:2px 8px;border-radius:99px;font-size:12px}
+h1{font-size:72px;line-height:1.05;font-weight:500;letter-spacing:-2px;margin:26px 0 20px}
+h1 span{color:#3ecf8e}
+p.sub{font-size:18px;color:#a0a0a0;max-width:600px;margin:0 auto;line-height:1.55}
+.ctas{margin-top:32px;display:flex;gap:12px;justify-content:center}
+.ctas a{font-size:14px;padding:9px 18px}
+.panel{width:860px;margin:52px auto 0;background:#171717;border:1px solid #2e2e2e;border-radius:12px;text-align:left;overflow:hidden;box-shadow:0 30px 80px #000a}
+.bar{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid #242424;font-size:13px;color:#a0a0a0}
+.dot{width:8px;height:8px;border-radius:50%;background:#3ecf8e}
+.msg{padding:16px 20px;font-size:14px;display:flex;gap:12px}
+.av{width:26px;height:26px;border-radius:6px;background:#2e2e2e;flex:none;display:grid;place-items:center;font-size:11px}
+code{font-family:'Source Code Pro',monospace}
+pre{font-family:'Source Code Pro',monospace;font-size:13px;background:#0f0f0f;border:1px solid #242424;border-radius:8px;padding:12px 14px;margin-top:10px;color:#ccc;line-height:1.6}
+.k{color:#3ecf8e}.s{color:#f8b886}
+.ok{margin-top:10px;font-size:12px;color:#3ecf8e;font-family:'Source Code Pro',monospace}
+</style>
+</head>
+<body>
+<nav>
+ <div class="logo"><svg width="22" height="23" viewBox="0 0 109 113"><path d="M63.7 110.3c-2.9 3.6-8.7 1.6-8.8-3l-1-67.3h45.4c8.2 0 12.8 9.5 7.7 15.9z" fill="#3ecf8e"/><path d="M45.3 2.1c2.9-3.6 8.7-1.6 8.8 3l.4 67.3H9.8c-8.2 0-12.8-9.5-7.7-15.9z" fill="#3ecf8e" opacity=".75"/></svg>supabase</div>
+ <div class="links"><span>Product</span><span>Developers</span><span>Solutions</span><span>Pricing</span><span>Docs</span><span>Blog</span></div>
+ <div class="right"><a class="btn">Sign in</a><a class="btn green">Start your project</a></div>
+</nav>
+<section class="hero">
+ <div class="glow"></div>
+ <div class="pill"><b>New</b> Supabase Assistant is now available in every project →</div>
+ <h1>Ask your database.<br><span>Ship the answer.</span></h1>
+ <p class="sub">Supabase Assistant lives inside your dashboard. It knows your schema, writes the SQL, drafts RLS policies and deploys Edge Functions — so you can stay in flow.</p>
+ <div class="ctas"><a class="btn green">Try Supabase Assistant</a><a class="btn">Read the docs</a></div>
+ <div class="panel">
+  <div class="bar"><span class="dot"></span>Assistant · project <code>acme-prod</code></div>
+  <div class="msg"><div class="av">You</div><div>Only let users read their own todos.</div></div>
+  <div class="msg" style="border-top:1px solid #242424"><div class="av" style="background:#3ecf8e22;color:#3ecf8e">✦</div><div style="flex:1">Here's a row level security policy for <code>public.todos</code>:
+<pre><span class="k">create policy</span> <span class="s">"Users read own todos"</span>
+<span class="k">on</span> public.todos <span class="k">for select</span>
+<span class="k">using</span> ( auth.uid() = user_id );</pre>
+<div class="ok">✓ Policy applied · 1 table secured</div></div></div>
+ </div>
+</section>
+</body>
+</html>

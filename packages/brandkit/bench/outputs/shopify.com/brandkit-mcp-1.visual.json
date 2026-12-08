@@ -1,4 +1,4 @@
 {
   "score": 7,
-  "reason": "Image 2 matches Shopify's dark theme, white pill buttons, outlined pill secondary CTA, and nav structure, but its heavier, tighter headline type and gradient-glow SaaS chat-card hero feel more generic than Shopify's light-weight large display type over cinematic imagery."
+  "reason": "Image 2 closely mirrors the real homepage's structure: a dark background, large light sans headline, white pill 'Start for free' button, outlined pill badges and the avatar-stack pill at bottom right, but it falls short on brand cues with a purple primary CTA instead of white, a monochrome logo instead of the green bag, and a glitchy overlapping nav badge."
 }

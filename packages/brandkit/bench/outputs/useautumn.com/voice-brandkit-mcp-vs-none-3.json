@@ -1,0 +1,10 @@
+[
+  {
+    "winner": "A",
+    "reason": "A uses terse, declarative fragments with precise technical detail ('Every change waits for your sign-off.'), which matches the brand's clipped, spec-like lines, while B leans casual with phrases like 'No Stripe spelunking' and runs longer sentences."
+  },
+  {
+    "winner": "B",
+    "reason": "B uses the brand's terse, technical, declarative fragments (\"Ask why a quota tripped.\" \"No plan change.\") with quota/credits vocabulary and a real-time emphasis, while A's casual \"Stripe spelunking\" and longer explanatory sentences drift from the brand's clipped voice."
+  }
+]

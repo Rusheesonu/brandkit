@@ -83,6 +83,13 @@ export default async function BenchPage() {
               {pct(s.all["brandkit-mcp"].fieldCi[1])}.
             </p>
           ) : null}
+          {!dry ? (
+            <p className="bench-takeaway" style={{ opacity: 0.8 }}>
+              Where it loses: design.md looks more like the real homepage, narrowly, because it is written from the screenshot and carries layout and imagery. And
+              20 of these 24 brands are the set brandkit&rsquo;s extraction was tuned on, so its kits here are better than average; on sites it hasn&rsquo;t seen,
+              extraction scores 89%.
+            </p>
+          ) : null}
 
           <div className="section-head">
             <h2>Field by field</h2>
@@ -129,7 +136,7 @@ export default async function BenchPage() {
           <p className="fine">
             &ldquo;Already knew&rdquo;: asked cold, before any context, the model named the brand&rsquo;s primary color or typeface correctly. Voice judge agreed with
             itself across order swaps on {pct(b.judge.voiceConsistency)} of {b.judge.voiceComparisons} pairs; disagreements count as ties.
-            {dry ? null : ` Total cost of this run: $${b.cost.totalUsd.toFixed(2)}.`}
+            {dry ? null : ` Logged cost of the final pass: $${b.cost.totalUsd.toFixed(2)}. The run was resumed once to finish faster, so the full run cost more, about $23.`}
           </p>
 
           <div className="section-head" id="pages">
@@ -209,7 +216,7 @@ export default async function BenchPage() {
       </div>
       <pre className="code run">
         <span className="c">$</span> npm run bench -w brandkit{"            "}
-        <span className="c"># live, estimated ~$20 for 24 brands × 3 × 2</span>
+        <span className="c"># live: 24 brands × 3 × 3, about $23</span>
         {"\n"}
         <span className="c">$</span> npm run bench -w brandkit -- --dry{"   "}
         <span className="c"># the whole pipeline with scripted models, free</span>

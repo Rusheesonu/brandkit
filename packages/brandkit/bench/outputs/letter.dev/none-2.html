@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Letter — Introducing Letter Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#F6F1E7;color:#1B1A17;font-family:Inter,system-ui,sans-serif;position:relative}
+body:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#1B1A1710 1px,transparent 1px);background-size:22px 22px;pointer-events:none}
+nav{position:relative;display:flex;align-items:center;justify-content:space-between;padding:28px 72px;border-bottom:1px solid #1B1A1718}
+.logo{display:flex;align-items:center;gap:10px;font-family:Fraunces,serif;font-size:24px;font-weight:600;letter-spacing:-.5px}
+.mark{width:30px;height:30px;background:#1B1A17;color:#F6F1E7;border-radius:6px;display:grid;place-items:center;font-size:19px;font-style:italic}
+.links{display:flex;gap:36px;font-size:15px;color:#4A463E}
+.navr{display:flex;gap:18px;align-items:center;font-size:15px}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:8px;font-weight:500;text-decoration:none}
+.dark{background:#1B1A17;color:#F6F1E7;padding:11px 18px}
+main{position:relative;display:grid;grid-template-columns:600px 1fr;gap:56px;padding:76px 72px 0}
+.pill{display:inline-flex;align-items:center;gap:10px;border:1px solid #1B1A1730;border-radius:99px;padding:6px 14px 6px 6px;font-size:13.5px;color:#4A463E;background:#FBF8F1}
+.pill b{background:#C4472B;color:#fff;font-weight:600;border-radius:99px;padding:3px 10px;font-size:12px;letter-spacing:.3px}
+h1{font-family:Fraunces,serif;font-weight:500;font-size:82px;line-height:.98;letter-spacing:-2.8px;margin:30px 0 26px}
+h1 em{color:#C4472B}
+p.sub{font-size:20px;line-height:1.55;color:#4A463E;max-width:520px}
+.ctas{display:flex;gap:14px;margin-top:38px;align-items:center}
+.big{padding:17px 26px;font-size:16.5px}
+.ghost{padding:17px 22px;font-size:16.5px;color:#1B1A17;border:1px solid #1B1A1735}
+.note{margin-top:22px;font-family:"JetBrains Mono",monospace;font-size:12.5px;color:#7A7468}
+kbd{border:1px solid #1B1A1735;border-bottom-width:2px;border-radius:4px;padding:1px 6px;background:#fff;font-family:inherit}
+.win{background:#FFFDF8;border:1px solid #1B1A1722;border-radius:14px;box-shadow:0 30px 60px -20px #3a2a1040,0 2px 0 #1B1A170a;overflow:hidden;height:600px;display:grid;grid-template-columns:1fr 330px}
+.doc{padding:26px 34px;border-right:1px solid #1B1A1715}
+.bar{display:flex;gap:7px;margin-bottom:26px}.bar i{width:11px;height:11px;border-radius:50%;background:#E3DCCD}
+.doc small{font-family:"JetBrains Mono",monospace;font-size:11.5px;color:#9A9384}
+.doc h3{font-family:Fraunces,serif;font-size:28px;font-weight:500;margin:8px 0 16px;letter-spacing:-.5px}
+.ln{height:9px;background:#ECE5D6;border-radius:4px;margin:11px 0}
+.hl{background:#F7DCCF;border-radius:4px;padding:8px 10px;margin:16px -10px;font-size:13.5px;line-height:1.5;color:#5a2a1c}
+.side{background:#FBF7EE;padding:22px;display:flex;flex-direction:column;gap:14px;font-size:13.5px;line-height:1.5}
+.sh{display:flex;justify-content:space-between;font-weight:600;font-size:13px}
+.sh span{color:#C4472B;font-family:"JetBrains Mono",monospace;font-weight:400;font-size:11.5px}
+.q{align-self:flex-end;background:#1B1A17;color:#F6F1E7;padding:10px 13px;border-radius:12px 12px 3px 12px;max-width:88%}
+.a{background:#fff;border:1px solid #1B1A1716;padding:12px 14px;border-radius:12px 12px 12px 3px}
+.src{display:flex;gap:6px;margin-top:9px;flex-wrap:wrap}.src span{font-family:"JetBrains Mono",monospace;font-size:10.5px;background:#F1EBDE;padding:2px 7px;border-radius:4px;color:#5D574B}
+.task{border:1px dashed #C4472B80;border-radius:10px;padding:10px 12px;font-size:12.5px;color:#4A463E}
+.task div{display:flex;gap:8px;margin:3px 0}.ok{color:#2F7A4B}
+.input{margin-top:auto;border:1px solid #1B1A1725;background:#fff;border-radius:10px;padding:11px 13px;color:#9A9384;display:flex;justify-content:space-between}
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo"><div class="mark">L</div>Letter</div>
+  <div class="links"><span>Product</span><span>Assistant</span><span>Docs</span><span>Changelog</span><span>Pricing</span></div>
+  <div class="navr"><span>Sign in</span><a class="btn dark" href="#">Open Letter</a></div>
+</nav>
+<main>
+  <section>
+    <span class="pill"><b>NEW</b> Letter Assistant is here — read the note →</span>
+    <h1>Ask Letter.<br>It already <em>knows</em><br>your work.</h1>
+    <p class="sub">Letter Assistant lives inside every doc, thread and project. It answers with sources from your workspace — then drafts, files and follows up so you don’t have to.</p>
+    <div class="ctas">
+      <a class="btn dark big" href="#">Try Letter Assistant →</a>
+      <a class="btn ghost" href="#">See how it works</a>
+    </div>
+    <div class="note">Press <kbd>⌘</kbd> <kbd>J</kbd> in any Letter doc · Included on every plan</div>
+  </section>
+  <div class="win">
+    <div class="doc">
+      <div class="bar"><i></i><i></i><i></i></div>
+      <small>/ launches / q3-pricing.md</small>
+      <h3>Q3 pricing rollout</h3>
+      <div class="ln" style="width:92%"></div><div class="ln" style="width:84%"></div><div class="ln" style="width:70%"></div>
+      <div class="hl">Annual discount moves from 15% to 20%, effective for renewals after Sept 1.</div>
+      <div class="ln" style="width:88%"></div><div class="ln" style="width:60%"></div>
+      <div class="ln" style="width:94%;margin-top:28px"></div><div class="ln" style="width:78%"></div><div class="ln" style="width:83%"></div><div class="ln" style="width:52%"></div>
+    </div>
+    <div class="side">
+      <div class="sh">Letter Assistant <span>⌘J</span></div>
+      <div class="q">Which customers renew before Sept 1, and who owns them?</div>
+      <div class="a">Twelve accounts renew before Sept 1. Nine are owned by Maya, three by Theo. Two already asked about the new discount.
+        <div class="src"><span>q3-pricing.md</span><span>#sales</span><span>renewals.csv</span></div>
+      </div>
+      <div class="task">
+        <div><span class="ok">✓</span> Drafted reply to Northwind thread</div>
+        <div><span class="ok">✓</span> Assigned follow-ups to Maya &amp; Theo</div>
+        <div><span style="color:#C4472B">●</span> Updating renewal tracker…</div>
+      </div>
+      <div class="input">Ask anything, or tell it what to do <span>↵</span></div>
+    </div>
+  </div>
+</main>
+</body>
+</html>

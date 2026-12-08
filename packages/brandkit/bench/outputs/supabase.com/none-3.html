@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Supabase | Build in a weekend. Scale to millions.</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#121212;color:#ededed;font-family:Inter,system-ui,sans-serif;height:900px;overflow:hidden;position:relative}
+.grid{position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse at 50% 30%,#000 20%,transparent 70%)}
+.glow{position:absolute;width:900px;height:500px;left:270px;top:-200px;background:radial-gradient(ellipse,#3ecf8e33,transparent 65%)}
+nav{position:relative;display:flex;align-items:center;height:64px;padding:0 64px;border-bottom:1px solid #2e2e2e;font-size:14px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:600;font-size:18px;margin-right:40px}
+.links{display:flex;gap:28px;color:#a0a0a0}
+.right{margin-left:auto;display:flex;gap:10px;align-items:center}
+.btn{padding:6px 12px;border-radius:6px;font-size:13px;border:1px solid #3e3e3e;color:#ededed;text-decoration:none}
+.primary{background:#3ecf8e;border-color:#3ecf8e55;color:#0a1f14;font-weight:500}
+.hero{position:relative;text-align:center;padding-top:72px}
+.pill{display:inline-flex;gap:8px;align-items:center;font-size:13px;border:1px solid #2e2e2e;background:#1c1c1c;border-radius:999px;padding:4px 12px 4px 4px;color:#a0a0a0}
+.pill b{background:#3ecf8e22;color:#3ecf8e;border-radius:999px;padding:2px 8px;font-weight:500}
+h1{font-size:72px;line-height:1.05;letter-spacing:-.03em;font-weight:500;margin:24px auto 0;max-width:900px}
+h1 span{color:#3ecf8e}
+p.sub{color:#a0a0a0;font-size:19px;line-height:1.55;max-width:620px;margin:20px auto 0}
+.ctas{margin-top:32px;display:flex;gap:12px;justify-content:center}
+.ctas .btn{padding:10px 18px;font-size:14px}
+.panel{width:860px;margin:48px auto 0;background:#1a1a1a;border:1px solid #2e2e2e;border-radius:12px;text-align:left;overflow:hidden;box-shadow:0 30px 80px #0008}
+.bar{display:flex;align-items:center;gap:8px;padding:10px 16px;border-bottom:1px solid #2e2e2e;font-size:12px;color:#8f8f8f}
+.dot{width:8px;height:8px;border-radius:50%;background:#3ecf8e}
+.body{padding:18px 20px;font-size:14px;display:grid;gap:12px}
+.msg{color:#ededed}.msg em{color:#8f8f8f;font-style:normal;font-size:12px;display:block;margin-bottom:4px}
+code{display:block;font-family:'JetBrains Mono',monospace;font-size:12.5px;background:#121212;border:1px solid #2e2e2e;border-radius:6px;padding:12px;color:#c8c8c8;line-height:1.6}
+.k{color:#3ecf8e}.s{color:#f5a97f}
+</style>
+</head>
+<body>
+<div class="grid"></div><div class="glow"></div>
+<nav>
+<div class="logo"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M13.5 22c-.6.7-1.7.3-1.7-.6V13h8.6c1 0 1.5 1.2.9 1.9z" fill="#3ecf8e" opacity=".6"/><path d="M10.5 2c.6-.7 1.7-.3 1.7.6V11H3.6c-1 0-1.5-1.2-.9-1.9z" fill="#3ecf8e"/></svg>supabase</div>
+<div class="links"><span>Product</span><span>Developers</span><span>Solutions</span><span>Pricing</span><span>Docs</span><span>Blog</span></div>
+<div class="right"><a class="btn">Sign in</a><a class="btn primary">Start your project</a></div>
+</nav>
+<section class="hero">
+<span class="pill"><b>New</b> Supabase Assistant is now in your dashboard →</span>
+<h1>Ask your database.<br><span>Ship the answer.</span></h1>
+<p class="sub">Supabase Assistant knows your schema, your policies and your Postgres. Ask questions, write SQL, generate RLS policies and Edge Functions, right where you build.</p>
+<div class="ctas"><a class="btn primary">Try the Assistant</a><a class="btn">Read the docs</a></div>
+<div class="panel">
+<div class="bar"><span class="dot"></span>Assistant · project: acme-prod</div>
+<div class="body">
+<div class="msg"><em>You</em>Only let users read their own todos.</div>
+<div class="msg"><em>Assistant</em>Done. Here's a policy for <span class="k">public.todos</span>, ready to run:
+<code><span class="k">create policy</span> <span class="s">"Users read own todos"</span><br><span class="k">on</span> public.todos <span class="k">for select to</span> authenticated<br><span class="k">using</span> ( (<span class="k">select</span> auth.uid()) = user_id );</code></div>
+</div></div>
+</section>
+</body>
+</html>

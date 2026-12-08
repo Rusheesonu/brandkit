@@ -5,7 +5,7 @@
   "name": "Allbirds",
   "url": "https://www.allbirds.com/",
   "description": "The world’s most comfortable shoes, made with natural materials like merino wool, eucalyptus tree fiber, and sugar cane, Allbirds has created the comfiest shoes on the planet.",
-  "extractedAt": "2026-12-08T16:29:42.124Z",
+  "extractedAt": "2026-12-08T17:19:44.793Z",
   "contentHash": "a59f045f4239c7d00580774d06b41057",
   "pages": [
     {
@@ -21,7 +21,7 @@
   ],
   "colors": {
     "roles": {
-      "primary": "#000000",
+      "primary": "#212121",
       "secondary": "#9c0f0f",
       "accent": null,
       "background": "#ece9e2",
@@ -31,40 +31,41 @@
     },
     "palette": [
       {
-        "hex": "#000000",
+        "hex": "#212121",
         "role": "primary",
-        "score": 98.69,
+        "name": "--color-black",
+        "score": 122.28,
         "usage": [
+          "button background",
           "button text",
-          "body text",
-          "link text",
-          "heading text"
+          "section background",
+          "link text"
         ],
-        "confidence": 0.93,
+        "confidence": 0.97,
         "evidence": [
           {
             "source": "https://www.allbirds.com/",
             "method": "computed-style",
-            "selector": "div.flex.flex-1 > ul.align-center.flex > li.flex.items-center > button.relative.flex",
-            "detail": "color of button \"0\""
-          },
-          {
-            "source": "https://www.allbirds.com/products/digital-gift-cards",
-            "method": "computed-style",
-            "selector": "div.max-md\\:hidden > div.flex.flex-col > div.flex.flex-col > h1.font-serif.text-2xl",
-            "detail": "color of h1"
+            "selector": "div.sm\\:flex.sm\\:items-start > div.mt-3.flex > div.flex.flex-col > button.w-full.rounded-md",
+            "detail": "background-color of button \"CONFIRM\""
           },
           {
             "source": "https://www.allbirds.com/",
             "method": "computed-style",
-            "selector": "div.sm\\:flex.sm\\:items-start > div.mt-3.flex > div.flex.flex-col > p.text-sm",
-            "detail": "text color"
+            "selector": "div.shopify-section > footer.bg-black.px-5",
+            "detail": "footer background"
           },
           {
             "source": "https://www.allbirds.com/",
             "method": "computed-style",
-            "selector": "div.swiper-slide.swiper-slide-active > div.group.relative > div.ab-qa-home-info.mt-auto > a.flex.h-full",
-            "detail": "color of link \"WOMEN'S CANVAS CRUISER SLIP ON Warm Whit\""
+            "selector": "div.relative.hidden > div.flex.w-full > div.flex.flex-1 > button.cursor-pointer.items-center",
+            "detail": "color of button \"MEN\""
+          },
+          {
+            "source": "https://www.allbirds.com/",
+            "method": "computed-style",
+            "selector": "div.relative.hidden > div.flex.w-full > div.flex.flex-1 > a.cursor-pointer.items-center",
+            "detail": "color of link \"HOLIDAY SALE\""
           }
         ]
       },
@@ -124,15 +125,21 @@
         "hex": "#ffffff",
         "role": "surface",
         "name": "--color-white",
-        "score": 338.79,
+        "score": 318.19,
         "usage": [
           "button text",
-          "link text",
+          "card background",
           "button outline",
-          "card background"
+          "button background"
         ],
         "confidence": 0.97,
         "evidence": [
+          {
+            "source": "https://www.allbirds.com/",
+            "method": "computed-style",
+            "selector": "li.swiper-slide.text-white > div.pointer-events-none.absolute > div.z-content.pointer-events-auto > a.btn.btn-primary",
+            "detail": "background-color of button \"SHOP MEN\""
+          },
           {
             "source": "https://www.allbirds.com/",
             "method": "computed-style",
@@ -148,14 +155,46 @@
           {
             "source": "https://www.allbirds.com/",
             "method": "computed-style",
-            "selector": "li.swiper-slide.text-white > div.pointer-events-none.absolute > div.z-content.pointer-events-auto > a.btn.btn-primary",
-            "detail": "border-color of outline button"
+            "selector": "div.shopify-section.vue-cart-drawer-section > div > div > div.z-takeover.fixed",
+            "detail": "section background"
+          }
+        ]
+      },
+      {
+        "hex": "#000000",
+        "role": "text",
+        "score": 96.29,
+        "usage": [
+          "button text",
+          "body text",
+          "link text",
+          "heading text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://www.allbirds.com/",
+            "method": "computed-style",
+            "selector": "div.flex.flex-1 > ul.align-center.flex > li.flex.items-center > button.relative.flex",
+            "detail": "color of button \"0\""
+          },
+          {
+            "source": "https://www.allbirds.com/products/digital-gift-cards",
+            "method": "computed-style",
+            "selector": "div.max-md\\:hidden > div.flex.flex-col > div.flex.flex-col > h1.font-serif.text-2xl",
+            "detail": "color of h1"
           },
           {
             "source": "https://www.allbirds.com/",
             "method": "computed-style",
-            "selector": "div.shopify-section.vue-cart-drawer-section > div > div > div.z-takeover.fixed",
-            "detail": "section background"
+            "selector": "div.sm\\:flex.sm\\:items-start > div.mt-3.flex > div.flex.flex-col > p.text-sm",
+            "detail": "text color"
+          },
+          {
+            "source": "https://www.allbirds.com/",
+            "method": "computed-style",
+            "selector": "div.swiper-slide.swiper-slide-active > div.group.relative > div.ab-qa-home-info.mt-auto > a.flex.h-full",
+            "detail": "color of link \"WOMEN'S CANVAS CRUISER SLIP ON Warm Whit\""
           }
         ]
       },
@@ -196,45 +235,6 @@
         ]
       },
       {
-        "hex": "#212121",
-        "role": "other",
-        "name": "--color-black",
-        "score": 92.63,
-        "usage": [
-          "button text",
-          "button outline",
-          "section background",
-          "link text"
-        ],
-        "confidence": 0.97,
-        "evidence": [
-          {
-            "source": "https://www.allbirds.com/",
-            "method": "computed-style",
-            "selector": "div.shopify-section > footer.bg-black.px-5",
-            "detail": "footer background"
-          },
-          {
-            "source": "https://www.allbirds.com/",
-            "method": "computed-style",
-            "selector": "div.relative.hidden > div.flex.w-full > div.flex.flex-1 > button.cursor-pointer.items-center",
-            "detail": "color of button \"MEN\""
-          },
-          {
-            "source": "https://www.allbirds.com/",
-            "method": "computed-style",
-            "selector": "div.relative.hidden > div.flex.w-full > div.flex.flex-1 > a.cursor-pointer.items-center",
-            "detail": "color of link \"HOLIDAY SALE\""
-          },
-          {
-            "source": "https://www.allbirds.com/",
-            "method": "computed-style",
-            "selector": "div.relative.my-10 > div.mb-6.flex > div.scrollbar-hidden.relative > button.transition-border-color.pointer-events-auto",
-            "detail": "border-color of outline button"
-          }
-        ]
-      },
-      {
         "hex": "#cdcdcd",
         "role": "other",
         "name": "--color-stroke",
@@ -254,6 +254,52 @@
             "source": "https://www.allbirds.com/",
             "method": "css-variable",
             "detail": "--color-stroke: #cdcdcd"
+          }
+        ]
+      },
+      {
+        "hex": "#e0dacf",
+        "role": "other",
+        "name": "--color-natural-white",
+        "score": 16.45,
+        "usage": [
+          "button background"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://www.allbirds.com/products/digital-gift-cards",
+            "method": "computed-style",
+            "selector": "div.group.relative > div.grid.grid-cols-1 > div.col-span-1.w-full > button.relative.overflow-hidden",
+            "detail": "background-color of button \"\""
+          },
+          {
+            "source": "https://www.allbirds.com/",
+            "method": "css-variable",
+            "detail": "--color-natural-white: #e0dacf"
+          }
+        ]
+      },
+      {
+        "hex": "#e5e7eb",
+        "role": "other",
+        "name": "--color-gray-200",
+        "score": 8.23,
+        "usage": [
+          "button background"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://www.allbirds.com/products/digital-gift-cards",
+            "method": "computed-style",
+            "selector": "div.flex.flex-col > div.flex.flex-col > div.flex-grow.flex > button.btn.btn-secondary",
+            "detail": "background-color of button \"SELECT AMOUNT\""
+          },
+          {
+            "source": "https://www.allbirds.com/",
+            "method": "css-variable",
+            "detail": "--color-gray-200: oklch(92.8% .006 264.531)"
           }
         ]
       },
@@ -327,33 +373,10 @@
         ]
       },
       {
-        "hex": "#d1d5dc",
-        "role": "other",
-        "name": "--color-gray-300",
-        "score": 2.63,
-        "usage": [
-          "button outline"
-        ],
-        "confidence": 0.57,
-        "evidence": [
-          {
-            "source": "https://www.allbirds.com/products/digital-gift-cards",
-            "method": "computed-style",
-            "selector": "div.flex.flex-col > div.flex.flex-col > div.flex-grow.flex > button.btn.btn-secondary",
-            "detail": "border-color of outline button"
-          },
-          {
-            "source": "https://www.allbirds.com/",
-            "method": "css-variable",
-            "detail": "--color-gray-300: oklch(87.2% .01 258.338)"
-          }
-        ]
-      },
-      {
         "hex": "#99a1af",
         "role": "other",
         "name": "--color-gray-400",
-        "score": 2.63,
+        "score": 1.43,
         "usage": [
           "button text"
         ],
@@ -407,9 +430,17 @@
         "aaa": false
       },
       {
+        "foreground": "#212121",
+        "background": "#ece9e2",
+        "ratio": 13.28,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
         "foreground": "#ece9e2",
-        "background": "#000000",
-        "ratio": 17.32,
+        "background": "#212121",
+        "ratio": 13.28,
         "aa": true,
         "aaLarge": true,
         "aaa": true
@@ -424,8 +455,8 @@
       },
       {
         "foreground": "#ffffff",
-        "background": "#000000",
-        "ratio": 21,
+        "background": "#212121",
+        "ratio": 16.1,
         "aa": true,
         "aaLarge": true,
         "aaa": true
@@ -647,7 +678,7 @@
           "kind": "self-hosted",
           "url": "https://www.allbirds.com/cdn/shop/t/4159/assets/geograph-light.woff2"
         },
-        "confidence": 0.81,
+        "confidence": 0.8,
         "evidence": [
           {
             "source": "https://www.allbirds.com/",
@@ -685,7 +716,7 @@
           "kind": "self-hosted",
           "url": "https://www.allbirds.com/cdn/shop/t/4159/assets/geograph-light.woff2"
         },
-        "confidence": 0.92,
+        "confidence": 0.95,
         "evidence": [
           {
             "source": "https://www.allbirds.com/",
@@ -828,66 +859,66 @@
   },
   "voice": {
     "source": "llm",
-    "summary": "Allbirds sounds like a cheerful, plainspoken friend who sells comfy shoes made from wool, trees and sugarcane, mixing casual wit with a light touch of earth-minded purpose.",
+    "summary": "Allbirds sounds like a cheerful, plainspoken friend who makes comfy, earth-friendly shoes feel easy and a little playful, with sustainability stated simply rather than preached.",
     "traits": [
       {
         "trait": "Breezy and conversational",
-        "description": "Copy uses contractions and casual asides like \"win, win, win\" and \"No plastic, no problem\" instead of polished marketing speak."
+        "description": "Uses contractions and quips like \"No plastic, no problem\" and \"win, win, win\" to keep things light."
       },
       {
-        "trait": "Comfort-obsessed",
-        "description": "Nearly every benefit circles back to how the shoes feel: \"bouncy,\" \"wildly comfortable,\" \"comfy support,\" \"effortless.\""
+        "trait": "Comfort-first sensory",
+        "description": "Leans on tactile words such as lightweight, bouncy, soft, and breathable to make comfort feel physical."
       },
       {
-        "trait": "Quietly earnest about nature",
-        "description": "Sustainability is stated plainly with concrete materials (wool, tree fiber, sugarcane) and credits \"Nature\" as the great innovator, without lecturing."
+        "trait": "Quietly earth-minded",
+        "description": "Names real materials like wool, tree fiber, and sugarcane, and hedges honestly with \"wherever we can.\""
       },
       {
-        "trait": "Practical and everyday",
-        "description": "Products are framed around real life (daily routines, weekend plans, travel, last-minute gifts) rather than performance or luxury."
+        "trait": "Practical and reassuring",
+        "description": "Solves small worries directly, for example being stumped on a size, sending a last-minute gift, or cards that never expire."
       },
       {
-        "trait": "Playfully punchy",
-        "description": "Short hooks with a wink, like \"Gifts they'll actually wear.\" and \"Save a stamp and just hit 'send.'\""
+        "trait": "Wry understatement",
+        "description": "Headlines like \"Gifts they'll actually wear.\" land with a knowing wink."
       }
     ],
     "do": [
-      "Name the actual materials (wool, tree fiber, sugarcane) when talking sustainability",
-      "Lead with how something feels: light, bouncy, soft, comfy",
-      "Use quick rhyming or repeated phrases for a wink (\"No plastic, no problem\")",
-      "Tie products to ordinary moments like errands, weekends and travel",
-      "Keep sentences short and use contractions",
-      "Use ALL-CAPS for short labels and navigation, sentence case for warm headlines"
+      "Use contractions and short, friendly sentences.",
+      "Name specific natural materials instead of abstract green claims.",
+      "Add a light twist or rhyme, as in \"No plastic, no problem.\"",
+      "Tie benefits to everyday moments like weekend plans, travel, and daily routines.",
+      "Use all-caps for short section labels and sentence case for body copy.",
+      "Answer the reader's small hesitation before they ask it."
     ],
     "dont": [
-      "Don't use jargon or corporate benefit-speak",
-      "Don't preach or guilt the reader about the planet",
-      "Don't oversell with technical performance specs",
-      "Don't write long, clause-heavy sentences",
-      "Don't sound luxurious or exclusive"
+      "Don't lecture about climate or use guilt.",
+      "Don't use corporate or B2B jargon.",
+      "Don't overclaim; keep honest qualifiers like \"wherever we can.\"",
+      "Don't write long, clause-heavy sentences.",
+      "Don't sound luxurious or exclusive."
     ],
     "vocabulary": {
       "prefer": [
         "wildly comfortable",
         "everyday",
-        "effortless",
-        "comfy",
+        "slip in, lace up",
+        "soft, breathable",
         "better for the planet",
         "materials from the earth",
-        "everything in between",
-        "slip in",
-        "actually",
-        "better things in a better way"
+        "comfy",
+        "low-footprint",
+        "better things in a better way",
+        "actually"
       ],
       "avoid": [
         "solutions",
         "leverage",
-        "cutting-edge",
-        "premium",
         "synergy",
-        "optimize",
-        "elite",
-        "performance-driven"
+        "premium",
+        "eco-warrior",
+        "cutting-edge",
+        "succeed",
+        "stakeholders"
       ]
     },
     "sentenceStyle": {
@@ -895,7 +926,7 @@
       "person": "mixed",
       "readingGrade": 5.4,
       "headlineCase": "mixed",
-      "notes": "Short sentences and fragments at roughly a fifth-grade level, often in sets of three (\"Slip in, lace up, or slide them on\"). Uses em dashes and quick punchlines to land a joke at the end of a line."
+      "notes": "Short sentences of about 8 words, often in punchy pairs or triplets (\"Slip in, lace up, or slide them on\"). Uses em dashes for asides, playful fragments, and all-caps eyebrow labels over sentence-case body copy."
     },
     "examples": [
       {
@@ -903,7 +934,7 @@
         "source": "https://www.allbirds.com/"
       },
       {
-        "quote": "Lightweight, bouncy, and wildly comfortable, Allbirds shoes make any outing feel effortless.",
+        "quote": "Lightweight, bouncy, and wildly comfortable, Allbirds shoes make any outing feel effortless. Slip in, lace up, or slide them on and enjoy the comfy support.",
         "source": "https://www.allbirds.com/"
       },
       {
@@ -913,51 +944,63 @@
     ],
     "rewrite": {
       "generic": "We offer a wide range of solutions to help your business grow and succeed.",
-      "onBrand": "Whatever your business needs, we've got something that fits. Pick it, try it, and watch things grow—easy."
+      "onBrand": "Whatever your team needs, we've got an easy fit—made to help you grow, one comfy step at a time."
     },
     "confidence": 0.65
   },
   "visual": {
-    "source": "heuristic",
-    "imagery": null,
-    "density": "dense",
+    "source": "vision",
+    "imagery": "Full-bleed overhead still-life product photography of wool shoes among felt and textured gift boxes on a deep red ground, warm natural light with soft bokeh highlights.",
+    "density": "balanced",
     "cornerRadius": {
       "px": 0,
       "style": "sharp"
     },
     "shadows": "none",
     "gradients": false,
-    "iconography": null,
-    "motifs": [],
-    "confidence": 0.5,
+    "iconography": "Minimal thin line icons (search, bag, close)",
+    "motifs": [
+      "Overhead flat-lay of shoes and wrapped gifts",
+      "Tactile felt and wool textures",
+      "Warm bokeh light orbs",
+      "Pill-shaped light buttons"
+    ],
+    "layout": [
+      "Thin dark announcement bar on top, then a floating rounded light nav bar inset over a full-bleed rounded hero photo with script wordmark left, uppercase centered links, icons right",
+      "Hero copy anchored bottom-right: small monospaced uppercase eyebrow over a medium-weight white sentence-case headline",
+      "Two light grey pill buttons side by side with uppercase dark labels under the headline",
+      "Below the hero, a row of four rounded color-block category cards in muted blue, brown, mauve and sage",
+      "Floating white pill 'shop best sellers' chip with dark circular icon centered at fold; modal uses white sharp box and solid black full-width button"
+    ],
+    "confidence": 0.75,
     "evidence": [
       {
         "source": "https://www.allbirds.com/",
         "method": "computed-style",
         "selector": "section.shopify-section > div.relative",
         "detail": "border-radius: 0px"
+      },
+      {
+        "source": "https://www.allbirds.com/",
+        "method": "vision",
+        "detail": "homepage first viewport, 1440x900"
       }
     ]
   },
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 11368,
+    "durationMs": 10742,
     "partial": false,
-    "skipped": [
-      {
-        "section": "visual",
-        "reason": "no screenshot (fetcher does not render pages)"
-      }
-    ],
+    "skipped": [],
     "warnings": [
       "voice: dropped 2 example quote(s) the model returned that do not appear verbatim on the site"
     ],
     "cost": {
-      "usd": 0.0296,
-      "inputTokens": 2362,
-      "outputTokens": 1007,
-      "modelCalls": 1,
+      "usd": 0.0468,
+      "inputTokens": 4779,
+      "outputTokens": 1386,
+      "modelCalls": 2,
       "cached": false
     },
     "model": "claude-opus-5-5"

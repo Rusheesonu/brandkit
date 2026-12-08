@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tailwind CSS Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:#030712;color:#fff;width:1440px;height:900px;overflow:hidden;position:relative}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:40px 40px;mask-image:radial-gradient(ellipse at 50% 0%,#000 30%,transparent 75%)}
+.glow{position:absolute;top:-260px;left:50%;transform:translateX(-50%);width:1100px;height:600px;background:radial-gradient(closest-side,rgba(56,189,248,.28),rgba(99,102,241,.12),transparent);filter:blur(20px)}
+nav{position:relative;display:flex;align-items:center;justify-content:space-between;padding:20px 48px;border-bottom:1px solid rgba(255,255,255,.08)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px}
+.links{display:flex;gap:30px;font-size:14px;color:#cbd5e1;font-weight:500}
+.search{font-size:13px;color:#64748b;border:1px solid rgba(255,255,255,.1);border-radius:999px;padding:7px 14px}
+main{position:relative;display:grid;grid-template-columns:1fr 600px;gap:56px;padding:70px 48px 0;align-items:start}
+.pill{display:inline-flex;gap:8px;align-items:center;font-size:13px;font-weight:500;color:#7dd3fc;background:rgba(56,189,248,.1);border:1px solid rgba(56,189,248,.25);padding:6px 14px;border-radius:999px}
+h1{font-size:72px;line-height:1.02;font-weight:800;letter-spacing:-.045em;margin-top:26px}
+h1 span{background:linear-gradient(90deg,#38bdf8,#818cf8);-webkit-background-clip:text;color:transparent}
+p.lead{margin-top:26px;font-size:20px;line-height:1.6;color:#94a3b8;max-width:600px}
+p.lead code{font-family:'JetBrains Mono';color:#e2e8f0;font-size:17px}
+.ctas{display:flex;gap:14px;margin-top:38px;align-items:center}
+.btn{background:#fff;color:#030712;font-weight:600;font-size:15px;padding:13px 22px;border-radius:999px}
+.btn2{border:1px solid rgba(255,255,255,.15);font-weight:600;font-size:15px;padding:13px 22px;border-radius:999px;font-family:'JetBrains Mono';color:#cbd5e1}
+.meta{margin-top:34px;font-size:13px;color:#64748b}
+.card{background:rgba(15,23,42,.85);border:1px solid rgba(255,255,255,.1);border-radius:16px;box-shadow:0 30px 80px -20px rgba(56,189,248,.25);overflow:hidden}
+.bar{display:flex;gap:7px;padding:14px 16px;border-bottom:1px solid rgba(255,255,255,.06);align-items:center}
+.bar i{width:11px;height:11px;border-radius:50%;background:#334155}
+.bar b{margin-left:12px;font-size:12px;color:#94a3b8;font-weight:500}
+.chat{padding:22px;display:flex;flex-direction:column;gap:16px;font-size:14px;line-height:1.55}
+.u{align-self:flex-end;background:#0ea5e9;color:#fff;padding:10px 14px;border-radius:14px 14px 4px 14px;max-width:80%}
+.a{color:#cbd5e1;max-width:92%}
+pre{margin-top:10px;background:#020617;border:1px solid rgba(255,255,255,.06);border-radius:10px;padding:14px;font-family:'JetBrains Mono';font-size:12.5px;line-height:1.7;color:#e2e8f0;white-space:pre-wrap}
+.t{color:#f472b6}.at{color:#7dd3fc}.s{color:#a5f3fc}
+.done{display:flex;gap:8px;align-items:center;font-size:12px;color:#34d399;font-family:'JetBrains Mono'}
+.input{margin:0 22px 22px;border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:12px 14px;font-size:13px;color:#64748b;display:flex;justify-content:space-between}
+kbd{font-family:'JetBrains Mono';font-size:11px;border:1px solid #334155;border-radius:5px;padding:1px 6px;color:#94a3b8}
+</style>
+</head>
+<body>
+<div class="grid"></div><div class="glow"></div>
+<nav>
+ <div class="logo"><svg width="34" height="21" viewBox="0 0 54 33"><path fill="#38bdf8" fill-rule="evenodd" d="M27 0c-7.2 0-11.7 3.6-13.5 10.8 2.7-3.6 5.85-4.95 9.45-4.05 2.054.513 3.522 2.004 5.147 3.653C30.744 13.09 33.808 16.2 40.5 16.2c7.2 0 11.7-3.6 13.5-10.8-2.7 3.6-5.85 4.95-9.45 4.05-2.054-.513-3.522-2.004-5.147-3.653C36.756 3.11 33.692 0 27 0zM13.5 16.2C6.3 16.2 1.8 19.8 0 27c2.7-3.6 5.85-4.95 9.45-4.05 2.054.514 3.522 2.004 5.147 3.653C17.244 29.29 20.308 32.4 27 32.4c7.2 0 11.7-3.6 13.5-10.8-2.7 3.6-5.85 4.95-9.45 4.05-2.054-.513-3.522-2.004-5.147-3.653C23.256 19.31 20.192 16.2 13.5 16.2z"/></svg>tailwindcss</div>
+ <div style="display:flex;gap:28px;align-items:center"><div class="search">Quick search… ⌘K</div><div class="links"><span>Docs</span><span>Blog</span><span>Showcase</span><span style="color:#38bdf8">Assistant</span><span>Plus</span></div></div>
+</nav>
+<main>
+ <section>
+  <div class="pill">✦ New — Tailwind CSS Assistant is here</div>
+  <h1>Ask anything.<br><span>Ship everything.</span></h1>
+  <p class="lead">An AI assistant built right into Tailwind CSS. It knows every utility, every variant, and your <code>@theme</code> — so it can answer questions and actually get the work done, without ever leaving your HTML.</p>
+  <div class="ctas"><span class="btn">Try the Assistant →</span><span class="btn2">$ npx @tailwindcss/assistant</span></div>
+  <p class="meta">Free during beta · Works with Tailwind CSS v4 · Runs in your editor and the docs</p>
+ </section>
+ <div class="card">
+  <div class="bar"><i></i><i></i><i></i><b>Tailwind CSS Assistant</b></div>
+  <div class="chat">
+   <div class="u">Make this card dark-mode ready and center it on mobile.</div>
+   <div class="a">Done. I added <code style="color:#7dd3fc">dark:</code> variants using your theme colors and switched to a centered stack below <code style="color:#7dd3fc">sm</code>:
+<pre>&lt;<span class="t">div</span> <span class="at">class</span>=<span class="s">"mx-auto flex flex-col items-center
+  gap-4 rounded-xl bg-white p-6 shadow-lg
+  sm:flex-row sm:items-start
+  dark:bg-slate-800 dark:shadow-none"</span>&gt;</pre></div>
+   <div class="done">✓ Updated components/Card.html · 3 classes changed</div>
+  </div>
+  <div class="input"><span>Ask the Assistant…</span><kbd>⌘ I</kbd></div>
+ </div>
+</main>
+</body>
+</html>

@@ -1,67 +1,56 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<title>Tailwind CSS Assistant</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<html lang="en"><head><meta charset="utf-8"><title>Tailwind CSS Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{width:1440px;height:900px;overflow:hidden;background:#fff;color:#030712;font-family:Inter,sans-serif;
-background-image:linear-gradient(#0307120a 1px,transparent 1px),linear-gradient(90deg,#0307120a 1px,transparent 1px);background-size:48px 48px}
-.mono{font-family:"IBM Plex Mono",monospace}
-nav{height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;border-bottom:1px solid #0307120f;background:#fff}
-nav .links{display:flex;gap:32px;font-size:14px;font-weight:500;color:#030712}
-.wrap{display:grid;grid-template-columns:1fr 560px;gap:56px;padding:72px 48px 0;align-items:start}
-.pill{display:inline-flex;gap:8px;align-items:center;font-size:12px;border:1px solid #03071219;border-radius:999px;padding:4px 12px;background:#fff}
-.pill b{color:#0084d1;font-weight:600}
-h1{font-size:92px;line-height:1;letter-spacing:-0.045em;font-weight:500;margin:28px 0 28px}
-h1 span{color:#00bcff}
-p.lead{font-size:17px;line-height:2;color:#4a5565;max-width:620px}
-p.lead code{color:#030712;background:#cbfbf1;padding:1px 6px;border-radius:4px;font-size:15px}
-.ctas{display:flex;gap:16px;margin-top:36px;align-items:center}
-.btn{font-size:14px;font-weight:600;padding:12px 20px;border-radius:999px;text-decoration:none}
-.p{background:#030712;color:#fff}
-.s{border:1px solid #03071226;color:#030712;background:#fff}
-.note{font-size:12px;color:#4a5565;margin-top:20px}
-.card{background:#030712;border-radius:12px;padding:6px;margin-top:16px}
-.card .bar{display:flex;gap:6px;padding:10px 12px}
-.card .bar i{width:10px;height:10px;border-radius:50%;background:#ffffff26}
-.inner{background:#0b1220;border-radius:8px;padding:22px;font-size:13px;line-height:1.9;color:#cbd5e1;border:1px solid #ffffff12}
-.q{color:#fff;margin-bottom:14px}
-.q:before{content:"you › ";color:#64748b}
-.a:before{content:"assistant › ";color:#00bcff}
-.code{margin:12px 0;padding:14px;border-radius:6px;background:#ffffff0a;color:#e2e8f0}
-.k{color:#7dd3fc}.s1{color:#5eead4}
-.done{color:#5eead4}
-</style>
-</head>
-<body>
+body{width:1440px;height:900px;overflow:hidden;background:#fff;color:#030712;font-family:"inter","Inter",system-ui,sans-serif}
+.mono{font-family:"plexMono","IBM Plex Mono",ui-monospace,monospace}
+.hatch{background-image:repeating-linear-gradient(315deg,rgba(3,7,18,.06) 0 1px,transparent 1px 10px)}
+nav{height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 32px;border-bottom:1px solid rgba(3,7,18,.08)}
+nav .links{display:flex;gap:28px;font-size:14px;color:#030712;align-items:center}
+.wrap{display:grid;grid-template-columns:120px 1fr 120px;height:836px}
+.gut{border-left:1px solid rgba(3,7,18,.08);border-right:1px solid rgba(3,7,18,.08)}
+.row{border-bottom:1px solid rgba(3,7,18,.08);padding:0 40px}
+.label{font-size:12px;color:#4a5565;padding:14px 40px;border-bottom:1px solid rgba(3,7,18,.08)}
+h1{font-size:88px;font-weight:600;letter-spacing:-.045em;line-height:1;padding:22px 0}
+.sub{font-size:18px;line-height:2;color:#030712;padding:14px 40px;max-width:900px}
+code{font-family:"IBM Plex Mono",monospace;color:#0084d1;background:rgba(0,188,255,.1);padding:1px 6px;border-radius:4px;font-size:15px;font-weight:600}
+.cta{display:flex;gap:14px;align-items:center;padding:20px 40px}
+.btn{background:#000;color:#fff;border-radius:999px;padding:11px 20px;font-size:14px;font-weight:600}
+.search{width:340px;border:1px solid rgba(3,7,18,.15);border-radius:999px;padding:10px 16px;font-size:14px;color:#4a5565;display:flex;justify-content:space-between}
+.demo{display:grid;grid-template-columns:1.15fr 1fr;height:330px}
+.ed{background:#0b1120;border-radius:12px;margin:22px;padding:20px 22px;font-size:13px;line-height:1.9;color:#cbd5e1}
+.pv{border-left:1px solid rgba(3,7,18,.08);display:flex;align-items:center;justify-content:center}
+.card{background:#fff;border:1px solid rgba(3,7,18,.1);border-radius:12px;width:400px;padding:18px}
+</style></head><body>
 <nav>
-<svg width="180" height="24" viewBox="0 0 180 24"><path fill="#00bcff" d="M18 4c-4.8 0-7.8 2.4-9 7.2 1.8-2.4 3.9-3.3 6.3-2.7 1.37.34 2.35 1.34 3.43 2.44C20.5 12.75 22.55 14.8 27 14.8c4.8 0 7.8-2.4 9-7.2-1.8 2.4-3.9 3.3-6.3 2.7-1.37-.34-2.35-1.34-3.43-2.44C24.5 6.05 22.45 4 18 4zM9 14.8c-4.8 0-7.8 2.4-9 7.2 1.8-2.4 3.9-3.3 6.3-2.7 1.37.34 2.35 1.34 3.43 2.44C11.5 23.55 13.55 25.6 18 25.6c4.8 0 7.8-2.4 9-7.2-1.8 2.4-3.9 3.3-6.3 2.7-1.37-.34-2.35-1.34-3.43-2.44C15.5 16.85 13.45 14.8 9 14.8z" transform="scale(.85)"/><text x="40" y="18" font-family="Inter" font-weight="600" font-size="17" fill="#030712">tailwindcss</text></svg>
-<div class="links"><span>Docs</span><span>Blog</span><span>Showcase</span><span>Plus</span><span style="color:#0084d1">Assistant</span></div>
+<svg width="190" height="26" viewBox="0 0 190 26"><path fill="#00bcff" d="M16 4c-4.3 0-7 2.1-8 6.4 1.6-2.1 3.5-2.9 5.6-2.4 1.2.3 2.1 1.2 3 2.2 1.6 1.6 3.4 3.4 7.4 3.4 4.3 0 7-2.1 8-6.4-1.6 2.1-3.5 2.9-5.6 2.4-1.2-.3-2.1-1.2-3-2.2C21.8 5.8 20 4 16 4zM8 13.6c-4.3 0-7 2.1-8 6.4 1.6-2.1 3.5-2.9 5.6-2.4 1.2.3 2.1 1.2 3 2.2C10.2 21.4 12 23.2 16 23.2c4.3 0 7-2.1 8-6.4-1.6 2.1-3.5 2.9-5.6 2.4-1.2-.3-2.1-1.2-3-2.2-1.6-1.6-3.4-3.4-7.4-3.4z"/><text x="42" y="19" font-family="Inter" font-weight="700" font-size="17" fill="#030712">tailwindcss</text></svg>
+<div class="links"><span>Docs</span><span>Blog</span><span>Showcase</span><span>Plus</span><span style="color:#f6339a;font-weight:600">Assistant</span>
+<svg width="20" height="20" viewBox="0 0 24 24" fill="#030712"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg></div>
 </nav>
 <div class="wrap">
-<div>
-<span class="pill mono"><b>New</b> Tailwind CSS Assistant is here →</span>
-<h1>Ask your CSS framework <span>for help.</span></h1>
-<p class="lead mono">An AI assistant built right into Tailwind that answers questions and does the work, directly in your markup. Ask it to center a div. Yes, it can do that. No need to open fourteen docs tabs ever again.</p>
-<div class="ctas">
-<a class="btn p" href="#">Try the Assistant</a>
-<a class="btn s mono" href="#">npx @tailwindcss/assistant</a>
+<div class="hatch"></div>
+<div class="gut">
+<div class="label mono">v4.2 · new · ⌘I anywhere in the docs</div>
+<div class="row"><h1>Ask the docs.<br>Get the classes.</h1></div>
+<p class="sub row" style="padding:14px 40px">Tailwind CSS Assistant answers questions and writes the markup for you, so <code>grid-cols-[1fr_auto]</code> no longer means three browser tabs. It's read every page of the docs — more than most of us, honestly.</p>
+<div class="cta row"><span class="btn">Try the Assistant</span><span class="search"><span>Ask “how do I center a div?”</span><span class="mono">⌘I</span></span><span style="font-size:14px;font-weight:600;margin-left:8px">Read the announcement →</span></div>
+<div class="demo">
+<div class="ed mono">
+<div style="color:#64748b"># you</div>
+<div style="color:#fff">make this card stack on mobile, side-by-side from md up</div>
+<div style="color:#64748b;margin-top:8px"># assistant — just add two classes</div>
+<div><span style="color:#f472b6">&lt;div</span> <span style="color:#7dd3fc">class</span>=<span style="color:#a5f3fc">"flex <b style="background:rgba(0,188,255,.2)">flex-col md:flex-row</b> gap-6"</span><span style="color:#f472b6">&gt;</span></div>
+<div>&nbsp;&nbsp;<span style="color:#f472b6">&lt;img</span> <span style="color:#7dd3fc">class</span>=<span style="color:#a5f3fc">"size-24 rounded-md"</span> <span style="color:#f472b6">/&gt;</span></div>
+<div>&nbsp;&nbsp;<span style="color:#f472b6">&lt;p</span> <span style="color:#7dd3fc">class</span>=<span style="color:#a5f3fc">"text-sm text-gray-600"</span><span style="color:#f472b6">&gt;</span>…<span style="color:#f472b6">&lt;/p&gt;</span></div>
+<div><span style="color:#f472b6">&lt;/div&gt;</span></div>
+<div style="color:#64748b;margin-top:8px">✓ applied to Card.jsx · 2 classes, 0 custom CSS</div>
 </div>
-<p class="note mono">Works with v4. Won't judge your class order. Mostly.</p>
-</div>
-<div class="card mono">
-<div class="bar"><i></i><i></i><i></i></div>
-<div class="inner">
-<div class="q">make this card stack on mobile and go side-by-side on md</div>
-<div class="a">Done. Swapped the flex row for a breakpoint:</div>
-<div class="code">&lt;div class="<span class="k">flex flex-col</span> <span class="s1">md:flex-row</span> gap-6"&gt;</div>
-<div class="q" style="margin-top:6px">also dark mode pls</div>
-<div class="a">Added <span class="s1">dark:bg-gray-950</span> and <span class="s1">dark:text-white</span> to 3 elements.</div>
-<div class="done" style="margin-top:12px">✓ 2 files changed. You're in business.</div>
+<div class="pv hatch"><div class="card"><div style="display:flex;gap:16px;align-items:center">
+<svg width="96" height="96" viewBox="0 0 96 96"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6339a"/><stop offset=".5" stop-color="#fbbf24"/><stop offset="1" stop-color="#00bcff"/></linearGradient></defs><rect width="96" height="96" rx="6" fill="url(#g)"/><circle cx="48" cy="40" r="14" fill="rgba(3,7,18,.35)"/><rect x="24" y="60" width="48" height="30" rx="14" fill="rgba(3,7,18,.35)"/></svg>
+<div><div class="mono" style="font-size:11px;color:#4a5565">md:flex-row</div><div style="font-weight:600;font-size:16px">Class Warfare</div><div style="font-size:14px;color:#4a5565;line-height:1.6">The Anti-Patterns · Live in Berlin</div></div></div></div></div>
 </div>
 </div>
+<div class="hatch"></div>
 </div>
-</body>
-</html>
+</body></html>

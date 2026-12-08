@@ -1,10 +1,10 @@
 [
   {
-    "winner": "A",
-    "reason": "A's terse, plain lines ('Ask GitHub. Then ship it.', '150M+ developers') echo the brand's short declaratives and stat-forward style more closely than B's busier, more marketing-flavored phrasing and symbols."
+    "winner": "B",
+    "reason": "B echoes GitHub's terse, activity-feed style with repo paths like octo-org/payments-api, PR numbers and check status, and pairs it with a punchy short tagline, which matches the real lines more closely."
   },
   {
-    "winner": "B",
-    "reason": "B's terse headline, its stats line in the style of '225M+ developers', and its compact UI fragments track GitHub's spare, metric-driven, activity-feed voice more closely than A's wordier explanatory prose."
+    "winner": "A",
+    "reason": "A uses the terse activity-feed style seen in the real lines, with repo paths like octo-org/payments-api, PR numbers, and check statuses, and its tagline is short and punchy."
   }
 ]

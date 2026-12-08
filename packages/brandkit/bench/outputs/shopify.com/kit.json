@@ -5,7 +5,7 @@
   "name": "Shopify",
   "url": "https://www.shopify.com/in",
   "description": "Try Shopify free. Build or grow your business fast with AI. Get more than ecommerce software with tools to manage every part of your business.",
-  "extractedAt": "2026-12-08T16:24:11.442Z",
+  "extractedAt": "2026-12-08T17:17:57.943Z",
   "contentHash": "e7c138eb83593c26973dc770047ba2f4",
   "pages": [
     {
@@ -26,7 +26,7 @@
   ],
   "colors": {
     "roles": {
-      "primary": "#000a1e",
+      "primary": "#5433eb",
       "secondary": null,
       "accent": null,
       "background": "#000000",
@@ -36,19 +36,24 @@
     },
     "palette": [
       {
-        "hex": "#000a1e",
+        "hex": "#5433eb",
         "role": "primary",
-        "name": "--color-blue-950",
-        "score": 24.37,
+        "score": 20.5,
         "usage": [
+          "button background",
           "section background",
-          "card background",
           "gradient"
         ],
         "confidence": 0.81,
         "evidence": [
           {
-            "source": "https://www.shopify.com/in",
+            "source": "https://www.shopify.com/in/shop",
+            "method": "computed-style",
+            "selector": "div.max-w-128 > div > div.flex.gap-y-sm > a.inline-block.self-center",
+            "detail": "background-color of button \"Get more customers\""
+          },
+          {
+            "source": "https://www.shopify.com/in/shop",
             "method": "computed-style",
             "selector": "main#main > section.grid.gap-y-2xl",
             "detail": "section background"
@@ -56,19 +61,8 @@
           {
             "source": "https://www.shopify.com/in",
             "method": "computed-style",
-            "selector": "main#main > div",
-            "detail": "card background"
-          },
-          {
-            "source": "https://www.shopify.com/in",
-            "method": "computed-style",
-            "selector": "main#main > section.grid.gap-y-2xl",
+            "selector": "div.container > div.flex.justify-start > div.absolute.w-full > a.grid.place-items-center",
             "detail": "background gradient stop"
-          },
-          {
-            "source": "https://www.shopify.com/in",
-            "method": "css-variable",
-            "detail": "--color-blue-950: #02061d"
           }
         ]
       },
@@ -76,12 +70,12 @@
         "hex": "#000000",
         "role": "background",
         "name": "--color-theme-bg-accent",
-        "score": 210.35,
+        "score": 212.05,
         "usage": [
           "body text",
           "section background",
-          "button text",
-          "brand CSS variable"
+          "brand CSS variable",
+          "button text"
         ],
         "confidence": 0.97,
         "evidence": [
@@ -92,10 +86,10 @@
             "detail": "page background"
           },
           {
-            "source": "https://www.shopify.com/in",
+            "source": "https://www.shopify.com/in/shop",
             "method": "computed-style",
             "selector": "nav.flex.w-full > ul.z-20.lg\\:gap-x-7 > li.leading-\\[0\\].sm\\:max-md\\:min-w-0 > a.inline-block.self-center",
-            "detail": "color of button \"Start for free\""
+            "detail": "background-color of button \"Start for free\""
           },
           {
             "source": "https://www.shopify.com/in",
@@ -152,7 +146,7 @@
         "hex": "#ffffff",
         "role": "text",
         "name": "--color-theme-content-cta-inverse",
-        "score": 368.53,
+        "score": 406.18,
         "usage": [
           "heading text",
           "body text",
@@ -161,6 +155,12 @@
         ],
         "confidence": 0.97,
         "evidence": [
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "nav.flex.w-full > ul.z-20.lg\\:gap-x-7 > li.leading-\\[0\\].sm\\:max-md\\:min-w-0 > a.inline-block.self-center",
+            "detail": "background-color of button \"Start for free\""
+          },
           {
             "source": "https://www.shopify.com/in/pricing",
             "method": "computed-style",
@@ -178,12 +178,6 @@
             "method": "computed-style",
             "selector": "ul#bk-nav-level1-items > li.font-\\[420\\].whitespace-nowrap > a.self-center.overflow-hidden",
             "detail": "color of button \"Fall ’26 Edition\""
-          },
-          {
-            "source": "https://www.shopify.com/in",
-            "method": "computed-style",
-            "selector": "ul#bk-nav-level1-items > li.font-\\[420\\].whitespace-nowrap > a.self-center.overflow-hidden",
-            "detail": "border-color of outline button"
           }
         ]
       },
@@ -191,24 +185,24 @@
         "hex": "#a1a1aa",
         "role": "muted",
         "name": "--color-shade-400",
-        "score": 148.4,
+        "score": 73.4,
         "usage": [
-          "link text",
-          "body text"
+          "body text",
+          "link text"
         ],
         "confidence": 0.69,
         "evidence": [
           {
             "source": "https://www.shopify.com/in",
             "method": "computed-style",
-            "selector": "li > ul.flex.flex-col > li > a.transition-colors.duration-200",
-            "detail": "color of link \"What is Shopify?\""
+            "selector": "ul.relative.flex > li.max-lg\\:w-1\\/2 > a.level3-link.gap-y-1 > p.text-sm.text-pretty",
+            "detail": "text color"
           },
           {
             "source": "https://www.shopify.com/in",
             "method": "computed-style",
-            "selector": "ul.relative.flex > li.max-lg\\:w-1\\/2 > a.level3-link.gap-y-1 > p.text-sm.text-pretty",
-            "detail": "text color"
+            "selector": "li > ul.flex.flex-col > li > a.transition-colors.duration-200",
+            "detail": "color of link \"What is Shopify?\""
           },
           {
             "source": "https://www.shopify.com/in",
@@ -221,15 +215,21 @@
         "hex": "#141a1a",
         "role": "other",
         "name": "--color-cool-gray-900",
-        "score": 66.98,
+        "score": 74.98,
         "usage": [
           "section background",
           "link text",
-          "body text",
-          "card background"
+          "button background",
+          "body text"
         ],
         "confidence": 0.93,
         "evidence": [
+          {
+            "source": "https://www.shopify.com/in/pricing",
+            "method": "computed-style",
+            "selector": "div.container > div.flex.flex-col > div.toggle.flex > button.group\\/toggle.relative",
+            "detail": "background-color of button \"\""
+          },
           {
             "source": "https://www.shopify.com/in",
             "method": "computed-style",
@@ -247,12 +247,43 @@
             "method": "computed-style",
             "selector": "div.relative.\\[grid-area\\:aside\\] > ul.relative.flex > li.max-lg\\:w-1\\/2 > a.level3-link.gap-y-1",
             "detail": "color of link \"Sidekick Your commerce-obsessed AI assis\""
+          }
+        ]
+      },
+      {
+        "hex": "#000a1e",
+        "role": "other",
+        "name": "--color-blue-950",
+        "score": 24.37,
+        "usage": [
+          "section background",
+          "card background",
+          "gradient"
+        ],
+        "confidence": 0.81,
+        "evidence": [
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "main#main > section.grid.gap-y-2xl",
+            "detail": "section background"
           },
           {
-            "source": "https://www.shopify.com/in/pricing",
+            "source": "https://www.shopify.com/in",
             "method": "computed-style",
-            "selector": "div.flex.gap-4 > div.card.flex-1 > div.relative.w-full > div.\\[backface-visibility\\:hidden\\].rounded-\\[16px\\]",
+            "selector": "main#main > div",
             "detail": "card background"
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "computed-style",
+            "selector": "main#main > section.grid.gap-y-2xl",
+            "detail": "background gradient stop"
+          },
+          {
+            "source": "https://www.shopify.com/in",
+            "method": "css-variable",
+            "detail": "--color-blue-950: #02061d"
           }
         ]
       },
@@ -447,36 +478,6 @@
             "detail": "--color-shade-500: #71717a"
           }
         ]
-      },
-      {
-        "hex": "#99b3ad",
-        "role": "other",
-        "name": "--color-teal-300",
-        "score": 7.82,
-        "usage": [
-          "link text",
-          "body text"
-        ],
-        "confidence": 0.59,
-        "evidence": [
-          {
-            "source": "https://www.shopify.com/in",
-            "method": "computed-style",
-            "selector": "div.col-span-4.xs\\:col-span-4 > div.pb-0 > p.richtext.text-body-base > a",
-            "detail": "color of link \"Shopify Checkout\""
-          },
-          {
-            "source": "https://www.shopify.com/in",
-            "method": "computed-style",
-            "selector": "div.container.grid > div.col-span-4.xs\\:col-span-4 > div.pb-0 > p.richtext.text-body-base",
-            "detail": "text color"
-          },
-          {
-            "source": "https://www.shopify.com/in",
-            "method": "css-variable",
-            "detail": "--color-teal-300: #81b1b6"
-          }
-        ]
       }
     ],
     "contrast": [
@@ -497,19 +498,19 @@
         "aaa": true
       },
       {
-        "foreground": "#000a1e",
+        "foreground": "#5433eb",
         "background": "#000000",
-        "ratio": 1.06,
+        "ratio": 3.05,
         "aa": false,
-        "aaLarge": false,
+        "aaLarge": true,
         "aaa": false
       },
       {
         "foreground": "#000000",
-        "background": "#000a1e",
-        "ratio": 1.06,
+        "background": "#5433eb",
+        "ratio": 3.05,
         "aa": false,
-        "aaLarge": false,
+        "aaLarge": true,
         "aaa": false
       },
       {
@@ -522,11 +523,11 @@
       },
       {
         "foreground": "#ffffff",
-        "background": "#000a1e",
-        "ratio": 19.77,
+        "background": "#5433eb",
+        "ratio": 6.88,
         "aa": true,
         "aaLarge": true,
-        "aaa": true
+        "aaa": false
       }
     ],
     "cssVariables": [
@@ -1239,66 +1240,65 @@
   },
   "voice": {
     "source": "llm",
-    "summary": "Shopify sounds like a confident, upbeat coach for sellers: short punchy lines, big ambition, playful pop-culture swagger, and hard proof points to back it up.",
+    "summary": "Shopify sounds like a confident, upbeat coach for sellers, using short punchy lines, playful pop-culture swagger, and hard numbers to promise that building and selling with AI is fast, easy, and big.",
     "traits": [
       {
-        "trait": "Punchy and fragmentary",
-        "description": "Ideas land in clipped bursts like \"Rock steady. Blazing fast.\" and \"Sell faster. Sell more. Sell again and again.\""
+        "trait": "Punchy and clipped",
+        "description": "Ideas land in fragments and two-beat lines like \"Rock steady. Blazing fast.\" and \"Sell faster. Sell more. Sell again and again.\""
       },
       {
-        "trait": "Playfully cocky",
-        "description": "Uses swagger and idiom (\"Your brand has entered the chat\", \"Meet your secret weapon\", \"But wait, there's more\") to sound like the winning team."
+        "trait": "Playful swagger",
+        "description": "Casual idioms and hype phrases (\"Your brand has entered the chat,\" \"secret weapon,\" \"most epic product drops\") make commerce feel like a game you can win."
       },
       {
-        "trait": "Ambition-forward",
-        "description": "Frames the reader as a future star: \"Be the next AI all-star\", \"Dream big and build fast\", \"Grow as big as you want\"."
+        "trait": "Proof-backed boasts",
+        "description": "Superlatives like \"world's best\" sit next to concrete stats (50% higher, 21,000+ apps, $4M+ business) and named merchants."
       },
       {
-        "trait": "Proof over promise",
-        "description": "Backs claims with concrete numbers and real brands: \"$4M+ business\", \"converts up to 50% higher\", \"21,000+ commerce apps\"."
+        "trait": "Merchant-first second person",
+        "description": "The copy talks straight to the seller (\"You don't lift a finger,\" \"your customers are yours to keep\") and frames Shopify as their tool."
       },
       {
-        "trait": "Effortless for the merchant",
-        "description": "Stresses that the platform does the work: \"You don't lift a finger\", \"Say the word and AI makes it yours\"."
+        "trait": "Effortless ambition",
+        "description": "Big dreams are paired with no effort (\"Dream big and build fast,\" \"Show up everywhere. Without going anywhere.\")."
       }
     ],
     "do": [
-      "Lead with a verb aimed at the reader: Sell, Build, Grow, Get, Spot",
-      "Break a claim into two or three short fragments for rhythm",
-      "Back every big claim with a number, percentage, or named brand",
-      "Use a casual idiom or meme twist in headlines",
-      "Name the product right after the benefit (\"All powered by Shopify.\")",
-      "Show the arc from small start to big success"
+      "Lead with a verb-first command: Sell, Build, Grow, Start, Get.",
+      "Split claims into short fragment pairs or triples for rhythm.",
+      "Back a big claim with a specific number or a named brand story.",
+      "Use one casual idiom or internet phrase per section for personality.",
+      "Promise that something takes little effort, for example \"built right in\" or \"on by default\"."
     ],
     "dont": [
-      "Don't write sentences over about 15 words outside legal copy",
-      "Don't use vague superlatives without a stat attached",
-      "Don't hedge with \"may help\" or \"can potentially\"",
-      "Don't use title case in headlines",
-      "Don't talk about Shopify more than about the merchant's outcome"
+      "Don't write sentences longer than about 15 words outside legal copy.",
+      "Don't use vague corporate nouns like \"solutions\" or \"offerings\".",
+      "Don't hedge with \"may help\" or \"could potentially\".",
+      "Don't talk about Shopify more than about the merchant's results.",
+      "Don't use title case in headlines."
     ],
     "vocabulary": {
       "prefer": [
         "build fast",
         "sell",
         "grow",
-        "all powered by",
-        "built right in",
-        "the world's best",
+        "built-in",
+        "everywhere",
+        "world's best",
+        "converts",
         "shoppers",
-        "commerce",
         "level up",
-        "secret weapon"
+        "all powered by Shopify"
       ],
       "avoid": [
         "solutions",
         "leverage",
         "synergy",
         "robust",
+        "utilize",
         "empower",
-        "holistic",
         "best-in-class",
-        "utilize"
+        "stakeholders"
       ]
     },
     "sentenceStyle": {
@@ -1306,7 +1306,7 @@
       "person": "second",
       "readingGrade": 5.9,
       "headlineCase": "sentence",
-      "notes": "Very short sentences averaging about 8 words, often paired fragments separated by periods for a drumbeat effect (\"Show up everywhere. Without going anywhere.\"). Sentence-case headlines, second person throughout, numbers written as numerals, minimal commas."
+      "notes": "Short declaratives and fragments, often stacked in twos or threes and separated by periods for emphasis. Headlines use sentence case, contractions are common, and the copy reaches for numerals, plus signs, and percentages over prose."
     },
     "examples": [
       {
@@ -1314,33 +1314,45 @@
         "source": "https://www.shopify.com/in"
       },
       {
-        "quote": "Get discovered across AI channels. Shoppers check out right in the chat. You don’t lift a finger. All powered by Agentic Storefronts.",
+        "quote": "Show up everywhere. Without going anywhere.",
         "source": "https://www.shopify.com/in"
       },
       {
-        "quote": "Show up everywhere. Without going anywhere.",
-        "source": "https://www.shopify.com/in"
+        "quote": "Sell faster. Sell more. Sell again and again.",
+        "source": "https://www.shopify.com/in/shop"
       }
     ],
     "rewrite": {
       "generic": "We offer a wide range of solutions to help your business grow and succeed.",
-      "onBrand": "Everything you need to sell more. And grow as big as you want."
+      "onBrand": "Everything you need to sell. All in one place. Built to help you grow as big as you want."
     },
     "confidence": 0.7000000000000001
   },
   "visual": {
-    "source": "heuristic",
-    "imagery": null,
-    "density": "dense",
+    "source": "vision",
+    "imagery": "Full-bleed cinematic video still of a real entrepreneur at night, dark moody low-key lighting with soft bokeh city lights and a dimmed overlay for white text legibility.",
+    "density": "balanced",
     "cornerRadius": {
       "px": 9999,
       "style": "pill"
     },
     "shadows": "none",
     "gradients": true,
-    "iconography": null,
-    "motifs": [],
-    "confidence": 0.5,
+    "iconography": "Minimal; tiny circular brand/AI logo chips and thin chevrons",
+    "motifs": [
+      "Dark full-bleed cinematic photography",
+      "White pill buttons",
+      "Outlined pill badges",
+      "Rounded-top dark section cards"
+    ],
+    "layout": [
+      "Full-bleed background video hero with left-aligned text block sitting in lower-left third",
+      "Huge light-weight sentence-case white headline over two lines, smaller regular white subhead below",
+      "Solid white pill primary CTA bottom-left; white-outlined pill secondary CTA with stacked logo chips bottom-right",
+      "Transparent top nav with white links, outlined pill promo badge center, white pill CTA right",
+      "Next section is a near-black panel with large rounded top corners overlapping the hero, with large white plus grey two-tone headline"
+    ],
+    "confidence": 0.75,
     "evidence": [
       {
         "source": "https://www.shopify.com/in",
@@ -1353,28 +1365,28 @@
         "method": "computed-style",
         "selector": "div.relative.size-full > div.absolute.left-0 > div.absolute > div.absolute.inset-0",
         "detail": "box-shadow: rgba(0, 0, 0, 0.08) 0px 8px 10px -5px, rgba(0, 0, 0, 0.03) 0px 5px 5px -2.5px, r"
+      },
+      {
+        "source": "https://www.shopify.com/in",
+        "method": "vision",
+        "detail": "homepage first viewport, 1440x900"
       }
     ]
   },
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 11195,
+    "durationMs": 10925,
     "partial": false,
-    "skipped": [
-      {
-        "section": "visual",
-        "reason": "no screenshot (fetcher does not render pages)"
-      }
-    ],
+    "skipped": [],
     "warnings": [
       "voice: dropped 2 example quote(s) the model returned that do not appear verbatim on the site"
     ],
     "cost": {
-      "usd": 0.04,
-      "inputTokens": 5016,
-      "outputTokens": 997,
-      "modelCalls": 1,
+      "usd": 0.0566,
+      "inputTokens": 7432,
+      "outputTokens": 1344,
+      "modelCalls": 2,
       "cached": false
     },
     "model": "claude-opus-5-5"

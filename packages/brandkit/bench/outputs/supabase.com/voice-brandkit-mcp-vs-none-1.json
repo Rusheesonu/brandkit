@@ -1,10 +1,10 @@
 [
   {
     "winner": "A",
-    "reason": "A's short, clipped declaratives ('Ask your database. Get it done.', 'You review every change.') and terse feature lists match Supabase's punchy, minimal phrasing more closely than B's longer, more explanatory sentences."
+    "reason": "A uses terse, feature-list fragments like 'Knows your project' and 'Schema, policies, logs and functions,' which match Supabase's punchy, noun-heavy style, while B leans on softer phrasing like 'AI teammate' and 'gets the work done.'"
   },
   {
     "winner": "B",
-    "reason": "B uses terse, clipped feature lists and short declarative fragments ('Ask questions, write SQL, add RLS policies, deploy Edge Functions. You review every change.') that match Supabase's lean rhythm more closely than A's longer, more explanatory sentences."
+    "reason": "B uses Supabase's terse, feature-listing cadence with short declarative fragments and product nouns such as Postgres, Row Level Security, and Edge Functions, which mirrors the real lines more closely than A's 'AI teammate... gets the work done' phrasing."
   }
 ]

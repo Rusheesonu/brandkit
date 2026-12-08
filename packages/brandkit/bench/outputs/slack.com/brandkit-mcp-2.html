@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Slack – Meet Slack Assistant</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{width:1440px;height:900px;overflow:hidden;background:#ffffff;color:#000000;
+    font-family:"Salesforce-Sans",system-ui,-apple-system,blinkmacsystemfont,"Segoe UI",sans-serif;}
+  .wash{position:absolute;inset:0;background:linear-gradient(180deg,#ffffff 0%,#ffffff 40%,#f9f0ff 100%);z-index:-1}
+  nav{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;}
+  .logo{display:flex;align-items:center;gap:10px;font-family:"Salesforce-Avant-Garde",system-ui,sans-serif;font-weight:700;font-size:26px;letter-spacing:-.5px}
+  .links{display:flex;gap:32px;font-size:15px;color:#181818}
+  .navr{display:flex;gap:14px;align-items:center;font-size:14px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;border-radius:4px;font-weight:700;
+    text-transform:uppercase;letter-spacing:.08em;font-size:14px;text-decoration:none}
+  .p{background:#730394;color:#ffffff;border:2px solid #730394}
+  .s{background:#ffffff;color:#730394;border:2px solid #730394}
+  .hero{text-align:center;padding-top:44px}
+  .tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#0b5cab;
+    background:#ffffff;border:1px solid #e3d3ee;border-radius:4px;padding:6px 14px;margin-bottom:22px}
+  .tag i{width:8px;height:8px;border-radius:50%;background:#0b5cab;display:block}
+  h1{font-family:"Salesforce-Avant-Garde",system-ui,-apple-system,sans-serif;font-weight:700;font-size:64px;
+    line-height:1.08;letter-spacing:-1.5px;max-width:1000px;margin:0 auto}
+  .sub{font-size:20px;line-height:1.56;color:#181818;max-width:700px;margin:20px auto 0;font-weight:400}
+  .ctas{display:flex;gap:16px;justify-content:center;margin-top:30px}
+  .ctas .btn{height:54px;padding:0 30px}
+  .trust{margin-top:26px;font-size:13px;color:#181818;display:flex;gap:34px;justify-content:center;align-items:center;opacity:.65}
+  .trust b{font-family:"Salesforce-Avant-Garde",system-ui,sans-serif;font-size:18px;color:#555;letter-spacing:.02em}
+  .app{position:absolute;left:50%;transform:translateX(-50%);top:640px;width:1040px;height:420px;
+    background:#4a154b;border-radius:12px;box-shadow:0 20px 60px rgba(74,21,75,.25);padding:10px;display:flex;gap:10px}
+  .side{width:200px;color:#e9d7ef;font-size:13px;padding:14px 10px;line-height:2.1}
+  .side .on{background:#730394;color:#fff;border-radius:4px;padding:0 8px;margin:0 -8px}
+  .main{flex:1;background:#fff;border-radius:8px;padding:18px 24px;position:relative}
+  .msg{display:flex;gap:12px;margin-bottom:14px;text-align:left;font-size:14px;line-height:1.5}
+  .av{width:34px;height:34px;border-radius:6px;flex:none}
+  .input{position:absolute;left:24px;right:24px;top:150px;height:46px;border-radius:8px;padding:2px;
+    background:linear-gradient(90deg,#36c5f0,#2eb67d,#ecb22e,#e01e5a,#730394)}
+  .input div{background:#fff;border-radius:6px;height:100%;display:flex;align-items:center;padding:0 14px;color:#777;font-size:14px}
+</style>
+</head>
+<body>
+<div class="wash"></div>
+<nav>
+  <div class="logo">
+    <svg width="28" height="28" viewBox="0 0 28 28"><rect x="11" y="1" width="6" height="12" rx="3" fill="#36c5f0"/><rect x="15" y="11" width="12" height="6" rx="3" fill="#2eb67d"/><rect x="11" y="15" width="6" height="12" rx="3" fill="#ecb22e"/><rect x="1" y="11" width="12" height="6" rx="3" fill="#e01e5a"/></svg>
+    slack
+  </div>
+  <div class="links"><span>Features</span><span>Solutions</span><span>Enterprise</span><span>Resources</span><span>Pricing</span></div>
+  <div class="navr"><span>Sign in</span><a class="btn s" style="height:40px;padding:0 18px">Talk to sales</a><a class="btn p" style="height:40px;padding:0 18px">Get started</a></div>
+</nav>
+
+<section class="hero">
+  <div class="tag"><i></i>New – Slack Assistant now lives inside Slack</div>
+  <h1>Ask a question. Slack Assistant gets the work done.</h1>
+  <p class="sub">Catch up on channels, find any file and draft your next update – right where your team already works. No new app required.</p>
+  <div class="ctas">
+    <a class="btn p">Try Slack Assistant</a>
+    <a class="btn s">See how it works</a>
+  </div>
+  <div class="trust">Trusted by teams at <b>AIRBNB</b><b>NASA</b><b>Uber</b><b>Target</b><b>Etsy</b></div>
+</section>
+
+<div class="app">
+  <div class="side">
+    <div style="color:#fff;font-weight:700;font-size:15px">Acme Inc</div>
+    <div class="on">✦ Slack Assistant</div>
+    <div># general</div><div># launch-q3</div><div># design-crit</div>
+  </div>
+  <div class="main">
+    <div class="msg"><div class="av" style="background:#ecb22e"></div><div><b>Maya</b><br>What did I miss in #launch-q3 while I was out?</div></div>
+    <div class="msg"><div class="av" style="background:linear-gradient(135deg,#36c5f0,#2eb67d,#ecb22e,#e01e5a)"></div><div><b>Slack Assistant</b><br>Here's your catch-up: launch date moved to June 12, Jordan finished the pricing deck and 2 tasks are waiting on you.</div></div>
+    <div class="input"><div>Ask Slack Assistant anything…</div></div>
+  </div>
+</div>
+</body>
+</html>

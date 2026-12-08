@@ -1,4 +1,4 @@
 {
-  "score": 6,
-  "reason": "Image 2 has GitHub's DNA (Octocat logo, nav with a slash-search box, a pill announcement, a green email sign-up combo, Mona Sans–like type), but it uses the older dark, purple-glow Copilot aesthetic rather than the current homepage's white, framed-grid layout with black buttons and pixel-art accents."
+  "score": 7,
+  "reason": "Image 2 reuses GitHub's octocat nav, the search box with slash hint, the pill announcement, the centered bold Mona Sans-style headline and the green 'Sign up for GitHub' email combo, but its dark starfield with a purple gradient and glows reflects GitHub's earlier dark-mode era rather than the current light, gridded, pixel-accented look."
 }

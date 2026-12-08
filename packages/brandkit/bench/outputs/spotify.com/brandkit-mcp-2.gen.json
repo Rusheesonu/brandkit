@@ -1,0 +1,13 @@
+{
+  "turns": 2,
+  "toolCalls": [
+    {
+      "name": "brand_prompt",
+      "args": {
+        "domain": "open.spotify.com"
+      }
+    }
+  ],
+  "contextChars": 3762,
+  "usd": 0.10816400000000001
+}

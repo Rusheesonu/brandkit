@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Supabase Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Inter:wght@400;500&family=Source+Code+Pro:wght@450;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#fff;color:#030303;font-family:"Inter",system-ui,"Helvetica Neue",Helvetica,Arial;line-height:1.5}
+.bar{height:36px;border-bottom:1px solid #eee;display:flex;align-items:center;justify-content:center;font-size:13px;color:#696969;gap:8px}
+.bar b{color:#0e7e4e;font-weight:500}
+nav{height:64px;border-bottom:1px solid #eee;display:flex;align-items:center;padding:0 64px}
+.logo{display:flex;align-items:center;gap:8px;font-family:Manrope;font-weight:600;font-size:20px}
+.links{display:flex;gap:28px;margin-left:48px;font-size:14px;color:#030303}
+.right{margin-left:auto;display:flex;gap:10px}
+.btn{font-size:14px;padding:7px 14px;border-radius:5.33px;border:1px solid #d6d6d6;background:#fff;color:#030303;text-decoration:none;font-weight:500}
+.btn.p{background:#0e7e4e;border-color:#0e7e4e;color:#fff}
+.hero{padding:72px 64px 0;display:grid;grid-template-columns:1.25fr 1fr;gap:64px;align-items:end}
+.tag{font-family:"Source Code Pro";font-size:13px;color:#0e7e4e;margin-bottom:20px}
+h1{font-family:Manrope,system-ui;font-weight:450;font-size:60px;line-height:1.08;letter-spacing:-1.2px}
+h1 span{color:#0e7e4e}
+.sub{color:#696969;font-size:18px;max-width:460px}
+.ctas{display:flex;gap:10px;margin-top:28px}
+.ctas .btn{padding:10px 18px;font-size:15px}
+.grid{margin:56px 64px 0;display:grid;grid-template-columns:1.4fr 1fr;gap:16px}
+.card{border:1px solid #e6e6e6;border-radius:8px;padding:22px;height:330px;position:relative;overflow:hidden}
+.card h4{font-family:Manrope;font-weight:500;font-size:15px;display:flex;gap:8px;align-items:center}
+.card p{color:#696969;font-size:14px;margin-top:4px}
+.chat{margin-top:18px;font-size:14px;display:flex;flex-direction:column;gap:10px}
+.u{align-self:flex-end;background:#f4f4f4;padding:8px 12px;border-radius:6px}
+.a{border:1px solid #e6e6e6;border-radius:6px;padding:12px;width:82%}
+code,pre{font-family:"Source Code Pro";font-size:13px}
+pre{background:#fafafa;border:1px solid #eee;border-radius:5px;padding:10px;margin-top:8px;color:#030303}
+.k{color:#0e7e4e}
+</style></head><body>
+<div class="bar"><b>New</b> Supabase Assistant is now available in every project →</div>
+<nav>
+<div class="logo"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M13.5 1.5 3 14h8.5l-1 8.5L21 10h-8.5z" fill="#0e7e4e"/></svg>supabase</div>
+<div class="links"><span>Product</span><span>Developers</span><span>Solutions</span><span>Pricing</span><span>Docs</span><span>Blog</span></div>
+<div class="right"><a class="btn">Sign in</a><a class="btn p">Start your project</a></div>
+</nav>
+<section class="hero">
+<div>
+<div class="tag">$ supabase assistant --new</div>
+<h1>Ask your database.<br><span>Ship the answer.</span></h1>
+</div>
+<div>
+<p class="sub">Supabase Assistant knows your Postgres schema. Ask questions, write SQL, add Row Level Security and deploy Edge Functions. You review every change.</p>
+<div class="ctas"><a class="btn p">Try the Assistant</a><a class="btn">Read the docs</a></div>
+</div>
+</section>
+<div class="grid">
+<div class="card">
+<h4><svg width="16" height="16" fill="none" stroke="#030303" stroke-width="1.3"><path d="M2 3h12v8H6l-4 3z"/></svg>Assistant</h4>
+<p>Answers in your project's context. Never locked in.</p>
+<div class="chat">
+<div class="u">Which users signed up last week but never logged in?</div>
+<div class="a">Here's the query. 1,284 rows match.
+<pre><span class="k">select</span> id, email <span class="k">from</span> auth.users
+<span class="k">where</span> created_at &gt; now() - interval '7 days'
+  <span class="k">and</span> last_sign_in_at <span class="k">is null</span>;</pre></div>
+</div>
+</div>
+<div class="card">
+<h4><svg width="16" height="16" fill="none" stroke="#030303" stroke-width="1.3"><rect x="3" y="7" width="10" height="7" rx="1"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg>Gets work done</h4>
+<p>Policies, migrations, functions. Drafted, then applied by you.</p>
+<svg width="100%" height="200" viewBox="0 0 400 200" fill="none" stroke="#e2e2e2">
+<g>
+<path d="M0 40H400M0 80H400M0 120H400M0 160H400M80 0V200M160 0V200M240 0V200M320 0V200"/></g>
+<g stroke="#030303" stroke-width="1.2"><rect x="60" y="50" width="120" height="44" rx="4"/><rect x="220" y="110" width="140" height="44" rx="4"/><path d="M180 72h40v60"/></g>
+<text x="74" y="77" font-family="Source Code Pro" font-size="12" fill="#030303" stroke="none">enable rls</text>
+<text x="234" y="137" font-family="Source Code Pro" font-size="12" fill="#0e7e4e" stroke="none">✓ policy applied</text>
+</svg>
+</div>
+</div>
+</body></html>

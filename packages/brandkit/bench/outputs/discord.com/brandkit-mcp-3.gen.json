@@ -1,0 +1,13 @@
+{
+  "turns": 2,
+  "toolCalls": [
+    {
+      "name": "brand_prompt",
+      "args": {
+        "domain": "discord.com"
+      }
+    }
+  ],
+  "contextChars": 4226,
+  "usd": 0.098672
+}

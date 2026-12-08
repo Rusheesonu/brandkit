@@ -7,47 +7,53 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#000;color:#ededed;font-family:Geist,Inter,system-ui,sans-serif;height:900px;overflow:hidden;-webkit-font-smoothing:antialiased}
-nav{height:64px;border-bottom:1px solid #1f1f1f;display:flex;align-items:center;padding:0 32px;gap:32px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:600;font-size:18px;color:#fff}
-.links{display:flex;gap:24px;font-size:14px;color:#a1a1a1}
+nav{height:64px;display:flex;align-items:center;padding:0 32px;border-bottom:1px solid #1f1f1f}
+.logo{display:flex;align-items:center;gap:10px;font-weight:600;font-size:18px;letter-spacing:-.02em}
+.links{display:flex;gap:24px;margin-left:40px;font-size:14px;color:#a1a1a1}
 .right{margin-left:auto;display:flex;gap:10px;align-items:center}
-.btn{font-size:14px;font-weight:500;border-radius:6px;padding:0 14px;height:32px;display:inline-flex;align-items:center;text-decoration:none}
-.ghost{color:#ededed;border:1px solid #2e2e2e}
-.white{background:#ededed;color:#0a0a0a}
-.grid{position:absolute;inset:64px 0 0 0;background-image:linear-gradient(#141414 1px,transparent 1px),linear-gradient(90deg,#141414 1px,transparent 1px);background-size:80px 80px;mask-image:radial-gradient(ellipse at 50% 30%,#000 20%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse at 50% 30%,#000 20%,transparent 70%)}
-.glow{position:absolute;left:50%;top:420px;width:900px;height:400px;transform:translateX(-50%);background:conic-gradient(from 180deg,#0070f3,#7928ca,#ff0080,#f5a623,#0070f3);filter:blur(140px);opacity:.22;border-radius:50%}
-main{position:relative;text-align:center;padding-top:84px}
-.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid #2e2e2e;border-radius:999px;padding:5px 12px 5px 6px;font-size:13px;color:#a1a1a1;background:#0a0a0a}
+.btn{height:32px;padding:0 12px;border-radius:6px;font-size:14px;font-weight:500;display:inline-flex;align-items:center;text-decoration:none}
+.ghost{border:1px solid #2e2e2e;color:#ededed}
+.solid{background:#ededed;color:#000}
+.hero{position:relative;text-align:center;padding-top:88px;height:836px;overflow:hidden}
+.grid{position:absolute;inset:0;background-image:linear-gradient(#141414 1px,transparent 1px),linear-gradient(90deg,#141414 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse 60% 55% at 50% 30%,#000,transparent)}
+.glow{position:absolute;left:50%;top:380px;width:900px;height:500px;transform:translateX(-50%);background:conic-gradient(from 180deg at 50% 50%,#0070f3,#7928ca,#ff0080,#f5a623,#0070f3);filter:blur(120px);opacity:.28;border-radius:50%}
+.pill{position:relative;display:inline-flex;gap:8px;align-items:center;border:1px solid #2e2e2e;border-radius:999px;padding:5px 14px 5px 6px;font-size:13px;color:#a1a1a1;background:#0a0a0a}
 .pill b{background:#0070f3;color:#fff;font-weight:500;border-radius:999px;padding:2px 8px;font-size:12px}
-h1{font-size:76px;line-height:1.02;letter-spacing:-.055em;font-weight:600;color:#fff;margin:28px auto 22px;max-width:1000px}
-p.sub{font-size:20px;color:#a1a1a1;max-width:620px;margin:0 auto;line-height:1.5;letter-spacing:-.01em}
-.ctas{margin-top:36px;display:flex;gap:12px;justify-content:center}
+h1{position:relative;font-size:76px;line-height:1.02;letter-spacing:-.055em;font-weight:600;margin:28px auto 22px;max-width:960px;color:#fff}
+p.sub{position:relative;font-size:20px;color:#a1a1a1;max-width:620px;margin:0 auto;line-height:1.5}
+.ctas{position:relative;display:flex;gap:12px;justify-content:center;margin-top:36px}
 .ctas .btn{height:48px;padding:0 22px;font-size:16px;border-radius:999px}
-.prompt{position:relative;margin:56px auto 0;width:760px;text-align:left;border:1px solid #2e2e2e;border-radius:12px;background:rgba(10,10,10,.85);font-family:'Geist Mono',monospace;font-size:13.5px;overflow:hidden}
-.bar{border-bottom:1px solid #1f1f1f;padding:12px 16px;color:#8f8f8f;display:flex;gap:8px;align-items:center}
-.row{padding:14px 18px;line-height:1.7}
-.u{color:#fff}.a{color:#a1a1a1}.ok{color:#50e3c2}.k{color:#ededed;background:#1a1a1a;border:1px solid #2e2e2e;padding:1px 6px;border-radius:4px}
+.ctas .solid{background:#fff}
+.term{position:relative;width:760px;margin:56px auto 0;text-align:left;background:#0a0a0a;border:1px solid #262626;border-radius:12px;font-family:"Geist Mono",ui-monospace,monospace;font-size:14px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.bar{display:flex;gap:6px;padding:12px 16px;border-bottom:1px solid #1f1f1f}
+.bar i{width:10px;height:10px;border-radius:50%;background:#2e2e2e}
+.body{padding:20px 22px;line-height:1.9}
+.u{color:#ededed}.a{color:#a1a1a1}.g{color:#50e3c2}.k{color:#ff4d8d}
+.cur{display:inline-block;width:8px;height:16px;background:#ededed;vertical-align:middle}
 </style>
 </head>
 <body>
 <nav>
-<div class="logo"><svg width="22" height="20" viewBox="0 0 76 65"><path d="M38 0l38 65H0z" fill="#fff"/></svg>Vercel</div>
-<div class="links"><span>Products</span><span>Solutions</span><span>Resources</span><span>Enterprise</span><span>Docs</span><span>Pricing</span></div>
-<div class="right"><a class="btn ghost">Log In</a><a class="btn ghost">Contact</a><a class="btn white">Sign Up</a></div>
+ <div class="logo"><svg width="22" height="20" viewBox="0 0 76 65"><path d="M38 0l38 65H0z" fill="#fff"/></svg>Vercel</div>
+ <div class="links"><span>Products</span><span>Solutions</span><span>Resources</span><span>Enterprise</span><span>Docs</span><span>Pricing</span></div>
+ <div class="right"><a class="btn ghost">Log In</a><a class="btn ghost">Contact</a><a class="btn solid">Sign Up</a></div>
 </nav>
-<div class="grid"></div><div class="glow"></div>
-<main>
-<span class="pill"><b>New</b>Introducing Vercel Assistant →</span>
-<h1>Ask your infrastructure.<br>Then let it ship.</h1>
-<p class="sub">Vercel Assistant knows your projects, deployments, and logs. Get answers in seconds—and hand off the work, from rollbacks to config fixes.</p>
-<div class="ctas"><a class="btn white">▲ Try Assistant</a><a class="btn ghost">Read the announcement</a></div>
-<div class="prompt">
-<div class="bar"><svg width="12" height="11" viewBox="0 0 76 65"><path d="M38 0l38 65H0z" fill="#8f8f8f"/></svg>Assistant · acme/storefront <span style="margin-left:auto" class="k">⌘ K</span></div>
-<div class="row"><span class="u">› Why did checkout get slower after the last deploy?</span><br>
-<span class="a">  Deployment dpl_8fK2 added a blocking fetch in /api/cart. p75 TTFB rose 412ms → 980ms.</span><br>
-<span class="a">  Suggested fix: cache with </span><span class="u">revalidate: 60</span><span class="a">. Open a PR?</span><br>
-<span class="ok">  ✓ PR #284 created · Preview ready in 31s</span></div>
-</div>
-</main>
+<section class="hero">
+ <div class="grid"></div><div class="glow"></div>
+ <span class="pill"><b>New</b>Introducing Vercel Assistant →</span>
+ <h1>Ask your cloud.<br>It ships the answer.</h1>
+ <p class="sub">Vercel Assistant knows your projects, deployments, and logs. Ask anything — then let it roll back, debug, and fix for you.</p>
+ <div class="ctas"><a class="btn solid">▲&nbsp; Try Vercel Assistant</a><a class="btn ghost">Read the announcement</a></div>
+ <div class="term">
+  <div class="bar"><i></i><i></i><i></i></div>
+  <div class="body">
+   <div class="u">› Why did checkout get slower after the last deploy?</div>
+   <div class="a">Analyzing <span class="g">acme-store</span> · production · 3 deployments…</div>
+   <div class="a">Found it: <span class="k">/api/cart</span> lost its cache header in <span class="u">dpl_8fQ2</span>. p95 ↑ 412ms.</div>
+   <div class="g">✓ Opened PR #1284 restoring revalidate: 60. Preview ready.</div>
+   <div class="u">› <span class="cur"></span></div>
+  </div>
+ </div>
+</section>
 </body>
 </html>

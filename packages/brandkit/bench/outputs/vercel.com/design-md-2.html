@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vercel Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#FAFAFA;color:#171717;font-family:Geist,Inter,system-ui,sans-serif;width:1440px;height:900px;overflow:hidden;-webkit-font-smoothing:antialiased}
+nav{height:64px;display:flex;align-items:center;padding:0 24px;border-bottom:1px solid #EBEBEB}
+.links{display:flex;gap:4px;margin-left:28px}
+.links a{font-size:14px;font-weight:500;color:#4D4D4D;text-decoration:none;padding:6px 10px;display:flex;align-items:center;gap:4px}
+.right{margin-left:auto;display:flex;gap:8px}
+.nb{height:32px;padding:0 12px;border-radius:6px;font-size:14px;font-weight:500;display:flex;align-items:center;border:1px solid #EBEBEB;background:#fff;color:#171717}
+.nb.d{background:#171717;color:#fff;border-color:#171717}
+.hero{height:676px;display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;padding:0 24px}
+.badge{display:inline-flex;align-items:center;gap:8px;font-family:'Geist Mono',monospace;font-size:12px;color:#4D4D4D;border:1px solid #EBEBEB;background:#fff;border-radius:999px;padding:5px 12px;margin-bottom:24px}
+.badge i{width:6px;height:6px;border-radius:50%;background:#171717}
+h1{font-size:64px;font-weight:600;letter-spacing:-.04em;line-height:1}
+.sub{font-size:16px;line-height:1.5;color:#4D4D4D;margin:24px 0 32px;max-width:400px}
+.ctas{display:flex;gap:12px}
+.cta{height:40px;padding:0 20px;border-radius:999px;font-size:16px;font-weight:500;display:flex;align-items:center;gap:8px;border:1px solid #EBEBEB;background:#fff}
+.cta.d{background:#171717;color:#fff;border-color:#171717}
+.center{display:flex;flex-direction:column;align-items:center;gap:40px}
+.prompt{width:340px;border:1px solid #EBEBEB;background:#fff;border-radius:12px;padding:14px 16px;font-family:'Geist Mono',monospace;font-size:13px;color:#4D4D4D;line-height:1.6}
+.prompt b{color:#171717;font-weight:500}
+.tags{justify-self:end;width:320px}
+.tags div{padding:20px 0;border-top:1px solid #EBEBEB;font-size:16px;line-height:1.5;color:#4D4D4D}
+.tags div:last-child{border-bottom:1px solid #EBEBEB}
+.tags strong{display:block;color:#171717;font-weight:500}
+.logos{height:160px;display:flex;justify-content:space-between;align-items:center;padding:0 48px;border-top:1px solid #EBEBEB}
+.logos span{font-size:22px;font-weight:600;letter-spacing:-.03em;color:#171717;opacity:.75}
+</style>
+</head>
+<body>
+<nav>
+<svg width="20" height="18" viewBox="0 0 76 65"><path d="M38 0L76 65H0z" fill="#000"/></svg>
+<div class="links">
+<a>Products <svg width="10" height="10" viewBox="0 0 16 16" fill="none" stroke="#4D4D4D" stroke-width="1.5"><path d="M4 6l4 4 4-4"/></svg></a>
+<a>Resources <svg width="10" height="10" viewBox="0 0 16 16" fill="none" stroke="#4D4D4D" stroke-width="1.5"><path d="M4 6l4 4 4-4"/></svg></a>
+<a>Solutions <svg width="10" height="10" viewBox="0 0 16 16" fill="none" stroke="#4D4D4D" stroke-width="1.5"><path d="M4 6l4 4 4-4"/></svg></a>
+<a>Enterprise</a><a>Pricing</a>
+</div>
+<div class="right"><span class="nb">Log In</span><span class="nb">Ask AI</span><span class="nb d">Sign Up</span></div>
+</nav>
+<section class="hero">
+<div>
+<span class="badge"><i></i>New: Vercel Assistant</span>
+<h1>Ask Vercel.<br>It ships.</h1>
+<p class="sub">Vercel Assistant answers questions about your projects and gets work done: debug builds, roll back deploys, tune Fluid Compute.</p>
+<div class="ctas"><span class="cta d">Try Assistant</span><span class="cta">Read the docs</span></div>
+</div>
+<div class="center">
+<svg width="190" height="164" viewBox="0 0 76 65"><path d="M38 0L76 65H0z" fill="#000"/></svg>
+<div class="prompt"><b>&gt; Why did my last deploy fail?</b><br>Build timed out in /api/search. Fix opened as PR #482. Preview URL ready.</div>
+</div>
+<div class="tags">
+<div><strong>Answers from your context.</strong>Logs, builds, and usage, not guesses.</div>
+<div><strong>Acts with your permissions.</strong>Every change is reviewable and reversible.</div>
+<div><strong>Resolves incidents faster.</strong>Teams cut debug time by 60% in beta.</div>
+</div>
+</section>
+<div class="logos"><span>Acme</span><span>Northwind</span><span>Globex</span><span>Initech</span><span>Umbrella</span><span>Hooli</span><span>Stark</span></div>
+</body>
+</html>

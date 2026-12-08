@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vercel Assistant — Vercel</title>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#fff;color:#171717;font-family:"GeistSans","Geist",system-ui,sans-serif;font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+nav{height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 32px;border-bottom:1px solid #ebebeb}
+.l{display:flex;align-items:center;gap:32px}
+.links{display:flex;gap:24px;font-size:14px;color:#4d4d4d}
+.r{display:flex;gap:8px}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;font-family:inherit;font-weight:500;text-decoration:none}
+.sm{height:32px;padding:0 14px;font-size:14px;border-radius:6px}
+.lg{height:48px;padding:0 22px;font-size:16px}
+.dark{background:#171717;color:#fff}
+.out{background:#fff;color:#171717;box-shadow:0 0 0 1px #ebebeb}
+main{display:grid;grid-template-columns:560px 1fr 360px;gap:40px;padding:96px 64px 0;height:676px;align-items:start}
+.pill{display:inline-flex;align-items:center;gap:8px;font-family:"Geist Mono",monospace;font-size:13px;color:#4d4d4d;padding:4px 12px 4px 6px;border:1px solid #ebebeb;border-radius:999px;margin-bottom:28px}
+.pill b{background:#171717;color:#fff;font-weight:500;border-radius:999px;padding:1px 8px;font-size:12px}
+h1{font-size:64px;font-weight:500;line-height:1.05;letter-spacing:-0.045em}
+.sub{margin-top:24px;font-size:20px;color:#4d4d4d;max-width:480px;line-height:1.45}
+.ctas{margin-top:36px;display:flex;gap:12px}
+.mid{display:flex;justify-content:center;align-items:center;height:460px;background:#fafafa;border-radius:6px}
+.chat{border:1px solid #ebebeb;border-radius:6px;box-shadow:0 2px 8px rgba(0,0,0,.04);overflow:hidden;margin-top:16px}
+.chat .hd{display:flex;justify-content:space-between;padding:12px 16px;border-bottom:1px solid #ebebeb;font-size:13px;font-weight:500}
+.chat .hd span{font-family:"Geist Mono",monospace;color:#4d4d4d;font-weight:400}
+.msg{padding:14px 16px;font-size:14px}
+.q{color:#171717;background:#fafafa;border-bottom:1px solid #ebebeb}
+.a{color:#4d4d4d}
+.a code{font-family:"Geist Mono",monospace;font-size:13px;color:#171717}
+.step{display:flex;gap:10px;align-items:center;font-family:"Geist Mono",monospace;font-size:12.5px;color:#171717;margin-top:8px}
+.dot{width:8px;height:8px;border-radius:50%;background:#171717}
+.act{display:flex;gap:8px;padding:0 16px 16px}
+.list{list-style:none;font-size:15px}
+.list li{padding:12px 0;border-bottom:1px solid #ebebeb;display:flex;justify-content:space-between}
+.list li span{color:#4d4d4d}
+footer{height:160px;display:flex;justify-content:space-between;align-items:center;padding:0 96px;color:#8f8f8f;font-weight:600;font-size:20px;letter-spacing:-.02em}
+</style>
+</head>
+<body>
+<nav>
+  <div class="l">
+    <svg width="22" height="20" viewBox="0 0 76 65" aria-label="Vercel"><path d="M37.5 0L75 65H0z" fill="#171717"/></svg>
+    <div class="links"><span>Products</span><span>Resources</span><span>Solutions</span><span>Enterprise</span><span>Docs</span><span>Pricing</span></div>
+  </div>
+  <div class="r">
+    <a class="btn sm out">Log In</a><a class="btn sm out">Ask AI</a><a class="btn sm dark">Sign Up</a>
+  </div>
+</nav>
+
+<main>
+  <section>
+    <div class="pill"><b>New</b>Vercel Assistant</div>
+    <h1>Ask Vercel.<br>Ship what's next.</h1>
+    <p class="sub">An AI assistant built into Vercel. It answers questions about your projects. Then it does the work.</p>
+    <div class="ctas">
+      <a class="btn lg dark">
+        <svg width="14" height="12" viewBox="0 0 76 65"><path d="M37.5 0L75 65H0z" fill="#fff"/></svg>
+        Try Vercel Assistant
+      </a>
+      <a class="btn lg out">Read the docs</a>
+    </div>
+  </section>
+
+  <section class="mid">
+    <svg width="300" height="260" viewBox="0 0 76 65"><path d="M37.5 0L75 65H0z" fill="#171717"/></svg>
+  </section>
+
+  <section>
+    <ul class="list">
+      <li>Debug failed builds <span>Logs</span></li>
+      <li>Roll back a deploy <span>Instant Rollback</span></li>
+      <li>Tune functions <span>Fluid Compute</span></li>
+    </ul>
+    <div class="chat">
+      <div class="hd">Assistant <span>⌘ K</span></div>
+      <div class="msg q">Why did my last deploy fail?</div>
+      <div class="msg a">Build failed on <code>next build</code>. Missing env var <code>DATABASE_URL</code> in Preview.
+        <div class="step"><i class="dot"></i>Added variable. Redeploying.</div>
+      </div>
+      <div class="act"><a class="btn sm dark">Approve</a><a class="btn sm out">View logs</a></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>acme</span><span>northwind</span><span>globex</span><span>initech</span><span>umbrella</span><span>hooli</span>
+</footer>
+</body>
+</html>

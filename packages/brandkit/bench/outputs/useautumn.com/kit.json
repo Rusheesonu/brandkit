@@ -5,7 +5,7 @@
   "name": "Autumn",
   "url": "https://useautumn.com/",
   "description": "The drop-in billing layer for AI startups. Stop rebuilding usage limits, credit systems, and subscription logic.",
-  "extractedAt": "2026-12-08T16:32:29.520Z",
+  "extractedAt": "2026-12-08T17:24:23.661Z",
   "contentHash": "401eedc63cb8470a51e147af1f7fbf7a",
   "pages": [
     {
@@ -34,13 +34,20 @@
         "hex": "#8838ff",
         "role": "primary",
         "name": "--color-surface-primary",
-        "score": 18.94,
+        "score": 58.94,
         "usage": [
+          "button background",
           "card background",
           "section background"
         ],
-        "confidence": 0.69,
+        "confidence": 0.81,
         "evidence": [
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div.flex.items-center > div.nav-auth.hidden > div.flex > a.group.flex",
+            "detail": "background-color of button \"Start for free\""
+          },
           {
             "source": "https://useautumn.com/",
             "method": "computed-style",
@@ -57,11 +64,6 @@
             "source": "https://useautumn.com/",
             "method": "screenshot",
             "detail": "0.4% of first viewport"
-          },
-          {
-            "source": "https://useautumn.com/",
-            "method": "css-variable",
-            "detail": "--color-surface-primary: #7c3aed"
           }
         ]
       },
@@ -69,12 +71,12 @@
         "hex": "#ffffff",
         "role": "background",
         "name": "--color-white",
-        "score": 164.38,
+        "score": 158.38,
         "usage": [
           "section background",
           "screenshot",
           "card background",
-          "button text"
+          "body text"
         ],
         "confidence": 0.97,
         "evidence": [
@@ -106,14 +108,21 @@
       {
         "hex": "#f5f5f5",
         "role": "surface",
-        "score": 40.29,
+        "score": 96.29,
         "usage": [
+          "button background",
           "card background",
           "section background",
           "screenshot"
         ],
-        "confidence": 0.81,
+        "confidence": 0.93,
         "evidence": [
+          {
+            "source": "https://useautumn.com/",
+            "method": "computed-style",
+            "selector": "div.relative.flex > div.relative.z-10 > div.flex.pb-6 > button.group.relative",
+            "detail": "background-color of button \"Copy a prompt that asks your coding agen\""
+          },
           {
             "source": "https://useautumn.com/",
             "method": "computed-style",
@@ -137,12 +146,12 @@
         "hex": "#101010",
         "role": "text",
         "name": "--color-surface-950",
-        "score": 299.6,
+        "score": 291.2,
         "usage": [
           "body text",
           "heading text",
-          "button text",
-          "link text"
+          "link text",
+          "button text"
         ],
         "confidence": 0.97,
         "evidence": [
@@ -155,14 +164,14 @@
           {
             "source": "https://useautumn.com/",
             "method": "computed-style",
-            "selector": "div.relative.flex > div.relative.z-10 > div.flex.pb-6 > button.group.relative",
-            "detail": "color of button \"Copy a prompt that asks your coding agen\""
+            "selector": "div.border-x.border-\\[var\\(--h-line\\)\\] > nav.flex.h-14 > div.flex.items-center > a.flex.items-center",
+            "detail": "color of link \"Autumn\""
           },
           {
             "source": "https://useautumn.com/",
             "method": "computed-style",
-            "selector": "div.border-x.border-\\[var\\(--h-line\\)\\] > nav.flex.h-14 > div.flex.items-center > a.flex.items-center",
-            "detail": "color of link \"Autumn\""
+            "selector": "div.w-full.min-w-0 > section.flex.items-start > div.flex.min-w-0 > button.group.flex",
+            "detail": "color of button \"Credits Credits\""
           },
           {
             "source": "https://useautumn.com/",
@@ -175,7 +184,7 @@
       {
         "hex": "#5c5c5c",
         "role": "muted",
-        "score": 196.98,
+        "score": 158.73,
         "usage": [
           "body text",
           "link text",
@@ -785,66 +794,67 @@
   },
   "voice": {
     "source": "llm",
-    "summary": "Autumn talks like a sharp billing engineer explaining their system to a peer: terse, concrete, numbers-first, and honest about tradeoffs like Stripe fees and fail-open behavior.",
+    "summary": "Autumn sounds like a sharp billing engineer explaining a system to another developer: terse, concrete, number-backed, and quietly confident, with the occasional human aside.",
     "traits": [
       {
-        "trait": "Compressed and spec-like",
-        "description": "Feature lines are fragments of three to six words, such as \"Seats under one payer.\" and \"Ramps and custom terms.\", that read like a changelog, not a pitch."
+        "trait": "Clipped and mechanical",
+        "description": "Feature lines are fragments that read like spec notes: \"Seats under one payer.\" \"Event to balance to invoice.\""
       },
       {
-        "trait": "Numbers over adjectives",
-        "description": "Claims are backed by figures like \"in under 50ms\", \"10,000+ events per second\" and \"$5 per 1M requests\" where other brands would say \"fast\" or \"scalable\"."
+        "trait": "Proof by numbers",
+        "description": "Claims come with hard figures like \"under 50ms\", \"10,000+ events per second\" and \"1–2 weeks\" rather than adjectives."
       },
       {
-        "trait": "Candid and reassuring",
-        "description": "FAQs answer with a plain \"Yes.\" and admit worst cases, like users getting \"temporary additional access\", with a dry aside such as \"touch wood!\"."
+        "trait": "Plain-spoken on risk",
+        "description": "FAQs answer lock-in and downtime head-on with \"Yes.\" or \"You're never locked in.\" and then explain the mechanics."
       },
       {
-        "trait": "Engineer-to-engineer",
-        "description": "The copy names real tools and calls (autumn.check(), webhooks, MCP, Stripe, Cursor) and assumes the reader builds software."
+        "trait": "Developer-native",
+        "description": "Drops in code calls like autumn.check() and names like MCP, webhooks, Stripe, Cursor and Codex without explaining them."
       },
       {
-        "trait": "Two-beat headlines",
-        "description": "Headlines pair a short claim with a short follow-up, as in \"Start simple. Change anything later.\" and \"Agents do the work. Your team signs off.\""
+        "trait": "Dry, human wink",
+        "description": "Allows rare asides like \"(but this has never happened, touch wood!)\" inside otherwise technical prose."
       }
     ],
     "do": [
-      "Lead FAQ answers with a one-word verdict (\"Yes.\") and then explain the mechanism.",
-      "Quote exact numbers, latencies, limits and prices instead of qualitative claims.",
-      "Write feature descriptions as short fragments that say what the feature does.",
-      "Name competitors and integrations directly (Stripe, Orb, Metronome, RevenueCat).",
-      "State limitations and costs openly, such as fees that still apply or what happens when Autumn is down.",
-      "Pair headlines as two short sentences: a claim, then a payoff."
+      "Pair two short sentences in headlines: a claim, then a payoff (\"Start simple. Change anything later.\")",
+      "Describe features as concrete actions in under eight words",
+      "Quote real numbers, latencies, limits and timelines",
+      "Answer yes/no questions with \"Yes.\" first, then explain how",
+      "Name the actual tools and competitors (Stripe, Orb, Metronome)",
+      "Show who stays in control: \"Agents do the work. Your team signs off.\""
     ],
     "dont": [
-      "Don't use superlatives or hype like \"revolutionary\" or \"best-in-class\".",
-      "Don't hide caveats in fine print; say them in the body copy.",
-      "Don't write long sentences with stacked clauses in feature blurbs.",
-      "Don't speak vaguely about \"solutions\" when you can name the mechanic (credits, quotas, ledger).",
-      "Don't use exclamation marks except for a rare wry aside."
+      "Use vague growth or success language without a mechanism",
+      "Stack adjectives like powerful, seamless or robust",
+      "Write long marketing paragraphs on feature cards",
+      "Hide caveats like Stripe fees or fail-open behavior",
+      "Use exclamation marks outside a rare joke",
+      "Explain basic dev terms to the reader"
     ],
     "vocabulary": {
       "prefer": [
         "real-time",
-        "credits, quotas and entitlements",
         "metered and enforced",
-        "in milliseconds",
-        "usage-based",
-        "Start free",
-        "without touching your code",
+        "entitlements",
+        "credits",
+        "quotas",
         "migrate",
-        "sales-led",
-        "You're never locked in"
+        "without touching your code",
+        "in milliseconds",
+        "Start free",
+        "per customer"
       ],
       "avoid": [
         "solutions",
-        "cutting-edge",
+        "synergy",
+        "revolutionary",
         "seamless",
         "empower",
-        "world-class",
-        "synergy",
+        "best-in-class",
         "unlock",
-        "journey"
+        "cutting-edge"
       ]
     },
     "sentenceStyle": {
@@ -852,7 +862,7 @@
       "person": "second",
       "readingGrade": 6.9,
       "headlineCase": "sentence",
-      "notes": "Sentences are short and declarative, and headline pairs are split by periods. Lists use plain commas without the Oxford comma, and the copy leans on colons, arrows (→) and inline code for precision."
+      "notes": "Short declarative sentences and frequent fragments, often in two-beat pairs separated by periods. Headings use sentence case and end with periods, with middots and arrows appearing in UI-style copy."
     },
     "examples": [
       {
@@ -864,19 +874,19 @@
         "source": "https://useautumn.com/"
       },
       {
-        "quote": "Flexible as you grow. Start simple. Change anything later.",
+        "quote": "Built for AI-native teams. Agents do the work. Your team signs off.",
         "source": "https://useautumn.com/"
       }
     ],
     "rewrite": {
       "generic": "We offer a wide range of solutions to help your business grow and succeed.",
-      "onBrand": "Credits, seats, tiers or usage. Launch any pricing model, then change it as you grow."
+      "onBrand": "Credits, seats, usage, trials. Launch any pricing model, then change it as you grow."
     },
     "confidence": 0.7000000000000001
   },
   "visual": {
-    "source": "heuristic",
-    "imagery": null,
+    "source": "vision",
+    "imagery": "Abstract data visualization: a dot-matrix stacked area chart rising left to right in layered purple and gray halftone bands, flat with no photography.",
     "density": "balanced",
     "cornerRadius": {
       "px": 0,
@@ -884,37 +894,49 @@
     },
     "shadows": "none",
     "gradients": false,
-    "iconography": null,
-    "motifs": [],
-    "confidence": 0.5,
+    "iconography": "Minimal line icons, small and monochrome",
+    "motifs": [
+      "Dotted/pixel halftone area chart",
+      "Thin hairline grid borders framing content",
+      "Purple-to-gray layered bands",
+      "Grayscale logo grid cells"
+    ],
+    "layout": [
+      "Left-aligned hero inside a hairline-bordered container; small pill 'ask your agent' chip above headline",
+      "Huge two-line display headline, regular weight, sentence case: first line black, second line mid-gray",
+      "Short gray body paragraph below, then solid violet sharp-cornered button with divider and arrow plus plain text link with arrow",
+      "Dotted purple growth chart fills the right/bottom of hero, bleeding to the container edge",
+      "Logo strip below in equal cells separated by thin gray vertical lines, with centered gray caption above"
+    ],
+    "confidence": 0.75,
     "evidence": [
       {
         "source": "https://useautumn.com/",
         "method": "computed-style",
         "selector": "div.flex.items-center > div.hidden.items-center > div.relative > button.text-\\[13px\\].leading-6",
         "detail": "border-radius: 0px"
+      },
+      {
+        "source": "https://useautumn.com/",
+        "method": "vision",
+        "detail": "homepage first viewport, 1440x900"
       }
     ]
   },
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 11541,
+    "durationMs": 10838,
     "partial": false,
-    "skipped": [
-      {
-        "section": "visual",
-        "reason": "no screenshot (fetcher does not render pages)"
-      }
-    ],
+    "skipped": [],
     "warnings": [
       "voice: dropped 2 example quote(s) the model returned that do not appear verbatim on the site"
     ],
     "cost": {
-      "usd": 0.0395,
-      "inputTokens": 4285,
-      "outputTokens": 1118,
-      "modelCalls": 1,
+      "usd": 0.053,
+      "inputTokens": 6703,
+      "outputTokens": 1308,
+      "modelCalls": 2,
       "cached": false
     },
     "model": "claude-opus-5-5"

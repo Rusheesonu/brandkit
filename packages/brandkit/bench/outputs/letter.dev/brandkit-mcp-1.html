@@ -1,51 +1,44 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>Letter Assistant</title>
+<html lang="en"><head><meta charset="utf-8"><title>Letter Assistant · Letter</title>
 <link href="https://fonts.googleapis.com/css2?family=Ibarra+Real+Nova&family=DM+Sans:wght@400;500;600&family=DM+Mono&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:"DM Sans",sans-serif;font-size:15px;line-height:1.6;color:#201e1f;background:#fff;width:1440px;height:900px;overflow:hidden}
-nav{display:flex;align-items:center;justify-content:space-between;padding:26px 80px}
-.logo{font-family:"Ibarra Real Nova",serif;font-size:28px;display:flex;align-items:center;gap:10px}
-.links{display:flex;gap:34px;color:#7e7c7d;font-weight:500}
-.btn{display:inline-block;padding:12px 20px;border-radius:8px;font-weight:600;text-decoration:none;color:#201e1f}
-.p{background:#a9c0ff}.s{background:#f7f7f7;border:1px solid #e8e8e8}
-.hero{display:grid;grid-template-columns:1fr 600px;gap:64px;padding:70px 80px 0;align-items:center}
-.pill{display:inline-flex;gap:8px;align-items:center;font-family:"DM Mono",monospace;font-size:13px;background:#f7f7f7;border-radius:8px;padding:6px 12px;margin-bottom:28px}
-.dot{width:8px;height:8px;border-radius:50%;background:#4ade80}
-h1{font-family:"Ibarra Real Nova",serif;font-weight:400;font-size:59px;line-height:1.08;margin-bottom:24px}
-.sub{font-size:18px;color:#4a4849;max-width:520px;margin-bottom:36px}
-.ctas{display:flex;gap:12px;margin-bottom:28px}
-.note{font-family:"DM Mono",monospace;font-size:13px;color:#7e7c7d}
-.card{background:#f7f7f7;border-radius:8px;padding:28px;box-shadow:0 10px 30px rgba(32,30,31,.06)}
-.msg{background:#fff;border-radius:8px;padding:14px 16px;margin-bottom:14px;border:1px solid #ececec}
-.you{background:#a9c0ff;border:none;margin-left:120px}
-.lbl{font-family:"DM Mono",monospace;font-size:12px;color:#7e7c7d;margin-bottom:4px}
-.mono{font-family:"DM Mono",monospace;font-size:13px}
-.ev{display:flex;justify-content:space-between;border-top:1px solid #eee;padding-top:8px;margin-top:8px;font-family:"DM Mono",monospace;font-size:12px;color:#7e7c7d}
-.pr{display:flex;align-items:center;gap:10px;font-family:"DM Mono",monospace;font-size:13px}
-.g{color:#16a34a}
+body{width:1440px;height:900px;overflow:hidden;background:#fff;color:#201e1f;font:400 15px/1.6 "DM Sans",system-ui,sans-serif;position:relative}
+.side{position:absolute;top:0;height:900px;width:330px}
+.l{left:0;-webkit-mask:linear-gradient(90deg,#000 30%,transparent);mask:linear-gradient(90deg,#000 30%,transparent)}
+.r{right:0;-webkit-mask:linear-gradient(270deg,#000 30%,transparent);mask:linear-gradient(270deg,#000 30%,transparent)}
+nav{position:relative;display:flex;justify-content:space-between;align-items:center;padding:24px 48px}
+.logo{font:400 26px "Ibarra Real Nova",Georgia,serif;position:absolute;left:50%;transform:translateX(-50%)}
+.links{display:flex;gap:28px;color:#7e7c7d;font-size:14px}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:8px;padding:12px 20px;font-weight:500;font-size:15px;text-decoration:none}
+.dark{background:#201e1f;color:#fff}.out{border:1px solid #d9d8d8;color:#201e1f;background:#fff}
+main{position:relative;text-align:center;margin-top:56px}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid #d9d8d8;border-radius:99px;padding:5px 14px;font-size:13px}
+.dot{width:7px;height:7px;border-radius:50%;background:#4ade80}
+h1{font:400 59px/1.12 "Ibarra Real Nova",Georgia,serif;margin:24px auto 18px;letter-spacing:-.5px}
+.sub{color:#7e7c7d;font-size:17px;max-width:560px;margin:0 auto}
+.term{width:640px;margin:34px auto 0;text-align:left;font:400 13px/1.9 "DM Mono",monospace;-webkit-mask:linear-gradient(#000 60%,transparent);mask:linear-gradient(#000 60%,transparent)}
+.row{display:grid;grid-template-columns:88px 1fr 48px}.lab{color:#7e7c7d}.ts{color:#bdbbbc;text-align:right}
+.ok{color:#16a34a}.hl{background:#e8eeff;padding:0 4px;border-radius:4px}
+.ctas{display:flex;gap:12px;justify-content:center;margin-top:28px}
+.chip{display:inline-flex;gap:10px;align-items:center;margin-top:18px;background:#f7f7f7;border-radius:8px;padding:6px 12px;font:13px "DM Mono",monospace;color:#7e7c7d}
 </style></head><body>
-<nav>
-<div class="logo"><svg width="26" height="20" viewBox="0 0 26 20"><rect x="1" y="1" width="24" height="18" rx="3" fill="none" stroke="#201e1f" stroke-width="2"/><path d="M2 3l11 8 11-8" fill="none" stroke="#201e1f" stroke-width="2"/></svg>Letter</div>
-<div class="links"><span>Product</span><span>Assistant</span><span>Pricing</span><span>Docs</span><span>Changelog</span></div>
-<div style="display:flex;gap:10px"><a class="btn s" href="#">Sign in</a><a class="btn p" href="#">Connect your site</a></div>
-</nav>
-<section class="hero">
-<div>
-<div class="pill"><span class="dot"></span>New: Letter Assistant</div>
-<h1>Ask Letter. It answers, then does the work.</h1>
-<p class="sub">Letter Assistant is built into Letter. Ask about your site in plain words. It answers with evidence from your own data. Every change ships as a pull request.</p>
-<div class="ctas"><a class="btn p" href="#">Try Letter Assistant</a><a class="btn s" href="#">Read the changelog</a></div>
-<p class="note">Nothing lands until you say.</p>
+<svg class="side l" viewBox="0 0 330 900"><g>
+<rect x="0" y="40" width="40" height="40" fill="#a9c0ff"/><path d="M40 80a40 40 0 0 1 40-40v40z" fill="#201e1f"/><circle cx="20" cy="120" r="20" fill="#f9a58c"/><rect x="80" y="40" width="40" height="40" fill="#fde68a"/><path d="M0 160h40a40 40 0 0 1-40 40z" fill="#4ade80"/><rect x="40" y="160" width="40" height="40" fill="#201e1f"/><path d="M120 80a40 40 0 0 1 40 40h-40z" fill="#a9c0ff"/><circle cx="60" cy="260" r="20" fill="#fde68a"/><rect x="0" y="280" width="40" height="40" fill="#f9a58c"/><path d="M80 200h40v40a40 40 0 0 1-40-40z" fill="#a9c0ff"/><rect x="0" y="360" width="40" height="40" fill="#201e1f"/><path d="M40 400a40 40 0 0 1 80 0z" fill="#4ade80"/><rect x="160" y="160" width="20" height="20" fill="#201e1f"/><circle cx="100" cy="340" r="20" fill="#a9c0ff"/><rect x="40" y="440" width="40" height="40" fill="#fde68a"/><path d="M0 480h40v40a40 40 0 0 1-40-40z" fill="#a9c0ff"/><circle cx="140" cy="460" r="20" fill="#f9a58c"/><rect x="80" y="520" width="40" height="40" fill="#201e1f"/><path d="M0 600a40 40 0 0 1 40-40v40z" fill="#4ade80"/><rect x="40" y="600" width="40" height="40" fill="#a9c0ff"/><circle cx="20" cy="680" r="20" fill="#201e1f"/><rect x="80" y="660" width="40" height="40" fill="#f9a58c"/><path d="M40 740h40a40 40 0 0 1-40 40z" fill="#fde68a"/><rect x="0" y="780" width="40" height="40" fill="#a9c0ff"/><circle cx="140" cy="780" r="20" fill="#4ade80"/><rect x="180" y="600" width="20" height="20" fill="#a9c0ff"/><rect x="200" y="300" width="20" height="20" fill="#f9a58c"/><rect x="0" y="860" width="40" height="40" fill="#201e1f"/><path d="M80 820a40 40 0 0 1 40 40h-40z" fill="#a9c0ff"/></g></svg>
+<svg class="side r" viewBox="0 0 330 900"><g transform="translate(330 0) scale(-1 1)">
+<rect x="0" y="0" width="40" height="40" fill="#fde68a"/><circle cx="60" cy="60" r="20" fill="#201e1f"/><path d="M0 80h40v40a40 40 0 0 1-40-40z" fill="#a9c0ff"/><rect x="80" y="120" width="40" height="40" fill="#f9a58c"/><rect x="0" y="200" width="40" height="40" fill="#4ade80"/><path d="M40 240a40 40 0 0 1 40-40v40z" fill="#201e1f"/><circle cx="20" cy="300" r="20" fill="#a9c0ff"/><rect x="120" y="260" width="40" height="40" fill="#fde68a"/><path d="M40 320a40 40 0 0 1 80 0z" fill="#f9a58c"/><rect x="0" y="400" width="40" height="40" fill="#201e1f"/><circle cx="100" cy="420" r="20" fill="#4ade80"/><rect x="40" y="480" width="40" height="40" fill="#a9c0ff"/><path d="M0 560h40a40 40 0 0 1-40 40z" fill="#fde68a"/><rect x="80" y="560" width="40" height="40" fill="#201e1f"/><circle cx="20" cy="660" r="20" fill="#f9a58c"/><rect x="40" y="700" width="40" height="40" fill="#a9c0ff"/><path d="M120 640a40 40 0 0 1 40 40h-40z" fill="#4ade80"/><rect x="0" y="760" width="40" height="40" fill="#201e1f"/><circle cx="100" cy="820" r="20" fill="#fde68a"/><rect x="180" y="440" width="20" height="20" fill="#201e1f"/><rect x="200" y="120" width="20" height="20" fill="#a9c0ff"/><rect x="40" y="840" width="40" height="40" fill="#f9a58c"/></g></svg>
+<nav><div class="links"><span>Product</span><span>Docs</span><span>Pricing</span></div><div class="logo">Letter</div><a class="btn dark" style="padding:9px 16px;font-size:14px">Sign in</a></nav>
+<main>
+<span class="pill"><span class="dot"></span>New · Letter Assistant</span>
+<h1>Ask Letter anything.<br>It does the work, then waits for you.</h1>
+<p class="sub">Letter Assistant answers from your own data and cites the source. Every change ships as a pull request. Nothing lands until you say.</p>
+<div class="term">
+<div class="row"><span class="lab">you</span><span>Which agents asked about /pricing this week?</span><span class="ts">9:12</span></div>
+<div class="row"><span class="lab">assistant</span><span>412 asks · 3 agents · counted from your logs</span><span class="ts">9:12</span></div>
+<div class="row"><span class="lab">you</span><span>Add the $1,000/month cap to the answer.</span><span class="ts">9:13</span></div>
+<div class="row"><span class="lab">assistant</span><span><span class="hl">PR #218</span> opened · live preview ready · <span class="ok">✓ checks pass</span></span><span class="ts">9:14</span></div>
 </div>
-<div class="card">
-<div class="msg you"><div class="lbl">you</div>Which pages did ChatGPT miss this week?</div>
-<div class="msg"><div class="lbl">letter assistant</div>ChatGPT asked 1,284 times. 3 pages got no answer: /pricing, /docs/limits, /security.
-<div class="ev"><span>counted from your own data</span><span>7 days</span></div></div>
-<div class="msg you"><div class="lbl">you</div>Fix them.</div>
-<div class="msg"><div class="lbl">letter assistant</div>Done. I opened a pull request with verified facts for all 3.
-<div class="ev" style="color:#201e1f"><span class="pr"><svg width="14" height="14" viewBox="0 0 14 14"><circle cx="3" cy="3" r="2" fill="none" stroke="#16a34a" stroke-width="1.5"/><circle cx="3" cy="11" r="2" fill="none" stroke="#16a34a" stroke-width="1.5"/><circle cx="11" cy="11" r="2" fill="none" stroke="#16a34a" stroke-width="1.5"/><path d="M3 5v4M11 9V5H7" fill="none" stroke="#16a34a" stroke-width="1.5"/></svg>#412 · 3 files · live preview</span><span class="g">checks passed</span></div></div>
-</div>
-</div>
-</section>
+<div class="ctas"><a class="btn dark">Try Letter Assistant</a><a class="btn out">Read the docs <svg width="12" height="12" viewBox="0 0 12 12"><path d="M4 2l4 4-4 4" fill="none" stroke="#201e1f" stroke-width="1.5"/></svg></a></div>
+<div><span class="chip">npx letter assistant <svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="#7e7c7d" stroke-width="1.3"><rect x="4" y="4" width="8" height="8" rx="1.5"/><path d="M2 10V3a1 1 0 0 1 1-1h7"/></svg></span></div>
+</main>
 </body></html>

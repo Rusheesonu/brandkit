@@ -1,10 +1,10 @@
 [
   {
     "winner": "A",
-    "reason": "A's terse, parallel fragments ('Answers with context. Actions with review.', 'Grounded in your project.') and its 'Start your project' CTA plus Postgres framing match Supabase's punchy, feature-list rhythm more closely than B's chattier, more conversational phrasing."
+    "reason": "A's terse capability list naming specific features (schema, SQL, Row Level Security, Edge Functions) matches Supabase's plain, feature-enumerating style, while B's 'AI teammate' and 'gets the work done' read as more generic marketing."
   },
   {
     "winner": "B",
-    "reason": "B echoes Supabase's terse, parallel fragments ('Answers with context. Actions with review.') and its explicit product-feature listing with full names like Row Level Security and Postgres, which sits closer to the real lines' rhythm and vocabulary."
+    "reason": "B's plain, feature-list phrasing (\"knows your schema, writes SQL, drafts Row Level Security policies, and debugs Edge Functions\") matches Supabase's direct capability enumeration, while A's \"AI teammate... gets the work done\" is more casual marketing-speak than the brand's lines."
   }
 ]

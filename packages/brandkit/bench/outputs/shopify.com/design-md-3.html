@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shopify Assistant</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#000;color:#fff;font-family:"Neue Haas Grotesk Display","Helvetica Neue",Arial,sans-serif}
+.hero{position:relative;width:1440px;height:900px;overflow:hidden;
+background:
+radial-gradient(ellipse 600px 500px at 1040px 420px,rgba(255,170,90,.28),transparent 70%),
+radial-gradient(ellipse 380px 300px at 1180px 300px,rgba(90,49,244,.18),transparent 70%),
+linear-gradient(160deg,#16110d 0%,#0a0806 45%,#000 100%)}
+.overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.4) 55%,rgba(0,0,0,.1) 100%),linear-gradient(0deg,rgba(0,0,0,.9) 0%,transparent 50%)}
+nav{position:absolute;top:0;left:0;right:0;height:96px;padding:0 90px;display:flex;align-items:center;z-index:3}
+.logo{display:flex;align-items:center;gap:10px;font-size:30px;font-weight:700;letter-spacing:-.03em;margin-right:48px}
+.links{display:flex;gap:32px;font-size:16px}
+.links span{opacity:.92}
+.right{margin-left:auto;display:flex;align-items:center;gap:24px;font-size:16px}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:16px 26px;font-weight:600;font-size:16px}
+.primary{background:#fff;color:#000}
+.secondary{border:2px solid #fff;color:#fff;padding:14px 24px}
+.copy{position:absolute;left:90px;bottom:120px;width:780px;z-index:3}
+.badge{display:inline-flex;align-items:center;gap:10px;border:2px solid rgba(255,255,255,.85);border-radius:999px;padding:8px 18px 8px 8px;font-size:15px;font-weight:500;margin-bottom:32px}
+.badge i{width:26px;height:26px;border-radius:50%;background:#5A31F4;display:grid;place-items:center}
+h1{font-size:96px;font-weight:300;line-height:1.05;letter-spacing:-.02em}
+h1 span{color:#6B7177}
+p{font-size:22px;line-height:1.4;margin:28px 0 40px;max-width:600px;opacity:.9}
+.ctas{display:flex;gap:16px}
+/* scene: merchant workspace with chat */
+.desk{position:absolute;right:90px;top:170px;width:470px;z-index:2}
+.chat{background:rgba(5,9,12,.82);border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:24px;backdrop-filter:blur(8px)}
+.chat h4{font-size:14px;font-weight:500;color:#9aa0a6;margin-bottom:18px;display:flex;gap:8px;align-items:center}
+.msg{font-size:16px;line-height:1.4;padding:12px 16px;border-radius:18px;margin-bottom:12px;max-width:85%}
+.me{background:#fff;color:#000;margin-left:auto;border-bottom-right-radius:6px}
+.ai{background:rgba(255,255,255,.08);border-bottom-left-radius:6px}
+.stat{display:flex;gap:12px;margin:6px 0 14px}
+.stat div{flex:1;background:rgba(255,255,255,.06);border-radius:14px;padding:12px}
+.stat b{display:block;font-size:24px;font-weight:400}
+.stat small{color:#9aa0a6;font-size:12px}
+.done{font-size:14px;color:#c9cdd1;display:flex;gap:8px;align-items:center}
+.panel{position:absolute;left:0;right:0;bottom:-40px;height:60px;background:#05090C;border-radius:40px 40px 0 0;z-index:4}
+</style>
+</head>
+<body>
+<section class="hero">
+<div class="overlay"></div>
+<nav>
+<div class="logo">
+<svg width="32" height="36" viewBox="0 0 32 36"><path d="M4 9h24l-2 25H6z" fill="#95BF47"/><path d="M16 9h12l-2 25h-10z" fill="#5E8E3E"/><path d="M11 12V7a5 5 0 0 1 10 0v5" stroke="#fff" stroke-width="2" fill="none"/><path d="M19 17c-2-1-6-1-6 2s6 2 6 5-4 3-6 2" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>
+shopify</div>
+<div class="links"><span>Solutions ⌄</span><span>Pricing</span><span>Resources ⌄</span><span>Enterprise</span><span>What's new ⌄</span></div>
+<div class="right"><span>Log in</span><span class="btn primary">Start for free</span></div>
+</nav>
+
+<div class="desk">
+<div class="chat">
+<h4><svg width="16" height="16" viewBox="0 0 16 16"><path d="M8 1l1.6 4.4L14 7l-4.4 1.6L8 13l-1.6-4.4L2 7l4.4-1.6z" fill="#fff"/></svg>Shopify Assistant</h4>
+<div class="msg me">Why did sales dip last Tuesday?</div>
+<div class="msg ai">Your bestselling candle sold out at 9am. Restocking it now and emailing 312 waitlisted customers.</div>
+<div class="stat"><div><b>+18%</b><small>Recovered revenue</small></div><div><b>312</b><small>Customers notified</small></div></div>
+<div class="done"><svg width="16" height="16"><circle cx="8" cy="8" r="7" fill="none" stroke="#fff"/><path d="M5 8l2 2 4-4" stroke="#fff" fill="none"/></svg>Inventory updated · Campaign sent</div>
+</div>
+</div>
+
+<div class="copy">
+<div class="badge"><i><svg width="12" height="12" viewBox="0 0 16 16"><path d="M8 1l1.6 4.4L14 7l-4.4 1.6L8 13l-1.6-4.4L2 7l4.4-1.6z" fill="#fff"/></svg></i>New: Shopify Assistant</div>
+<h1>Ask anything.<br><span>Get it done.</span></h1>
+<p>Meet Shopify Assistant. It knows your store, answers your questions, and does the work. You just keep selling.</p>
+<div class="ctas"><span class="btn primary">Try Shopify Assistant</span><span class="btn secondary">▶ Watch it work</span></div>
+</div>
+<div class="panel"></div>
+</section>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Figma Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Figma Sans",Inter,"Helvetica Neue",Arial,sans-serif;background:#fff;color:#000;width:1440px;height:900px;overflow:hidden}
+nav{height:78px;border-bottom:1px solid #E5E5E5;display:flex;align-items:center;padding:0 40px;justify-content:space-between}
+.l{display:flex;align-items:center;gap:40px}
+.links{display:flex;gap:28px;font-size:15px}
+.links span{display:flex;align-items:center;gap:6px}
+.r{display:flex;align-items:center;gap:12px;font-size:15px}
+.btn{padding:10px 16px;border-radius:8px}
+.out{border:1px solid #E5E5E5}
+.blk{background:#000;color:#fff}
+.hero{display:grid;grid-template-columns:560px 1fr;gap:40px;padding:120px 40px 0}
+.tag{display:inline-flex;gap:8px;align-items:center;font-size:15px;background:#F5F5F5;border-radius:20px;padding:6px 14px;margin-bottom:32px}
+h1{font-size:64px;font-weight:400;line-height:1.05;letter-spacing:-1.5px}
+p.sub{font-size:18px;line-height:1.5;margin:28px 0 40px;max-width:470px}
+.ctas{display:flex;gap:12px}
+.hb{font-size:20px;padding:16px 28px;border-radius:18px}
+.proof{margin-top:40px;font-size:14px;color:#000;opacity:.6}
+.stage{position:relative;height:640px}
+.card{position:absolute;background:#fff;border:1px solid #E5E5E5;border-radius:16px;box-shadow:0 20px 50px rgba(0,0,0,.08);overflow:hidden}
+.panel{position:absolute;inset:0 0 0 30px;background:#F5F5F5;border-radius:24px}
+.bar{height:36px;border-bottom:1px solid #E5E5E5;display:flex;align-items:center;gap:6px;padding:0 14px}
+.bar i{width:8px;height:8px;border-radius:50%;background:#E5E5E5}
+.msg{font-size:14px;line-height:1.45;padding:10px 14px;border-radius:12px;margin:10px 14px}
+</style>
+</head>
+<body>
+<nav>
+ <div class="l">
+  <svg width="16" height="24" viewBox="0 0 38 57"><path fill="#1ABCFE" d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0z"/><path fill="#0ACF83" d="M0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5a9.5 9.5 0 1 1-19 0z"/><path fill="#FF7262" d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19z"/><path fill="#F24E1E" d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z"/><path fill="#A259FF" d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z"/></svg>
+  <div class="links"><span>Products <svg width="10" height="6"><path d="M1 1l4 4 4-4" stroke="#000" stroke-width="1.5" fill="none"/></svg></span><span>Solutions <svg width="10" height="6"><path d="M1 1l4 4 4-4" stroke="#000" stroke-width="1.5" fill="none"/></svg></span><span>Community</span><span>Resources</span><span>Pricing</span></div>
+ </div>
+ <div class="r"><span class="btn">Log in</span><span class="btn out">Contact sales</span><span class="btn blk">Get started for free</span></div>
+</nav>
+<section class="hero">
+ <div>
+  <div class="tag">New <span style="opacity:.5">·</span> Figma Assistant</div>
+  <h1>Ask anything. Get it done, right in the file.</h1>
+  <p class="sub">Figma Assistant knows your canvas, components and context. Ask a question, hand off a task, and keep your whole team moving from WIP to ship.</p>
+  <div class="ctas"><span class="hb blk">Try Assistant</span><span class="hb out">See how it works</span></div>
+  <p class="proof">Available today in Figma Design, FigJam and Figma Make.</p>
+ </div>
+ <div class="stage">
+  <div class="panel"></div>
+  <div class="card" style="left:70px;top:50px;width:520px;height:380px;transform:rotate(-3deg)">
+   <div class="bar"><i></i><i></i><i></i><span style="font-size:12px;margin-left:8px">Field Guide — Home</span></div>
+   <svg width="520" height="344" viewBox="0 0 520 344"><defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe3ec"/><stop offset="1" stop-color="#f4ead8"/></linearGradient></defs><rect width="520" height="344" fill="url(#s)"/><path d="M0 260 Q130 190 260 240 T520 220 V344 H0z" fill="#7d9b74"/><path d="M0 300 Q160 250 300 290 T520 280 V344 H0z" fill="#4f6e4a"/><path d="M300 110 q20-14 40 0 q20-14 40 0" stroke="#333" stroke-width="3" fill="none"/><text x="32" y="70" font-family="Inter" font-size="30" fill="#1c2a1a">Birds of the valley</text><rect x="32" y="90" width="110" height="34" rx="17" fill="#1c2a1a"/></svg>
+  </div>
+  <div class="card" style="left:480px;top:150px;width:360px;height:420px;transform:rotate(2deg)">
+   <div class="bar" style="justify-content:space-between"><span style="font-size:13px;font-weight:500">Figma Assistant</span><svg width="10" height="10"><path d="M1 1l8 8M9 1l-8 8" stroke="#000" stroke-width="1.5"/></svg></div>
+   <div class="msg" style="background:#F5F5F5;margin-left:70px">Which buttons aren’t using our design system?</div>
+   <div class="msg">Found 6 detached buttons on “Home” and “Checkout.” Want me to swap them for <b style="font-weight:500">Button / Primary</b>?</div>
+   <div class="msg" style="background:#F5F5F5;margin-left:150px">Yes, swap them.</div>
+   <div class="msg">Done. 6 instances updated, overrides kept.</div>
+   <div style="position:absolute;bottom:14px;left:14px;right:14px;border:1px solid #E5E5E5;border-radius:12px;padding:12px 14px;font-size:14px;opacity:.55">Ask or describe a task…</div>
+  </div>
+  <div class="card" style="left:110px;top:420px;width:300px;height:180px;transform:rotate(-1deg);background:#000;color:#fff;padding:18px">
+   <div style="font-size:13px;opacity:.6">Assistant summary</div>
+   <div style="font-size:20px;line-height:1.3;margin-top:10px">12 comments resolved. 3 need your review.</div>
+  </div>
+ </div>
+</section>
+</body>
+</html>

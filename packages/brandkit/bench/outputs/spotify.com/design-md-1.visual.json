@@ -1,4 +1,4 @@
 {
-  "score": 9,
-  "reason": "Image 2 faithfully reproduces Spotify's dark web-player shell: the top bar with a pill search, a circular home button and a white Log in pill, the library sidebar cards with white pill buttons, the gradient preview banner, the green play accent and the rounded dark panels; only the bold hero block and slightly different font rendering depart from the real page."
+  "score": 8,
+  "reason": "It faithfully reproduces Spotify's black app shell, with the top nav, search pill, library sidebar cards, white pill buttons, green accents and the gradient preview banner. It loses some fidelity through the Helvetica/Arial-like type in place of Spotify Mix, a heavier marketing-style hero with a purplish tint, and the sidebar's slightly different proportions."
 }

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Shopify Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Inter,-apple-system,"Helvetica Neue",sans-serif;background:#000;color:#fff;height:900px;overflow:hidden}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 48px;position:relative;z-index:2}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:22px;letter-spacing:-.5px}
+.links{display:flex;gap:30px;font-size:15px;color:#d4d4d4}
+.right{display:flex;gap:22px;align-items:center;font-size:15px}
+.btn{background:#fff;color:#000;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none}
+.hero{position:relative;height:820px;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:0 72px;gap:40px}
+.glow{position:absolute;inset:0;background:radial-gradient(circle at 75% 50%,rgba(149,191,71,.28),transparent 45%),radial-gradient(circle at 90% 85%,rgba(0,128,96,.35),transparent 40%)}
+.tag{display:inline-flex;gap:8px;align-items:center;border:1px solid #333;border-radius:999px;padding:7px 14px;font-size:14px;color:#cfe8a6;margin-bottom:28px}
+.dot{width:8px;height:8px;border-radius:50%;background:#95bf47}
+h1{font-size:88px;line-height:.98;letter-spacing:-3px;font-weight:600}
+h1 span{color:#95bf47}
+p.sub{font-size:21px;line-height:1.5;color:#bdbdbd;margin:28px 0 40px;max-width:520px}
+.ctas{display:flex;gap:16px;align-items:center}
+.primary{background:#fff;color:#000;padding:18px 30px;border-radius:999px;font-weight:600;font-size:17px;text-decoration:none}
+.ghost{color:#fff;font-size:17px;font-weight:500;text-decoration:none;border-bottom:1px solid #666;padding-bottom:3px}
+.note{margin-top:22px;font-size:14px;color:#8a8a8a}
+.card{position:relative;background:#111;border:1px solid #2a2a2a;border-radius:22px;padding:26px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.head{display:flex;align-items:center;gap:10px;font-weight:600;margin-bottom:22px}
+.ai{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,#95bf47,#008060);display:grid;place-items:center}
+.msg{padding:14px 18px;border-radius:16px;font-size:15px;line-height:1.5;margin-bottom:14px;max-width:88%}
+.u{background:#262626;margin-left:auto}
+.a{background:#16210d;border:1px solid #2e4a17;color:#e6f2d4}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}
+.stat{background:#0b0b0b;border-radius:10px;padding:10px}
+.stat b{display:block;font-size:18px;color:#fff}
+.stat small{color:#8a8a8a;font-size:12px}
+.done{display:flex;gap:8px;align-items:center;font-size:14px;color:#95bf47;margin-top:6px}
+.input{margin-top:18px;border:1px solid #333;border-radius:999px;padding:13px 18px;color:#777;font-size:14px;display:flex;justify-content:space-between}
+</style>
+</head>
+<body>
+<nav>
+<div class="logo"><svg width="28" height="32" viewBox="0 0 28 32"><path d="M4 8l9-5 11 4 2 22-17 3L2 28z" fill="#95bf47"/><path d="M17 12c-2-1-6-1-6 2s6 3 6 7-5 4-7 2" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>shopify</div>
+<div class="links"><span>Solutions</span><span>Pricing</span><span>Resources</span><span>Enterprise</span><span>What's new</span></div>
+<div class="right"><span>Log in</span><a class="btn" href="#">Start for free</a></div>
+</nav>
+<section class="hero">
+<div class="glow"></div>
+<div style="position:relative">
+<div class="tag"><span class="dot"></span>New · Shopify Assistant</div>
+<h1>Ask anything.<br><span>Get it done.</span></h1>
+<p class="sub">Meet Shopify Assistant — AI built right into your admin. It knows your store, answers your questions, and takes care of the busywork so you can get back to building.</p>
+<div class="ctas"><a class="primary" href="#">Start for free</a><a class="ghost" href="#">See it in action →</a></div>
+<div class="note">Included with every Shopify plan.</div>
+</div>
+<div class="card">
+<div class="head"><div class="ai"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M8 1l1.8 5.2L15 8l-5.2 1.8L8 15l-1.8-5.2L1 8l5.2-1.8z" fill="#fff"/></svg></div>Assistant</div>
+<div class="msg u">How did last weekend's sale do? And restock anything that's running low.</div>
+<div class="msg a">Great weekend! Here's the snapshot:
+<div class="stats"><div class="stat"><b>$18,420</b><small>Sales +32%</small></div><div class="stat"><b>412</b><small>Orders</small></div><div class="stat"><b>3.8%</b><small>Conversion</small></div></div>
+3 products were under 10 units. I've drafted purchase orders for your review.
+<div class="done">✓ 3 purchase orders drafted</div></div>
+<div class="input"><span>Ask Assistant anything…</span><span>↵</span></div>
+</div>
+</section>
+</body>
+</html>

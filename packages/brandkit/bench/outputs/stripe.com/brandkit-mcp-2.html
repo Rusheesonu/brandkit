@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Stripe | Stripe Assistant</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#fff;color:#061b31;font-family:"sohne-var","SF Pro Display",-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+.ribbon{position:absolute;top:-260px;right:-220px;width:1100px;height:760px;transform:rotate(-14deg);filter:blur(2px);opacity:.95;
+background:linear-gradient(115deg,rgba(255,255,255,0) 18%,#ffb36b 32%,#ff5f8f 44%,#a960ee 56%,#533afd 68%,#00d4ff 80%,rgba(255,255,255,0) 92%);
+border-radius:50%;-webkit-mask:radial-gradient(ellipse 60% 38% at 55% 55%,#000 55%,transparent 72%);mask:radial-gradient(ellipse 60% 38% at 55% 55%,#000 55%,transparent 72%)}
+.fibre{position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.18) 0 1px,transparent 1px 5px)}
+.frame{position:relative;width:1180px;margin:0 auto;height:900px;border-left:1px solid #e6ebf1;border-right:1px solid #e6ebf1}
+.grid{position:absolute;top:0;bottom:0;width:1px;background:repeating-linear-gradient(#e6ebf1 0 4px,transparent 4px 8px)}
+nav{position:relative;display:flex;align-items:center;height:76px;padding:0 32px;font-size:15px;font-weight:425}
+.logo{font-size:30px;font-weight:700;letter-spacing:-1.4px;color:#061b31;margin-right:44px}
+nav .links{display:flex;gap:30px;color:#061b31}
+nav .links span::after{content:"";display:inline-block;width:5px;height:5px;border-right:1.5px solid #425466;border-bottom:1.5px solid #425466;transform:rotate(45deg);margin:0 0 3px 7px}
+nav .right{margin-left:auto;display:flex;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:4px;padding:10px 16px;font-size:15px;font-weight:500;text-decoration:none}
+.primary{background:#533afd;color:#fff}
+.outline{background:#fff;color:#533afd;border:1px solid #d6d9fc}
+.chev{width:7px;height:7px;border-top:1.8px solid currentColor;border-right:1.8px solid currentColor;transform:rotate(45deg)}
+.hero{position:relative;padding:92px 32px 0;display:flex;gap:56px}
+.copy{width:600px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:14px;color:#425466;font-weight:425;margin-bottom:28px}
+.dot{width:8px;height:8px;border-radius:50%;background:#81b81a;box-shadow:0 0 0 4px rgba(129,184,26,.18)}
+.eyebrow b{color:#061b31;font-weight:500}
+h1{font-size:62px;line-height:1.06;font-weight:400;letter-spacing:-1.6px}
+h1 .m{color:#425466}
+h1 .g{background:linear-gradient(90deg,#533afd,#a960ee 60%,#ff5f8f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{margin-top:26px;font-size:19px;line-height:1.55;color:#425466;max-width:540px}
+.ctas{margin-top:34px;display:flex;gap:18px;align-items:center}
+.plain{color:#533afd;font-weight:500;font-size:15px;display:inline-flex;align-items:center;gap:8px}
+.panel{position:relative;margin-top:36px;width:460px;background:#fff;border:1px solid #e6ebf1;border-radius:8px;overflow:hidden}
+.ph{display:flex;align-items:center;gap:8px;padding:14px 18px;border-bottom:1px solid #e6ebf1;font-size:13px;font-weight:500}
+.ph i{width:18px;height:18px;border-radius:4px;background:linear-gradient(135deg,#533afd,#00d4ff)}
+.ph span{margin-left:auto;color:#425466;font-weight:400;font-size:12px}
+.pb{padding:18px;background:#f8fafd;font-size:14px;line-height:1.5}
+.q{margin-left:auto;width:fit-content;max-width:330px;background:#533afd;color:#fff;padding:10px 14px;border-radius:8px 8px 2px 8px}
+.a{margin-top:14px;background:#fff;border:1px solid #e6ebf1;padding:14px;border-radius:8px 8px 8px 2px;color:#061b31}
+.a p{color:#425466;margin-bottom:10px}
+.row{display:flex;justify-content:space-between;padding:7px 0;border-top:1px solid #eef1f5;font-size:13px}
+.row b{font-weight:500;font-family:"SourceCodePro",ui-monospace,monospace}
+.up{color:#81b81a}
+.act{margin-top:12px;display:flex;gap:8px}
+.chip{font-size:12px;padding:6px 10px;border-radius:4px;border:1px solid #d6d9fc;color:#533afd;font-weight:500}
+.chip.f{background:#533afd;color:#fff;border-color:#533afd}
+.input{display:flex;align-items:center;padding:12px 18px;border-top:1px solid #e6ebf1;color:#8792a2;font-size:13px}
+.input .chev{margin-left:auto;color:#533afd}
+.logos{position:absolute;left:0;right:0;bottom:0;height:96px;border-top:1px solid #e6ebf1;display:flex;align-items:center;justify-content:space-around;padding:0 32px;color:#061b31;font-size:22px;font-weight:700;letter-spacing:-.5px;opacity:.85}
+</style>
+</head>
+<body>
+<div class="ribbon"><div class="fibre"></div></div>
+<div class="frame">
+  <div class="grid" style="left:25%"></div><div class="grid" style="left:50%"></div><div class="grid" style="left:75%"></div>
+  <nav>
+    <div class="logo">stripe</div>
+    <div class="links"><span>Products</span><span>Solutions</span><span>Developers</span><span>Resources</span><a style="color:#061b31;text-decoration:none">Pricing</a></div>
+    <div class="right"><a class="btn outline">Sign in</a><a class="btn primary">Contact sales <i class="chev"></i></a></div>
+  </nav>
+  <section class="hero">
+    <div class="copy">
+      <div class="eyebrow"><span class="dot"></span><b>New:</b> Stripe Assistant is now in public preview</div>
+      <h1>Ask your business anything. <span class="m">Then let <span class="g">Stripe Assistant</span> do the work.</span></h1>
+      <p class="sub">Get answers from your payments, billing and revenue data in seconds – then refund, invoice and reconcile without leaving the Dashboard. No code required.</p>
+      <div class="ctas">
+        <a class="btn primary" style="padding:12px 20px">Try Stripe Assistant <i class="chev"></i></a>
+        <a class="plain">Read the docs <i class="chev"></i></a>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="ph"><i></i>Stripe Assistant<span>Dashboard · Live mode</span></div>
+      <div class="pb">
+        <div class="q">Why did failed payments rise last week?</div>
+        <div class="a">
+          <p>Failed payments rose 3.2% – mostly expired cards on annual plans in the UK.</p>
+          <div class="row"><span>Expired cards</span><b>412</b></div>
+          <div class="row"><span>Insufficient funds</span><b>138</b></div>
+          <div class="row"><span>Recoverable revenue</span><b class="up">£48,920</b></div>
+          <div class="act"><span class="chip f">Enable Smart Retries</span><span class="chip">Email customers</span></div>
+        </div>
+      </div>
+      <div class="input">Ask a question or describe a task…<i class="chev"></i></div>
+    </div>
+  </section>
+  <div class="logos"><span>OpenAI</span><span>amazon</span><span>Google</span><span>Shopify</span><span>Marriott</span><span>Anthropic</span><span>NVIDIA</span></div>
+</div>
+</body>
+</html>

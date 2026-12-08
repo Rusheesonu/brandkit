@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Rainbrand — Meet Rainbrand Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:#0d1626;color:#eef2f8;height:900px;overflow:hidden;position:relative}
+.sky{position:absolute;inset:0;background:radial-gradient(900px 520px at 78% 30%,rgba(98,140,255,.22),transparent 60%),radial-gradient(700px 400px at 10% 100%,rgba(255,120,160,.12),transparent 60%)}
+.rain{position:absolute;inset:0;opacity:.5}
+nav{position:relative;display:flex;align-items:center;justify-content:space-between;padding:28px 72px}
+.logo{display:flex;align-items:center;gap:10px;font-family:Fraunces,serif;font-size:24px;font-weight:600;letter-spacing:-.01em}
+.links{display:flex;gap:36px;font-size:15px;color:#b6c1d4}
+.navr{display:flex;gap:20px;align-items:center;font-size:15px}
+.navr a{color:#eef2f8;text-decoration:none}
+.btn-s{background:#eef2f8;color:#0d1626!important;padding:10px 18px;border-radius:999px;font-weight:600}
+main{position:relative;display:grid;grid-template-columns:1fr 560px;gap:64px;padding:70px 72px 0;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.04);padding:7px 14px 7px 8px;border-radius:999px;font-size:14px;color:#c9d3e4}
+.pill b{background:linear-gradient(90deg,#7aa2ff,#c48bff,#ff8fb1);color:#0d1626;padding:3px 9px;border-radius:999px;font-size:12px;letter-spacing:.04em}
+h1{font-family:Fraunces,serif;font-weight:500;font-size:84px;line-height:1.02;letter-spacing:-.025em;margin:28px 0 26px}
+h1 em{font-style:italic;background:linear-gradient(90deg,#8fb0ff,#c99bff 55%,#ff9fbd);-webkit-background-clip:text;color:transparent}
+p.sub{font-size:20px;line-height:1.55;color:#b6c1d4;max-width:540px}
+.ctas{display:flex;gap:16px;margin-top:40px;align-items:center}
+.btn{background:linear-gradient(90deg,#6f97ff,#a985ff);color:#fff;padding:17px 28px;border-radius:999px;font-weight:600;font-size:17px;text-decoration:none;box-shadow:0 10px 40px rgba(111,151,255,.35)}
+.ghost{color:#eef2f8;font-weight:500;text-decoration:none;font-size:17px;padding:17px 10px}
+.note{margin-top:22px;font-size:14px;color:#7f8ca3}
+.card{background:rgba(22,33,54,.85);border:1px solid rgba(255,255,255,.1);border-radius:22px;padding:24px;box-shadow:0 40px 100px rgba(0,0,0,.45);backdrop-filter:blur(8px)}
+.ch{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.08)}
+.dot{width:8px;height:8px;border-radius:50%;background:#5ee0a0;margin-left:auto}
+.msg{margin-top:18px;font-size:15px;line-height:1.5}
+.u{background:#25344f;padding:13px 16px;border-radius:16px 16px 4px 16px;margin-left:70px}
+.a{display:flex;gap:12px}
+.a .t{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);padding:14px 16px;border-radius:16px 16px 16px 4px;color:#d7dfec}
+.task{display:flex;align-items:center;gap:10px;margin-top:10px;font-size:14px;color:#b6c1d4}
+.task i{width:18px;height:18px;border-radius:50%;background:#5ee0a0;display:inline-flex;align-items:center;justify-content:center;color:#0d1626;font-style:normal;font-size:11px;font-weight:700}
+.input{margin-top:22px;display:flex;align-items:center;justify-content:space-between;border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:14px 16px;color:#7f8ca3;font-size:15px}
+.send{width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,#6f97ff,#c48bff)}
+</style>
+</head>
+<body>
+<div class="sky"></div>
+<svg class="rain" width="1440" height="900"><g stroke="#8fb0ff" stroke-width="1.2" stroke-linecap="round" opacity=".35">
+<line x1="120" y1="140" x2="114" y2="170"/><line x1="340" y1="40" x2="334" y2="70"/><line x1="610" y1="520" x2="604" y2="550"/><line x1="820" y1="110" x2="814" y2="140"/><line x1="1010" y1="60" x2="1004" y2="90"/><line x1="1360" y1="200" x2="1354" y2="230"/><line x1="1300" y1="700" x2="1294" y2="730"/><line x1="70" y1="620" x2="64" y2="650"/><line x1="720" y1="820" x2="714" y2="850"/><line x1="900" y1="760" x2="894" y2="790"/><line x1="480" y1="300" x2="474" y2="330"/></g></svg>
+<nav>
+<div class="logo"><svg width="28" height="28" viewBox="0 0 28 28"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7aa2ff"/><stop offset=".55" stop-color="#c48bff"/><stop offset="1" stop-color="#ff8fb1"/></linearGradient></defs><path d="M14 2C14 2 5 12 5 18a9 9 0 0 0 18 0C23 12 14 2 14 2z" fill="url(#g)"/></svg>Rainbrand</div>
+<div class="links"><span>Product</span><span>Assistant</span><span>Customers</span><span>Pricing</span><span>Resources</span></div>
+<div class="navr"><a href="#">Log in</a><a class="btn-s" href="#">Get started</a></div>
+</nav>
+<main>
+<section>
+<span class="pill"><b>NEW</b>Rainbrand Assistant is here</span>
+<h1>Just ask.<br>It's <em>already done.</em></h1>
+<p class="sub">Rainbrand Assistant lives inside your workspace. It answers questions from everything your team knows — then drafts, updates and ships the work for you.</p>
+<div class="ctas"><a class="btn" href="#">Try Rainbrand Assistant</a><a class="ghost" href="#">Watch the 2‑min demo →</a></div>
+<div class="note">Included in every Rainbrand plan. No setup required.</div>
+</section>
+<section class="card">
+<div class="ch"><svg width="20" height="20" viewBox="0 0 28 28"><path d="M14 2C14 2 5 12 5 18a9 9 0 0 0 18 0C23 12 14 2 14 2z" fill="url(#g)"/></svg>Rainbrand Assistant<span class="dot"></span></div>
+<div class="msg u">What's still blocking the spring launch? Sort it out.</div>
+<div class="msg a"><div class="t">Two things: the press kit is missing final assets, and legal hasn't signed off on the landing copy. I've handled both:
+<div class="task"><i>✓</i>Pulled approved assets into the press kit</div>
+<div class="task"><i>✓</i>Sent copy to Dana in Legal, due Thursday</div>
+<div class="task"><i>✓</i>Updated the launch timeline</div></div></div>
+<div class="input">Ask Rainbrand anything…<span class="send"></span></div>
+</section>
+</main>
+</body>
+</html>

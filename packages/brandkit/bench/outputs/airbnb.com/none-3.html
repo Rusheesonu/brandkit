@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Airbnb Assistant | Airbnb</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Airbnb Cereal","Inter",-apple-system,"Helvetica Neue",sans-serif;color:#222;background:#fff;width:1440px;height:900px;overflow:hidden}
+header{height:80px;display:flex;align-items:center;justify-content:space-between;padding:0 80px;border-bottom:1px solid #ebebeb}
+.logo{display:flex;align-items:center;gap:6px;color:#FF385C;font-weight:800;font-size:24px;letter-spacing:-.5px}
+.tabs{display:flex;gap:32px;font-size:15px;color:#6a6a6a;font-weight:500}
+.tabs .on{color:#222;font-weight:600}
+.tabs .new{position:relative}
+.tabs .new:after{content:"NEW";position:absolute;top:-12px;right:-30px;background:#FF385C;color:#fff;font-size:9px;padding:2px 5px;border-radius:6px;font-weight:700}
+.right{display:flex;align-items:center;gap:18px;font-size:14px;font-weight:600}
+.menu{display:flex;align-items:center;gap:10px;border:1px solid #ddd;border-radius:24px;padding:6px 6px 6px 12px}
+.av{width:30px;height:30px;border-radius:50%;background:#222;color:#fff;display:grid;place-items:center;font-size:13px}
+main{display:grid;grid-template-columns:1fr 1fr;gap:60px;padding:70px 80px 0;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#FFF1F3;color:#E00B41;font-weight:600;font-size:14px;padding:8px 14px;border-radius:20px;margin-bottom:28px}
+h1{font-size:64px;line-height:1.05;letter-spacing:-2px;font-weight:700;margin-bottom:24px}
+h1 span{color:#FF385C}
+p.sub{font-size:20px;line-height:1.5;color:#6a6a6a;max-width:520px;margin-bottom:36px}
+.ctas{display:flex;gap:16px;align-items:center}
+.btn{background:linear-gradient(90deg,#E61E4D,#E31C5F 50%,#D70466);color:#fff;font-weight:600;font-size:17px;padding:16px 28px;border-radius:12px;text-decoration:none}
+.btn2{color:#222;font-weight:600;font-size:16px;text-decoration:underline}
+.note{margin-top:28px;font-size:13px;color:#929292}
+.card{background:#fff;border-radius:28px;box-shadow:0 12px 40px rgba(0,0,0,.12);padding:26px;position:relative}
+.ch{display:flex;align-items:center;gap:12px;padding-bottom:18px;border-bottom:1px solid #eee;margin-bottom:18px}
+.ai{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#FF385C,#BD1E59);display:grid;place-items:center}
+.ch b{font-size:16px}.ch small{display:block;color:#6a6a6a;font-size:13px}
+.me{margin-left:auto;background:#222;color:#fff;padding:12px 16px;border-radius:18px 18px 4px 18px;max-width:78%;font-size:15px;line-height:1.4;width:fit-content}
+.bot{background:#F7F7F7;padding:14px 16px;border-radius:18px 18px 18px 4px;max-width:88%;font-size:15px;line-height:1.45;margin-top:14px}
+.stay{display:flex;gap:12px;margin-top:12px;background:#fff;border:1px solid #eee;border-radius:14px;padding:10px}
+.ph{width:78px;height:64px;border-radius:10px;background:linear-gradient(160deg,#7fc8a9,#2f7d6d 60%,#f3c27a)}
+.stay b{font-size:14px}.stay div div{font-size:13px;color:#6a6a6a;margin-top:2px}
+.chips{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.chip{border:1px solid #ddd;border-radius:20px;padding:8px 14px;font-size:13px;font-weight:500}
+.input{margin-top:18px;border:1px solid #ddd;border-radius:30px;padding:12px 12px 12px 20px;display:flex;justify-content:space-between;align-items:center;color:#929292;font-size:15px}
+.send{width:36px;height:36px;border-radius:50%;background:#FF385C;display:grid;place-items:center}
+.done{position:absolute;left:-40px;bottom:90px;background:#fff;border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,.14);padding:12px 16px;font-size:14px;font-weight:600;display:flex;gap:10px;align-items:center}
+.tick{width:24px;height:24px;border-radius:50%;background:#008A05;color:#fff;display:grid;place-items:center;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">
+    <svg width="30" height="32" viewBox="0 0 32 32" fill="none" stroke="#FF385C" stroke-width="2.6" stroke-linejoin="round"><path d="M16 4c-2 0-3 1.5-4.5 4.5L5 22c-1.5 3.5 1 6 3.5 6 2.5 0 4.5-2 7.5-6 3 4 5 6 7.5 6 2.5 0 5-2.5 3.5-6L20.5 8.5C19 5.5 18 4 16 4z"/><path d="M16 22c-2.5-3-3.5-5-3.5-7a3.5 3.5 0 0 1 7 0c0 2-1 4-3.5 7z"/></svg>
+    airbnb
+  </div>
+  <nav class="tabs"><span>Homes</span><span>Experiences</span><span>Services</span><span class="on new">Assistant</span></nav>
+  <div class="right"><span>Become a host</span><div class="menu">☰<div class="av">R</div></div></div>
+</header>
+<main>
+  <section>
+    <div class="pill">✦ Introducing Airbnb Assistant</div>
+    <h1>Ask anything.<br>Get it <span>done.</span></h1>
+    <p class="sub">Your new travel companion, built right into Airbnb. Find the perfect stay, change your dates, message your host and sort out the details — just by asking.</p>
+    <div class="ctas">
+      <a class="btn" href="#">Try Airbnb Assistant</a>
+      <a class="btn2" href="#">See how it works</a>
+    </div>
+    <p class="note">Available in the Airbnb app and on web. In English and Hindi.</p>
+  </section>
+  <section class="card">
+    <div class="ch">
+      <div class="ai"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M12 2l2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2z"/></svg></div>
+      <div><b>Airbnb Assistant</b><small>Here to help, any time</small></div>
+    </div>
+    <div class="me">Find a quiet villa in Goa for 4 over the long weekend, with a pool and under ₹15,000 a night.</div>
+    <div class="bot">Found 12 great options. This one's a Guest favourite, a short walk from Assagao's cafés:
+      <div class="stay"><div class="ph"></div><div><b>Villa in Assagao, Goa</b><div>3 bedrooms · Private pool</div><div>★ 4.96 · ₹12,800 night</div></div></div>
+    </div>
+    <div class="chips"><span class="chip">Book it for 15–18 Aug</span><span class="chip">Ask host about early check-in</span><span class="chip">Show more</span></div>
+    <div class="input">Ask Airbnb Assistant…<div class="send"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M12 19V5M5 12l7-7 7 7"/></svg></div></div>
+    <div class="done"><div class="tick">✓</div>Host messaged for you</div>
+  </section>
+</main>
+</body>
+</html>

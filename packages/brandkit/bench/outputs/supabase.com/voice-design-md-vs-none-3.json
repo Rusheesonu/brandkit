@@ -1,0 +1,10 @@
+[
+  {
+    "winner": "B",
+    "reason": "B's capability list ('your schema, your policies and your Postgres', 'Ask questions, write SQL, generate RLS policies and Edge Functions') mirrors Supabase's terse feature-listing rhythm and Postgres-forward framing, while A adds a cautious 'You review every change' line that's less on-voice."
+  },
+  {
+    "winner": "B",
+    "reason": "B echoes Supabase's plain, feature-listing declaratives (\"built into the Dashboard\", \"sets up Row Level Security policies\") and spells out RLS, which is closer to the real lines than A's chattier \"Done. Here's a policy\" framing."
+  }
+]

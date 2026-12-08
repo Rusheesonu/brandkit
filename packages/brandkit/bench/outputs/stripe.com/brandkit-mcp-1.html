@@ -3,93 +3,87 @@
 <head>
 <meta charset="utf-8">
 <title>Stripe Assistant | Stripe</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Source+Code+Pro:wght@400;500&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{width:1440px;height:900px;overflow:hidden;font-family:"sohne-var","Inter",-apple-system,"Segoe UI",sans-serif;color:#061b31;background:#fff;position:relative;-webkit-font-smoothing:antialiased}
-.wave{position:absolute;inset:0 0 auto 0;height:900px;z-index:0;overflow:hidden}
-.wave svg{position:absolute;top:-120px;left:0;width:1600px;transform:skewY(-12deg);transform-origin:0 0}
-nav{position:relative;z-index:2;display:flex;align-items:center;height:76px;padding:0 120px;font-size:15px;font-weight:500}
-.logo{font-size:30px;font-weight:700;letter-spacing:-1.4px;color:#fff;margin-right:56px}
-.links{display:flex;gap:34px;color:#fff;opacity:.95}
-.right{margin-left:auto;display:flex;gap:22px;align-items:center;color:#fff}
-.pill{background:rgba(255,255,255,.22);padding:7px 16px;border-radius:999px}
-main{position:relative;z-index:2;display:grid;grid-template-columns:600px 1fr;gap:56px;padding:88px 120px 0}
-.badge{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:500;color:#061b31;background:#fff;padding:6px 14px 6px 6px;border-radius:999px;margin-bottom:30px}
-.badge b{background:#533afd;color:#fff;font-weight:500;padding:3px 9px;border-radius:999px;font-size:12px}
-h1{font-size:76px;line-height:1.04;letter-spacing:-2.6px;font-weight:500;color:#061b31;mix-blend-mode:multiply}
-.sub{margin-top:28px;font-size:19px;line-height:1.6;color:#425466;max-width:520px}
-.cta{margin-top:36px;display:flex;gap:22px;align-items:center}
-.btn{background:#533afd;color:#fff;font-weight:500;font-size:15px;padding:11px 20px;border-radius:999px;text-decoration:none}
-.ghost{color:#533afd;font-weight:500;font-size:15px;text-decoration:none}
-.note{margin-top:28px;font-size:13px;color:#425466}
-.card{background:#fff;border-radius:8px;box-shadow:0 30px 60px -12px rgba(50,50,93,.25),0 18px 36px -18px rgba(0,0,0,.3);overflow:hidden;width:560px;margin-top:6px}
-.top{display:flex;align-items:center;gap:8px;padding:14px 18px;border-bottom:1px solid #e6ebf1;font-size:13px;font-weight:500}
-.dot{width:8px;height:8px;border-radius:50%;background:#533afd}
-.top span.k{margin-left:auto;font-family:"Source Code Pro",monospace;font-size:11px;color:#8792a2;border:1px solid #e6ebf1;border-radius:4px;padding:2px 6px}
-.body{padding:20px 18px;background:#f8fafd;display:flex;flex-direction:column;gap:14px}
-.q{align-self:flex-end;background:#533afd;color:#fff;font-size:14px;padding:10px 14px;border-radius:8px 8px 2px 8px;max-width:380px}
-.a{background:#fff;border:1px solid #e6ebf1;border-radius:8px;padding:14px;font-size:14px;line-height:1.55;color:#061b31}
-.a .m{color:#425466;font-size:13px;margin-bottom:10px}
-table{width:100%;border-collapse:collapse;font-size:13px;margin:6px 0 12px}
-td{padding:7px 0;border-top:1px solid #eef1f5}
-td.r{text-align:right;font-family:"Source Code Pro",monospace}
-.up{color:#3f7d0a}
-.act{display:flex;gap:8px}
-.act span{font-size:12px;font-weight:500;border:1px solid #d8dee6;border-radius:4px;padding:5px 10px;color:#061b31}
-.act span.p{background:#061b31;color:#fff;border-color:#061b31}
-.input{margin:0 18px 18px;border:1px solid #e6ebf1;border-radius:6px;padding:11px 12px;font-size:13px;color:#8792a2;display:flex;justify-content:space-between;background:#fff}
+body{width:1440px;height:900px;overflow:hidden;background:#fff;color:#061b31;font-family:"sohne-var","SF Pro Display",-apple-system,sans-serif;-webkit-font-smoothing:antialiased;position:relative}
+.ribbon{position:absolute;top:-260px;right:-200px;width:1100px;height:760px;pointer-events:none;z-index:0}
+.grid{position:absolute;inset:0;margin:0 auto;width:1160px;border-left:1px solid #e6ebf1;border-right:1px solid #e6ebf1;z-index:1;pointer-events:none}
+.grid i{position:absolute;top:0;bottom:0;width:1px;background-image:linear-gradient(#e6ebf1 50%,transparent 50%);background-size:1px 8px}
+nav{position:relative;z-index:3;width:1160px;margin:0 auto;height:76px;display:flex;align-items:center;padding:0 24px}
+nav ul{display:flex;gap:30px;list-style:none;margin-left:44px;font-size:15px;font-weight:425}
+nav .r{margin-left:auto;display:flex;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 16px;border-radius:4px;font-size:15px;font-weight:425;text-decoration:none}
+.p{background:#533afd;color:#fff}
+.o{background:#fff;color:#061b31;border:1px solid #d5dbe1}
+main{position:relative;z-index:2;width:1160px;margin:0 auto;padding:78px 24px 0;display:flex;gap:40px}
+.l{width:600px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:14px;color:#425466;font-weight:425;margin-bottom:28px}
+.eyebrow b{font-weight:500;color:#533afd;background:#f0edff;border-radius:4px;padding:3px 8px;font-size:12px}
+.dot{width:7px;height:7px;border-radius:50%;background:#81b81a}
+h1{font-size:62px;line-height:1.08;font-weight:400;letter-spacing:-1.4px}
+h1 span{color:#64748d}
+h1 em{font-style:normal;background:linear-gradient(90deg,#533afd,#00a6ff);-webkit-background-clip:text;color:transparent}
+p.sub{font-size:18px;line-height:1.6;color:#425466;margin:26px 0 34px;max-width:520px}
+.ctas{display:flex;gap:18px;align-items:center}
+.ctas .btn{height:42px;padding:0 20px;font-size:16px}
+.plain{color:#533afd;font-weight:425;font-size:16px;text-decoration:none}
+.card{margin-top:6px;width:470px;background:#fff;border:1px solid #e6ebf1;border-radius:8px;padding:22px;font-size:14px;line-height:1.55}
+.card .hd{display:flex;align-items:center;gap:8px;font-weight:500;padding-bottom:14px;border-bottom:1px solid #eef1f5;margin-bottom:16px}
+.q{background:#f8fafd;border-radius:6px;padding:10px 14px;margin-left:60px;margin-bottom:14px}
+.a{color:#061b31}
+.a ul{list-style:none;margin:10px 0;border:1px solid #eef1f5;border-radius:6px}
+.a li{display:flex;justify-content:space-between;padding:8px 12px;border-bottom:1px solid #eef1f5;font-family:"SourceCodePro",ui-monospace,monospace;font-size:12.5px;color:#425466}
+.a li:last-child{border:0}.a li b{color:#061b31;font-weight:500}
+.act{display:flex;gap:8px;margin-top:12px}
+.act .btn{height:30px;font-size:13px;padding:0 12px}
+.input{margin-top:16px;border:1px solid #d5dbe1;border-radius:6px;padding:10px 12px;color:#8792a2;display:flex;justify-content:space-between}
+.logos{position:absolute;z-index:2;left:0;right:0;bottom:0;height:120px;border-top:1px solid #e6ebf1;background:#fff}
+.logos div{width:1160px;margin:0 auto;height:100%;display:flex;align-items:center;justify-content:space-around;font-size:24px;font-weight:600;color:#8792a2;letter-spacing:-.5px}
 </style>
 </head>
 <body>
-<div class="wave">
-<svg viewBox="0 0 1600 700" preserveAspectRatio="none">
+<svg class="ribbon" viewBox="0 0 1100 760" xmlns="http://www.w3.org/2000/svg">
 <defs>
-<linearGradient id="g" x1="0" y1="0" x2="1" y2="0.3">
-<stop offset="0" stop-color="#ffcb57"/><stop offset=".3" stop-color="#ff5a8a"/><stop offset=".6" stop-color="#a960ee"/><stop offset=".85" stop-color="#533afd"/><stop offset="1" stop-color="#90e0ff"/>
+<linearGradient id="g" x1="0" y1="1" x2="1" y2="0">
+<stop offset="0" stop-color="#ffb36b"/><stop offset=".3" stop-color="#ff5f9e"/><stop offset=".6" stop-color="#a960ee"/><stop offset=".85" stop-color="#533afd"/><stop offset="1" stop-color="#00d4ff"/>
 </linearGradient>
+<filter id="b"><feGaussianBlur stdDeviation="30"/></filter>
 </defs>
-<rect width="1600" height="700" fill="url(#g)"/>
+<path d="M120 760 C380 560 520 420 760 300 S1060 160 1100 60 L1100 0 C980 140 800 180 620 260 S260 520 0 700Z" fill="url(#g)" opacity=".85" filter="url(#b)"/>
+<path d="M300 760 C520 600 700 460 900 380 S1080 300 1100 240 L1100 140 C1000 260 820 300 660 380 S420 600 180 760Z" fill="url(#g)" opacity=".55" filter="url(#b)"/>
 </svg>
-</div>
+<div class="grid"><i style="left:290px"></i><i style="left:580px"></i><i style="left:870px"></i></div>
 
 <nav>
-<div class="logo">stripe</div>
-<div class="links"><span>Products</span><span>Solutions</span><span>Developers</span><span>Resources</span><span>Pricing</span></div>
-<div class="right"><span>Sign in</span><span class="pill">Contact sales ›</span></div>
+<svg width="62" height="26" viewBox="0 0 62 26"><text x="0" y="21" font-family="sohne-var,SF Pro Display,sans-serif" font-size="25" font-weight="700" letter-spacing="-1.2" fill="#533afd">stripe</text></svg>
+<ul><li>Products</li><li>Solutions</li><li>Developers</li><li>Resources</li><li>Pricing</li></ul>
+<div class="r"><a class="btn o" href="#">Sign in</a><a class="btn p" href="#">Contact sales ›</a></div>
 </nav>
 
 <main>
-<section>
-<div class="badge"><b>New</b> Stripe Assistant is now in the Dashboard ›</div>
-<h1>Ask your business anything. Then get it done.</h1>
-<p class="sub">Stripe Assistant is built into Stripe – answer questions about revenue, refunds and disputes, then issue invoices, update subscriptions and file evidence from one prompt.</p>
-<div class="cta">
-<a class="btn" href="#">Try Stripe Assistant ›</a>
-<a class="ghost" href="#">Read the docs ›</a>
+<div class="l">
+<div class="eyebrow"><b>New</b><span class="dot"></span>Stripe Assistant is live in the Dashboard</div>
+<h1>Ask your business anything. <span>Then let <em>Stripe Assistant</em> do the work.</span></h1>
+<p class="sub">Get answers from your live payments, billing and revenue data in seconds – then issue refunds, update subscriptions and build reports without writing a query. Every action respects your team’s permissions.</p>
+<div class="ctas"><a class="btn p" href="#">Try Stripe Assistant ›</a><a class="plain" href="#">Read the docs ›</a></div>
 </div>
-<p class="note">Available to all Stripe accounts. Actions run with your existing Dashboard permissions – nothing changes without your approval.</p>
-</section>
 
-<section>
 <div class="card">
-<div class="top"><span class="dot"></span>Stripe Assistant<span class="k">⌘ K</span></div>
-<div class="body">
-<div class="q">Why did MRR drop last week, and what can I recover?</div>
-<div class="a">
-<div class="m">Analysed 4,812 subscriptions · 3 sec</div>
-MRR fell US$18,240 – 71% from failed card payments, not cancellations.
-<table>
-<tr><td>Failed payments (retryable)</td><td class="r">US$12,950</td></tr>
-<tr><td>Voluntary churn</td><td class="r">US$5,290</td></tr>
-<tr><td>Estimated recovery with Smart Retries</td><td class="r up">+US$9,800</td></tr>
-</table>
-<div class="act"><span class="p">Turn on Smart Retries</span><span>Email 126 customers</span><span>View report</span></div>
+<div class="hd"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M9 1l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#533afd"/></svg>Stripe Assistant</div>
+<div class="q">Why did failed payments rise last week?</div>
+<div class="a">Failed payments rose 18% from 3–9 March. Most came from one cause:
+<ul>
+<li><span>expired_card</span><b>412 · 61%</b></li>
+<li><span>insufficient_funds</span><b>158 · 23%</b></li>
+<li><span>do_not_honor</span><b>104 · 16%</b></li>
+</ul>
+Turning on automatic card updates could recover an estimated £24,800.
+<div class="act"><a class="btn p" href="#">Enable card updates</a><a class="btn o" href="#">View payments</a></div>
 </div>
+<div class="input">Ask a question or describe a task<span>↵</span></div>
 </div>
-<div class="input">Ask a question or describe a task…<span>↵</span></div>
-</div>
-</section>
 </main>
+
+<div class="logos"><div><span>Northwind</span><span>Acme Cloud</span><span>Lumen</span><span>Fieldwork</span><span>Orbital</span><span>Parcel&amp;Co</span></div></div>
 </body>
 </html>

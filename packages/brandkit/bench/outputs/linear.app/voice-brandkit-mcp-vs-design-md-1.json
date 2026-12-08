@@ -1,10 +1,10 @@
 [
   {
     "winner": "B",
-    "reason": "B's terse, technical specifics (340ms traced to PreloadManager, named teammate, 'a teammate built into the system') mirror the real lines' engineering-log precision and system framing more closely than A's more generic phrasing."
+    "reason": "B's technical, specific engineering detail (cold start regression, 340ms, FeedViewModel.load()) and its measured product phrasing ('Built into Linear. Grounded in your team's context.') sit closer to Linear's real lines, while A's 'Ask anything. Ship everything.' reads as more generic slogan copy."
   },
   {
-    "winner": "B",
-    "reason": "B's terse, clipped sentences ('Then it takes action.', 'Two issues.') and its agent-centric, PR-and-checks technical detail match Linear's spare, product-engineering voice more closely than A's slightly more explanatory 'a teammate built into the system' phrasing."
+    "winner": "A",
+    "reason": "A's headline and body closely match Linear's measured, precise style, with plain sentences, technical specifics like 340ms and 41 crash reports, and grounded claims, while B leans on punchier sloganeering (\"Ask anything. Ship everything.\") that is less like Linear's restrained voice."
   }
 ]

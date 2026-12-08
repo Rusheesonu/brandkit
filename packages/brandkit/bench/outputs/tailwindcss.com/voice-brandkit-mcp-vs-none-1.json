@@ -1,10 +1,10 @@
 [
   {
     "winner": "B",
-    "reason": "B echoes Tailwind's confident, feature-focused phrasing ('without ever leaving your project', listing utilities, variants, @theme) with clean declarative rhythm, while A leans on jokey asides ('Won't judge your class order. Mostly.') that are more playful than the brand's polished tone."
+    "reason": "B echoes Tailwind's confident, punchy declaratives ('without ever leaving your editor' mirrors 'without ever leaving your HTML') and its practice of showcasing concrete class names, while A leans on jokey asides ('more than most of us, honestly') and odd filler that drift from the brand's polished tone."
   },
   {
     "winner": "A",
-    "reason": "A mirrors Tailwind's confident, clean, feature-focused phrasing (\"without ever leaving your project,\" every utility, every variant), while B leans on jokey asides like \"Won't judge your class order. Mostly.\" that the real lines never use."
+    "reason": "A echoes Tailwind's confident, clean headline style (\"without ever leaving your editor,\" concrete utility class lists), while B leans on jokey asides and gimmicks that are less like the brand's earnest, polished tone."
   }
 ]

@@ -1,10 +1,10 @@
 [
   {
     "winner": "A",
-    "reason": "A's terse, technical, agent-log phrasing (\"traced to PreloadManager,\" \"has no owner,\" \"Assign 8849 to Mira\") and its \"teammate built into the system\" framing match Linear's real lines more closely than B's softer marketing phrasing like \"so your team can stay in flow.\""
+    "reason": "A matches Linear's terse, technical, specific voice (concrete metrics, code-like issue names, crisp fragments like 'Grounded in your team's context'), while B leans on generic SaaS phrasing like 'handles the busywork, so your team can stay focused on building.'"
   },
   {
     "winner": "B",
-    "reason": "B's terse, technical agent exchange (\"traced to PreloadManager,\" \"has no owner\") and its framing as \"a teammate built into the system\" mirror Linear's clipped engineering-log voice and its systems-for-teams-and-agents positioning more closely than A's softer \"stay in flow\" phrasing."
+    "reason": "B's terse fragments like 'Built into Linear. Grounded in your team's context.' and its dense technical issue details (340ms regression, FeedViewModel.load()) match Linear's clipped, engineering-specific voice more closely than A's softer, more generic 'handles the busywork' phrasing."
   }
 ]

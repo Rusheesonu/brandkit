@@ -5,7 +5,7 @@
   "name": "Vercel",
   "url": "https://vercel.com/",
   "description": "The autonomous stack for every app and agent.",
-  "extractedAt": "2026-12-08T16:19:40.477Z",
+  "extractedAt": "2026-12-08T17:03:29.387Z",
   "contentHash": "89be9c58b856a7337dd0ee637ed2b127",
   "pages": [
     {
@@ -34,8 +34,8 @@
       "primary": "#171717",
       "secondary": null,
       "accent": null,
-      "background": "#fafafa",
-      "surface": "#ffffff",
+      "background": "#ffffff",
+      "surface": "#fafafa",
       "text": "#171717",
       "muted": "#4d4d4d"
     },
@@ -44,15 +44,21 @@
         "hex": "#171717",
         "role": "primary",
         "name": "--color-gray-1000",
-        "score": 447.3,
+        "score": 528.8,
         "usage": [
           "body text",
           "heading text",
-          "button text",
+          "button background",
           "link text"
         ],
         "confidence": 0.93,
         "evidence": [
+          {
+            "source": "https://vercel.com/",
+            "method": "computed-style",
+            "selector": "div.ml-auto.flex > div.contents.max-\\[880px\\]\\:hidden > div.contents > a.outline-none.m-0",
+            "detail": "background-color of button \"Sign Up\""
+          },
           {
             "source": "https://vercel.com/",
             "method": "computed-style",
@@ -62,35 +68,68 @@
           {
             "source": "https://vercel.com/",
             "method": "computed-style",
-            "selector": "div.ml-auto.flex > div.contents.max-\\[880px\\]\\:hidden > div.contents > a.outline-none.m-0",
-            "detail": "color of button \"Get a Demo\""
+            "selector": "section.mt-40.\\@md\\:mt-52 > div.\\@container.mt-20 > section.grid.grid-cols-1 > a.cursor-pointer.focus-visible\\:outline-2",
+            "detail": "color of button \"BackendQueueDaemonBackendsRun Python bac\""
           },
           {
             "source": "https://vercel.com/",
             "method": "computed-style",
             "selector": "div.pointer-events-none.z-0 > div.absolute.left-1\\/2 > div.pointer-events-none.absolute > span.col-start-1.row-start-1",
             "detail": "badge text"
+          }
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "role": "background",
+        "name": "--color-background-100",
+        "score": 194.61,
+        "usage": [
+          "button background",
+          "button text",
+          "card background",
+          "body text"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://vercel.com/",
+            "method": "computed-style",
+            "selector": "div.ml-auto.flex > div.contents.max-\\[880px\\]\\:hidden > div.contents > a.outline-none.m-0",
+            "detail": "background-color of button \"Get a Demo\""
           },
           {
             "source": "https://vercel.com/",
             "method": "computed-style",
-            "selector": "div.hidden.relative > nav.flex.flex-col > div.relative.group > span.block",
-            "detail": "text color"
+            "selector": "div.ml-auto.flex > div.contents.max-\\[880px\\]\\:hidden > div.contents > a.outline-none.m-0",
+            "detail": "color of button \"Sign Up\""
+          },
+          {
+            "source": "https://vercel.com/pricing",
+            "method": "computed-style",
+            "selector": "div.flex.flex-col > div.overflow-hidden.rounded-xs > div.grid.grid-cols-1 > div.flex.flex-col",
+            "detail": "card background"
+          },
+          {
+            "source": "https://vercel.com/",
+            "method": "computed-style",
+            "selector": "div.absolute.inset-0 > div.size-full.\\[--app-inset\\:48px\\] > div.pointer-events-none.absolute > div.absolute.flex",
+            "detail": "card border"
           }
         ]
       },
       {
         "hex": "#fafafa",
-        "role": "background",
+        "role": "surface",
         "name": "--header-import-flow-background",
-        "score": 121.28,
+        "score": 118.88,
         "usage": [
           "section background",
           "screenshot",
           "card background",
           "theme-color meta"
         ],
-        "confidence": 0.97,
+        "confidence": 0.93,
         "evidence": [
           {
             "source": "https://vercel.com/",
@@ -117,50 +156,13 @@
         ]
       },
       {
-        "hex": "#ffffff",
-        "role": "surface",
-        "name": "--color-background-100",
-        "score": 48.71,
-        "usage": [
-          "button text",
-          "card background",
-          "body text"
-        ],
-        "confidence": 0.81,
-        "evidence": [
-          {
-            "source": "https://vercel.com/",
-            "method": "computed-style",
-            "selector": "div.ml-auto.flex > div.contents.max-\\[880px\\]\\:hidden > div.contents > a.outline-none.m-0",
-            "detail": "color of button \"Sign Up\""
-          },
-          {
-            "source": "https://vercel.com/pricing",
-            "method": "computed-style",
-            "selector": "div.flex.flex-col > div.overflow-hidden.rounded-xs > div.grid.grid-cols-1 > div.flex.flex-col",
-            "detail": "card background"
-          },
-          {
-            "source": "https://vercel.com/",
-            "method": "computed-style",
-            "selector": "div.size-full.\\[--app-inset\\:48px\\] > div.pointer-events-none.absolute > div.absolute.flex > span",
-            "detail": "text color"
-          },
-          {
-            "source": "https://vercel.com/",
-            "method": "css-variable",
-            "detail": "--color-background-100: hsla(0, 0%, 100%, 1)"
-          }
-        ]
-      },
-      {
         "hex": "#4d4d4d",
         "role": "muted",
         "name": "--color-gray-900",
-        "score": 642.62,
+        "score": 346.37,
         "usage": [
-          "link text",
           "body text",
+          "link text",
           "button text"
         ],
         "confidence": 0.81,
@@ -419,32 +421,16 @@
     "contrast": [
       {
         "foreground": "#171717",
-        "background": "#fafafa",
-        "ratio": 17.18,
+        "background": "#ffffff",
+        "ratio": 17.93,
         "aa": true,
         "aaLarge": true,
         "aaa": true
       },
       {
         "foreground": "#4d4d4d",
-        "background": "#fafafa",
-        "ratio": 8.1,
-        "aa": true,
-        "aaLarge": true,
-        "aaa": true
-      },
-      {
-        "foreground": "#fafafa",
-        "background": "#171717",
-        "ratio": 17.18,
-        "aa": true,
-        "aaLarge": true,
-        "aaa": true
-      },
-      {
-        "foreground": "#171717",
         "background": "#ffffff",
-        "ratio": 17.93,
+        "ratio": 8.45,
         "aa": true,
         "aaLarge": true,
         "aaa": true
@@ -453,6 +439,14 @@
         "foreground": "#ffffff",
         "background": "#171717",
         "ratio": 17.93,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
+      },
+      {
+        "foreground": "#171717",
+        "background": "#fafafa",
+        "ratio": 17.18,
         "aa": true,
         "aaLarge": true,
         "aaa": true
@@ -992,7 +986,7 @@
           "kind": "self-hosted",
           "url": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/media/Geist_Variable-s.p.2wz-lhd5-5z0-.woff2"
         },
-        "confidence": 0.94,
+        "confidence": 0.95,
         "evidence": [
           {
             "source": "https://vercel.com/",
@@ -1157,43 +1151,44 @@
   },
   "voice": {
     "source": "llm",
-    "summary": "Vercel sounds like a confident, terse engineering platform that states outcomes in short declarative lines, proves them with named customers and hard numbers, and treats agents as first-class builders.",
+    "summary": "Vercel speaks like a confident engineer pitching to other builders: terse, verb-first promises about shipping and scaling, backed by named customers and exact numbers.",
     "traits": [
       {
-        "trait": "Declarative and compressed",
-        "description": "Headlines are verb-led claims with no hedging, like \"Ship apps that scale from zero to millions instantly.\""
+        "trait": "Builder-imperative",
+        "description": "Headlines open with action verbs aimed at developers: \"Build agents\", \"Ship apps\", \"Host platforms\", \"Scale your app\"."
       },
       {
-        "trait": "Proof by customer and number",
-        "description": "Every claim is backed by a named company and a metric, such as \"Zapier serves over 100 million monthly website visits on Vercel.\""
+        "trait": "Proof by named scale",
+        "description": "Claims are anchored to a real customer and a hard number, like \"Zapier serves over 100 million monthly website visits on Vercel.\""
       },
       {
-        "trait": "Agent-native visionary",
-        "description": "Agents are written about as peers and users of the platform, as in \"Built by you, or your agents.\""
+        "trait": "Compressed and paired",
+        "description": "Lines often balance two short clauses or phrases: \"Scale your app, control your costs\", \"No idle, no waste\"."
       },
       {
-        "trait": "Plainspoken about money",
-        "description": "Pricing copy uses blunt reassurance, as in \"No idle, no waste\" and \"No overages.\""
+        "trait": "Agent-forward vision",
+        "description": "The copy treats AI agents as first-class users and builders: \"Built by you, or your agents\"."
       },
       {
-        "trait": "Builder vernacular",
-        "description": "The copy relies on developer verbs like ship, deploy, build, scale and preview instead of business abstractions."
+        "trait": "Plainspoken precision",
+        "description": "Pricing and FAQs give exact figures and direct yes/no answers without hedging or hype."
       }
     ],
     "do": [
-      "Lead headlines with an imperative verb: Ship, Build, Host, Deploy.",
-      "Pair each claim with a named customer and a concrete number.",
-      "Use parallel pairs like \"Scale your app, control your costs.\"",
-      "Mention agents alongside human developers.",
-      "State limits and prices exactly, with units.",
-      "Answer FAQs directly, starting with Yes, No, or Potentially."
+      "Lead headlines with a verb like build, ship, host, scale or deploy",
+      "Pair a bold claim with a named customer and a concrete metric",
+      "Use parallel two-part phrasing with a comma or period",
+      "Name the technical feature precisely (Fluid Compute, Skew Protection, Instant Rollback)",
+      "Answer questions directly, starting with Yes, No or Potentially",
+      "Keep sentences under about ten words in marketing sections"
     ],
     "dont": [
-      "Don't use vague growth or success language without a metric.",
-      "Don't stack adjectives or superlatives.",
-      "Don't write long paragraphs in hero or feature copy.",
-      "Don't explain what the reader already knows as a developer.",
-      "Don't use exclamation points outside warm FAQ replies."
+      "Don't use vague growth or success language without a number",
+      "Don't stack adjectives or superlatives",
+      "Don't write long, clause-heavy headlines",
+      "Don't bury the action; never open with \"We offer\"",
+      "Don't explain basics developers already know",
+      "Don't use exclamation marks outside friendly FAQ answers"
     ],
     "vocabulary": {
       "prefer": [
@@ -1205,18 +1200,18 @@
         "zero-config",
         "instantly",
         "from zero to millions",
-        "no idle, no waste",
+        "on Vercel",
         "what's next"
       ],
       "avoid": [
         "solutions",
         "synergy",
-        "empower",
         "leverage",
-        "best-in-class",
         "cutting-edge",
-        "holistic",
-        "journey"
+        "empower",
+        "seamless",
+        "robust",
+        "best-in-class"
       ]
     },
     "sentenceStyle": {
@@ -1224,41 +1219,53 @@
       "person": "mixed",
       "readingGrade": 5.7,
       "headlineCase": "sentence",
-      "notes": "Headlines are short and in sentence case, often two balanced clauses joined by a comma, with no closing period. Body copy is plain and factual, and lists are terse noun phrases."
+      "notes": "Short, punchy sentence-case lines, often fragments, built on parallel structure and comma or period pivots. Periods do the work; exclamation marks are rare and limited to warm FAQ replies."
     },
     "examples": [
-      {
-        "quote": "Build agents on infrastructure that thinks like them",
-        "source": "https://vercel.com/"
-      },
       {
         "quote": "Ship apps that scale from zero to millions instantly",
         "source": "https://vercel.com/"
       },
       {
-        "quote": "The safest way to run code you didn't write.",
+        "quote": "Zapier serves over 100 million monthly website visits on Vercel.",
         "source": "https://vercel.com/"
+      },
+      {
+        "quote": "No idle, no waste",
+        "source": "https://vercel.com/pricing"
       }
     ],
     "rewrite": {
       "generic": "We offer a wide range of solutions to help your business grow and succeed.",
-      "onBrand": "Build, ship, and scale everything your business runs, from zero to millions."
+      "onBrand": "Everything you need to build, ship, and scale from zero to millions."
     },
     "confidence": 0.7000000000000001
   },
   "visual": {
-    "source": "heuristic",
-    "imagery": null,
-    "density": "balanced",
+    "source": "vision",
+    "imagery": "No photography; a single flat solid-black geometric triangle (the brand mark) serves as the hero graphic on an off-white field.",
+    "density": "airy",
     "cornerRadius": {
       "px": 6,
       "style": "soft"
     },
     "shadows": "subtle",
     "gradients": false,
-    "iconography": null,
-    "motifs": [],
-    "confidence": 0.5,
+    "iconography": "Minimal line chevrons; monochrome logo marks",
+    "motifs": [
+      "Solid black triangle",
+      "Monochrome black-on-off-white palette",
+      "Grayscale customer logo strip",
+      "Generous empty whitespace"
+    ],
+    "layout": [
+      "Three-column hero: large left-aligned headline left, centered black triangle middle, short stacked text list right",
+      "Headline very large, regular weight, sentence case, near-black, tight tracking on two lines",
+      "Buttons below headline: filled black pill primary plus white pill with thin gray outline secondary",
+      "Top nav: logo and gray text links left; outlined and black-filled small rounded buttons right",
+      "Logo bar spaced evenly across the bottom edge, no dividers—sections separated by whitespace"
+    ],
+    "confidence": 0.75,
     "evidence": [
       {
         "source": "https://vercel.com/",
@@ -1271,28 +1278,28 @@
         "method": "computed-style",
         "selector": "div.flex.w-full > div.cursor-grab.touch-none > div.flex.flex-row > div.flex.flex-row",
         "detail": "box-shadow: rgba(255, 255, 255, 0.145) 0px 0px 0px 1px, rgba(0, 0, 0, 0.02) 0px 1px 1px 0px,"
+      },
+      {
+        "source": "https://vercel.com/",
+        "method": "vision",
+        "detail": "homepage first viewport, 1440x900"
       }
     ]
   },
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 10082,
+    "durationMs": 9844,
     "partial": false,
-    "skipped": [
-      {
-        "section": "visual",
-        "reason": "no screenshot (fetcher does not render pages)"
-      }
-    ],
+    "skipped": [],
     "warnings": [
       "voice: dropped 2 example quote(s) the model returned that do not appear verbatim on the site"
     ],
     "cost": {
-      "usd": 0.0454,
-      "inputTokens": 7032,
-      "outputTokens": 865,
-      "modelCalls": 1,
+      "usd": 0.0618,
+      "inputTokens": 9450,
+      "outputTokens": 1202,
+      "modelCalls": 2,
       "cached": false
     },
     "model": "claude-opus-5-5"

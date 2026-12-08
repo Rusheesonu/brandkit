@@ -1,4 +1,4 @@
 {
-  "score": 8,
-  "reason": "Image 2 matches Coinbase's nav structure, pill buttons in Coinbase blue with grey sign-in, white space, and the two-column hero with a large rounded mockup panel, but several details drift from the brand: the dark gradient panel, the blue second headline line, the squarer CTA and input, and an Inter-like font instead of Coinbase Sans."
+  "score": 7,
+  "reason": "Image 2 closely matches Coinbase's white layout, blue pill buttons, nav structure and large black two-line headline, but it falls short on a few details: the logo mark and wordmark are off-brand, the typeface is generic Inter-like rather than Coinbase Sans, the dark product card replaces the signature light-gray rounded panel, and the misaligned button text weakens polish."
 }

@@ -5,7 +5,7 @@
   "name": "Duolingo",
   "url": "https://www.duolingo.com/",
   "description": "Free, fun, and effective courses in languages and more. Learn with quick, science-based lessons personalized to you.",
-  "extractedAt": "2026-12-08T16:26:18.358Z",
+  "extractedAt": "2026-12-08T17:19:25.012Z",
   "contentHash": "a8710371b2f71c510de1081131ee246d",
   "pages": [
     {
@@ -16,7 +16,7 @@
   ],
   "colors": {
     "roles": {
-      "primary": "#a5ed6e",
+      "primary": "#58cc02",
       "secondary": "#1cb0f6",
       "accent": "#100f3e",
       "background": "#ffffff",
@@ -26,19 +26,40 @@
     },
     "palette": [
       {
-        "hex": "#a5ed6e",
+        "hex": "#58cc02",
         "role": "primary",
-        "score": 134,
+        "score": 30.24,
         "usage": [
-          "link text"
+          "heading text",
+          "section background",
+          "card background",
+          "body text"
         ],
-        "confidence": 0.47,
+        "confidence": 0.71,
         "evidence": [
           {
             "source": "https://www.duolingo.com/",
             "method": "computed-style",
-            "selector": "div > ul > li > a",
-            "detail": "color of link \"Courses\""
+            "selector": "div#root > div.qO_UG > footer._1nNuk",
+            "detail": "footer background"
+          },
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "section > div._1fSpL > div._3qFL2 > h1._1FmL9",
+            "detail": "color of h1"
+          },
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "section > div._1fSpL > div.dPoY0 > div._1IFT9",
+            "detail": "card background"
+          },
+          {
+            "source": "https://www.duolingo.com/",
+            "method": "computed-style",
+            "selector": "div._2Yq-n > h2._3X-2C > span > span",
+            "detail": "text color"
           }
         ]
       },
@@ -179,40 +200,19 @@
         ]
       },
       {
-        "hex": "#58cc02",
+        "hex": "#a5ed6e",
         "role": "other",
-        "score": 30.24,
+        "score": 33.5,
         "usage": [
-          "heading text",
-          "section background",
-          "card background",
-          "body text"
+          "link text"
         ],
-        "confidence": 0.71,
+        "confidence": 0.47,
         "evidence": [
           {
             "source": "https://www.duolingo.com/",
             "method": "computed-style",
-            "selector": "div#root > div.qO_UG > footer._1nNuk",
-            "detail": "footer background"
-          },
-          {
-            "source": "https://www.duolingo.com/",
-            "method": "computed-style",
-            "selector": "section > div._1fSpL > div._3qFL2 > h1._1FmL9",
-            "detail": "color of h1"
-          },
-          {
-            "source": "https://www.duolingo.com/",
-            "method": "computed-style",
-            "selector": "section > div._1fSpL > div.dPoY0 > div._1IFT9",
-            "detail": "card background"
-          },
-          {
-            "source": "https://www.duolingo.com/",
-            "method": "computed-style",
-            "selector": "div._2Yq-n > h2._3X-2C > span > span",
-            "detail": "text color"
+            "selector": "div > ul > li > a",
+            "detail": "color of link \"Courses\""
           }
         ]
       },
@@ -317,17 +317,17 @@
         "aaa": false
       },
       {
-        "foreground": "#a5ed6e",
+        "foreground": "#58cc02",
         "background": "#ffffff",
-        "ratio": 1.41,
+        "ratio": 2.09,
         "aa": false,
         "aaLarge": false,
         "aaa": false
       },
       {
         "foreground": "#ffffff",
-        "background": "#a5ed6e",
-        "ratio": 1.41,
+        "background": "#58cc02",
+        "ratio": 2.09,
         "aa": false,
         "aaLarge": false,
         "aaa": false
@@ -350,11 +350,11 @@
       },
       {
         "foreground": "#3c3c3c",
-        "background": "#a5ed6e",
-        "ratio": 7.85,
+        "background": "#58cc02",
+        "ratio": 5.28,
         "aa": true,
         "aaLarge": true,
-        "aaa": true
+        "aaa": false
       }
     ],
     "cssVariables": []
@@ -373,7 +373,7 @@
         "source": {
           "kind": "unknown"
         },
-        "confidence": 0.8,
+        "confidence": 0.78,
         "evidence": [
           {
             "source": "https://www.duolingo.com/",
@@ -532,44 +532,43 @@
   },
   "voice": {
     "source": "llm",
-    "summary": "Duolingo sounds like an upbeat, game-loving tutor that pairs playful enthusiasm with quick nods to science, keeping learning light, friendly, and easy to start.",
+    "summary": "Duolingo sounds like an upbeat, game-loving coach that pairs playful lowercase energy with quick reassurance that the fun is backed by real science.",
     "traits": [
       {
-        "trait": "Cheerfully enthusiastic",
-        "description": "Exclamation points close claims (\"it works!\", \"and more!\") so even research sounds like good news."
+        "trait": "Playfully enthusiastic",
+        "description": "Exclamation points close whole claims (\"research shows that it works!\") and \"fun\" appears in nearly every section."
       },
       {
-        "trait": "Playful but credible",
-        "description": "Fun and game language sits right beside \"research-backed\" and \"language science\" so delight never reads as unserious."
+        "trait": "Science-grounded",
+        "description": "Every promise of delight is paired with proof: \"research-backed,\" \"language science,\" \"assessment science.\""
       },
       {
-        "trait": "Casually lowercase",
-        "description": "Section headers like \"free. fun. effective.\" and \"stay motivated\" are all lowercase, which makes them feel relaxed and approachable."
+        "trait": "Game-minded",
+        "description": "Learning is framed as play, with points, levels, challenges, and a mascot owl named Duo."
       },
       {
-        "trait": "Friendly and personal",
-        "description": "It uses \"we\" and \"you\" and names its mascot, \"Duo the owl,\" so the product feels like a companion."
+        "trait": "Casually confident",
+        "description": "Lowercase headlines like \"free. fun. effective.\" state big claims with a shrug-level ease."
       },
       {
-        "trait": "Bite-sized and benefit-led",
-        "description": "Each section opens with a short label and follows with one sentence on what the learner gains."
+        "trait": "Inclusive and accessible",
+        "description": "Speaks to \"anyone,\" \"anytime, anywhere,\" and stresses free, fast, affordable, convenient."
       }
     ],
     "do": [
-      "Write section headers in all lowercase, as two- or three-word benefit phrases.",
-      "End a key claim with an exclamation point when it delivers good news.",
-      "Pair every fun or game element with a research or science backing.",
-      "Use game vocabulary like points, levels, unlock, and challenges.",
-      "Use all caps for calls to action, as in GET STARTED or TRY 1 WEEK FREE.",
-      "Name what the learner actually gains, like reading, writing, listening, and speaking."
+      "Write section headers in all-lowercase, short and punchy (e.g., \"stay motivated\").",
+      "Pair every fun claim with a credibility cue like research, science, or AI.",
+      "Use game vocabulary such as points, levels, unlock, and challenges.",
+      "End a key benefit sentence with an exclamation point.",
+      "Use comma-run lists of three or four benefits (\"convenient, fast, and affordable\").",
+      "Set CTAs in ALL CAPS with direct verbs (GET STARTED, CERTIFY YOUR ENGLISH)."
     ],
     "dont": [
-      "Don't use stiff corporate phrasing like \"solutions\" or \"leverage.\"",
-      "Don't let headers run longer than a short phrase.",
-      "Don't make scientific claims sound dry or academic.",
-      "Don't capitalize section headers in title case.",
-      "Don't stack more than one exclamation point.",
-      "Don't talk down to the learner or lecture them."
+      "Don't use title case or formal headline styling.",
+      "Don't make claims of effectiveness without nodding to research or science.",
+      "Don't sound corporate or B2B; speak to an individual learner.",
+      "Don't frame learning as hard work, grind, or obligation.",
+      "Don't write long, dense paragraphs; keep to two sentences or fewer."
     ],
     "vocabulary": {
       "prefer": [
@@ -577,9 +576,9 @@
         "bite-sized",
         "research-backed",
         "delightful",
-        "effective",
         "unlock new levels",
         "form a habit",
+        "friendly mascot",
         "just the right level and pace",
         "anytime, anywhere",
         "real-world"
@@ -588,11 +587,11 @@
         "solutions",
         "leverage",
         "synergy",
+        "rigorous",
+        "curriculum",
         "enterprise",
         "robust",
-        "stakeholders",
-        "utilize",
-        "best-in-class"
+        "coursework"
       ]
     },
     "sentenceStyle": {
@@ -600,7 +599,7 @@
       "person": "mixed",
       "readingGrade": 11.2,
       "headlineCase": "sentence",
-      "notes": "Short lowercase headers are followed by one or two flowing sentences that use list triplets (\"free. fun. effective.\" / \"convenient, fast, and affordable\"). The punctuation is bright: exclamation points close claims, and an occasional em dash adds an aside."
+      "notes": "Short lowercase headers (often fragments with periods) sit above one- or two-sentence paragraphs built on comma-separated benefit lists, frequently closing with an exclamation point. Em dashes add a quick elaboration."
     },
     "examples": [
       {
@@ -608,23 +607,23 @@
         "source": "https://www.duolingo.com/"
       },
       {
-        "quote": "Learning with Duolingo is fun, and research shows that it works! With quick, bite-sized lessons, you’ll earn points and unlock new levels while gaining real-world communication skills.",
+        "quote": "Learning with Duolingo is fun, and research shows that it works!",
         "source": "https://www.duolingo.com/"
       },
       {
-        "quote": "We make it easy to form a habit of language learning with game-like features, fun challenges, and reminders from our friendly mascot, Duo the owl.",
+        "quote": "With quick, bite-sized lessons, you’ll earn points and unlock new levels while gaining real-world communication skills.",
         "source": "https://www.duolingo.com/"
       }
     ],
     "rewrite": {
       "generic": "We offer a wide range of solutions to help your business grow and succeed.",
-      "onBrand": "We combine fun, research-backed tools to help your business level up, hit new goals, and keep growing!"
+      "onBrand": "From quick lessons to fun challenges, we've got research-backed ways to help you grow, level up, and win!"
     },
     "confidence": 0.5000000000000001
   },
   "visual": {
-    "source": "heuristic",
-    "imagery": null,
+    "source": "vision",
+    "imagery": "Flat, bold-colored vector illustration of cartoon characters and the green owl mascot tumbling together in a playful cluster, no outlines, soft shading, on pure white.",
     "density": "airy",
     "cornerRadius": {
       "px": 12,
@@ -632,37 +631,49 @@
     },
     "shadows": "none",
     "gradients": false,
-    "iconography": null,
-    "motifs": [],
-    "confidence": 0.5,
+    "iconography": "Filled flat rounded icons and flag tiles",
+    "motifs": [
+      "Green owl mascot",
+      "Floating cartoon characters",
+      "Gold coins and bright primaries",
+      "Chunky 3D-lipped buttons"
+    ],
+    "layout": [
+      "Split hero vertically centered: illustration cluster left, headline and CTAs right, lots of white space",
+      "Headline centered, medium-large bold rounded sans, sentence case, dark gray, two lines",
+      "Stacked full-width CTAs: solid green with darker bottom edge, then white outlined with gray bottom border and blue uppercase text, 12px radius",
+      "Minimal top bar: green wordmark left, small uppercase gray language selector right",
+      "Bottom strip separated by thin gray rule: horizontal carousel of flag/subject icons with uppercase gray labels and arrows"
+    ],
+    "confidence": 0.75,
     "evidence": [
       {
         "source": "https://www.duolingo.com/",
         "method": "computed-style",
         "selector": "div._15kfC > div._28m3G > div._1-0oK > button._2V6ug._1ursp",
         "detail": "border-radius: 12px"
+      },
+      {
+        "source": "https://www.duolingo.com/",
+        "method": "vision",
+        "detail": "homepage first viewport, 1440x900"
       }
     ]
   },
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 11907,
+    "durationMs": 11312,
     "partial": false,
-    "skipped": [
-      {
-        "section": "visual",
-        "reason": "no screenshot (fetcher does not render pages)"
-      }
-    ],
+    "skipped": [],
     "warnings": [
       "voice: dropped 2 example quote(s) the model returned that do not appear verbatim on the site"
     ],
     "cost": {
-      "usd": 0.0271,
-      "inputTokens": 1511,
-      "outputTokens": 1055,
-      "modelCalls": 1,
+      "usd": 0.0429,
+      "inputTokens": 3928,
+      "outputTokens": 1358,
+      "modelCalls": 2,
       "cached": false
     },
     "model": "claude-opus-5-5"

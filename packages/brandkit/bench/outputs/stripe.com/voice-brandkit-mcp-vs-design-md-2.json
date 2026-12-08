@@ -1,0 +1,10 @@
+[
+  {
+    "winner": "A",
+    "reason": "A matches Stripe's real voice: British spelling and currency, en-dash constructions, and terse benefit-led phrasing like 'refund, invoice and reconcile', while B uses the Oxford comma, US dollars, and more explanatory sentences."
+  },
+  {
+    "winner": "B",
+    "reason": "B mirrors Stripe's British-English locale and rhythm, with en dashes, no Oxford comma, and £ figures, plus its compact capability lists ('refund, invoice and reconcile'), while A uses US conventions and a slightly more explanatory tone."
+  }
+]

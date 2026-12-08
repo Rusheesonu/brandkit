@@ -8,76 +8,65 @@
 *{margin:0;padding:0;box-sizing:border-box}
 body{width:1440px;height:900px;overflow:hidden;background:#000;font-family:'Figtree','Circular',Helvetica,Arial,sans-serif;color:#fff}
 .top{height:64px;display:flex;align-items:center;padding:0 24px;gap:16px}
-.logo{display:flex;align-items:center}
-.home{width:48px;height:48px;border-radius:50%;background:#1f1f1f;display:flex;align-items:center;justify-content:center}
-.search{width:474px;height:48px;border-radius:24px;background:#1f1f1f;display:flex;align-items:center;padding:0 16px;gap:12px;color:#b3b3b3;font-size:16px}
-.spacer{flex:1}
-.link{color:#b3b3b3;font-weight:700;font-size:15px;margin:0 8px}
-.btn-w{background:#fff;color:#000;font-weight:700;padding:14px 32px;border-radius:999px;font-size:16px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:22px}
+.search{width:440px;height:48px;background:#1f1f1f;border-radius:500px;display:flex;align-items:center;padding:0 16px;gap:12px;color:#b3b3b3;font-size:15px;margin-left:120px}
+.home{width:48px;height:48px;border-radius:50%;background:#1f1f1f;display:flex;align-items:center;justify-content:center;margin-left:auto}
+.right{margin-left:auto;display:flex;gap:24px;align-items:center;font-weight:700;color:#b3b3b3;font-size:15px}
+.login{background:#fff;color:#000;padding:14px 32px;border-radius:500px}
 .main{display:flex;gap:8px;padding:0 8px;height:828px}
 .side{width:300px;background:#121212;border-radius:8px;padding:20px 16px}
 .side h4{font-size:16px;margin-bottom:20px}
 .card{background:#1f1f1f;border-radius:8px;padding:18px;margin-bottom:16px}
-.card b{display:block;font-size:16px;margin-bottom:8px}
-.card p{font-size:14px;color:#b3b3b3;margin-bottom:18px}
-.pill{display:inline-block;background:#fff;color:#000;font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px}
-.hero{flex:1;border-radius:8px;position:relative;overflow:hidden;background:linear-gradient(160deg,#1ed760 0%,#169c46 28%,#0d3b22 55%,#121212 80%)}
-.blob{position:absolute;border-radius:50%;filter:blur(2px)}
-.content{position:absolute;left:64px;top:110px;width:560px}
-.tag{display:inline-flex;align-items:center;gap:8px;background:rgba(0,0,0,.35);padding:6px 14px;border-radius:999px;font-size:14px;font-weight:700;margin-bottom:28px}
-h1{font-size:92px;line-height:.95;font-weight:900;letter-spacing:-3px;margin-bottom:28px}
-.sub{font-size:22px;line-height:1.4;color:#e8ffe9;margin-bottom:40px;max-width:500px}
-.cta{display:flex;gap:16px;align-items:center}
-.btn-g{background:#1ed760;color:#000;font-weight:800;font-size:17px;padding:18px 36px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.4)}
-.btn-o{border:1px solid #7c7c7c;color:#fff;font-weight:700;font-size:17px;padding:17px 32px;border-radius:999px}
-.fine{margin-top:22px;font-size:13px;color:#a7a7a7}
-.chat{position:absolute;right:56px;top:80px;width:430px}
-.bubble{border-radius:20px;padding:16px 20px;font-size:16px;line-height:1.4;margin-bottom:14px}
-.u{background:#fff;color:#000;margin-left:70px;border-bottom-right-radius:6px;font-weight:500}
-.a{background:#181818;border:1px solid #2a2a2a;border-bottom-left-radius:6px}
-.row{display:flex;align-items:center;gap:12px;background:#242424;border-radius:8px;padding:8px;margin-top:10px}
-.art{width:48px;height:48px;border-radius:4px}
-.row small{color:#b3b3b3;display:block;font-size:13px}
-.play{margin-left:auto;width:36px;height:36px;border-radius:50%;background:#1ed760;display:flex;align-items:center;justify-content:center}
-.input{display:flex;align-items:center;gap:12px;background:#242424;border-radius:999px;padding:12px 12px 12px 22px;color:#9a9a9a;font-size:15px;margin-top:8px}
-.send{margin-left:auto;width:36px;height:36px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center}
+.card b{display:block;font-size:15px;margin-bottom:8px}
+.card p{font-size:13px;color:#b3b3b3;margin-bottom:18px}
+.pill{display:inline-block;background:#fff;color:#000;font-weight:700;font-size:13px;padding:8px 16px;border-radius:500px}
+.hero{flex:1;border-radius:8px;background:linear-gradient(160deg,#1d6b3c 0%,#0f3a22 40%,#121212 80%);position:relative;overflow:hidden;padding:72px 64px}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#1ed760;margin-bottom:24px}
+h1{font-size:88px;font-weight:900;line-height:.95;letter-spacing:-.04em;max-width:620px}
+.sub{font-size:20px;color:#d6d6d6;margin:28px 0 40px;max-width:520px;line-height:1.45}
+.ctas{display:flex;gap:16px;align-items:center}
+.cta{background:#1ed760;color:#000;font-weight:800;font-size:16px;padding:18px 36px;border-radius:500px}
+.ghost{border:1px solid #7c7c7c;font-weight:700;padding:17px 32px;border-radius:500px;font-size:16px}
+.chat{position:absolute;right:56px;top:84px;width:420px}
+.bubble{border-radius:18px;padding:16px 20px;font-size:15px;margin-bottom:14px;line-height:1.4}
+.me{background:#2a2a2a;margin-left:80px;border-bottom-right-radius:4px}
+.ai{background:#181818;border:1px solid #2f2f2f;border-bottom-left-radius:4px}
+.ai small{display:flex;align-items:center;gap:6px;color:#1ed760;font-weight:700;font-size:12px;margin-bottom:8px}
+.track{display:flex;align-items:center;gap:12px;padding:8px 0}
+.art{width:44px;height:44px;border-radius:4px}
+.track b{font-size:14px;display:block}.track span{font-size:12px;color:#b3b3b3}
+.input{background:#242424;border-radius:500px;padding:14px 20px;color:#8a8a8a;font-size:14px;display:flex;justify-content:space-between;align-items:center}
+.send{width:32px;height:32px;border-radius:50%;background:#1ed760;display:flex;align-items:center;justify-content:center}
+.foot{position:absolute;left:64px;bottom:44px;color:#9a9a9a;font-size:13px}
 </style>
 </head>
 <body>
 <div class="top">
- <div class="logo"><svg width="32" height="32" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M6 9.2c4-1.2 8.6-.8 12 1.2M6.6 12.4c3.3-1 7.2-.6 10 1M7.2 15.4c2.6-.7 5.6-.5 7.8.8" stroke="#000" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg></div>
- <div style="flex:1;display:flex;justify-content:center;gap:8px">
-  <div class="home"><svg width="24" height="24" viewBox="0 0 24 24" fill="#fff"><path d="M12 3l9 7v11h-6v-6H9v6H3V10z"/></svg></div>
-  <div class="search"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#b3b3b3" stroke-width="2"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5 5"/></svg>What do you want to play?</div>
- </div>
- <span class="link">Premium</span><span class="link">Support</span><span class="link">Download</span>
- <span class="link" style="color:#fff">Sign up</span>
- <span class="btn-w">Log in</span>
+ <div class="logo"><svg width="36" height="36" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M6 9.2c4-1.2 8.5-.8 12 1.2M6.6 12.4c3.4-1 7-.6 10 1M7.2 15.4c2.8-.7 5.6-.4 8 .9" stroke="#000" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg></div>
+ <div class="home"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><path d="M12 3 2 11h3v9h5v-6h4v6h5v-9h3z"/></svg></div>
+ <div class="search" style="margin-left:0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#b3b3b3" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>What do you want to play?</div>
+ <div class="right"><span>Premium</span><span>Support</span><span>Download</span><span style="color:#fff">Sign up</span><span class="login">Log in</span></div>
 </div>
 <div class="main">
  <div class="side">
   <h4>Your Library</h4>
-  <div class="card"><b>Create your first playlist</b><p>It's easy, we'll help you</p><span class="pill">Create playlist</span></div>
-  <div class="card"><b>Ask Assistant to build one</b><p>Just say the vibe. We'll do the rest.</p><span class="pill">Try Assistant</span></div>
+  <div class="card"><b>Create your first playlist</b><p>It's easy, we'll help you.</p><span class="pill">Create playlist</span></div>
+  <div class="card"><b>Ask Assistant anything</b><p>“Build me a playlist for a rainy Sunday.”</p><span class="pill">Try it</span></div>
  </div>
  <div class="hero">
-  <div class="blob" style="width:520px;height:520px;right:-120px;top:-180px;background:radial-gradient(circle,#b4f5c8 0%,rgba(30,215,96,0) 70%);opacity:.5"></div>
-  <div class="content">
-   <div class="tag"><svg width="16" height="16" viewBox="0 0 24 24" fill="#1ed760"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg>New · Spotify Assistant</div>
-   <h1>Just ask.<br>We'll press play.</h1>
-   <p class="sub">Meet Spotify Assistant. Ask about any artist, find that song stuck in your head, or turn a mood into a playlist. It answers, then gets it done.</p>
-   <div class="cta"><span class="btn-g">Try Assistant free</span><span class="btn-o">See how it works</span></div>
-   <p class="fine">Available on Free and Premium. Rolling out in select markets.</p>
-  </div>
+  <div class="tag"><svg width="16" height="16" viewBox="0 0 24 24" fill="#1ed760"><path d="M12 2l2.2 6.6L21 11l-6.8 2.4L12 20l-2.2-6.6L3 11l6.8-2.4z"/></svg>New · Spotify Assistant</div>
+  <h1>Just ask. We'll press play.</h1>
+  <p class="sub">Meet Spotify Assistant. Ask about any artist, find that song stuck in your head, or build a playlist for whatever you're doing next. It handles the rest.</p>
+  <div class="ctas"><span class="cta">Try Assistant free</span><span class="ghost">See what it can do</span></div>
   <div class="chat">
-   <div class="bubble u">Make me a playlist for a rainy Sunday — slow, warm, nothing too sad.</div>
-   <div class="bubble a">Done. 32 tracks, 1 hr 54 min, saved to Your Library.
-    <div class="row"><div class="art" style="background:linear-gradient(135deg,#477d95,#1e3264)"></div><div><b>Rainy Sunday Soft</b><small>Made for you · Assistant</small></div><div class="play"><svg width="14" height="14" viewBox="0 0 24 24"><path d="M6 3l15 9-15 9z" fill="#000"/></svg></div></div>
+   <div class="bubble me">Make me a 45‑min playlist for a late‑night drive. Mellow, but not sleepy.</div>
+   <div class="bubble ai"><small>✦ Spotify Assistant</small>Done. “Night Drive, Low Lights” is ready — 12 tracks, 46 min. Saved to Your Library.
+    <div class="track"><div class="art" style="background:linear-gradient(135deg,#8d67ab,#1e3264)"></div><div><b>Night Drive, Low Lights</b><span>Playlist · 12 songs</span></div></div>
    </div>
-   <div class="bubble u">Who produced the last track?</div>
-   <div class="bubble a">Want the full credits? I can also queue their other work next.</div>
-   <div class="input">Ask Spotify anything…<span class="send"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7" stroke="#000" stroke-width="2.6" fill="none"/></svg></span></div>
+   <div class="bubble me">Who's the drummer on track 3?</div>
+   <div class="input">Ask Spotify Assistant…<span class="send"><svg width="14" height="14" viewBox="0 0 24 24" fill="#000"><path d="M3 12 21 3l-6 18-3-7z"/></svg></span></div>
   </div>
+  <div class="foot">Available now in Premium. Rolling out to more countries soon.</div>
  </div>
 </div>
 </body>

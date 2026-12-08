@@ -1,71 +1,67 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <title>Coinbase Assistant</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:"Coinbase Sans","Inter",-apple-system,Helvetica,Arial,sans-serif;background:#fff;color:#0a0b0d;width:1440px;height:900px;overflow:hidden}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,"Helvetica Neue",Arial,sans-serif;background:#fff;color:#0a0b0d;height:900px;overflow:hidden}
 nav{height:72px;display:flex;align-items:center;padding:0 40px;border-bottom:1px solid #eef0f3}
-.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:22px;color:#0052ff;letter-spacing:-.5px}
-.links{display:flex;gap:28px;margin-left:44px;font-size:15px;font-weight:600}
+.logo{display:flex;align-items:center;gap:8px;font-weight:700;font-size:22px;color:#0052ff;letter-spacing:-.5px}
+.links{display:flex;gap:28px;margin-left:48px;font-weight:600;font-size:15px}
 .right{margin-left:auto;display:flex;gap:12px;align-items:center}
-.btn{border-radius:100px;padding:12px 20px;font-weight:600;font-size:15px;border:none;text-decoration:none;display:inline-block}
-.ghost{background:#eef0f3;color:#0a0b0d}
-.primary{background:#0052ff;color:#fff}
-main{display:flex;align-items:center;padding:0 80px;height:828px;gap:64px}
-.copy{flex:1}
-.tag{display:inline-flex;align-items:center;gap:8px;background:#eef3ff;color:#0052ff;font-weight:600;font-size:14px;padding:8px 14px;border-radius:100px;margin-bottom:28px}
+.btn{border-radius:999px;padding:12px 20px;font-weight:600;font-size:15px;border:none;text-decoration:none;display:inline-block}
+.blue{background:#0052ff;color:#fff}
+.grey{background:#eef0f3;color:#0a0b0d}
+.hero{display:flex;align-items:center;padding:0 80px;height:828px;gap:64px}
+.left{flex:1}
+.tag{display:inline-flex;gap:8px;align-items:center;background:#eef3ff;color:#0052ff;font-weight:600;font-size:14px;padding:8px 14px;border-radius:999px;margin-bottom:28px}
 h1{font-size:76px;line-height:1.02;letter-spacing:-2.5px;font-weight:600;margin-bottom:24px}
-h1 span{color:#0052ff}
 p.sub{font-size:20px;line-height:1.5;color:#5b616e;max-width:520px;margin-bottom:36px}
-form{display:flex;gap:12px;max-width:540px}
-input{flex:1;border:1px solid #cfd3da;border-radius:12px;padding:18px 18px;font-size:16px;font-family:inherit}
-form .primary{border-radius:12px;padding:18px 28px;font-size:16px}
-.fine{font-size:13px;color:#8a919e;margin-top:16px}
-.visual{flex:1;height:640px;background:#0a0b0d;border-radius:40px;position:relative;overflow:hidden;padding:44px}
-.glow{position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,#0052ff 0%,transparent 65%);right:-160px;top:-160px;opacity:.7}
-.chat{position:relative;background:#16171a;border:1px solid #2a2c31;border-radius:24px;padding:24px;color:#fff;margin-top:20px}
-.row{display:flex;gap:12px;margin-bottom:18px}
-.av{width:36px;height:36px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center}
-.bubble{background:#24262b;border-radius:16px;padding:14px 16px;font-size:15px;line-height:1.5}
-.me{justify-content:flex-end}
-.me .bubble{background:#0052ff}
-.asset{display:flex;justify-content:space-between;background:#0a0b0d;border-radius:12px;padding:12px 14px;margin-top:10px;font-size:14px}
-.green{color:#27ad75}
-.act{display:flex;gap:8px;margin-top:12px}
-.act span{background:#fff;color:#0a0b0d;border-radius:100px;padding:8px 14px;font-size:13px;font-weight:600}
-.hd{color:#fff;font-size:15px;font-weight:600;display:flex;align-items:center;gap:10px;position:relative}
+.form{display:flex;gap:12px;max-width:520px}
+.form input{flex:1;border:1px solid #cfd3da;border-radius:12px;padding:0 18px;font-size:16px;height:56px;font-family:inherit}
+.form .btn{height:56px;padding:0 28px;font-size:16px}
+.fine{margin-top:16px;font-size:13px;color:#8a919e}
+.card{width:560px;background:#0a0b0d;border-radius:32px;padding:28px;color:#fff;box-shadow:0 30px 80px rgba(0,82,255,.18)}
+.ch{display:flex;align-items:center;gap:10px;font-weight:600;margin-bottom:24px}
+.dot{width:32px;height:32px;border-radius:50%;background:#0052ff;display:grid;place-items:center}
+.u{background:#1e2025;align-self:flex-end;margin-left:auto;padding:14px 18px;border-radius:18px 18px 4px 18px;max-width:80%;font-size:15px;margin-bottom:16px;width:fit-content}
+.a{background:#16181c;border:1px solid #2a2d33;padding:18px;border-radius:18px 18px 18px 4px;font-size:15px;line-height:1.5;color:#c9ccd3}
+.row{display:flex;justify-content:space-between;padding:12px 0;border-top:1px solid #2a2d33;font-size:14px;color:#fff}
+.row:first-of-type{margin-top:14px}
+.g{color:#27ad75}
+.act{display:flex;gap:10px;margin-top:16px}
+.act span{background:#0052ff;padding:10px 16px;border-radius:999px;font-size:14px;font-weight:600}
+.act span.o{background:#2a2d33}
+.inp{margin-top:20px;background:#1e2025;border-radius:999px;padding:14px 20px;color:#8a919e;font-size:14px}
 </style>
 </head>
 <body>
 <nav>
- <div class="logo"><svg width="32" height="32" viewBox="0 0 32 32"><circle cx="16" cy="16" r="16" fill="#0052ff"/><path d="M16 9a7 7 0 1 0 6.9 8h-4.1a3 3 0 1 1 0-2h4.1A7 7 0 0 0 16 9z" fill="#fff"/></svg>coinbase</div>
- <div class="links"><span>Cryptocurrencies</span><span>Individuals</span><span>Businesses</span><span>Institutions</span><span>Developers</span><span>Company</span></div>
- <div class="right"><a class="btn ghost">Sign in</a><a class="btn primary">Sign up</a></div>
+<div class="logo"><svg width="30" height="30" viewBox="0 0 32 32"><circle cx="16" cy="16" r="16" fill="#0052ff"/><circle cx="16" cy="16" r="9" fill="#fff"/><rect x="13" y="13" width="6" height="6" rx="1" fill="#0052ff"/></svg>coinbase</div>
+<div class="links"><span>Cryptocurrencies</span><span>Individuals</span><span>Businesses</span><span>Institutions</span><span>Developers</span><span>Company</span></div>
+<div class="right"><a class="btn grey" href="#">Sign in</a><a class="btn blue" href="#">Sign up</a></div>
 </nav>
-<main>
- <div class="copy">
-  <div class="tag">✦ New: Coinbase Assistant</div>
-  <h1>Ask anything.<br><span>Get it done.</span></h1>
-  <p class="sub">Coinbase Assistant is AI built right into your account. Get clear answers about crypto, track your portfolio, and set up trades — just by asking.</p>
-  <form><input placeholder="satoshi@nakamoto.com"><a class="btn primary">Try Assistant</a></form>
-  <p class="fine">Available now in the Coinbase app and on web. Assistant never trades without your confirmation.</p>
- </div>
- <div class="visual">
-  <div class="glow"></div>
-  <div class="hd"><span class="av" style="background:#0052ff">✦</span>Coinbase Assistant</div>
-  <div class="chat">
-   <div class="row me"><div class="bubble">How did my portfolio do this week?</div></div>
-   <div class="row"><div class="av" style="background:#0052ff">✦</div><div class="bubble">You're up <b class="green">+4.2%</b> this week. Most of that came from ETH.
-    <div class="asset"><span>Ethereum · ETH</span><span class="green">+6.8%</span></div>
-    <div class="asset"><span>Bitcoin · BTC</span><span class="green">+2.1%</span></div></div></div>
-   <div class="row me"><div class="bubble">Buy $50 of BTC every Monday.</div></div>
-   <div class="row"><div class="av" style="background:#0052ff">✦</div><div class="bubble">Got it. Here's your recurring buy: $50 BTC, weekly on Mondays, from USD balance.
-    <div class="act"><span>Confirm</span><span style="background:#24262b;color:#fff">Edit</span></div></div></div>
-  </div>
- </div>
-</main>
+<section class="hero">
+<div class="left">
+<div class="tag">✦ New · Coinbase Assistant</div>
+<h1>Ask anything.<br>Get it done.</h1>
+<p class="sub">Coinbase Assistant is AI built right into your account. Get clear answers about crypto, your portfolio and the markets — then buy, send or set up recurring trades in a single conversation.</p>
+<div class="form"><input placeholder="satoshi@nakamoto.com"><a class="btn blue" href="#">Try Assistant</a></div>
+<p class="fine">Available now in the Coinbase app. You approve every transaction.</p>
+</div>
+<div class="card">
+<div class="ch"><div class="dot">✦</div>Coinbase Assistant</div>
+<div class="u">How did my portfolio do this week? Put $50 into BTC every Friday.</div>
+<div class="a">Your portfolio is up 4.2% this week, led by ETH and SOL.
+<div class="row"><span>Bitcoin</span><span class="g">+2.8%</span></div>
+<div class="row"><span>Ethereum</span><span class="g">+6.1%</span></div>
+<div class="row"><span>Recurring buy · $50 BTC · Fridays</span><span>Ready</span></div>
+<div class="act"><span>Confirm</span><span class="o">Edit</span></div>
+</div>
+<div class="inp">Ask Coinbase Assistant…</div>
+</div>
+</section>
 </body>
 </html>

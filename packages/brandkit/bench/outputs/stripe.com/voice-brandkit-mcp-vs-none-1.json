@@ -1,10 +1,10 @@
 [
   {
     "winner": "A",
-    "reason": "A mirrors the real lines' British spelling ('Analysed'), en-dash rhythm and terse imperative phrasing ('Ask your business anything. Then get it done.'), while B uses American em-dashes and a more generic AI-pitch tone."
+    "reason": "A mirrors the real lines' British spelling and currency, spaced en dashes with no Oxford comma, and crisp functional verb-led phrasing, while B uses American conventions (Oxford comma, em dashes, $) and softer AI-marketing language."
   },
   {
     "winner": "B",
-    "reason": "B echoes Stripe's real-line style more closely, with spaced en dashes, British 'Analysed', serial-free lists ('refunds and disputes'), and terse imperatives, while A uses em dashes and a slightly chattier tone."
+    "reason": "B echoes Stripe's British-leaning style (en dashes with spaces, £, no Oxford comma) and its concrete, capability-list phrasing, while A uses em dashes and a softer, more generic AI framing."
   }
 ]

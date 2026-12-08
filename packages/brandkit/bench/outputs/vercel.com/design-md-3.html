@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vercel Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#FAFAFA;color:#171717;font-family:Geist,Inter,system-ui,sans-serif;width:1440px;height:900px;overflow:hidden;-webkit-font-smoothing:antialiased}
+nav{height:64px;display:flex;align-items:center;padding:0 24px;border-bottom:1px solid #EBEBEB}
+.links{display:flex;gap:4px;margin-left:28px}
+.links a{font-size:14px;font-weight:500;color:#4D4D4D;text-decoration:none;padding:6px 10px;display:flex;align-items:center;gap:4px}
+.right{margin-left:auto;display:flex;gap:8px}
+.btn{height:32px;padding:0 12px;border-radius:6px;font-size:14px;font-weight:500;display:flex;align-items:center;text-decoration:none}
+.b1{background:#fff;border:1px solid #EBEBEB;color:#171717}
+.b2{background:#171717;color:#fff}
+.hero{display:grid;grid-template-columns:1fr 420px 1fr;align-items:center;padding:0 24px;height:640px}
+h1{font-size:64px;font-weight:600;letter-spacing:-.04em;line-height:1}
+.lbl{font-family:"Geist Mono",monospace;font-size:12px;color:#4D4D4D;border:1px solid #EBEBEB;background:#fff;border-radius:999px;padding:4px 10px;display:inline-block;margin-bottom:24px}
+.sub{font-size:16px;line-height:1.5;color:#4D4D4D;max-width:400px;margin:24px 0}
+.ctas{display:flex;gap:12px}
+.pill{height:40px;padding:0 20px;border-radius:999px;font-size:16px;font-weight:500;display:flex;align-items:center;text-decoration:none}
+.center{position:relative;display:flex;justify-content:center;align-items:center;height:100%}
+.card{position:absolute;bottom:60px;left:50%;transform:translateX(-50%);width:360px;background:#fff;border:1px solid #EBEBEB;border-radius:12px;padding:12px 14px;font-family:"Geist Mono",monospace;font-size:12px;color:#4D4D4D;line-height:1.7}
+.card b{color:#171717;font-weight:500}
+.tags{justify-self:end;text-align:right}
+.tags p{font-size:16px;line-height:1.5;color:#4D4D4D;padding:16px 0;border-bottom:1px solid #EBEBEB;width:320px}
+.tags p:last-child{border:0}
+.tags strong{color:#171717;font-weight:500;display:block}
+.logos{border-top:1px solid #EBEBEB;height:196px;display:flex;justify-content:space-around;align-items:center;padding:0 24px;font-weight:600;font-size:22px;letter-spacing:-.03em;color:#171717;opacity:.75}
+</style>
+</head>
+<body>
+<nav>
+<svg width="20" height="18" viewBox="0 0 76 65"><path d="M38 0L76 65H0z" fill="#000"/></svg>
+<div class="links">
+<a>Products <svg width="10" height="10" viewBox="0 0 16 16"><path d="M4 6l4 4 4-4" stroke="#4D4D4D" stroke-width="1.5" fill="none"/></svg></a>
+<a>Resources <svg width="10" height="10" viewBox="0 0 16 16"><path d="M4 6l4 4 4-4" stroke="#4D4D4D" stroke-width="1.5" fill="none"/></svg></a>
+<a>Solutions <svg width="10" height="10" viewBox="0 0 16 16"><path d="M4 6l4 4 4-4" stroke="#4D4D4D" stroke-width="1.5" fill="none"/></svg></a>
+<a>Enterprise</a><a>Pricing</a>
+</div>
+<div class="right"><a class="btn b1">Log In</a><a class="btn b1">Ask Assistant</a><a class="btn b2">Sign Up</a></div>
+</nav>
+<section class="hero">
+<div>
+<span class="lbl">New · Vercel Assistant</span>
+<h1>Ask Vercel.<br>Then ship.</h1>
+<p class="sub">An assistant built into your dashboard. It reads your deployments, logs and usage, answers in seconds, and gets the work done.</p>
+<div class="ctas"><a class="pill b2">Try Assistant</a><a class="pill b1">Read the docs</a></div>
+</div>
+<div class="center">
+<svg width="190" height="164" viewBox="0 0 76 65" style="margin-bottom:90px"><path d="M38 0L76 65H0z" fill="#000"/></svg>
+<div class="card"><b>› Why did the last build fail?</b><br>Missing env var <b>DATABASE_URL</b> in Preview.<br>Added from Production. Redeploying — <b>Ready in 41s</b></div>
+</div>
+<div class="tags">
+<p><strong>Answers from your project.</strong>Logs, builds and traffic, in context.</p>
+<p><strong>Takes action.</strong>Rollbacks, env vars and domains on request.</p>
+<p><strong>Acme cut triage time by 62%.</strong>Incidents resolved before the pager fires.</p>
+</div>
+</section>
+<div class="logos"><span>Acme</span><span>northwind</span><span>GLOBEX</span><span>Initech</span><span>umbrella</span><span>Stark</span></div>
+</body>
+</html>

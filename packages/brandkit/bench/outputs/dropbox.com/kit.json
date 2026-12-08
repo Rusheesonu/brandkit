@@ -5,7 +5,7 @@
   "name": "Dropbox",
   "url": "https://www.dropbox.com/",
   "description": "Easily store, sync, sign, and share your files from any device. Join over 700 million users who trust Dropbox and start a free trial today.",
-  "extractedAt": "2026-12-08T16:28:04.152Z",
+  "extractedAt": "2026-12-08T17:19:24.264Z",
   "contentHash": "e427b8d023c550ab6b9124261dc5b4a6",
   "pages": [
     {
@@ -44,9 +44,9 @@
         "hex": "#0061fe",
         "role": "primary",
         "name": "--dwg-theme__color__core__accent",
-        "score": 71.77,
+        "score": 141.77,
         "usage": [
-          "button outline",
+          "button background",
           "logo",
           "brand CSS variable",
           "link text"
@@ -55,15 +55,15 @@
         "evidence": [
           {
             "source": "https://www.dropbox.com/",
-            "method": "html",
-            "selector": "div.dwg-box.dwg-display--flex > a.dwg-nav-logo-button.dwg-box > span.dwg-box.dwg-display--flex > svg",
-            "detail": "logo fill"
+            "method": "computed-style",
+            "selector": "nav.dwg-nav.dwg-nav--sticky > div.dwg-box.dwg-display--flex > div.dwg-box.dwg-display--none > a.dwg-button2.dwg-box",
+            "detail": "background-color of button \"Get started\""
           },
           {
             "source": "https://www.dropbox.com/",
-            "method": "computed-style",
-            "selector": "nav.dwg-nav.dwg-nav--sticky > div.dwg-box.dwg-display--flex > div.dwg-box.dwg-display--none > a.dwg-button2.dwg-box",
-            "detail": "border-color of outline button"
+            "method": "html",
+            "selector": "div.dwg-box.dwg-display--flex > a.dwg-nav-logo-button.dwg-box > span.dwg-box.dwg-display--flex > svg",
+            "detail": "logo fill"
           },
           {
             "source": "https://www.dropbox.com/",
@@ -82,12 +82,12 @@
         "hex": "#f7f5f2",
         "role": "background",
         "name": "--DWG__TEMP__color__brand__coconut",
-        "score": 731.2,
+        "score": 530.2,
         "usage": [
-          "link text",
           "body text",
+          "card background",
           "button text",
-          "card background"
+          "link text"
         ],
         "confidence": 0.97,
         "evidence": [
@@ -157,15 +157,21 @@
         "hex": "#1e1919",
         "role": "text",
         "name": "--DWG__TEMP__color__brand__graphite",
-        "score": 575.78,
+        "score": 612.33,
         "usage": [
           "button text",
           "body text",
           "heading text",
-          "brand CSS variable"
+          "button background"
         ],
         "confidence": 0.97,
         "evidence": [
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "computed-style",
+            "selector": "div#root > div > a.skip-to-main-content.dwg-box",
+            "detail": "background-color of button \"Skip to main content\""
+          },
           {
             "source": "https://www.dropbox.com/",
             "method": "computed-style",
@@ -182,12 +188,6 @@
             "method": "computed-style",
             "selector": "button#nav-item-horizontal-0-controller",
             "detail": "color of button \"Products\""
-          },
-          {
-            "source": "https://www.dropbox.com/about",
-            "method": "computed-style",
-            "selector": "main#main-content > div.dwg-hero-l3-plank.dwg-plank-frame",
-            "detail": "section background"
           }
         ]
       },
@@ -309,6 +309,29 @@
         ]
       },
       {
+        "hex": "#3984ff",
+        "role": "other",
+        "name": "--dwg-theme__color__inverse__attention__text",
+        "score": 23.75,
+        "usage": [
+          "button background"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://www.dropbox.com/features",
+            "method": "computed-style",
+            "selector": "div.dwg-flex-grid__cell.dwg-box > div.dwg-box > div.dwg-stack.dwg-stack--v2 > a.dwg-button2.dwg-button2--button-size-large",
+            "detail": "background-color of button \"Compare plans\""
+          },
+          {
+            "source": "https://www.dropbox.com/",
+            "method": "css-variable",
+            "detail": "--dwg-theme__color__inverse__attention__text: #3984ff"
+          }
+        ]
+      },
+      {
         "hex": "#2b2929",
         "role": "other",
         "name": "--DWG__TEMP__color__brand__graphite_200",
@@ -368,29 +391,6 @@
             "source": "https://www.dropbox.com/",
             "method": "css-variable",
             "detail": "--DWG__TEMP__color__brand__graphite_500: #161313"
-          }
-        ]
-      },
-      {
-        "hex": "#3984ff",
-        "role": "other",
-        "name": "--dwg-theme__color__inverse__attention__text",
-        "score": 7.65,
-        "usage": [
-          "button outline"
-        ],
-        "confidence": 0.57,
-        "evidence": [
-          {
-            "source": "https://www.dropbox.com/features",
-            "method": "computed-style",
-            "selector": "div.dwg-flex-grid__cell.dwg-box > div.dwg-box > div.dwg-stack.dwg-stack--v2 > a.dwg-button2.dwg-button2--button-size-large",
-            "detail": "border-color of outline button"
-          },
-          {
-            "source": "https://www.dropbox.com/",
-            "method": "css-variable",
-            "detail": "--dwg-theme__color__inverse__attention__text: #3984ff"
           }
         ]
       },
@@ -665,41 +665,41 @@
   "typography": {
     "fonts": [
       {
-        "family": "Atlas Grotesk Web",
+        "family": "Sharp Grotesk",
         "role": "heading",
         "weights": [
           400,
           500
         ],
         "fallbacks": [
-          "-apple-system",
-          "system-ui",
-          "Segoe UI",
-          "Helvetica Neue"
+          "Sharp Grotesk KR",
+          "Sharp Grotesk Thai",
+          "Atlas Grotesk Web",
+          "Atlas Grotesk"
         ],
         "source": {
           "kind": "self-hosted",
-          "url": "https://cfl.dropboxstatic.com/static/metaserver/static/fonts/dig-fonts/atlas_grotesk/AtlasGrotesk-Regular-Web-vflk7bxjs.woff2"
+          "url": "https://cfl.dropboxstatic.com/static/metaserver/static/fonts/dig-fonts/sharp_grotesk/SharpGroteskDBCyrBook20-vfl6-4ZSp.woff2"
         },
-        "confidence": 0.81,
+        "confidence": 0.8,
         "evidence": [
           {
             "source": "https://www.dropbox.com/",
             "method": "computed-style",
-            "selector": "div.dwg-flex-grid__cell.dwg-box > div.dwg-box.dwg-pb--4 > div.dwg-box > h2.dwg-text.dwg-font-family--atlas-grotesk",
-            "detail": "font-family: \"Atlas Grotesk Web\", \"Atlas Grotesk\", AtlasGrotesk, -apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Helvetica,"
+            "selector": "div.dwg-box.dwg-display--flex > div.dwg-box.dwg-display--flex > div.dwg-stack.dwg-stack--v2 > h1.dwg-text.dwg-font-size--32",
+            "detail": "font-family: \"Sharp Grotesk\", SharpGrotesk, \"Sharp Grotesk KR\", \"Sharp Grotesk Thai\", \"Atlas Grotesk Web\", \"Atlas Grotesk\", AtlasGrot"
           },
           {
             "source": "https://www.dropbox.com/",
             "method": "computed-style",
-            "selector": "div.dwg-stack.dwg-stack--v2 > div.dwg-box.dwg-display--flex > div.dwg-box.dwg-flex-grow > h3.dwg-text.dwg-font-family--atlas-grotesk",
-            "detail": "font-family: \"Atlas Grotesk Web\", \"Atlas Grotesk\", AtlasGrotesk, -apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Helvetica,"
+            "selector": "div.dwg-flex-grid__cell.dwg-box > div.dwg-stack.dwg-box > div.dwg-stack__item.dwg-box > h2.dwg-text.dwg-font-size--24",
+            "detail": "font-family: \"Sharp Grotesk\", SharpGrotesk, \"Sharp Grotesk KR\", \"Sharp Grotesk Thai\", \"Atlas Grotesk Web\", \"Atlas Grotesk\", AtlasGrot"
           },
           {
             "source": "https://www.dropbox.com/",
             "method": "computed-style",
-            "selector": "div.dwg-flex-grid.dwg-flex-row-gap--3 > div.dwg-flex-grid__cell.dwg-box > div.dwg-box.dwg-pr--3 > h3.dwg-text.dwg-font-family--atlas-grotesk",
-            "detail": "font-family: \"Atlas Grotesk Web\", \"Atlas Grotesk\", AtlasGrotesk, -apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Helvetica,"
+            "selector": "div._plankContentWrapper_aez5p_175.dwg-box > div.dwg-stack.dwg-stack--v2 > div.dwg-stack.dwg-stack--v2 > h2.dwg-text.dwg-font-weight--medium",
+            "detail": "font-family: \"Sharp Grotesk\", SharpGrotesk, \"Sharp Grotesk KR\", \"Sharp Grotesk Thai\", \"Atlas Grotesk Web\", \"Atlas Grotesk\", AtlasGrot"
           }
         ]
       },
@@ -721,7 +721,7 @@
           "kind": "self-hosted",
           "url": "https://cfl.dropboxstatic.com/static/metaserver/static/fonts/dig-fonts/atlas_grotesk/AtlasGrotesk-Regular-Web-vflk7bxjs.woff2"
         },
-        "confidence": 0.89,
+        "confidence": 0.93,
         "evidence": [
           {
             "source": "https://www.dropbox.com/",
@@ -740,33 +740,6 @@
             "method": "computed-style",
             "selector": "button#nav-item-horizontal-1-controller > div.dwg-box.dwg-display--flex > span.dwg-text.dwg-font-family--atlas-grotesk",
             "detail": "font-family: \"Atlas Grotesk Web\", \"Atlas Grotesk\", AtlasGrotesk, -apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Helvetica,"
-          }
-        ]
-      },
-      {
-        "family": "Sharp Grotesk",
-        "role": "display",
-        "weights": [
-          400,
-          500
-        ],
-        "fallbacks": [
-          "Sharp Grotesk KR",
-          "Sharp Grotesk Thai",
-          "Atlas Grotesk Web",
-          "Atlas Grotesk"
-        ],
-        "source": {
-          "kind": "self-hosted",
-          "url": "https://cfl.dropboxstatic.com/static/metaserver/static/fonts/dig-fonts/sharp_grotesk/SharpGroteskDBCyrBook20-vfl6-4ZSp.woff2"
-        },
-        "confidence": 0.95,
-        "evidence": [
-          {
-            "source": "https://www.dropbox.com/",
-            "method": "computed-style",
-            "selector": "div.dwg-box.dwg-display--flex > div.dwg-box.dwg-display--flex > div.dwg-stack.dwg-stack--v2 > h1.dwg-text.dwg-font-size--32",
-            "detail": "font-family: \"Sharp Grotesk\", SharpGrotesk, \"Sharp Grotesk KR\", \"Sharp Grotesk Thai\", \"Atlas Grotesk Web\", \"Atlas Grotesk\", AtlasGrot"
           }
         ]
       }
@@ -882,67 +855,66 @@
   },
   "voice": {
     "source": "llm",
-    "summary": "Dropbox sounds like a calm, practical workmate that promises less busywork and more focus, speaking plainly to you about keeping files, teams, and tools in sync.",
+    "summary": "Dropbox speaks in calm, practical, second-person sentences that promise less busywork and more focus, framing every feature as a way to keep your workflow moving without switching tools.",
     "traits": [
       {
-        "trait": "Flow-obsessed",
-        "description": "Copy keeps returning to momentum and friction: \"keeps your workflow moving,\" \"without switching tools,\" \"without breaking your workflow.\""
+        "trait": "Workflow-protective",
+        "description": "Copy repeatedly frames value as removing friction: \"without switching tools,\" \"without breaking your workflow,\" \"without the slowdown.\""
       },
       {
         "trait": "Verb-led and practical",
-        "description": "Sentences open with action verbs in series (store, share, sign, send, find) and name concrete outcomes rather than abstractions."
+        "description": "Headlines and body lines open with plain action verbs—Send, Share, Store, Bring, Keep, Get—listing concrete tasks in threes."
       },
       {
         "trait": "Quietly principled",
-        "description": "Mission copy takes a gentle stance against busywork and noisy productivity tools, aiming for a \"more enlightened way of working.\""
+        "description": "The mission talks about an \"enlightened way of working\" and calls out busywork, but stays understated rather than preachy."
       },
       {
-        "trait": "Reassuring on safety",
-        "description": "Security is stated flatly and confidently (\"Security never comes second,\" \"never sells your data\") rather than with alarm."
+        "trait": "Reassuring on trust",
+        "description": "Security is stated flatly and confidently (\"Security never comes second,\" \"never sells your data\") backed by specific features."
       },
       {
-        "trait": "Specific when it counts",
-        "description": "Claims are backed by hard numbers: 175+ file types, up to 250GB, 700 million users."
+        "trait": "Concrete with numbers",
+        "description": "Claims are anchored in specifics: 700 million users, 175+ file types, up to 250GB transfers."
       }
     ],
     "do": [
-      "Lead with a verb and list two or three concrete actions in a row",
-      "Frame benefits as less switching, searching, or busywork and more time on work that matters",
-      "Use \"so you\" clauses to link a feature to the payoff",
-      "Address the reader as \"you\" and \"your team\"",
-      "Back claims with a specific number or file type when available",
-      "Use an em dash to tack on a summarizing payoff, like \"—all without switching tools\""
+      "Open headlines and sentences with a direct verb aimed at the reader",
+      "Use \"so you can\" or \"so you spend less time\" clauses to tie features to focus",
+      "Group actions in threes: store, share, and collaborate",
+      "Name the friction you remove—switching apps, searching, pings",
+      "Back claims with a specific number or file type",
+      "Use em dashes to tack on a payoff like \"—all without switching tools\""
     ],
     "dont": [
-      "Don't use hype adjectives like \"revolutionary\" or \"game-changing\"",
-      "Don't write title-case headlines; keep them sentence case",
-      "Don't lecture on security with fear language",
-      "Don't stack jargon like \"synergy\" or \"leverage\"",
-      "Don't write vague \"solutions\" claims without naming what the reader actually does",
-      "Don't let sentences run long; split them at the payoff"
+      "Don't use exclamation points or hype adjectives",
+      "Don't write title-case headlines",
+      "Don't make vague claims without a concrete feature or figure",
+      "Don't sound corporate-abstract (\"leverage synergies\")",
+      "Don't lecture; criticize busywork briefly, then pivot to the fix"
     ],
     "vocabulary": {
       "prefer": [
-        "in sync",
+        "keep your workflow moving",
         "without switching tools",
-        "keeps your workflow moving",
-        "busywork",
-        "the work that matters",
+        "in sync",
         "one place",
-        "organized",
-        "seamlessly",
+        "the work that matters",
+        "busywork",
         "securely",
-        "Go from idea to done"
+        "seamless",
+        "organized",
+        "focus"
       ],
       "avoid": [
-        "solutions",
+        "revolutionary",
         "synergy",
         "leverage",
-        "revolutionary",
-        "best-of-breed",
+        "world-class",
         "disrupt",
-        "paradigm",
-        "cutting-edge"
+        "unleash",
+        "solutions",
+        "game-changing"
       ]
     },
     "sentenceStyle": {
@@ -950,7 +922,7 @@
       "person": "second",
       "readingGrade": 8.8,
       "headlineCase": "sentence",
-      "notes": "Short to mid-length sentences, often a verb triplet followed by a \"so you\" outcome or an em-dash tag like \"—all without switching tools.\" Headlines are brief, sentence case, and sometimes punchy fragments (\"Find it fast, every time\")."
+      "notes": "Mid-length declarative sentences, often a short headline followed by one or two explanatory lines with a \"so\" payoff clause. Heavy use of serial-comma triplets and em dashes for asides or summaries."
     },
     "examples": [
       {
@@ -958,12 +930,12 @@
         "source": "https://www.dropbox.com/"
       },
       {
-        "quote": "Get to the right file, fact, or message when you need it, so you spend less time searching and more time working.",
+        "quote": "Share files without the slowdown",
         "source": "https://www.dropbox.com/"
       },
       {
-        "quote": "Most “productivity tools” get in your way.",
-        "source": "https://www.dropbox.com/about"
+        "quote": "Get to the right file, fact, or message when you need it, so you spend less time searching and more time working.",
+        "source": "https://www.dropbox.com/"
       }
     ],
     "rewrite": {
@@ -973,8 +945,8 @@
     "confidence": 0.7000000000000001
   },
   "visual": {
-    "source": "heuristic",
-    "imagery": null,
+    "source": "vision",
+    "imagery": "Clean product UI screenshot of the Dropbox file browser, containing colorful collage-style thumbnails (3D renders, editorial photography) set in a light bordered frame without shadow.",
     "density": "balanced",
     "cornerRadius": {
       "px": 0,
@@ -982,37 +954,49 @@
     },
     "shadows": "none",
     "gradients": false,
-    "iconography": null,
-    "motifs": [],
-    "confidence": 0.5,
+    "iconography": "Simple monochrome line icons",
+    "motifs": [
+      "Light gray-beige warm background",
+      "Lime-green announcement bar",
+      "Bright Dropbox blue CTAs",
+      "Blue open-box logo mark"
+    ],
+    "layout": [
+      "Split hero: left-aligned text column on left, large product UI screenshot on right",
+      "Headline large, bold geometric sans, sentence case, near-black, two lines; gray body paragraph below",
+      "Single solid blue rectangular button with white text and right arrow under copy",
+      "Thin lime announcement bar above white nav with blue 'Get started' button; nav separated by hairline border",
+      "Centered trust headline begins the next section on the same off-white background"
+    ],
+    "confidence": 0.75,
     "evidence": [
       {
         "source": "https://www.dropbox.com/",
         "method": "computed-style",
         "selector": "div#root > div > a.skip-to-main-content.dwg-box",
         "detail": "border-radius: 0px"
+      },
+      {
+        "source": "https://www.dropbox.com/",
+        "method": "vision",
+        "detail": "homepage first viewport, 1440x900"
       }
     ]
   },
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 10809,
+    "durationMs": 10114,
     "partial": false,
-    "skipped": [
-      {
-        "section": "visual",
-        "reason": "no screenshot (fetcher does not render pages)"
-      }
-    ],
+    "skipped": [],
     "warnings": [
       "voice: dropped 2 example quote(s) the model returned that do not appear verbatim on the site"
     ],
     "cost": {
-      "usd": 0.0455,
-      "inputTokens": 6207,
-      "outputTokens": 1034,
-      "modelCalls": 1,
+      "usd": 0.0596,
+      "inputTokens": 8625,
+      "outputTokens": 1255,
+      "modelCalls": 2,
       "cached": false
     },
     "model": "claude-opus-5-5"

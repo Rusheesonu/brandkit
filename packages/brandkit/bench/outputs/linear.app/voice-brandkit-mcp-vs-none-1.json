@@ -1,10 +1,10 @@
 [
   {
     "winner": "A",
-    "reason": "A keeps the terse, technical, matter-of-fact product-log tone of the real lines (e.g., 'ENG-2138 is unassigned and blocks ENG-2141. The open PR has failing checks since yesterday.'), while B adds softer marketing phrasing like 'so your team can stay in flow.'"
+    "reason": "A uses Linear's terse, clipped, declarative fragments and concrete technical issue titles, while B drifts into generic SaaS phrasing like 'handles the busywork, so your team can stay focused on building.'"
   },
   {
     "winner": "B",
-    "reason": "B's short, clipped declaratives ('Then it takes action.', 'Two issues.') and its terse, technical agent-style output fit Linear's spare engineering voice, while A uses softer marketing phrasing like 'so your team can stay in flow.'"
+    "reason": "B uses terse, clipped fragments and technical, matter-of-fact issue status lines (\"ENG-2135 waits on review.\"), closer to Linear's spare, precise voice. A leans on softer marketing phrasing like \"handles the busywork, so your team can stay focused.\""
   }
 ]

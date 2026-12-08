@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rainbrand Assistant — Rainbrand</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Archivo:wdth,wght@125,900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#D9D9D9;font-family:Inter,"Neue Montreal",sans-serif;color:#0A0A0A;height:900px;overflow:hidden;padding:40px}
+.card{position:relative;height:820px;background:#0A0A0A;border-radius:32px;overflow:hidden;
+-webkit-mask:radial-gradient(circle 24px at 0 120px,transparent 23px,#000 24px) top/100% 100% no-repeat;}
+.notch{position:absolute;width:48px;height:48px;border-radius:50%;background:#D9D9D9;z-index:5}
+.n1{left:-24px;top:96px}.n2{right:-24px;top:96px}.n3{left:50%;bottom:-24px;transform:translateX(-50%)}
+.rain{position:absolute;inset:0;pointer-events:none}
+.b{position:absolute;border-radius:50%;filter:blur(70px)}
+.grain{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 3px);mix-blend-mode:overlay}
+nav{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:40px 56px}
+.logo{font-family:Archivo,sans-serif;font-stretch:125%;font-weight:900;color:#fff;font-size:24px;letter-spacing:.02em}
+.logo sup{font-size:10px}
+.links{display:flex;gap:32px;align-items:center;font-size:15px;color:rgba(255,255,255,.85)}
+.links a{color:inherit;text-decoration:none}
+.pillw{background:#fff;color:#0A0A0A;border-radius:999px;padding:12px 20px;font-weight:500}
+.mono{font-family:"JetBrains Mono",monospace;font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+.hero{position:relative;z-index:2;display:flex;gap:56px;padding:72px 56px 0}
+.left{width:55%}
+.eyebrow{color:rgba(255,255,255,.7);display:flex;gap:12px;align-items:center;margin-bottom:24px}
+.eyebrow span{border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:4px 10px;color:#fff}
+h1{font-weight:400;font-size:64px;line-height:1.05;letter-spacing:-.02em;color:#fff;max-width:680px}
+.lead{margin-top:24px;font-size:20px;line-height:1.5;color:rgba(255,255,255,.85);max-width:560px}
+.ctas{margin-top:40px;display:flex;gap:24px;align-items:center}
+.btn{background:#fff;color:#0A0A0A;border-radius:999px;padding:16px 28px;font-size:15px;font-weight:500;text-decoration:none}
+.ext{color:#fff;font-size:15px}
+.form{width:420px;background:#fff;border-radius:24px;padding:40px;margin-left:auto}
+.form h2{font-weight:400;font-size:36px;letter-spacing:-.02em;line-height:1.1}
+.q{margin-top:24px;border:1px solid #CFCFCF;border-radius:6px;padding:14px 16px;font-size:15px;color:#0A0A0A}
+.a{margin-top:16px;font-size:15px;line-height:1.5;color:#333}
+.chip{display:flex;justify-content:space-between;margin-top:16px;padding:12px 16px;background:#F4F4F4;border-radius:6px;font-size:14px}
+.lab{color:#8A8A8A;margin-top:24px;display:block}
+.input{margin-top:8px;height:48px;border:1px solid #CFCFCF;border-radius:6px;display:flex;align-items:center;padding:0 6px 0 16px;justify-content:space-between;color:#8A8A8A;font-size:15px}
+.send{background:#0A0A0A;color:#fff;border-radius:999px;padding:9px 16px;font-size:14px;font-weight:500}
+.foot{position:absolute;z-index:2;left:56px;bottom:48px;display:flex;gap:48px;align-items:center;color:rgba(255,255,255,.55)}
+.foot b{color:#fff;font-family:Archivo;font-stretch:125%;font-size:15px;opacity:.75}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="notch n1"></div><div class="notch n2"></div><div class="notch n3"></div>
+<div class="rain">
+<div class="b" style="width:700px;height:260px;left:420px;top:520px;background:#5B5BFF;opacity:.55;transform:rotate(-18deg)"></div>
+<div class="b" style="width:520px;height:160px;left:520px;top:560px;background:#E88AB8;opacity:.55;transform:rotate(-18deg)"></div>
+<div class="b" style="width:340px;height:90px;left:610px;top:600px;background:#F04A3A;opacity:.8;transform:rotate(-18deg);filter:blur(45px)"></div>
+<div class="b" style="width:500px;height:300px;right:-120px;top:-80px;background:#5B5BFF;opacity:.35"></div>
+<div class="grain"></div>
+</div>
+<nav>
+<div class="logo">RAINBRAND<sup>™</sup></div>
+<div class="links"><a href="#">Product</a><a href="#">Agents</a><a href="#">Pricing</a><a href="#" style="text-decoration:underline">Docs ↗</a><a class="pillw" href="#">Log in</a></div>
+</nav>
+<section class="hero">
+<div class="left">
+<div class="eyebrow mono"><span>New</span>Rainbrand Assistant</div>
+<h1>Ask your brand. It answers, then does the work.</h1>
+<p class="lead">Rainbrand Assistant lives inside Rainbrand. It knows your guidelines, assets and the unwritten rules. Ask a question, get an answer. Ask for a deliverable, get it on brand.</p>
+<div class="ctas"><a class="btn" href="#">Try Rainbrand Assistant →</a><a class="ext" href="#" style="text-decoration:underline">Read the announcement ↗</a></div>
+</div>
+<div class="form">
+<span class="mono" style="color:#8A8A8A">Assistant</span>
+<h2 style="margin-top:12px">Nobody waits on design.</h2>
+<div class="q">Which logo do we use on dark partner slides?</div>
+<p class="a">The white wordmark, 24px tall, with clear space equal to its cap height. I've added it to your Q3 partner deck.</p>
+<div class="chip"><span>Q3 Partner Deck.key</span><span>Updated →</span></div>
+<span class="mono lab">Ask anything</span>
+<div class="input">Draft a launch post in our voice<span class="send">Ask →</span></div>
+</div>
+</section>
+<div class="foot"><span class="mono">Teams building with Rainbrand</span><b>NORTHWIND</b><b>LUMEN</b><b>OKAPI</b><b>FIELDWORK</b></div>
+</div>
+</body>
+</html>

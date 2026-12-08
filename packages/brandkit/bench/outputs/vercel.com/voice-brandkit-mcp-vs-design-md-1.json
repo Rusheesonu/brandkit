@@ -1,10 +1,10 @@
 [
   {
     "winner": "B",
-    "reason": "B pairs short declarative headlines with customer logos, and its terse, punchy phrasing ('Ask Vercel. Ship faster.', 'Actions, not suggestions.') matches the brand's clipped, confident cadence more closely than A's slightly more conversational framing."
+    "reason": "B reads more like Vercel's terse, technical, infrastructure-savvy voice, with specific product terms (Fluid Compute, MCP, preview/production envs), concrete build output, and an agent-oriented framing that echoes the real lines."
   },
   {
-    "winner": "B",
-    "reason": "B's headline 'Ask your infrastructure, it ships the answer' echoes the brand's personified-infrastructure line ('infrastructure that thinks like them'), and its copy stays lean and product-concrete, while A's 'Ask Vercel. Ship faster.' is more generic."
+    "winner": "A",
+    "reason": "A's terse, technical phrasing (\"Ask Vercel. It ships.\", \"Built for your agents.\", references to Fluid Compute, API and MCP) is closer to Vercel's infrastructure-and-agents framing than B's more consumer-friendly lines like \"In plain English\" and \"Answers, not tickets.\""
   }
 ]

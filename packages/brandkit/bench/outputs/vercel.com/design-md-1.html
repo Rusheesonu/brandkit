@@ -6,63 +6,58 @@
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:#FAFAFA;color:#171717;font-family:Geist,Inter,system-ui,sans-serif;height:900px;overflow:hidden}
-nav{height:64px;display:flex;align-items:center;padding:0 24px;border-bottom:1px solid #EBEBEB;gap:32px}
-nav .links{display:flex;gap:24px;font-size:14px;font-weight:500;color:#4D4D4D}
-nav .links span svg{margin-left:4px;vertical-align:middle}
-nav .right{margin-left:auto;display:flex;gap:8px}
-.btn{height:32px;padding:0 12px;border-radius:6px;font-size:14px;font-weight:500;display:inline-flex;align-items:center;text-decoration:none}
+body{background:#FAFAFA;color:#171717;font-family:Geist,Inter,system-ui,sans-serif;height:900px;overflow:hidden;-webkit-font-smoothing:antialiased}
+nav{height:64px;display:flex;align-items:center;padding:0 24px;border-bottom:1px solid #EBEBEB}
+.links{display:flex;gap:4px;margin-left:28px}
+.links a{font-size:14px;font-weight:500;color:#4D4D4D;text-decoration:none;padding:6px 10px;display:flex;align-items:center;gap:4px}
+.right{margin-left:auto;display:flex;gap:8px}
+.btn{height:32px;border-radius:6px;font-size:14px;font-weight:500;padding:0 12px;display:flex;align-items:center;text-decoration:none}
+.ghost{background:#fff;border:1px solid #EBEBEB;color:#171717}
 .dark{background:#171717;color:#fff}
-.light{background:#fff;color:#171717;border:1px solid #EBEBEB}
-.hero{display:grid;grid-template-columns:1fr 520px 1fr;align-items:center;padding:0 48px;height:676px}
-.badge{display:inline-flex;align-items:center;gap:8px;font-family:'Geist Mono',monospace;font-size:12px;color:#4D4D4D;border:1px solid #EBEBEB;background:#fff;border-radius:999px;padding:4px 12px;margin-bottom:24px}
-.dot{width:6px;height:6px;border-radius:50%;background:#171717}
+.hero{display:grid;grid-template-columns:1fr 420px 1fr;align-items:center;padding:0 24px;height:640px}
 h1{font-size:64px;font-weight:600;letter-spacing:-.04em;line-height:1}
-.sub{font-size:16px;line-height:1.5;color:#4D4D4D;margin:24px 0 32px;max-width:400px}
-.ctas{display:flex;gap:12px}
-.pill{height:40px;padding:0 20px;border-radius:999px;font-size:16px}
-.center{display:flex;flex-direction:column;align-items:center;gap:48px}
-.prompt{width:420px;background:#fff;border:1px solid #EBEBEB;border-radius:12px;padding:16px;font-size:14px}
-.prompt .q{font-family:'Geist Mono',monospace;font-size:13px;color:#171717;display:flex;gap:8px}
-.prompt .a{margin-top:12px;padding-top:12px;border-top:1px solid #EBEBEB;color:#4D4D4D;line-height:1.5}
-.prompt code{font-family:'Geist Mono',monospace;font-size:12px;background:#FAFAFA;border:1px solid #EBEBEB;border-radius:4px;padding:1px 5px;color:#171717}
-.right-col{justify-self:end;display:flex;flex-direction:column;gap:24px;max-width:300px}
-.right-col p{font-size:16px;line-height:1.5;color:#4D4D4D}
-.right-col b{color:#171717;font-weight:500;display:block}
-.logos{position:absolute;bottom:0;left:0;right:0;height:160px;border-top:1px solid #EBEBEB;display:flex;justify-content:space-between;align-items:center;padding:0 48px;font-weight:600;font-size:20px;letter-spacing:-.02em;color:#171717;opacity:.75}
+.sub{font-size:16px;line-height:1.5;color:#4D4D4D;max-width:400px;margin-top:20px}
+.ctas{display:flex;gap:12px;margin-top:32px}
+.pill{height:40px;border-radius:999px;padding:0 20px;font-size:16px;font-weight:500;display:flex;align-items:center;text-decoration:none}
+.center{display:flex;flex-direction:column;align-items:center;gap:40px}
+.prompt{width:360px;background:#fff;border:1px solid #EBEBEB;border-radius:12px;padding:14px 16px;font-family:'Geist Mono',monospace;font-size:13px;color:#4D4D4D;line-height:1.6}
+.prompt b{color:#171717;font-weight:500}
+.tags{justify-self:end;text-align:right;display:flex;flex-direction:column;gap:20px}
+.tags p{font-size:16px;color:#4D4D4D;line-height:1.5}
+.tags strong{color:#171717;font-weight:500;display:block}
+.label{font-family:'Geist Mono',monospace;font-size:12px;color:#4D4D4D;border:1px solid #EBEBEB;border-radius:999px;padding:4px 10px;display:inline-block;margin-bottom:24px;background:#fff}
+.logos{position:absolute;bottom:0;left:0;right:0;height:132px;border-top:1px solid #EBEBEB;display:flex;justify-content:space-around;align-items:center;padding:0 24px}
+.logos span{font-weight:600;font-size:22px;letter-spacing:-.03em;color:#171717;opacity:.85}
 </style>
 </head>
 <body>
 <nav>
-<svg width="20" height="18" viewBox="0 0 76 65"><path d="M38 0l38 65H0z" fill="#000"/></svg>
+<svg width="20" height="18" viewBox="0 0 76 65"><path d="M38 0L76 65H0z" fill="#000"/></svg>
 <div class="links">
-<span>Products<svg width="10" height="10" viewBox="0 0 16 16" fill="none" stroke="#4D4D4D" stroke-width="1.5"><path d="M4 6l4 4 4-4"/></svg></span>
-<span>Resources<svg width="10" height="10" viewBox="0 0 16 16" fill="none" stroke="#4D4D4D" stroke-width="1.5"><path d="M4 6l4 4 4-4"/></svg></span>
-<span>Solutions<svg width="10" height="10" viewBox="0 0 16 16" fill="none" stroke="#4D4D4D" stroke-width="1.5"><path d="M4 6l4 4 4-4"/></svg></span>
-<span>Enterprise</span><span>Pricing</span>
+<a href="#">Products <svg width="10" height="10" viewBox="0 0 16 16" fill="none" stroke="#4D4D4D" stroke-width="1.5"><path d="M4 6l4 4 4-4"/></svg></a>
+<a href="#">Resources <svg width="10" height="10" viewBox="0 0 16 16" fill="none" stroke="#4D4D4D" stroke-width="1.5"><path d="M4 6l4 4 4-4"/></svg></a>
+<a href="#">Solutions <svg width="10" height="10" viewBox="0 0 16 16" fill="none" stroke="#4D4D4D" stroke-width="1.5"><path d="M4 6l4 4 4-4"/></svg></a>
+<a href="#">Enterprise</a><a href="#">Pricing</a>
 </div>
-<div class="right"><a class="btn light" href="#">Log In</a><a class="btn light" href="#">Ask AI</a><a class="btn dark" href="#">Sign Up</a></div>
+<div class="right"><a class="btn ghost" href="#">Log In</a><a class="btn ghost" href="#">Ask AI</a><a class="btn dark" href="#">Sign Up</a></div>
 </nav>
 <section class="hero">
 <div>
-<div class="badge"><span class="dot"></span>New · Vercel Assistant</div>
-<h1>Ask Vercel.<br>Ship faster.</h1>
+<span class="label">New · Vercel Assistant</span>
+<h1>Ask Vercel.<br>It ships.</h1>
 <p class="sub">Vercel Assistant answers questions about your projects and gets work done: debugging builds, rolling back deploys, tuning Fluid Compute.</p>
-<div class="ctas"><a class="btn dark pill" href="#">Try Assistant</a><a class="btn light pill" href="#">Read the docs</a></div>
+<div class="ctas"><a class="pill dark" href="#">Try Assistant</a><a class="pill ghost" href="#">Read the docs</a></div>
 </div>
 <div class="center">
-<svg width="190" height="164" viewBox="0 0 76 65"><path d="M38 0l38 65H0z" fill="#000"/></svg>
-<div class="prompt">
-<div class="q"><span style="color:#4D4D4D">›</span>Why did production build fail?</div>
-<div class="a">Build <code>dpl_8f2a</code> failed on a missing env var <code>DATABASE_URL</code>. I added it from Preview and redeployed. Status: <b style="color:#171717;font-weight:500">Ready</b> in 41s.</div>
+<svg width="190" height="165" viewBox="0 0 76 65"><path d="M38 0L76 65H0z" fill="#000"/></svg>
+<div class="prompt"><b>&gt; why did my last build fail?</b><br>Missing env var DATABASE_URL in Preview.<br>Added from Production. Redeploying…<br><b>✓ Ready in 41s</b></div>
 </div>
-</div>
-<div class="right-col">
-<p><b>Answers from your stack.</b>Logs, deployments and usage, in context.</p>
-<p><b>Actions, not suggestions.</b>Redeploy, roll back and configure with approval.</p>
-<p><b>Built for teams and agents.</b>Same permissions. Every change audited.</p>
+<div class="tags">
+<p><strong>Answers in context.</strong>Logs, deployments and usage.</p>
+<p><strong>Acts with permission.</strong>Every change is reviewable.</p>
+<p><strong>Built for your agents.</strong>Same tools, via API and MCP.</p>
 </div>
 </section>
-<div class="logos"><span>runway</span><span>LEONARDO.AI</span><span>zapier</span><span>Notion</span><span>PayPal</span><span>stripe</span><span>Under Armour</span></div>
+<div class="logos"><span>Runway</span><span>Leonardo.Ai</span><span>Zapier</span><span>Notion</span><span>Ramp</span><span>Supabase</span><span>Perplexity</span></div>
 </body>
 </html>

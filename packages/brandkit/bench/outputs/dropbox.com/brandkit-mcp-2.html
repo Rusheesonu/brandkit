@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Dropbox Assistant</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#f7f5f2;color:#1e1919;font-family:"Atlas Grotesk Web",-apple-system,system-ui,"Segoe UI","Helvetica Neue",sans-serif;width:1440px;height:900px;overflow:hidden}
+h1,h2,.hd{font-family:"Sharp Grotesk","Sharp Grotesk KR","Sharp Grotesk Thai","Atlas Grotesk Web","Atlas Grotesk",sans-serif}
+.bar{background:#dff29f;font-size:14px;text-align:center;padding:10px}
+.bar a{color:#1e1919;font-weight:500}
+nav{background:#fff;border-bottom:1px solid #e3ded7;height:68px;display:flex;align-items:center;padding:0 40px;gap:32px;font-size:15px}
+nav .links{display:flex;gap:28px;flex:1}
+nav a{color:#1e1919;text-decoration:none}
+.btn{background:#0061fe;color:#f7f5f2;text-decoration:none;padding:14px 22px;font-weight:500;display:inline-flex;gap:10px;align-items:center}
+.ghost{color:#1e1919;border:1px solid #1e1919;padding:13px 22px;text-decoration:none;font-weight:500}
+.hero{display:grid;grid-template-columns:520px 1fr;gap:64px;padding:72px 40px 0 80px}
+.tag{display:inline-flex;gap:8px;align-items:center;font-size:14px;font-weight:500;margin-bottom:24px}
+.tag i{width:8px;height:8px;background:#cd2f7b;display:block}
+h1{font-size:64px;line-height:1.05;font-weight:500;letter-spacing:-1px;margin-bottom:24px}
+.sub{font-size:19px;line-height:1.5;color:#70695e;margin-bottom:36px}
+.ctas{display:flex;gap:14px;align-items:center}
+.note{font-size:14px;color:#70695e;margin-top:20px}
+.frame{background:#fff;border:1px solid #e3ded7;height:620px;display:grid;grid-template-columns:190px 1fr}
+.side{border-right:1px solid #e3ded7;padding:20px;font-size:13px;color:#70695e;line-height:2.4}
+.side b{color:#1e1919;font-weight:500}
+.main{padding:22px;position:relative}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:16px}
+.th{height:96px}
+.lbl{font-size:11px;color:#70695e;margin-top:6px}
+.chat{position:absolute;right:22px;bottom:22px;width:360px;background:#fff;border:1px solid #1e1919;padding:18px;font-size:13px;line-height:1.5}
+.q{background:#f7f5f2;padding:10px 12px;margin:10px 0}
+.a{padding:4px 0}
+.src{display:inline-block;border:1px solid #e3ded7;padding:3px 8px;font-size:11px;margin:8px 6px 0 0}
+.input{border:1px solid #e3ded7;padding:10px 12px;color:#70695e;margin-top:12px;display:flex;justify-content:space-between}
+</style></head><body>
+<div class="bar">New: Dropbox Assistant is here—ask your files anything. <a href="#">See how it works</a></div>
+<nav>
+<svg width="130" height="28" viewBox="0 0 130 28"><g fill="#0061fe"><path d="M8 2 0 7l8 5 8-5zM24 2l-8 5 8 5 8-5zM0 17l8 5 8-5-8-5zM24 12l-8 5 8 5 8-5zM8 23.5l8 5 8-5-8-5z"/></g><text x="40" y="21" font-family="Sharp Grotesk,Atlas Grotesk,sans-serif" font-size="19" font-weight="500" fill="#1e1919">Dropbox</text></svg>
+<div class="links"><a href="#">Products</a><a href="#">Solutions</a><a href="#">Enterprise</a><a href="#">Pricing</a></div>
+<a href="#">Contact sales</a><a href="#">Log in</a><a class="btn" href="#" style="padding:11px 18px">Get started</a>
+</nav>
+<section class="hero">
+<div>
+<div class="tag"><i></i>Introducing Dropbox Assistant</div>
+<h1>Ask your files.<br>Get the work done.</h1>
+<p class="sub">Dropbox Assistant answers questions, summarizes docs, and drafts next steps from the content you already store—so you spend less time searching and more time on the work that matters.</p>
+<div class="ctas"><a class="btn" href="#">Try Dropbox Assistant <span>→</span></a><a class="ghost" href="#">Watch the demo</a></div>
+<p class="note">Built in for Dropbox Business plans. Your files stay private and are never used to train AI models.</p>
+</div>
+<div class="frame">
+<div class="side"><b>All files</b><br>Recents<br>Starred<br>Photos<br>Shared<br>Signatures<br>File requests<br>Deleted files</div>
+<div class="main">
+<div class="hd" style="font-size:18px">Q3 campaign</div>
+<div class="grid">
+<div><div class="th" style="background:linear-gradient(135deg,#cd2f7b,#f5a35c)"></div><div class="lbl">hero_render.png</div></div>
+<div><div class="th" style="background:linear-gradient(160deg,#0061fe,#7fb3ff)"></div><div class="lbl">brief_v4.pdf</div></div>
+<div><div class="th" style="background:radial-gradient(circle at 40% 40%,#dff29f,#4a8a3c)"></div><div class="lbl">shoot_select.jpg</div></div>
+<div><div class="th" style="background:linear-gradient(120deg,#1e1919,#70695e)"></div><div class="lbl">cut_02.mp4</div></div>
+<div><div class="th" style="background:linear-gradient(200deg,#f5a35c,#ffe1b8)"></div><div class="lbl">budget.xlsx</div></div>
+<div><div class="th" style="background:linear-gradient(45deg,#7a3cff,#cd2f7b)"></div><div class="lbl">moodboard.png</div></div>
+</div>
+<div class="chat">
+<div class="hd" style="font-size:15px;display:flex;gap:8px;align-items:center"><span style="width:10px;height:10px;background:#0061fe;display:inline-block"></span>Dropbox Assistant</div>
+<div class="q">What did we agree on for the Q3 launch date?</div>
+<div class="a">The launch moved to <b>September 18</b>—confirmed in the brief and in Maya's comments on budget.xlsx. Two tasks are still open: final cut and legal sign-off.</div>
+<span class="src">brief_v4.pdf</span><span class="src">budget.xlsx</span>
+<div class="input"><span>Ask about your files…</span><span style="color:#0061fe">→</span></div>
+</div>
+</div>
+</div>
+</section>
+</body></html>

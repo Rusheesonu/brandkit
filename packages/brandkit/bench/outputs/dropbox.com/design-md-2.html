@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Dropbox Assistant</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;color:#1E1919;background:#F7F5F2;width:1440px;height:900px;overflow:hidden}
+.banner{background:#E0F2A3;height:44px;display:flex;align-items:center;justify-content:center;font-size:15px;color:#1A3FA6;font-weight:500;gap:8px}
+header{background:#fff;height:72px;border-bottom:1px solid #E6E3DF;display:flex;align-items:center;padding:0 96px;gap:40px}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Helvetica Neue",Arial,sans-serif;font-weight:600;font-size:24px;letter-spacing:-.5px}
+nav{display:flex;gap:28px;font-size:15px;font-weight:500}
+.right{margin-left:auto;display:flex;align-items:center;gap:24px;font-size:15px;font-weight:500}
+.btn{background:#0061FE;color:#fff;border-radius:8px;font-weight:500;display:inline-flex;align-items:center;gap:10px;text-decoration:none}
+.sm{height:40px;padding:0 18px}
+.hero{display:grid;grid-template-columns:40% 1fr;gap:72px;padding:80px 96px 0;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:13px;border:1px solid #E6E3DF;background:#fff;border-radius:20px;padding:6px 12px;margin-bottom:24px}
+h1{font-family:"Helvetica Neue",Arial,sans-serif;font-weight:500;font-size:48px;line-height:1.1;letter-spacing:-.5px;margin-bottom:24px}
+.lead{font-size:20px;line-height:1.5;color:#6B6460;margin-bottom:40px}
+.ctas{display:flex;gap:16px;align-items:center}
+.lg{height:72px;padding:0 32px;font-size:18px}
+.sec{height:72px;padding:0 28px;border:1px solid #E6E3DF;background:#fff;border-radius:8px;display:inline-flex;align-items:center;font-size:18px;font-weight:500;color:#1E1919;text-decoration:none}
+.note{margin-top:24px;font-size:13px;color:#6B6460}
+.app{background:#fff;border:1px solid #E6E3DF;border-radius:12px;height:560px;display:grid;grid-template-columns:200px 1fr;overflow:hidden;position:relative}
+.side{border-right:1px solid #E6E3DF;padding:20px 16px;font-size:13px}
+.side div{padding:8px 10px;border-radius:6px;margin-bottom:2px}
+.main{padding:20px 24px;font-size:13px}
+.row{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid #E6E3DF}
+.muted{color:#6B6460}
+.ask{position:absolute;right:24px;bottom:24px;width:380px;background:#fff;border:1px solid #E6E3DF;border-radius:12px;padding:18px;box-shadow:0 8px 24px rgba(30,25,25,.06)}
+.q{background:#F7F5F2;border-radius:8px;padding:10px 12px;font-size:13px;margin-bottom:12px}
+.a{font-size:13px;line-height:1.5}
+.chip{display:inline-block;border:1px solid #E6E3DF;border-radius:6px;padding:4px 8px;font-size:12px;margin:8px 6px 0 0}
+.input{margin-top:14px;border:1px solid #E6E3DF;border-radius:8px;padding:10px 12px;font-size:13px;color:#6B6460;display:flex;justify-content:space-between}
+</style></head><body>
+<div class="banner">Meet Dropbox Assistant, now in beta for teams <span>→</span></div>
+<header>
+<div class="logo"><svg width="30" height="26" viewBox="0 0 30 26" fill="#0061FE"><path d="M7.5 0L0 4.8l7.5 4.8L15 4.8zM22.5 0L15 4.8l7.5 4.8L30 4.8zM0 14.4l7.5 4.8 7.5-4.8-7.5-4.8zM22.5 9.6L15 14.4l7.5 4.8 7.5-4.8zM7.5 20.8L15 25.6l7.5-4.8L15 16z"/></svg>Dropbox</div>
+<nav><span>Products</span><span>Solutions</span><span>Enterprise</span><span>Pricing</span></nav>
+<div class="right"><span>Contact sales</span><span>Log in</span><a class="btn sm">Get started</a></div>
+</header>
+<section class="hero">
+<div>
+<div class="tag"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="#1E1919" stroke-width="1.5"><path d="M8 1v4M8 11v4M1 8h4M11 8h4"/></svg>New: Dropbox Assistant</div>
+<h1>Ask your files anything. Get work done in one place.</h1>
+<p class="lead">Dropbox Assistant finds answers, summarizes documents, and drafts next steps from the content you already have, without switching tools.</p>
+<div class="ctas"><a class="btn lg">Try Dropbox Assistant →</a><a class="sec">See how it works</a></div>
+<p class="note">Your content stays private. Dropbox never sells your data.</p>
+</div>
+<div class="app">
+<div class="side"><div style="font-weight:600">Home</div><div style="background:#F7F5F2">All files</div><div>Shared</div><div>Photos</div><div>Signatures</div><div>Deleted files</div></div>
+<div class="main">
+<div style="font-size:18px;font-weight:500;margin-bottom:14px">Q3 Launch</div>
+<div class="row muted" style="font-size:12px"><span style="width:24px"></span><span style="flex:1">Name</span><span>Modified</span></div>
+<div class="row"><svg width="24" height="20"><path d="M1 3h8l2 2h12v14H1z" fill="#9DC1FF"/></svg><span style="flex:1">Campaign assets</span><span class="muted">Today</span></div>
+<div class="row"><svg width="24" height="20"><path d="M1 3h8l2 2h12v14H1z" fill="#9DC1FF"/></svg><span style="flex:1">Customer research</span><span class="muted">Yesterday</span></div>
+<div class="row"><svg width="24" height="20"><rect x="4" y="1" width="16" height="18" rx="2" fill="none" stroke="#1E1919" stroke-width="1.5"/></svg><span style="flex:1">Launch brief v4.docx</span><span class="muted">2 days ago</span></div>
+<div class="row"><svg width="24" height="20"><rect x="4" y="1" width="16" height="18" rx="2" fill="none" stroke="#1E1919" stroke-width="1.5"/></svg><span style="flex:1">Budget forecast.xlsx</span><span class="muted">Sep 12</span></div>
+</div>
+<div class="ask">
+<div style="font-weight:600;font-size:14px;margin-bottom:12px">Dropbox Assistant</div>
+<div class="q">What's the launch date and who owns the budget?</div>
+<div class="a">Launch is set for <b>October 14</b>. Priya Shah owns the budget, which was approved at $120K in the latest forecast.<br><span class="chip">Launch brief v4.docx</span><span class="chip">Budget forecast.xlsx</span></div>
+<div class="input">Ask a question or give a task<span style="color:#0061FE">→</span></div>
+</div>
+</div>
+</section>
+</body></html>

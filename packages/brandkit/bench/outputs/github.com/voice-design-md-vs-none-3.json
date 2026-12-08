@@ -1,0 +1,10 @@
+[
+  {
+    "winner": "A",
+    "reason": "A's short, plain declarative lines and terse activity-feed status line ('Pull request #4182 opened · 3 files changed') match GitHub's minimal, understated voice, while B's punchy 'Ask anything. Ship everything.' slogan and em-dash marketing sentence read more like generic AI hype."
+  },
+  {
+    "winner": "A",
+    "reason": "A's punchy 'Ask anything. Ship everything.' and its terse activity-feed log lines (✓ Read workflow logs, Running checks 12/14) better echo GitHub's short taglines and repo-activity ticker style than B's more explanatory phrasing."
+  }
+]

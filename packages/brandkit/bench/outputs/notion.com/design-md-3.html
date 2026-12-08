@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Notion Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,-apple-system,"Segoe UI",Helvetica,sans-serif;color:#191919;background:#fff;width:1440px;height:900px;overflow:hidden}
+.bar{height:40px;background:#F6F5F4;display:flex;align-items:center;justify-content:center;gap:10px;font-size:14px}
+.new{background:#000;color:#fff;border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600}
+.bar a{color:#191919;text-decoration:none;font-weight:500}
+header{height:64px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 94px}
+nav{display:flex;gap:28px;font-size:15px;font-weight:500}
+.right{display:flex;justify-content:flex-end;align-items:center;gap:24px;font-size:15px;font-weight:500}
+.pill{border-radius:99px;height:44px;padding:0 24px;display:inline-flex;align-items:center;font-weight:600;font-size:16px;text-decoration:none}
+.gray{background:#F6F5F4;color:#000}
+.black{background:#000;color:#fff}
+.hero{text-align:center;padding-top:64px}
+h1{font-size:80px;font-weight:700;letter-spacing:-.03em;line-height:1.05}
+.lead{font-size:20px;letter-spacing:-.01em;color:#191919;margin:28px auto 0;max-width:620px;line-height:1.45}
+.ctas{display:flex;gap:12px;justify-content:center;margin-top:32px}
+.stage{margin:48px auto 0;width:1150px;height:400px;border-radius:16px;background:linear-gradient(135deg,#3f6b4a,#7a9a62 45%,#c8b98a 70%,#b8402f);position:relative;overflow:hidden}
+.win{position:absolute;left:110px;right:110px;top:48px;height:400px;background:#fff;border-radius:12px;box-shadow:0 20px 50px rgba(0,0,0,.25);display:flex;overflow:hidden}
+.side{width:210px;background:#F6F5F4;padding:16px 12px;font-size:13px;color:#6B6B6B}
+.side div{padding:5px 8px;border-radius:6px}
+.sel{background:#EFEEEC;color:#191919;font-weight:500}
+.main{flex:1;padding:28px 40px;text-align:left}
+.q{display:inline-block;background:#F6F5F4;border-radius:12px;padding:10px 14px;font-size:14px;float:right}
+.a{clear:both;padding-top:18px;font-size:14px;line-height:1.6}
+.a b{font-weight:600}
+.src{display:inline-block;margin-top:10px;font-size:12px;color:#2383E2;border:1px solid #E6E5E3;border-radius:6px;padding:3px 8px;margin-right:6px}
+.input{margin-top:22px;border:1px solid #E6E5E3;border-radius:10px;padding:12px 14px;font-size:14px;color:#6B6B6B}
+</style>
+</head>
+<body>
+<div class="bar"><span class="new">New</span>Meet Notion Assistant. It knows your workspace. <a href="#">Learn more →</a></div>
+<header>
+<nav><span>Product</span><span>AI</span><span>Solutions</span><span>Resources</span><span>Pricing</span></nav>
+<svg width="36" height="36" viewBox="0 0 36 36"><rect x="3" y="3" width="30" height="30" rx="5" fill="#fff" stroke="#000" stroke-width="2.5"/><path d="M11 10v16M11 10l14 16M25 10v16" stroke="#000" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+<div class="right"><span>Request a demo</span><span>Log in</span><a class="pill gray" href="#">Try Notion</a></div>
+</header>
+<section class="hero">
+<h1>Ask anything.<br>Get the work done.</h1>
+<p class="lead">Notion Assistant reads your docs, projects and notes, so you can stop digging and start deciding.</p>
+<div class="ctas"><a class="pill black" href="#">Get Notion free</a><a class="pill gray" href="#">See Assistant in action →</a></div>
+<div class="stage">
+<div class="win">
+<div class="side"><div>🔍 Search</div><div class="sel">✦ Notion Assistant</div><div>🏠 Home</div><div>📘 Q3 roadmap</div><div>📋 Launch tasks</div><div>🗒 Meeting notes</div></div>
+<div class="main">
+<div class="q">What did we decide about the launch date?</div>
+<div class="a">The team moved launch to <b>October 14</b> to finish onboarding. I've drafted the update and assigned 3 follow‑up tasks.<br><span class="src">📘 Q3 roadmap</span><span class="src">🗒 Sync — Sep 2</span></div>
+<div class="input">Ask, search, or make anything…</div>
+</div>
+</div>
+</div>
+</section>
+</body>
+</html>

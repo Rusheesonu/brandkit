@@ -5,7 +5,7 @@
   "name": "GitHub",
   "url": "https://github.com/",
   "description": "Join the world's most widely adopted, AI-powered developer platform where millions of developers, businesses, and the largest open source community build software that advances humanity.",
-  "extractedAt": "2026-12-08T16:21:53.437Z",
+  "extractedAt": "2026-12-08T17:12:25.720Z",
   "contentHash": "bf2eb793e28281b7aa03ca20cf844e84",
   "pages": [
     {
@@ -31,8 +31,8 @@
   ],
   "colors": {
     "roles": {
-      "primary": "#0055d5",
-      "secondary": "#08872b",
+      "primary": "#08872b",
+      "secondary": "#0055d5",
       "accent": null,
       "background": "#ffffff",
       "surface": "#f2f5f3",
@@ -41,8 +41,46 @@
     },
     "palette": [
       {
-        "hex": "#0055d5",
+        "hex": "#08872b",
         "role": "primary",
+        "name": "--brand-color-text-emphasized",
+        "score": 162.44,
+        "usage": [
+          "button background",
+          "brand CSS variable",
+          "body text",
+          "card background"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "div > div > form > button",
+            "detail": "background-color of button \"Sign up for GitHub\""
+          },
+          {
+            "source": "https://github.com/",
+            "method": "css-variable",
+            "detail": "--brand-color-text-emphasized: #08872b"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "div > div > div > div",
+            "detail": "card background"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "ul.DataMarquee__track__zxp-zo > li > div > span",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#0055d5",
+        "role": "secondary",
         "name": "--brand-color-text-link-rest",
         "score": 24.1,
         "usage": [
@@ -77,51 +115,15 @@
         ]
       },
       {
-        "hex": "#08872b",
-        "role": "secondary",
-        "name": "--brand-color-text-emphasized",
-        "score": 16.44,
-        "usage": [
-          "brand CSS variable",
-          "body text",
-          "card background"
-        ],
-        "confidence": 0.86,
-        "evidence": [
-          {
-            "source": "https://github.com/",
-            "method": "css-variable",
-            "detail": "--brand-color-text-emphasized: #08872b"
-          },
-          {
-            "source": "https://github.com/",
-            "method": "computed-style",
-            "selector": "div > div > div > div",
-            "detail": "card background"
-          },
-          {
-            "source": "https://github.com/",
-            "method": "computed-style",
-            "selector": "ul.DataMarquee__track__zxp-zo > li > div > span",
-            "detail": "text color"
-          },
-          {
-            "source": "https://github.com/",
-            "method": "screenshot",
-            "detail": "0.4% of first viewport"
-          }
-        ]
-      },
-      {
         "hex": "#ffffff",
         "role": "background",
         "name": "--brand-color-text-onEmphasis",
-        "score": 512.36,
+        "score": 464.41,
         "usage": [
           "section background",
           "button text",
-          "link text",
-          "brand CSS variable"
+          "brand CSS variable",
+          "body text"
         ],
         "confidence": 0.97,
         "evidence": [
@@ -137,15 +139,16 @@
             "detail": "74.6% of first viewport"
           },
           {
+            "source": "https://github.com/about",
+            "method": "computed-style",
+            "selector": "div > div > div > a",
+            "detail": "background-color of button \"Sign up\""
+          },
+          {
             "source": "https://github.com/",
             "method": "computed-style",
             "selector": "react-partial.loaded > div > div > header.HeaderMktg.header-logged-out",
             "detail": "header background"
-          },
-          {
-            "source": "https://github.com/",
-            "method": "css-variable",
-            "detail": "--brand-color-text-onEmphasis: #fff"
           }
         ]
       },
@@ -153,15 +156,21 @@
         "hex": "#f2f5f3",
         "role": "surface",
         "name": "--brand-color-canvas-inset",
-        "score": 54.69,
+        "score": 94.69,
         "usage": [
+          "button background",
           "section background",
           "brand CSS variable",
-          "card background",
-          "badge"
+          "card background"
         ],
         "confidence": 0.97,
         "evidence": [
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "div > ul.DataMarquee__track__zxp-zo > li > a",
+            "detail": "background-color of button \"push from DannyNoonan420695 DannyNoonan4\""
+          },
           {
             "source": "https://github.com/",
             "method": "computed-style",
@@ -178,12 +187,6 @@
             "method": "computed-style",
             "selector": "div > a > span > span",
             "detail": "badge background"
-          },
-          {
-            "source": "https://github.com/",
-            "method": "computed-style",
-            "selector": "div > div > footer > div",
-            "detail": "card background"
           }
         ]
       },
@@ -191,15 +194,21 @@
         "hex": "#000000",
         "role": "text",
         "name": "--brand-color-text-default",
-        "score": 648.08,
+        "score": 546.13,
         "usage": [
-          "link text",
-          "button text",
           "body text",
+          "button text",
+          "link text",
           "heading text"
         ],
         "confidence": 0.97,
         "evidence": [
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "div > div > div > a",
+            "detail": "background-color of button \"Sign up\""
+          },
           {
             "source": "https://github.com/about",
             "method": "computed-style",
@@ -216,12 +225,6 @@
             "source": "https://github.com/",
             "method": "css-variable",
             "detail": "--brand-color-text-default: #000"
-          },
-          {
-            "source": "https://github.com/",
-            "method": "computed-style",
-            "selector": "ul > li > div > button",
-            "detail": "color of button \"Products\""
           }
         ]
       },
@@ -229,12 +232,12 @@
         "hex": "#58635b",
         "role": "muted",
         "name": "--brand-color-text-muted",
-        "score": 258.29,
+        "score": 239.79,
         "usage": [
           "body text",
-          "link text",
           "button text",
-          "heading text"
+          "heading text",
+          "button background"
         ],
         "confidence": 0.93,
         "evidence": [
@@ -242,13 +245,13 @@
             "source": "https://github.com/",
             "method": "computed-style",
             "selector": "div > div > div > button",
-            "detail": "color of button \"Search /\""
+            "detail": "background-color of button \"\""
           },
           {
             "source": "https://github.com/",
             "method": "computed-style",
-            "selector": "nav > ul > li > a",
-            "detail": "color of link \"TERMS\""
+            "selector": "div > div > div > button",
+            "detail": "color of button \"Search /\""
           },
           {
             "source": "https://github.com/",
@@ -261,6 +264,35 @@
             "method": "computed-style",
             "selector": "span > span > span > span",
             "detail": "badge text"
+          }
+        ]
+      },
+      {
+        "hex": "#77827a",
+        "role": "other",
+        "name": "--brand-color-neutral-emphasis",
+        "score": 52.3,
+        "usage": [
+          "button background",
+          "brand CSS variable"
+        ],
+        "confidence": 0.74,
+        "evidence": [
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "div > div > div > button",
+            "detail": "background-color of button \"\""
+          },
+          {
+            "source": "https://github.com/",
+            "method": "css-variable",
+            "detail": "--brand-color-neutral-emphasis: #77827a"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "css-variable",
+            "detail": "--base-color-scale-gray-6: #77827a"
           }
         ]
       },
@@ -295,10 +327,33 @@
         ]
       },
       {
+        "hex": "#f9fbf9",
+        "role": "other",
+        "name": "--brand-color-canvas-muted",
+        "score": 41.6,
+        "usage": [
+          "button background"
+        ],
+        "confidence": 0.57,
+        "evidence": [
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "div > div > div > a",
+            "detail": "background-color of button \"GitHub Universe ‘26 Recap\""
+          },
+          {
+            "source": "https://github.com/",
+            "method": "css-variable",
+            "detail": "--brand-color-canvas-muted: #f9fbf9"
+          }
+        ]
+      },
+      {
         "hex": "#d2d9d4",
         "role": "other",
         "name": "--brand-color-border-subtle",
-        "score": 42.79,
+        "score": 39.79,
         "usage": [
           "button outline",
           "border",
@@ -335,12 +390,12 @@
         "hex": "#a4aea6",
         "role": "other",
         "name": "--brand-color-text-muted",
-        "score": 32.33,
+        "score": 25.58,
         "usage": [
           "body text",
-          "link text",
           "button text",
-          "heading text"
+          "heading text",
+          "link text"
         ],
         "confidence": 0.83,
         "evidence": [
@@ -359,50 +414,14 @@
           {
             "source": "https://github.com/about",
             "method": "computed-style",
-            "selector": "nav > ul > li > a",
-            "detail": "color of link \"TERMS\""
-          },
-          {
-            "source": "https://github.com/about",
-            "method": "computed-style",
             "selector": "h3#footer-title-products",
             "detail": "color of h3"
-          }
-        ]
-      },
-      {
-        "hex": "#0969da",
-        "role": "other",
-        "name": "--fgColor-accent",
-        "score": 22.88,
-        "usage": [
-          "badge",
-          "brand CSS variable",
-          "button text"
-        ],
-        "confidence": 0.86,
-        "evidence": [
-          {
-            "source": "https://github.com/",
-            "method": "computed-style",
-            "selector": "div > div > div > a",
-            "detail": "color of button \"GitHub Universe ‘26 Recap\""
-          },
-          {
-            "source": "https://github.com/",
-            "method": "css-variable",
-            "detail": "--fgColor-accent: #0969da"
-          },
-          {
-            "source": "https://github.com/",
-            "method": "computed-style",
-            "selector": "div > div > a > span",
-            "detail": "badge text"
           },
           {
             "source": "https://github.com/about",
-            "method": "css-variable",
-            "detail": "--color-marketing-icon-secondary: #1f6feb"
+            "method": "computed-style",
+            "selector": "nav > ul > li > a",
+            "detail": "color of link \"TERMS\""
           }
         ]
       },
@@ -443,6 +462,42 @@
         ]
       },
       {
+        "hex": "#0969da",
+        "role": "other",
+        "name": "--fgColor-accent",
+        "score": 20.48,
+        "usage": [
+          "badge",
+          "brand CSS variable",
+          "button text"
+        ],
+        "confidence": 0.86,
+        "evidence": [
+          {
+            "source": "https://github.com/",
+            "method": "css-variable",
+            "detail": "--fgColor-accent: #0969da"
+          },
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "div > div > div > a",
+            "detail": "color of button \"GitHub Universe ‘26 Recap\""
+          },
+          {
+            "source": "https://github.com/",
+            "method": "computed-style",
+            "selector": "div > div > a > span",
+            "detail": "badge text"
+          },
+          {
+            "source": "https://github.com/about",
+            "method": "css-variable",
+            "detail": "--color-marketing-icon-secondary: #1f6feb"
+          }
+        ]
+      },
+      {
         "hex": "#353d37",
         "role": "other",
         "name": "--brand-color-neutral-emphasisPlus",
@@ -470,79 +525,6 @@
             "detail": "--base-color-scale-gray-8: #353d37"
           }
         ]
-      },
-      {
-        "hex": "#e4ebe6",
-        "role": "other",
-        "name": "--brand-color-neutral-subtle",
-        "score": 15.77,
-        "usage": [
-          "button outline",
-          "card background",
-          "border"
-        ],
-        "confidence": 0.81,
-        "evidence": [
-          {
-            "source": "https://github.com/",
-            "method": "computed-style",
-            "selector": "div > div > div > a",
-            "detail": "border-color of outline button"
-          },
-          {
-            "source": "https://github.com/",
-            "method": "computed-style",
-            "selector": "div > div > footer > div",
-            "detail": "card border"
-          },
-          {
-            "source": "https://github.com/",
-            "method": "computed-style",
-            "selector": "div > div > div > div.GrayTile__M_WxSh",
-            "detail": "card background"
-          },
-          {
-            "source": "https://github.com/",
-            "method": "css-variable",
-            "detail": "--brand-color-neutral-subtle: #e4ebe6fe"
-          }
-        ]
-      },
-      {
-        "hex": "#0d6731",
-        "role": "other",
-        "name": "--brand-color-accent-primary",
-        "score": 13.77,
-        "usage": [
-          "brand CSS variable",
-          "body text",
-          "card background"
-        ],
-        "confidence": 0.62,
-        "evidence": [
-          {
-            "source": "https://github.com/",
-            "method": "css-variable",
-            "detail": "--brand-color-accent-primary: #0d6731"
-          },
-          {
-            "source": "https://github.com/",
-            "method": "computed-style",
-            "selector": "section.FeatureGrid--platform__dlC_Pp > div > div > div",
-            "detail": "card background"
-          },
-          {
-            "source": "https://github.com/platform",
-            "method": "computed-style",
-            "selector": "div > div > div > p",
-            "detail": "text color"
-          },
-          {
-            "source": "https://github.com/",
-            "method": "css-variable",
-            "detail": "--base-color-scale-green-7: #0d6731"
-          }
-        ]
       }
     ],
     "contrast": [
@@ -563,17 +545,17 @@
         "aaa": false
       },
       {
-        "foreground": "#0055d5",
+        "foreground": "#08872b",
         "background": "#ffffff",
-        "ratio": 6.44,
+        "ratio": 4.66,
         "aa": true,
         "aaLarge": true,
         "aaa": false
       },
       {
         "foreground": "#ffffff",
-        "background": "#0055d5",
-        "ratio": 6.44,
+        "background": "#08872b",
+        "ratio": 4.66,
         "aa": true,
         "aaLarge": true,
         "aaa": false
@@ -1093,7 +1075,7 @@
           "kind": "self-hosted",
           "url": "https://github.githubassets.com/assets/MonaSansVF-wdth-wght-opsz-7a868ff47c93bd97.woff2"
         },
-        "confidence": 0.87,
+        "confidence": 0.9,
         "evidence": [
           {
             "source": "https://github.com/",
@@ -1135,7 +1117,7 @@
           "kind": "self-hosted",
           "url": "https://github.githubassets.com/assets/MonaSansVF-wdth-wght-opsz-7a868ff47c93bd97.woff2"
         },
-        "confidence": 0.94,
+        "confidence": 0.95,
         "evidence": [
           {
             "source": "https://github.com/",
@@ -1307,44 +1289,44 @@
   },
   "voice": {
     "source": "llm",
-    "summary": "GitHub speaks as a developer-native platform: plain, verb-led, feature-literal copy that puts the builder first and backs claims with hard community numbers.",
+    "summary": "GitHub speaks like a confident senior engineer addressing peers: plainspoken, verb-first, dense with real product nouns and hard numbers, warm toward the developer community without ever getting fluffy.",
     "traits": [
       {
-        "trait": "Developer-first",
-        "description": "Headlines center the builder, not the product: \"Software still starts with you,\" \"Whatever you're building, you can build it on GitHub.\""
+        "trait": "Developer-native precision",
+        "description": "Copy names the actual thing (CI/CD minutes, pull requests, SCIM, CodeQL, push protection) instead of abstracting it into 'solutions'."
       },
       {
-        "trait": "Verb-led and functional",
-        "description": "Feature lines open with action verbs like Find, Fix, Detect, Run, Spin up, Enforce, and describe exactly what happens."
+        "trait": "Action-led and terse",
+        "description": "Feature lines open with verbs like Find, Fix, Detect, Run, Spin up, Enforce, reading like commands in a workflow."
       },
       {
-        "trait": "Proof by numbers",
-        "description": "Scale is shown through concrete stats (225M+ developers, 43M+ pull requests merged each month) instead of adjectives."
+        "trait": "Proof by scale",
+        "description": "Claims lean on concrete stats (225M+ developers, 90% of the Fortune 100, 43M+ pull requests merged each month) rather than adjectives."
       },
       {
-        "trait": "Fluent in workflow terms",
-        "description": "Uses real Git vocabulary like repositories, pull requests, push, merge, and secrets without explaining or softening it."
+        "trait": "Community-centered warmth",
+        "description": "Headlines put the developer at the center ('Software still starts with you', 'Let's build from here') and frame GitHub as a home they help build."
       },
       {
-        "trait": "Warm, communal undertone",
-        "description": "Talks about community and contribution: \"Let's build from here,\" \"contribute your own,\" \"the home for all developers.\""
+        "trait": "Casual candor",
+        "description": "Occasional conversational asides ('We get it, there's a lot you can do with GitHub') keep it human without slipping into hype."
       }
     ],
     "do": [
-      "Lead feature descriptions with a concrete verb (Find, Fix, Run, Ship, Merge).",
-      "Back claims with specific numbers such as users, repos, minutes, or percentages.",
-      "Name the actual workflow object: repository, pull request, branch, secret.",
-      "Address the reader as \"you\" and frame them as the builder.",
-      "Keep headlines in sentence case and under ten words.",
-      "Pair a capability with its outcome in one clause, e.g. \"find and fix vulnerabilities before they reach production.\""
+      "Open feature descriptions with a concrete verb: Find, Fix, Detect, Run, Host, Enforce.",
+      "Name the specific feature, protocol, or unit (minutes/month, GB, per user/month).",
+      "Back claims with a precise number instead of a superlative.",
+      "Speak directly to 'you' and frame the developer as the builder.",
+      "Pair two outcomes with a comma or 'then' (find and fix, detect and block).",
+      "Keep headlines in sentence case and under about eight words."
     ],
     "dont": [
-      "Don't use vague business-growth language like \"solutions\" or \"succeed.\"",
-      "Don't stack adjectives where a number or verb would do.",
-      "Don't explain basic developer terms to the reader.",
-      "Don't use exclamation-heavy hype; save it for rare community moments.",
-      "Don't make the company the hero; the developer is.",
-      "Don't write long abstract paragraphs for features; keep them to fragments or one line."
+      "Don't say 'solutions' or describe products abstractly.",
+      "Don't stack marketing adjectives like seamless, revolutionary, cutting-edge.",
+      "Don't center the company over the developer in headlines.",
+      "Don't pad sentences; cut anything that isn't a capability or a result.",
+      "Don't use exclamation points except in rare community or careers invitations.",
+      "Don't hide pricing or limits behind vague phrasing."
     ],
     "vocabulary": {
       "prefer": [
@@ -1352,22 +1334,22 @@
         "ship",
         "find and fix",
         "developers",
+        "community",
         "repositories",
         "pull requests",
-        "community",
+        "secure software",
         "get started for free",
-        "explore",
-        "secure software"
+        "explore"
       ],
       "avoid": [
         "solutions",
         "synergy",
         "leverage",
-        "best-in-class",
+        "world-class",
+        "seamless",
+        "revolutionize",
         "empower",
-        "revolutionary",
-        "succeed",
-        "world-class offerings"
+        "best-in-class"
       ]
     },
     "sentenceStyle": {
@@ -1375,7 +1357,7 @@
       "person": "second",
       "readingGrade": 9.2,
       "headlineCase": "sentence",
-      "notes": "Short declarative headlines and noun-phrase feature labels, followed by single verb-led sentences. Commas pair actions (\"build, scale, and deliver\"), and en dashes or \"then\" chain steps in a workflow."
+      "notes": "Short declarative sentences and fragments, often under ten words, with feature lines built as verb + object + outcome. Commas join paired actions, em dashes add a quick clarification, and numbers are written as figures with '+' for scale."
     },
     "examples": [
       {
@@ -1383,23 +1365,23 @@
         "source": "https://github.com/"
       },
       {
-        "quote": "Whatever you're building, you can build it on GitHub",
-        "source": "https://github.com/"
+        "quote": "Find and fix vulnerabilities in your code before they reach production.",
+        "source": "https://github.com/pricing"
       },
       {
-        "quote": "Find vulnerabilities with CodeQL and AI Scan, then assign alerts to Copilot to fix.",
+        "quote": "Detect exposed credentials with AI, and block secrets before they're pushed.",
         "source": "https://github.com/pricing"
       }
     ],
     "rewrite": {
       "generic": "We offer a wide range of solutions to help your business grow and succeed.",
-      "onBrand": "Everything your team needs to build, ship, and scale secure software, in one place."
+      "onBrand": "Plan, code, review, and ship, all in one place built for your team."
     },
     "confidence": 0.7000000000000001
   },
   "visual": {
-    "source": "heuristic",
-    "imagery": null,
+    "source": "vision",
+    "imagery": "Cute 3D-rendered mascot character (pink Octocat-like creature) peeking up from a divider, paired with flat pixel squares and a blank product UI frame on a faint grid background.",
     "density": "balanced",
     "cornerRadius": {
       "px": 6,
@@ -1407,37 +1389,49 @@
     },
     "shadows": "none",
     "gradients": false,
-    "iconography": null,
-    "motifs": [],
-    "confidence": 0.5,
+    "iconography": "Minimal line icons (caret, chevron, close), mostly none visible",
+    "motifs": [
+      "Scattered pixel squares in bright colors",
+      "Multicolor segmented divider line",
+      "Faint graph-paper grid background",
+      "Thin vertical frame rules bounding content"
+    ],
+    "layout": [
+      "Dark announcement bar on top, then white nav with logo, dropdown links left, search field and black Sign up button right",
+      "Centered hero inside thin vertical-ruled column: small pill badge with 3D icon, then large bold black sentence-case two-line headline",
+      "Below headline: grey inline email field with embedded solid green CTA, beside a light grey outlined secondary button, 6px radius",
+      "3D mascot peeks over a multicolor striped horizontal rule separating hero from grey grid section",
+      "Next section is a large white rounded card framed with a green left edge, flat with no shadows"
+    ],
+    "confidence": 0.75,
     "evidence": [
       {
         "source": "https://github.com/",
         "method": "computed-style",
         "selector": "div > div > div > button",
         "detail": "border-radius: 6px"
+      },
+      {
+        "source": "https://github.com/",
+        "method": "vision",
+        "detail": "homepage first viewport, 1440x900"
       }
     ]
   },
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 11428,
+    "durationMs": 11361,
     "partial": false,
-    "skipped": [
-      {
-        "section": "visual",
-        "reason": "no screenshot (fetcher does not render pages)"
-      }
-    ],
+    "skipped": [],
     "warnings": [
       "voice: dropped 2 example quote(s) the model returned that do not appear verbatim on the site"
     ],
     "cost": {
-      "usd": 0.046,
-      "inputTokens": 6395,
-      "outputTokens": 1022,
-      "modelCalls": 1,
+      "usd": 0.0626,
+      "inputTokens": 8809,
+      "outputTokens": 1370,
+      "modelCalls": 2,
       "cached": false
     },
     "model": "claude-opus-5-5"

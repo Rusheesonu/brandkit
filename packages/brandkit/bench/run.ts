@@ -2,7 +2,7 @@
  * npm run bench                   live run: Claude generates and judges (needs ANTHROPIC_API_KEY)
  * npm run bench -- --dry          the whole pipeline with scripted fakes: no key, no cost
  * npm run bench -- --score-only   re-render and re-score saved pages, no model calls
- * Flags: --brands a.com,b.com  --runs 2  --model claude-opus-5-5  --max-usd 40  --out <dir>
+ * Flags: --brands a.com,b.com  --runs 3  --model claude-opus-5-5  --max-usd 40  --out <dir>
  */
 import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
@@ -21,7 +21,7 @@ const { values: a } = parseArgs({
     dry: { type: "boolean" },
     "score-only": { type: "boolean" },
     brands: { type: "string" },
-    runs: { type: "string", default: "2" },
+    runs: { type: "string", default: "3" },
     model: { type: "string", default: "claude-opus-5-5" },
     "max-usd": { type: "string", default: "40" },
     out: { type: "string" },

@@ -1,0 +1,13 @@
+{
+  "turns": 2,
+  "toolCalls": [
+    {
+      "name": "brand_prompt",
+      "args": {
+        "domain": "allbirds.com"
+      }
+    }
+  ],
+  "contextChars": 4139,
+  "usd": 0.063408
+}

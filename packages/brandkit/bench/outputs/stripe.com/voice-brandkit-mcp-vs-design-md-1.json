@@ -1,10 +1,10 @@
 [
   {
     "winner": "A",
-    "reason": "A matches Stripe's British spelling ('Analysed'), its en-dash rhythm, and its compact imperative fragments, while B uses Oxford commas and a more generic tone."
+    "reason": "A uses the British spelling and currency (£) and en-dash constructions ('in seconds – then') that match the real lines, which have 'optimise' and dashes, and its crisp, capability-focused phrasing ('without writing a query') echoes Stripe's measured infrastructure tone more closely than B's looser list."
   },
   {
     "winner": "B",
-    "reason": "B echoes Stripe's real cadence, with en-dash constructions, comma lists of capabilities like 'revenue, refunds and disputes' and British spelling ('Analysed'), and short imperative-led headlines such as 'Then get it done', all closer to the real lines than A's terser framing."
+    "reason": "B shares the real lines' rhythm and British spelling context, using en-dash clauses ('in seconds – then issue refunds') and short imperative-driven phrasing that echoes 'Accept payments, offer financial services', while A is choppier and more fragmentary."
   }
 ]

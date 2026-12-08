@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rainbrand Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ffffff;color:#0a0a0a;font-family:"rainbrandFont",system-ui,sans-serif;font-size:17px;line-height:1.53;width:1440px;height:900px;overflow:hidden}
+.mono{font-family:"Geist Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.06em;font-size:12px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:28px 56px}
+.logo{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:500}
+.links{display:flex;gap:32px;font-size:15px;color:#3b3b3b}
+.btn{display:inline-flex;align-items:center;gap:8px;background:#0a0a0a;color:#fff;border-radius:20px;padding:12px 22px;text-decoration:none;font-size:15px;font-weight:500}
+.ghost{color:#0a0a0a;text-decoration:underline;text-underline-offset:4px;font-size:15px}
+main{display:grid;grid-template-columns:1fr 600px;gap:56px;padding:56px 56px 0;align-items:center}
+.badge{display:inline-block;border:1px solid #d9d9d9;border-radius:20px;padding:6px 14px;color:#3b3b3b;margin-bottom:28px}
+h1{font-weight:400;font-size:64px;line-height:1.05;letter-spacing:-.02em;margin-bottom:24px}
+.sub{color:#3b3b3b;max-width:520px;margin-bottom:36px}
+.ctas{display:flex;gap:24px;align-items:center}
+.panel{position:relative;height:620px;border-radius:20px;background:#0a0a0a;overflow:hidden;padding:36px;display:flex;flex-direction:column;justify-content:flex-end;
+-webkit-mask:radial-gradient(circle 18px at 0 50%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 18px at 100% 50%,#0000 98%,#000) right/51% 100% no-repeat}
+.glow{position:absolute;inset:0;filter:blur(40px)}
+.card{position:relative;background:#ffffff;border-radius:20px;padding:24px}
+.q{background:#d9d9d9;border-radius:20px;padding:10px 16px;font-size:15px;display:inline-block;margin:10px 0 18px}
+.a{font-size:15px;color:#0a0a0a}
+.a li{margin-left:18px;color:#3b3b3b}
+.input{margin-top:18px;border:1px solid #d9d9d9;border-radius:20px;padding:10px 10px 10px 16px;display:flex;justify-content:space-between;align-items:center;color:#3b3b3b;font-size:15px}
+.send{background:#0a0a0a;color:#fff;border-radius:20px;width:34px;height:34px;display:grid;place-items:center}
+.foot{margin-top:72px;color:#3b3b3b}
+.logos{display:flex;gap:40px;margin-top:14px;font-size:18px;color:#3b3b3b;font-weight:500}
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">
+    <svg width="26" height="26" viewBox="0 0 26 26"><circle cx="13" cy="13" r="12" fill="#0a0a0a"/><path d="M6 16a7 7 0 0 1 14 0" stroke="#fff" stroke-width="2" fill="none"/></svg>
+    Rainbrand
+  </div>
+  <div class="links"><span>Product</span><span>Assistant</span><span>Customers</span><span>Pricing</span></div>
+  <a class="btn" href="#">Sign in</a>
+</nav>
+<main>
+  <section>
+    <span class="badge mono">New · Rainbrand Assistant</span>
+    <h1>Ask your brand.<br>Get the work done.</h1>
+    <p class="sub">Rainbrand Assistant answers brand questions and makes on-brand work for you. It reads Figma, Notion and your DAM, so nobody waits on design.</p>
+    <div class="ctas">
+      <a class="btn" href="#">Try the assistant →</a>
+      <a class="ghost" href="#">See how it works ↗</a>
+    </div>
+    <div class="foot">
+      <div class="mono">Used by teams and their agents at</div>
+      <div class="logos"><span>Northwind</span><span>Halcyon</span><span>Fieldnote</span><span>Orbital</span></div>
+    </div>
+  </section>
+  <aside class="panel">
+    <div class="glow">
+      <svg width="100%" height="100%" viewBox="0 0 600 620" preserveAspectRatio="none">
+        <path d="M-40 160 C160 60 300 300 640 120" stroke="#ff2d3a" stroke-width="46" fill="none" opacity=".85"/>
+        <path d="M-40 260 C200 180 360 360 640 230" stroke="#ff4fa3" stroke-width="34" fill="none" opacity=".7"/>
+        <path d="M-40 330 C220 300 380 170 640 320" stroke="#6b5cff" stroke-width="40" fill="none" opacity=".75"/>
+      </svg>
+    </div>
+    <div class="card">
+      <div class="mono" style="color:#3b3b3b">Rainbrand Assistant</div>
+      <div class="q">Which logo goes on a dark slide? Make me a launch slide too.</div>
+      <div class="a">Use the white symbol. The newest version is in Figma, from last week.
+        <ul style="margin-top:8px"><li>Launch slide made, in your Q1 template.</li><li>Two old logos flagged in Notion. You decide what counts.</li></ul>
+      </div>
+      <div class="input"><span>Ask anything about your brand.</span><span class="send">→</span></div>
+    </div>
+  </aside>
+</main>
+</body>
+</html>

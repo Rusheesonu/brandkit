@@ -1,0 +1,13 @@
+{
+  "turns": 2,
+  "toolCalls": [
+    {
+      "name": "brand_prompt",
+      "args": {
+        "domain": "duolingo.com"
+      }
+    }
+  ],
+  "contextChars": 4056,
+  "usd": 0.075112
+}

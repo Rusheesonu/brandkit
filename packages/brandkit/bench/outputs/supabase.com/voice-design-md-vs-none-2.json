@@ -1,0 +1,10 @@
+[
+  {
+    "winner": "A",
+    "reason": "A's terse, declarative feature-list phrasing ('You review. It does the work.', 'write SQL, draft Row Level Security policies, debug Edge Functions and run migrations') mirrors Supabase's plain capability-listing style, while B's 'lives inside', 'stay in flow' and decorative symbols feel more generic SaaS."
+  },
+  {
+    "winner": "B",
+    "reason": "B's terse, product-list style ('An AI assistant built into the Dashboard. It knows your schema, so it can write SQL, draft Row Level Security policies...') and short punchy pairs ('You review. It does the work.') mirror Supabase's feature-enumerating, plain declarative voice more closely than A's slightly more flourished 'so you can stay in flow' and em-dash phrasing."
+  }
+]

@@ -1,4 +1,4 @@
 {
   "score": 8,
-  "reason": "Image 2 closely mirrors Figma's nav, black/white pill-and-rounded buttons, large left-aligned headline, and nature-tinted UI collage, but it uses a generic Inter-like font instead of Figma's distinctive typeface, and its flat illustrated mockup is softer and less vibrant than the brand's layered imagery."
+  "reason": "Nav, black/white palette, large black pill CTAs with outlined secondary, left-aligned huge headline and light gray rounded container closely match Figma, though the typeface is a generic Inter-like sans rather than Figma's distinctive font, and the mock UI illustration is flatter than Figma's rich imagery."
 }

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>The Verge Assistant</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#fff;color:#131313;font-family:"polySans",Helvetica,Arial,sans-serif;line-height:1.3}
+.mono{font-family:"polySansMono","SFMono-Regular",Menlo,monospace}
+.wrap{display:grid;grid-template-columns:120px 1fr 400px;height:900px}
+.rail{position:relative;border-right:1px solid #131313}
+.rail span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-90deg);font-weight:800;font-size:150px;letter-spacing:-6px;white-space:nowrap}
+.main{padding:28px 48px 40px;display:flex;flex-direction:column}
+nav{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #131313;padding-bottom:14px;font-size:15px}
+nav .links a{color:#131313;text-decoration:none}
+nav .links i{color:#4a4a4a;font-style:normal;margin:0 10px}
+nav .r{display:flex;gap:14px;align-items:center;font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+.sub{background:#5200ff;color:#fff;padding:5px 9px;font-weight:700}
+.hero{flex:1;display:grid;grid-template-columns:1fr 380px;gap:40px;align-items:center}
+.tag{display:inline-flex;gap:8px;align-items:center;font-size:12px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:24px}
+.tag b{background:#3cffd0;padding:4px 8px;color:#131313}
+h1{font-size:104px;font-weight:700;letter-spacing:-4px;line-height:.92}
+.dek{font-size:24px;color:#4a4a4a;margin:28px 0 36px;max-width:620px}
+.cta{display:flex;gap:16px}
+.btn{padding:18px 28px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid #5200ff}
+.p{background:#5200ff;color:#fff}.s{color:#131313;border-color:#131313}
+.note{margin-top:18px;font-size:12px;color:#4a4a4a}
+.chat{border:1px solid #131313;background:#f6f6f6}
+.chat .h{display:flex;justify-content:space-between;padding:12px 16px;border-bottom:1px solid #131313;font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+.msg{padding:16px;font-size:15px;border-bottom:1px dashed #4a4a4a}
+.msg.you{background:#fff}
+.msg small{display:block;font-size:11px;color:#5200ff;font-weight:700;text-transform:uppercase;margin-bottom:6px;letter-spacing:.06em}
+.inp{padding:14px 16px;font-size:13px;color:#4a4a4a;display:flex;justify-content:space-between;background:#fff}
+.inp b{background:#5200ff;color:#fff;padding:2px 8px}
+.river{border-left:1px dashed #131313;padding:28px 32px}
+.pills{display:flex;font-size:11px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:24px}
+.pills span{padding:7px 14px;background:#f6f6f6;color:#4a4a4a}.pills .on{background:#5200ff;color:#fff}
+.post{padding:16px 0;border-bottom:1px solid #e2e2e2}
+.post .by{font-size:11px;color:#5200ff;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.post h3{font-size:18px;font-weight:700;margin:6px 0}
+.post .t{font-size:11px;color:#4a4a4a}
+.big{font-family:"manuka",Impact,sans-serif;font-weight:900;font-size:120px;line-height:.9;color:#5200ff;margin-top:20px}
+</style></head><body>
+<div class="wrap">
+<div class="rail"><span>The Verge</span></div>
+<div class="main">
+<nav><div class="links"><a>Tech</a><i>/</i><a>Reviews</a><i>/</i><a>Science</a><i>/</i><a>Entertainment</a><i>/</i><a>AI</a><i>/</i><a><b>Assistant</b></a></div>
+<div class="r mono"><span>Sign in</span><span class="sub">Subscribe</span></div></nav>
+<section class="hero">
+<div>
+<div class="tag mono"><b>New</b> The Verge Assistant</div>
+<h1>We built an AI assistant. Yes, really.</h1>
+<p class="dek">Ask it anything about tech and it answers with our reporting, our reviews, and our links — then it does the boring parts of your to-do list, too.</p>
+<div class="cta"><a class="btn p">Try The Verge Assistant</a><a class="btn s">How it works</a></div>
+<p class="note mono">Free for subscribers. It cites its sources, because we'd never hear the end of it otherwise.</p>
+</div>
+<div class="chat">
+<div class="h mono"><span>Verge Assistant</span><span>● Live</span></div>
+<div class="msg you"><small>You</small>Is the new Kindle worth $159, or should I wait?</div>
+<div class="msg"><small>Assistant</small>Buy it. Our review calls it "finally a great gadget." One big flaw: no USB-C fast charge. I set a price alert in case it drops for Black Friday.</div>
+<div class="inp mono"><span>Ask about anything we've covered…</span><b>↵</b></div>
+</div>
+</section>
+</div>
+<aside class="river">
+<div class="pills mono"><span class="on">Top stories</span><span>Latest</span></div>
+<div class="post"><div class="by">Nilay Patel</div><h3>Why we put an assistant on The Verge — and what it won't do</h3><div class="t mono">12 min ago</div></div>
+<div class="post"><div class="by">Reviews</div><h3>The best AI chatbots, ranked by how often they make stuff up</h3><div class="t mono">1 hr ago</div></div>
+<div class="post"><div class="by">Policy</div><h3>Big Tech wants your inbox. We'd just like you to read the article.</h3><div class="t mono">3 hrs ago</div></div>
+<div class="big">15yrs</div>
+<p class="mono" style="font-size:11px;color:#4a4a4a">of Verge reporting behind every answer.</p>
+</aside>
+</div>
+</body></html>

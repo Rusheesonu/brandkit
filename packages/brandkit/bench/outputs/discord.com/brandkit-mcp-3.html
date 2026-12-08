@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Discord Assistant | Discord</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#1a2081;color:#fff;font-family:"Abcgintodiscord",sans-serif}
+.hero{position:relative;width:1440px;height:900px;background:radial-gradient(ellipse at 75% 55%,#5865f2 0%,rgba(88,101,242,.35) 30%,rgba(26,32,129,0) 60%),linear-gradient(180deg,#1a2081 0%,#1a2081 60%,#2a33a8 100%);overflow:hidden}
+.stars{position:absolute;inset:0}
+nav{position:relative;z-index:3;display:flex;align-items:center;justify-content:space-between;padding:28px 80px}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Abcgintodiscordnord",Arial,sans-serif;font-weight:800;font-size:22px;letter-spacing:.5px}
+.links{display:flex;gap:34px;font-size:16px;font-weight:500}
+.links span{display:flex;align-items:center;gap:6px}
+.login{background:#fff;color:#000;border-radius:40px;padding:10px 18px;font-size:14px;font-weight:500}
+.copy{position:absolute;left:80px;top:200px;width:620px;z-index:2}
+.badge{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.35);border-radius:40px;padding:6px 14px;font-size:14px;font-weight:500;margin-bottom:28px}
+.badge b{background:#5865f2;border-radius:20px;padding:2px 8px;font-size:12px}
+h1{font-family:"Abcgintodiscordnord",Arial,sans-serif;font-weight:800;font-size:56px;line-height:1.08;text-transform:uppercase;margin-bottom:26px}
+p.sub{font-size:20px;line-height:1.4;max-width:540px;margin-bottom:40px}
+.ctas{display:flex;gap:16px}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:12px;padding:16px 28px;font-size:18px;font-weight:500;text-decoration:none}
+.primary{background:#5865f2;color:#fff}
+.ghost{border:1px solid #fff;color:#fff}
+.note{margin-top:22px;font-size:14px;color:#b3b3b3}
+.art{position:absolute;right:60px;top:150px;width:680px;height:640px;z-index:1}
+.win{position:absolute;left:70px;top:60px;width:520px;height:440px;background:#000;border-radius:12px;transform:rotate(-5deg);padding:22px;border:1px solid rgba(255,255,255,.12)}
+.ch{font-size:14px;color:#b3b3b3;margin-bottom:18px;font-family:"Abcgintodiscord",sans-serif}
+.msg{display:flex;gap:12px;margin-bottom:16px}
+.av{width:38px;height:38px;border-radius:50%;flex:none}
+.nm{font-size:15px;font-weight:700;margin-bottom:4px}
+.nm i{font-style:normal;background:#5865f2;font-size:10px;padding:1px 5px;border-radius:4px;margin-left:6px;vertical-align:2px}
+.tx{font-size:15px;line-height:1.35;color:#e8e8e8}
+.card{background:#1a2081;border-radius:8px;padding:10px 12px;margin-top:8px;font-size:13px;line-height:1.6}
+</style>
+</head>
+<body>
+<div class="hero">
+<svg class="stars" width="1440" height="900">
+<g fill="#fff">
+<circle cx="120" cy="140" r="1.5"/><circle cx="340" cy="90" r="1"/><circle cx="560" cy="160" r="1.5"/><circle cx="760" cy="110" r="1"/><circle cx="980" cy="70" r="1.5"/><circle cx="1260" cy="130" r="1"/><circle cx="1380" cy="300" r="1.5"/><circle cx="700" cy="760" r="1"/><circle cx="200" cy="820" r="1.5"/><circle cx="460" cy="700" r="1"/><circle cx="1340" cy="820" r="1"/><circle cx="60" cy="480" r="1"/>
+<path d="M800 220l4 12 12 4-12 4-4 12-4-12-12-4 12-4z" opacity=".9"/>
+<path d="M1370 560l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/>
+<path d="M660 640l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" opacity=".7"/>
+</g>
+<circle cx="1330" cy="200" r="34" fill="#5865f2" opacity=".55" filter="blur(6px)"/>
+<circle cx="760" cy="820" r="46" fill="#fff" opacity=".12"/>
+</svg>
+
+<nav>
+<div class="logo">
+<svg width="34" height="26" viewBox="0 0 34 26"><path fill="#fff" d="M28.8 2.2A28 28 0 0 0 21.8 0l-.9 1.8a26 26 0 0 0-7.8 0L12.2 0a28 28 0 0 0-7 2.2C.8 8.8-.4 15.2.2 21.5A28 28 0 0 0 8.8 26l1.8-2.9a18 18 0 0 1-2.9-1.4l.7-.5a20 20 0 0 0 17.2 0l.7.5c-.9.5-1.9 1-2.9 1.4l1.8 2.9a28 28 0 0 0 8.6-4.5c.7-7.3-1.2-13.6-5-19.3zM11.4 17.6c-1.7 0-3-1.5-3-3.4s1.3-3.4 3-3.4 3.1 1.5 3 3.4c0 1.9-1.3 3.4-3 3.4zm11.2 0c-1.7 0-3-1.5-3-3.4s1.3-3.4 3-3.4 3.1 1.5 3 3.4c0 1.9-1.3 3.4-3 3.4z"/></svg>
+Discord</div>
+<div class="links"><span>Download</span><span>Nitro</span><span>Discover</span><span>Safety ⌄</span><span>Quests</span><span>Support ⌄</span><span>Blog</span></div>
+<div class="login">Log In</div>
+</nav>
+
+<div class="copy">
+<div class="badge"><b>NEW</b> Discord Assistant is here</div>
+<h1>ASK ANYTHING.<br>GET IT DONE.<br>KEEP HANGING OUT.</h1>
+<p class="sub">Discord Assistant lives right in your server. It answers questions, sums up the 400 messages you missed, and sets up raid night, so you can get back to your friends. Also, no, it won't carry you in ranked.</p>
+<div class="ctas">
+<a class="btn primary" href="#">Try Discord Assistant</a>
+<a class="btn ghost" href="#">See what it can do</a>
+</div>
+<div class="note">Built in for everyone. Just type @Assistant in any chat.</div>
+</div>
+
+<div class="art">
+<div class="win">
+<div class="ch"># raid-night-planning</div>
+<div class="msg"><div class="av" style="background:#f47fff"></div><div><div class="nm">mossyboi</div><div class="tx">@Assistant what did I miss?? also when are we running the dungeon</div></div></div>
+<div class="msg"><div class="av" style="background:#5865f2"></div><div><div class="nm">Assistant<i>AI</i></div><div class="tx">Quick catch-up: the squad picked Saturday, Kai's bringing snacks, and there's a lot of frog memes.
+<div class="card">📅 Dungeon run · Sat 8:00 PM<br>👥 5 of 5 joined · Voice: Party Chat<br>⏰ Reminder set for everyone</div></div></div></div>
+<div class="msg"><div class="av" style="background:#23a55a"></div><div><div class="nm">kai.exe</div><div class="tx">ok this thing is goated 🐸</div></div></div>
+</div>
+<!-- original robot mascot -->
+<svg style="position:absolute;right:-10px;bottom:-10px" width="250" height="280" viewBox="0 0 250 280">
+<ellipse cx="125" cy="268" rx="80" ry="10" fill="#000" opacity=".3"/>
+<line x1="125" y1="40" x2="125" y2="12" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+<circle cx="125" cy="10" r="10" fill="#f47fff"/>
+<rect x="45" y="40" width="160" height="120" rx="48" fill="#5865f2"/>
+<rect x="65" y="62" width="120" height="76" rx="34" fill="#000"/>
+<ellipse cx="102" cy="98" rx="10" ry="14" fill="#fff"/><ellipse cx="148" cy="98" rx="10" ry="14" fill="#fff"/>
+<path d="M112 120q13 10 26 0" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>
+<rect x="70" y="165" width="110" height="90" rx="36" fill="#fff"/>
+<path d="M125 190l6 16 16 6-16 6-6 16-6-16-16-6 16-6z" fill="#5865f2"/>
+<rect x="36" y="172" width="30" height="62" rx="15" fill="#5865f2" transform="rotate(20 51 203)"/>
+<rect x="184" y="150" width="30" height="62" rx="15" fill="#5865f2" transform="rotate(-35 199 181)"/>
+</svg>
+</div>
+</div>
+</body>
+</html>

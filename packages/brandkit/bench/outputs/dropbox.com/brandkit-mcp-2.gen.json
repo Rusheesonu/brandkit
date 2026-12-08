@@ -1,0 +1,13 @@
+{
+  "turns": 2,
+  "toolCalls": [
+    {
+      "name": "brand_prompt",
+      "args": {
+        "domain": "dropbox.com"
+      }
+    }
+  ],
+  "contextChars": 4053,
+  "usd": 0.07885199999999999
+}

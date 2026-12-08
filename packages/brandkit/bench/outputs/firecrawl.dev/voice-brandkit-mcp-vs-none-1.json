@@ -1,10 +1,10 @@
 [
   {
     "winner": "A",
-    "reason": "A uses short declarative fragments ('Ask Firecrawl. It does the work.', 'straight from the source') that mirror the brand's terse rhythm and phrasing, while B leans on generic SaaS phrasing like 'turning any website into clean, LLM-ready data from a single prompt.'"
+    "reason": "A's short declarative fragments ('Ask Firecrawl. It does the work.', 'Every answer comes straight from the source') match the brand's terse rhythm and phrasing more closely than B's more conventional marketing language like 'clean, LLM-ready answers' and 'plain English'."
   },
   {
     "winner": "B",
-    "reason": "B echoes the brand's short, declarative rhythm and phrases like 'straight from the source' and Alexandria, while A leans on generic marketing phrasing like 'LLM-ready data from a single prompt.'"
+    "reason": "B's short declarative lines ('Ask Firecrawl. It does the work.', 'Every answer comes straight from the source', 'runs the job') echo the brand's terse phrasing and 'straight from the source' wording, while A leans on jargon like 'LLM-ready'."
   }
 ]

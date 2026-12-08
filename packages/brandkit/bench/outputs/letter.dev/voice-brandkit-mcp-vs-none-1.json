@@ -1,10 +1,10 @@
 [
   {
     "winner": "A",
-    "reason": "A keeps Letter's plain, terse style and its focus on websites, agents and data-backed answers, while B uses a playful epistolary voice built around team docs that drifts from the brand."
+    "reason": "A keeps Letter's terse, factual register and talks about agents, the website, and the $1,000/month pricing with log-style status lines, while B drifts into generic writing-tool marketing ('Start writing', 'lives inside everything you write')."
   },
   {
     "winner": "B",
-    "reason": "B keeps Letter's plain, short-sentence product voice about websites and AI agents, with concrete data like ChatGPT query counts, while A reinvents Letter as a team-writing tool with a whimsical epistolary tone the brand doesn't use."
+    "reason": "B echoes Letter's terse, data-grounded voice, with agents asking about pages, the $1,000/month figure, and short log-like status lines, whereas A drifts into a generic writing-tool voice built on docs and code."
   }
 ]

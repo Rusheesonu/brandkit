@@ -3,76 +3,84 @@
 <head>
 <meta charset="utf-8">
 <title>Figma Assistant | Figma</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@320;400;450;520;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{width:1440px;height:900px;overflow:hidden;background:#fff;color:#000;font-family:"figmaSans","Inter",system-ui,sans-serif;line-height:1.4}
-nav{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 40px}
-.l{display:flex;align-items:center;gap:36px}
-.links{display:flex;gap:28px;font-size:16px;font-weight:450}
-.r{display:flex;gap:12px;align-items:center;font-size:16px;font-weight:450}
-.btn{display:inline-block;padding:12px 20px;font-weight:520;text-decoration:none;color:#000;border:1px solid #000}
-.btn.p{background:#000;color:#fff}
-.hero{display:grid;grid-template-columns:600px 1fr;gap:48px;padding:56px 40px 0 40px;height:828px}
-.tag{font-family:"figmaMono","JetBrains Mono",monospace;font-size:13px;text-transform:uppercase;letter-spacing:.04em;display:inline-flex;gap:8px;align-items:center;background:#f3ffe3;padding:6px 10px;margin-bottom:28px}
-.dot{width:8px;height:8px;background:#0acf83;display:inline-block}
-h1{font-size:84px;font-weight:450;line-height:1;letter-spacing:-.035em;margin-bottom:28px}
-.sub{font-size:22px;font-weight:340;max-width:520px;margin-bottom:40px}
-.ctas{display:flex;gap:12px}
-.ctas .btn{font-size:17px;padding:16px 24px}
-.note{margin-top:28px;color:#697485;font-size:14px}
-.canvas{background:#f3ffe3;position:relative;height:740px;overflow:hidden}
-.grid{position:absolute;inset:0;background-image:radial-gradient(#c9d9b4 1px,transparent 1px);background-size:24px 24px}
-.frame{position:absolute;left:56px;top:70px;width:440px;height:520px;background:#fff;border:1px solid #000}
-.flabel{position:absolute;left:56px;top:46px;font-family:"figmaMono","JetBrains Mono",monospace;font-size:12px;color:#697485}
-.chat{position:absolute;right:48px;top:150px;width:320px;background:#fff;border:1px solid #000}
-.ch{padding:12px 16px;border-bottom:1px solid #000;font-weight:520;font-size:14px;display:flex;align-items:center;gap:8px}
-.msg{padding:14px 16px;font-size:14px}
-.you{background:#000;color:#fff;margin:14px 16px 0;padding:10px 12px;font-size:14px}
-.inp{border-top:1px solid #e3e6ea;padding:12px 16px;color:#697485;font-size:13px;display:flex;justify-content:space-between}
-.cursor{position:absolute;font-size:12px;font-weight:520}
-.cursor span{display:inline-block;padding:3px 8px;color:#fff;margin-left:12px}
+body{width:1440px;height:900px;overflow:hidden;background:#fff;color:#000;font-family:"figmaSans","SF Pro Display",system-ui,helvetica,sans-serif;line-height:1.4}
+nav{height:72px;display:flex;align-items:center;padding:0 40px;border-bottom:1px solid #e6e6e6}
+.links{display:flex;gap:28px;margin-left:44px;font-size:15px}
+.links span::after{content:" ⌄";color:#697485}
+.right{margin-left:auto;display:flex;gap:10px}
+.sm{font:inherit;font-size:15px;padding:9px 16px;border-radius:8px;border:1px solid #000;background:#fff;color:#000}
+.sm.d{background:#000;color:#fff}
+.hero{display:flex;padding:0 40px 0 80px;height:828px;align-items:center}
+.copy{width:620px}
+.tag{display:inline-flex;gap:8px;align-items:center;font-size:14px;border:1px solid #000;border-radius:999px;padding:6px 14px;margin-bottom:28px}
+.tag b{background:#000;color:#fff;border-radius:999px;padding:1px 8px;font-weight:520;font-size:12px}
+h1{font-size:76px;font-weight:400;letter-spacing:-0.03em;line-height:1.02}
+p.sub{font-size:22px;font-weight:340;color:#697485;margin:28px 0 40px;max-width:520px}
+.ctas{display:flex;gap:14px}
+.b{font:inherit;font-size:19px;padding:18px 30px;border:1px solid #000;cursor:pointer}
+.b1{background:#000;color:#fff;border-radius:12px}
+.b2{background:#fff;color:#000;border-radius:999px}
+.note{margin-top:22px;font-size:14px;color:#697485}
+.art{position:relative;flex:1;height:640px;margin-left:40px}
+.photo{position:absolute;inset:20px 0 0 60px;border-radius:24px;background:linear-gradient(160deg,#f6b06a 0%,#e9874a 35%,#8fa77a 70%,#5f7a58 100%);overflow:hidden}
+.card{position:absolute;background:#fff;border-radius:16px;border:1px solid #e3e3e3}
+.mono{font-family:"figmaMono",ui-monospace,monospace}
 </style>
 </head>
 <body>
 <nav>
- <div class="l">
-  <svg width="22" height="33" viewBox="0 0 38 57"><path fill="#1abcfe" d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0z"/><path fill="#0acf83" d="M0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5a9.5 9.5 0 1 1-19 0z"/><path fill="#ff7262" d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19z"/><path fill="#f24e1e" d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z"/><path fill="#a259ff" d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z"/></svg>
-  <div class="links"><span>Products</span><span>Solutions</span><span>Community</span><span>Resources</span><span>Pricing</span></div>
- </div>
- <div class="r"><span>Contact sales</span><span style="margin:0 8px">Log in</span><a class="btn p" href="#">Get started for free</a></div>
+  <svg width="22" height="33" viewBox="0 0 38 57" aria-label="Figma"><path d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0z" fill="#000"/><path d="M0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5a9.5 9.5 0 1 1-19 0z" fill="#000"/><path d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19z" fill="#000"/><path d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z" fill="#000"/><path d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z" fill="#000"/></svg>
+  <div class="links"><span>Products</span><span>Solutions</span><span>Community</span><span>Resources</span><a style="color:#000;text-decoration:none">Pricing</a></div>
+  <div class="right"><button class="sm">Log in</button><button class="sm">Contact sales</button><button class="sm d">Get started for free</button></div>
 </nav>
 <section class="hero">
- <div>
-  <div class="tag"><i class="dot"></i>New · Figma Assistant</div>
-  <h1>Ask anything. Get it done—right on the canvas</h1>
-  <p class="sub">Figma Assistant answers your questions and does the busywork in your files. Rename layers, write copy, and build variants in minutes—so your team can move from WIP to ship, together.</p>
-  <div class="ctas"><a class="btn p" href="#">Try Figma Assistant</a><a class="btn" href="#">See how it works</a></div>
-  <p class="note">Available now in Figma Design, FigJam, and Dev Mode.</p>
- </div>
- <div class="canvas">
-  <div class="grid"></div>
-  <div class="flabel">Checkout / Mobile</div>
-  <div class="frame">
-   <div style="margin:28px;height:24px;width:140px;background:#000"></div>
-   <div style="margin:0 28px 20px;height:180px;background:#a259ff"></div>
-   <div style="margin:0 28px 10px;height:12px;width:300px;background:#e3e6ea"></div>
-   <div style="margin:0 28px 30px;height:12px;width:220px;background:#e3e6ea"></div>
-   <div style="display:flex;gap:10px;margin:0 28px">
-    <div style="flex:1;height:48px;background:#000"></div><div style="flex:1;height:48px;border:1px solid #000"></div></div>
-   <div style="display:flex;gap:10px;margin:24px 28px 0">
-    <div style="width:80px;height:80px;background:#ff7262"></div><div style="width:80px;height:80px;background:#1abcfe"></div><div style="width:80px;height:80px;background:#0acf83"></div></div>
+  <div class="copy">
+    <div class="tag"><b>New</b> Meet Figma Assistant</div>
+    <h1>Ask anything.<br>Get it done—on the canvas.</h1>
+    <p class="sub">Figma Assistant knows your files, your team, and your context. Ask questions, tidy layers, and ship faster—together.</p>
+    <div class="ctas">
+      <button class="b b1">Try Figma Assistant</button>
+      <button class="b b2">See how it works</button>
+    </div>
+    <div class="note">Available now in Figma Design, FigJam, and Dev Mode.</div>
   </div>
-  <div class="cursor" style="left:430px;top:400px"><svg width="16" height="18"><path d="M0 0l16 7-7 2-3 7z" fill="#0acf83"/></svg><span style="background:#0acf83;color:#000">Maya</span></div>
-  <div class="chat">
-   <div class="ch"><svg width="14" height="14"><path d="M7 0l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#a259ff"/></svg>Figma Assistant</div>
-   <div class="you">Make dark mode variants of this checkout flow.</div>
-   <div class="msg">Done. I built 6 dark variants using your team's color tokens. Contrast checks pass on every screen.</div>
-   <div class="msg" style="padding-top:0;font-family:'figmaMono','JetBrains Mono',monospace;font-size:12px;color:#697485">✓ 6 frames added · 0 detached styles</div>
-   <div class="inp"><span>Ask a question or give a task…</span><span>↵</span></div>
+  <div class="art">
+    <div class="photo">
+      <svg width="100%" height="100%" viewBox="0 0 600 620" preserveAspectRatio="none"><circle cx="470" cy="120" r="70" fill="#ffd9a8" opacity=".7"/><path d="M0 430 Q150 340 300 410 T600 380 V620 H0Z" fill="#4f6b4a" opacity=".7"/><path d="M0 500 Q200 440 380 500 T600 480 V620 H0Z" fill="#3c5439" opacity=".8"/></svg>
+    </div>
+    <!-- design frame -->
+    <div class="card" style="left:0;top:80px;width:400px;height:430px;padding:16px">
+      <div style="display:flex;gap:6px;margin-bottom:14px"><i style="width:10px;height:10px;border-radius:50%;background:#ddd"></i><i style="width:10px;height:10px;border-radius:50%;background:#ddd"></i><i style="width:10px;height:10px;border-radius:50%;background:#ddd"></i><span class="mono" style="margin-left:auto;font-size:11px;color:#697485">Checkout — v3</span></div>
+      <div style="height:150px;border-radius:10px;background:#f3ffe3;margin-bottom:12px;border:2px solid #000;position:relative"><span class="mono" style="position:absolute;top:-22px;left:-2px;background:#000;color:#fff;font-size:10px;padding:2px 6px">Hero / 1440</span></div>
+      <div style="height:14px;width:70%;background:#000;border-radius:4px;margin-bottom:10px"></div>
+      <div style="height:10px;width:90%;background:#e5e5e5;border-radius:4px;margin-bottom:6px"></div>
+      <div style="height:10px;width:60%;background:#e5e5e5;border-radius:4px;margin-bottom:20px"></div>
+      <div style="display:flex;gap:10px"><div style="flex:1;height:80px;background:#f2f2f2;border-radius:8px"></div><div style="flex:1;height:80px;background:#f2f2f2;border-radius:8px"></div><div style="flex:1;height:80px;background:#f2f2f2;border-radius:8px"></div></div>
+    </div>
+    <!-- assistant panel -->
+    <div class="card" style="right:30px;top:150px;width:330px;padding:18px;font-size:14px">
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:14px;font-weight:520">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.5"><path d="M12 2l2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2z"/></svg>Figma Assistant<span style="margin-left:auto;color:#697485">✕</span></div>
+      <div style="background:#f2f2f2;border-radius:12px;padding:10px 12px;margin-left:40px;margin-bottom:10px">Which buttons don't match our design system?</div>
+      <div style="padding:2px 0 10px">Found 6 off-system buttons on this page. Want me to swap them for <span class="mono" style="font-size:12px">Button/Primary</span>?</div>
+      <div style="display:flex;gap:8px;margin-bottom:14px"><span style="background:#000;color:#fff;border-radius:999px;padding:6px 12px;font-size:13px">Swap all 6</span><span style="border:1px solid #000;border-radius:999px;padding:6px 12px;font-size:13px">Show me</span></div>
+      <div style="border:1px solid #ddd;border-radius:10px;padding:10px 12px;color:#697485;display:flex">Ask Assistant…<span style="margin-left:auto;color:#000">↑</span></div>
+    </div>
+    <!-- cursor -->
+    <div style="position:absolute;left:330px;top:470px">
+      <svg width="20" height="22" viewBox="0 0 20 22"><path d="M1 1l17 8-7 2-3 8z" fill="#000" stroke="#fff" stroke-width="1.5"/></svg>
+      <span style="background:#000;color:#fff;font-size:12px;padding:3px 8px;border-radius:999px;margin-left:12px">Maya</span>
+    </div>
+    <!-- mobile -->
+    <div class="card" style="left:180px;bottom:0;width:170px;height:200px;padding:12px">
+      <div style="height:90px;border-radius:8px;background:linear-gradient(160deg,#f6b06a,#8fa77a);margin-bottom:10px"></div>
+      <div style="height:9px;width:80%;background:#000;border-radius:3px;margin-bottom:6px"></div>
+      <div style="height:8px;width:60%;background:#e5e5e5;border-radius:3px;margin-bottom:14px"></div>
+      <div style="height:28px;background:#000;border-radius:8px"></div>
+    </div>
   </div>
-  <div class="cursor" style="right:90px;top:520px"><svg width="16" height="18"><path d="M0 0l16 7-7 2-3 7z" fill="#a259ff"/></svg><span style="background:#a259ff">Assistant</span></div>
- </div>
 </section>
 </body>
 </html>

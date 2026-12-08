@@ -1,64 +1,61 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<title>Figma Assistant</title>
+<html lang="en"><head><meta charset="utf-8"><title>Figma Assistant</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{width:1440px;height:900px;overflow:hidden;background:#fff;color:#000;font-family:"Figma Sans",Inter,"Helvetica Neue",Arial,sans-serif}
-nav{height:78px;border-bottom:1px solid #E5E5E5;display:flex;align-items:center;padding:0 40px;justify-content:space-between}
-.l{display:flex;align-items:center;gap:32px;font-size:15px}
-.l svg{margin-right:16px}
-.r{display:flex;align-items:center;gap:12px;font-size:15px}
-.btn{padding:10px 16px;border-radius:8px;text-decoration:none;color:#000}
-.o{border:1px solid #E5E5E5}.s{background:#000;color:#fff}
-.hero{display:grid;grid-template-columns:560px 1fr;gap:40px;padding:128px 40px 0}
-.tag{display:inline-flex;gap:8px;align-items:center;font-size:15px;background:#F5F5F5;border-radius:999px;padding:6px 14px;margin-bottom:32px}
-h1{font-size:64px;font-weight:400;line-height:1.05;letter-spacing:-1.5px;margin-bottom:24px}
-p.sub{font-size:18px;line-height:1.5;max-width:470px;margin-bottom:40px}
-.cta{display:flex;gap:16px}
-.big{font-size:22px;padding:18px 28px;border-radius:20px;text-decoration:none}
+body{font-family:"Figma Sans",Inter,"Helvetica Neue",Arial,sans-serif;background:#fff;color:#000;width:1440px;height:900px;overflow:hidden}
+nav{height:78px;border-bottom:1px solid #E5E5E5;display:flex;align-items:center;padding:0 40px;font-size:15px}
+.links{display:flex;gap:28px;margin-left:44px}
+.links span{display:flex;align-items:center;gap:6px}
+.right{margin-left:auto;display:flex;gap:12px;align-items:center}
+.nb{padding:10px 16px;border-radius:8px;border:1px solid #E5E5E5}
+.nb.k{background:#000;color:#fff;border-color:#000}
+.hero{display:grid;grid-template-columns:560px 1fr;gap:40px;padding:120px 40px 0}
+.tag{display:inline-flex;gap:8px;align-items:center;font-size:15px;background:#F5F5F5;border-radius:999px;padding:6px 14px 6px 8px;margin-bottom:28px}
+.tag b{font-weight:400;background:#000;color:#fff;border-radius:999px;padding:2px 10px;font-size:13px}
+h1{font-size:72px;font-weight:400;line-height:1.04;letter-spacing:-1.6px}
+p.s{font-size:20px;line-height:1.5;margin:28px 0 40px;max-width:480px}
+.btns{display:flex;gap:12px}
+.hb{font-size:24px;padding:18px 30px;border-radius:20px;border:1px solid #E5E5E5}
+.hb.k{background:#000;color:#fff;border-color:#000}
 .proof{margin-top:40px;font-size:15px;color:#000;opacity:.6}
-.stage{position:relative;height:620px}
-.card{position:absolute;background:#fff;border:1px solid #E5E5E5;border-radius:16px;box-shadow:0 20px 50px rgba(0,0,0,.08);overflow:hidden}
-.panel{position:absolute;inset:-20px -40px 60px 40px;background:#F5F5F5;border-radius:24px}
-.msg{font-size:14px;line-height:1.45;padding:10px 14px;border-radius:14px;margin-bottom:10px}
-</style>
-</head>
-<body>
+.stage{position:relative;height:640px}
+.panel{position:absolute;inset:-20px -40px 40px 20px;background:#F5F5F5;border-radius:24px}
+.win{position:absolute;background:#fff;border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.12);overflow:hidden}
+.bar{height:36px;border-bottom:1px solid #E5E5E5;display:flex;align-items:center;gap:6px;padding:0 12px;font-size:12px}
+.chat{font-size:14px;line-height:1.45}
+.bub{padding:10px 14px;border-radius:14px;margin:10px 14px}
+</style></head><body>
 <nav>
- <div class="l">
-  <svg width="16" height="24" viewBox="0 0 38 57"><path fill="#1ABCFE" d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0z"/><path fill="#0ACF83" d="M0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5a9.5 9.5 0 1 1-19 0z"/><path fill="#FF7262" d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19z"/><path fill="#F24E1E" d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z"/><path fill="#A259FF" d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z"/></svg>
-  <span>Products ⌄</span><span>Solutions ⌄</span><span>Community ⌄</span><span>Resources ⌄</span><span>Pricing</span>
- </div>
- <div class="r"><a class="btn">Log in</a><a class="btn o">Contact sales</a><a class="btn s">Get started for free</a></div>
+<svg width="16" height="24" viewBox="0 0 38 57"><path fill="#1ABCFE" d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0z"/><path fill="#0ACF83" d="M0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5a9.5 9.5 0 1 1-19 0z"/><path fill="#FF7262" d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19z"/><path fill="#F24E1E" d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z"/><path fill="#A259FF" d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z"/></svg>
+<div class="links"><span>Products <svg width="10" height="6"><path d="M1 1l4 4 4-4" stroke="#000" stroke-width="1.5" fill="none"/></svg></span><span>Solutions <svg width="10" height="6"><path d="M1 1l4 4 4-4" stroke="#000" stroke-width="1.5" fill="none"/></svg></span><span>Community</span><span>Resources</span><span>Pricing</span></div>
+<div class="right"><span style="padding:0 8px">Log in</span><span class="nb">Contact sales</span><span class="nb k">Get started for free</span></div>
 </nav>
 <section class="hero">
- <div>
-  <div class="tag">New · Figma Assistant</div>
-  <h1>Ask anything. Get work done.</h1>
-  <p class="sub">Figma Assistant lives right on your canvas. It answers questions about your files, finds what you need and takes on the busywork, so your team can stay in the flow from idea to ship.</p>
-  <div class="cta"><a class="big" style="background:#000;color:#fff">Try Assistant</a><a class="big" style="border:1px solid #E5E5E5;color:#000">Learn more</a></div>
-  <div class="proof">Available today in Figma Design, FigJam and Figma Make.</div>
- </div>
- <div class="stage">
-  <div class="panel"></div>
-  <div class="card" style="left:80px;top:20px;width:560px;height:400px">
-   <div style="height:40px;border-bottom:1px solid #E5E5E5;display:flex;align-items:center;padding:0 16px;font-size:13px;gap:8px">Field guide app · Home</div>
-   <svg width="560" height="360"><rect width="560" height="360" fill="#dfe9dc"/><circle cx="420" cy="90" r="50" fill="#f6e6b8"/><path d="M0 260 Q140 170 280 240 T560 200 V360 H0z" fill="#7ea46f"/><path d="M0 300 Q200 240 560 290 V360 H0z" fill="#4f7a4a"/><path d="M180 150 q30-30 60 0 q-30-10-60 0z" fill="#3a3a3a"/><rect x="32" y="32" width="200" height="28" rx="6" fill="#fff"/><text x="44" y="51" font-size="13" font-family="Inter">Spotted near you</text></svg>
-  </div>
-  <div class="card" style="left:20px;top:330px;width:220px;height:270px;transform:rotate(-4deg)">
-   <svg width="220" height="270"><rect width="220" height="270" fill="#f3d9d3"/><circle cx="110" cy="120" r="44" fill="#FF7262"/><circle cx="110" cy="120" r="16" fill="#f6e6b8"/><rect x="104" y="160" width="6" height="110" fill="#4f7a4a"/></svg>
-  </div>
-  <div class="card" style="left:470px;top:250px;width:330px;padding:18px">
-   <div style="font-size:15px;font-weight:500;margin-bottom:14px">Assistant</div>
-   <div class="msg" style="background:#F5F5F5;margin-left:40px">Which screens still use the old button style?</div>
-   <div class="msg" style="border:1px solid #E5E5E5">I found 6 screens. Want me to swap them to the new primary button component?</div>
-   <div style="display:flex;gap:8px;margin-top:6px"><span style="background:#000;color:#fff;font-size:13px;padding:7px 12px;border-radius:8px">Update all</span><span style="border:1px solid #E5E5E5;font-size:13px;padding:7px 12px;border-radius:8px">Show me</span></div>
-   <div style="margin-top:16px;border:1px solid #E5E5E5;border-radius:10px;padding:10px 12px;font-size:13px;opacity:.5">Ask Assistant…</div>
-  </div>
- </div>
+<div>
+<div class="tag"><b>New</b> Figma Assistant</div>
+<h1>Ask anything. Get work done.</h1>
+<p class="s">Meet Figma Assistant, built right into your canvas. It answers questions, finds what you need and handles the busywork, so your team can go from idea to ship, together.</p>
+<div class="btns"><span class="hb k">Try Assistant</span><span class="hb">Learn more</span></div>
+<p class="proof">Available today in Figma Design, FigJam and Figma Make.</p>
+</div>
+<div class="stage">
+<div class="panel"></div>
+<div class="win" style="left:60px;top:30px;width:560px;height:420px">
+<div class="bar"><span style="width:8px;height:8px;border-radius:50%;background:#E5E5E5"></span>Travel app — Home</div>
+<div style="display:flex;height:384px">
+<div style="width:120px;border-right:1px solid #E5E5E5;padding:12px;font-size:11px;line-height:2.2;color:#555">Frame 12<br>Hero<br>Card list<br>Nav bar<br>Button</div>
+<div style="flex:1;background:#F5F5F5;display:flex;gap:18px;align-items:center;justify-content:center">
+<svg width="150" height="300" viewBox="0 0 150 300"><rect width="150" height="300" rx="20" fill="#fff"/><rect x="10" y="14" width="130" height="120" rx="12" fill="#8fc7a8"/><path d="M10 110l40-40 30 30 25-20 35 30v12a12 12 0 0 1-12 12H22a12 12 0 0 1-12-12z" fill="#3f8a63"/><circle cx="110" cy="44" r="12" fill="#f7e08a"/><rect x="10" y="148" width="90" height="10" rx="5" fill="#000"/><rect x="10" y="166" width="120" height="8" rx="4" fill="#E5E5E5"/><rect x="10" y="252" width="130" height="34" rx="12" fill="#000"/></svg>
+<svg width="150" height="300" viewBox="0 0 150 300"><rect width="150" height="300" rx="20" fill="#fff" stroke="#A259FF" stroke-width="2"/><rect x="10" y="14" width="130" height="80" rx="12" fill="#f3c2b5"/><circle cx="75" cy="54" r="22" fill="#F24E1E" opacity=".7"/><rect x="10" y="108" width="130" height="50" rx="10" fill="#F5F5F5"/><rect x="10" y="166" width="130" height="50" rx="10" fill="#F5F5F5"/><rect x="10" y="252" width="130" height="34" rx="12" fill="#000"/></svg>
+</div></div></div>
+<div class="win chat" style="right:-10px;top:250px;width:340px;height:340px">
+<div class="bar" style="font-size:13px">✦ Assistant<span style="margin-left:auto">×</span></div>
+<div class="bub" style="background:#F5F5F5;margin-left:60px">Which components on this page aren't from our design system?</div>
+<div class="bub" style="border:1px solid #E5E5E5">Found 3 detached buttons on Home. Want me to swap them for <u>Button / Primary</u>?</div>
+<div class="bub" style="background:#F5F5F5;margin-left:120px">Yes, swap them.</div>
+<div style="margin:14px;border:1px solid #E5E5E5;border-radius:12px;padding:12px;color:#888;font-size:13px">Ask Figma Assistant…</div>
+</div>
+</div>
 </section>
-</body>
-</html>
+</body></html>

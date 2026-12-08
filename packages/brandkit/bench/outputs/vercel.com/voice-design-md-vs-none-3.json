@@ -1,0 +1,10 @@
+[
+  {
+    "winner": "A",
+    "reason": "A closely matches Vercel's terse, declarative rhythm, with short fragments and a customer-proof line ('Acme cut triage time by 62%.') that mirrors the real 'X powers Y on Vercel' pattern, while B runs to longer, more elaborate sentences."
+  },
+  {
+    "winner": "B",
+    "reason": "B uses terse imperative headlines and a customer-proof stat line ('Acme cut triage time by 62%'), which mirrors the real pattern of short imperatives paired with '[Company] does X on Vercel' stats more closely than A's longer explanatory prose."
+  }
+]

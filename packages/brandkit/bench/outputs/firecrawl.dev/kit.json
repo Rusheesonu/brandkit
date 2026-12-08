@@ -5,7 +5,7 @@
   "name": "Firecrawl",
   "url": "https://www.firecrawl.dev/",
   "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-  "extractedAt": "2026-12-08T16:30:07.856Z",
+  "extractedAt": "2026-12-08T17:23:32.981Z",
   "contentHash": "6209760b9d062d32cb9c5ec16e4115ad",
   "pages": [
     {
@@ -39,15 +39,21 @@
         "hex": "#ff4d00",
         "role": "primary",
         "name": "--alexandria-orange",
-        "score": 103.42,
+        "score": 190.42,
         "usage": [
+          "button background",
           "link text",
           "body text",
-          "logo",
-          "card background"
+          "logo"
         ],
         "confidence": 0.97,
         "evidence": [
+          {
+            "source": "https://www.firecrawl.dev/",
+            "method": "computed-style",
+            "selector": "div.flex.flex-col > div.flex.items-center > a.contents > button.lg-max\\:w-full.\\[\\&\\>span\\]\\:px-6",
+            "detail": "background-color of button \"Start for free\""
+          },
           {
             "source": "https://www.firecrawl.dev/",
             "method": "html",
@@ -65,12 +71,6 @@
             "method": "computed-style",
             "selector": "main.overflow-x-clip > div.banner-root.container > div.banner-pill.p-10",
             "detail": "badge background"
-          },
-          {
-            "source": "https://www.firecrawl.dev/",
-            "method": "computed-style",
-            "selector": "div.w-300.relative > button.w-full.text-left > div.mt-8 > a.inline-flex.items-center",
-            "detail": "color of link \"Learn more\""
           }
         ]
       },
@@ -140,20 +140,20 @@
         "hex": "#ffffff",
         "role": "surface",
         "name": "--accent-white",
-        "score": 63.86,
+        "score": 63.81,
         "usage": [
-          "button text",
           "link text",
-          "card background",
-          "body text"
+          "button text",
+          "button background",
+          "card background"
         ],
         "confidence": 0.97,
         "evidence": [
           {
             "source": "https://www.firecrawl.dev/",
             "method": "computed-style",
-            "selector": "div.flex.flex-col > div.flex.items-center > a.contents > button.lg-max\\:w-full.\\[\\&\\>span\\]\\:px-6",
-            "detail": "color of button \"Start for free\""
+            "selector": "section#alexandria > div.relative.z-\\[1\\] > div.mx-auto.mt-32 > a.inline-flex.h-40",
+            "detail": "background-color of button \"Browse Alexandria\""
           },
           {
             "source": "https://www.firecrawl.dev/",
@@ -178,7 +178,7 @@
         "hex": "#262626",
         "role": "text",
         "name": "--accent-black",
-        "score": 543.69,
+        "score": 539.19,
         "usage": [
           "button text",
           "link text",
@@ -237,30 +237,6 @@
         ]
       },
       {
-        "hex": "#606060",
-        "role": "other",
-        "score": 263.16,
-        "usage": [
-          "link text",
-          "body text"
-        ],
-        "confidence": 0.69,
-        "evidence": [
-          {
-            "source": "https://www.firecrawl.dev/",
-            "method": "computed-style",
-            "selector": "div.lg\\:flex.relative > div.flex-1.min-w-0 > div.flex-1.min-w-0 > a.text-body-medium.group",
-            "detail": "color of link \"Linkedin\""
-          },
-          {
-            "source": "https://www.firecrawl.dev/",
-            "method": "computed-style",
-            "selector": "div.relative.py-88 > div.relative > div > div.section-head-title.max-w-369",
-            "detail": "text color"
-          }
-        ]
-      },
-      {
         "hex": "#ffe6db",
         "role": "other",
         "name": "--border-faint",
@@ -295,6 +271,30 @@
             "source": "https://www.firecrawl.dev/",
             "method": "screenshot",
             "detail": "1.7% of first viewport"
+          }
+        ]
+      },
+      {
+        "hex": "#606060",
+        "role": "other",
+        "score": 86.16,
+        "usage": [
+          "link text",
+          "body text"
+        ],
+        "confidence": 0.69,
+        "evidence": [
+          {
+            "source": "https://www.firecrawl.dev/",
+            "method": "computed-style",
+            "selector": "div.relative.py-88 > div.relative > div > div.section-head-title.max-w-369",
+            "detail": "text color"
+          },
+          {
+            "source": "https://www.firecrawl.dev/",
+            "method": "computed-style",
+            "selector": "div.lg\\:flex.relative > div.flex-1.min-w-0 > div.flex-1.min-w-0 > a.text-body-medium.group",
+            "detail": "color of link \"Linkedin\""
           }
         ]
       },
@@ -659,7 +659,7 @@
           "kind": "self-hosted",
           "url": "https://www.firecrawl.dev/_next/static/immutable/media/400-s.p.0sbn468ex08t1.woff2"
         },
-        "confidence": 0.86,
+        "confidence": 0.95,
         "evidence": [
           {
             "source": "https://www.firecrawl.dev/",
@@ -842,67 +842,66 @@
   },
   "voice": {
     "source": "llm",
-    "summary": "Firecrawl talks like a builder explaining infrastructure to other builders: short, plain, declarative sentences about what agents can do, where the data comes from, and what it costs.",
+    "summary": "Firecrawl talks like a builder explaining infrastructure to other builders: short, plain, agent-first sentences that say exactly what the tool does and where the data comes from.",
     "traits": [
       {
-        "trait": "Plainspoken builder",
-        "description": "Explains technical infrastructure in grade-six sentences like \"Get clean context from any page.\" with no buzzword padding."
+        "trait": "Plainspoken technical",
+        "description": "Explains APIs in everyday words, like \"Get clean context from any page\" and \"Search, scrape and interact with any page.\""
       },
       {
-        "trait": "Agent-first",
-        "description": "Frames nearly every benefit around what \"your agent\" can do, treating agents as workers that \"do real jobs now.\""
+        "trait": "Agent-centric",
+        "description": "The agent is the main character. \"your agent\" does real jobs, reads docs and calls providers."
+      },
+      {
+        "trait": "Declarative and confident",
+        "description": "States facts flatly with no hedging: \"Agents do real jobs now\" and \"We handle the hard parts.\""
       },
       {
         "trait": "Source-obsessed",
-        "description": "Keeps returning to provenance with lines like \"straight from the source\" and \"Every answer shows where it came from.\""
+        "description": "Keeps returning to provenance and checkability: \"straight from the source\" and \"Every answer shows where it came from.\""
       },
       {
-        "trait": "Transparent to the decimal",
-        "description": "Spells out credits, failures and billing edge cases outright, for example \"A scrape that returns no result is not charged.\""
-      },
-      {
-        "trait": "Open and confident",
-        "description": "Lets short statements like \"It's open source.\" and \"We handle the hard parts\" stand without hype."
+        "trait": "Transparent about money",
+        "description": "Pricing copy spells out credits, edge cases and what isn't charged, without spin."
       }
     ],
     "do": [
-      "Name the agent as the actor: \"your agent reads…\", \"give your agent a domain\".",
-      "State concrete inputs and outputs (markdown, JSON, filings, court records).",
-      "Write headlines as short sentence-case claims or imperatives.",
-      "Give exact numbers for pricing, credits and scale.",
-      "Use list-of-three nouns without the Oxford comma (\"filings, records, papers\").",
-      "End explanations with a blunt one-line payoff."
+      "Make the agent or the builder the subject of the sentence",
+      "Name the concrete action, such as search, scrape, crawl, call or verify",
+      "Write short declarative sentences that land in under 12 words",
+      "Tie claims to where the data comes from",
+      "Cite hard numbers like 1.5M+ users, 50x faster or 1 credit per page",
+      "Use compact imperative headers like \"Go to the source.\""
     ],
     "dont": [
-      "Don't use enterprise abstractions like \"solutions\" or \"synergy\".",
-      "Don't hedge or over-qualify; say what it does.",
-      "Don't hype with exclamation marks in brand copy (leave that to user quotes).",
-      "Don't hide costs or limits behind \"contact us\" language when a number exists.",
-      "Don't write long compound sentences stacked with clauses.",
-      "Don't talk about \"businesses\" when you mean agents, builders or teams."
+      "Don't use enterprise buzzwords about growth or transformation",
+      "Don't hedge with \"may help\" or \"could potentially\"",
+      "Don't write long multi-clause value propositions",
+      "Don't hide pricing caveats or edge cases",
+      "Don't use exclamation points in brand copy"
     ],
     "vocabulary": {
       "prefer": [
         "your agent",
-        "clean data",
         "straight from the source",
+        "clean data",
         "the live web",
-        "build with",
-        "open source",
         "knowledge infrastructure",
-        "connect once",
         "real jobs",
-        "the hard parts"
+        "We handle the hard parts",
+        "build in the open",
+        "Connect once",
+        "light on tokens"
       ],
       "avoid": [
         "solutions",
         "leverage",
-        "cutting-edge",
         "synergy",
         "empower",
+        "cutting-edge",
         "seamless",
-        "world-class",
-        "revolutionize"
+        "unlock",
+        "world-class"
       ]
     },
     "sentenceStyle": {
@@ -910,31 +909,31 @@
       "person": "mixed",
       "readingGrade": 6.1,
       "headlineCase": "sentence",
-      "notes": "Short declaratives of about 5 to 12 words, often paired in twos (\"Connect once. It works in the tools you already use.\"). Periods do the work, with commas for lists, rare semicolons only in billing detail, and no exclamation marks."
+      "notes": "Headlines are sentence case and often full sentences with a period. Lines are short and punchy, use lists without the Oxford comma (\"filings, records, papers and live data\"), and alternate a bold claim with a plain one-line explanation."
     },
     "examples": [
-      {
-        "quote": "Knowledge infrastructure to make your agents smarter",
-        "source": "https://www.firecrawl.dev/"
-      },
       {
         "quote": "Agents do real jobs now",
         "source": "https://www.firecrawl.dev/"
       },
       {
-        "quote": "When a source has the answer, your agent should get it there, not from a page about it.",
-        "source": "https://www.firecrawl.dev/about"
+        "quote": "Everything else, straight from the source",
+        "source": "https://www.firecrawl.dev/"
+      },
+      {
+        "quote": "Connect once. It works in the tools you already use.",
+        "source": "https://www.firecrawl.dev/"
       }
     ],
     "rewrite": {
       "generic": "We offer a wide range of solutions to help your business grow and succeed.",
-      "onBrand": "Search, scrape and call data at the source. Your agent gets clean answers, and we handle the hard parts."
+      "onBrand": "Search, scrape, crawl or call a source. Your agent gets clean data for the job."
     },
     "confidence": 0.7000000000000001
   },
   "visual": {
-    "source": "heuristic",
-    "imagery": null,
+    "source": "vision",
+    "imagery": "No photography; abstract technical graphics — faint grid lines, ASCII-art dot/character textures in gray and orange, and a wireframe browser/product UI mockup peeking below.",
     "density": "balanced",
     "cornerRadius": {
       "px": 0,
@@ -942,9 +941,21 @@
     },
     "shadows": "subtle",
     "gradients": false,
-    "iconography": null,
-    "motifs": [],
-    "confidence": 0.5,
+    "iconography": "Thin line icons in gray with small orange accents, plus monochrome partner logo chips.",
+    "motifs": [
+      "Light gray blueprint grid with dot intersections",
+      "ASCII character art patterns",
+      "Orange four-point sparkle markers in circles",
+      "Bracketed monospace labels like [ 200 OK ]"
+    ],
+    "layout": [
+      "Full-width orange announcement bar on top, then logo left, centered nav links, GitHub count and gray Sign up pill right",
+      "Centered hero over a gridded off-white canvas: small outlined pill badge, then large two-line semibold dark sans headline with the final word in orange",
+      "Centered gray subtext, then a solid orange rounded 'Start for free' button beside a light-gray dropdown button with stacked logo avatars",
+      "Below, a white elevated input card with tab-like mode toggles (Search/Scrape/Map/Crawl) and an orange arrow submit button",
+      "Sections separated by thin grid lines; a framed browser-window UI mockup begins below the fold"
+    ],
+    "confidence": 0.75,
     "evidence": [
       {
         "source": "https://www.firecrawl.dev/",
@@ -957,28 +968,28 @@
         "method": "computed-style",
         "selector": "div.flex.flex-col > div.flex.items-center > a.contents > button.lg-max\\:w-full.\\[\\&\\>span\\]\\:px-6",
         "detail": "box-shadow: color(display-p3 0.9804 0.1127 0.098 / 0.2) 0px -6px 12px 0px inset, color(displ"
+      },
+      {
+        "source": "https://www.firecrawl.dev/",
+        "method": "vision",
+        "detail": "homepage first viewport, 1440x900"
       }
     ]
   },
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 11304,
+    "durationMs": 10014,
     "partial": false,
-    "skipped": [
-      {
-        "section": "visual",
-        "reason": "no screenshot (fetcher does not render pages)"
-      }
-    ],
+    "skipped": [],
     "warnings": [
       "voice: dropped 2 example quote(s) the model returned that do not appear verbatim on the site"
     ],
     "cost": {
-      "usd": 0.0432,
-      "inputTokens": 5885,
-      "outputTokens": 982,
-      "modelCalls": 1,
+      "usd": 0.0588,
+      "inputTokens": 8307,
+      "outputTokens": 1280,
+      "modelCalls": 2,
       "cached": false
     },
     "model": "claude-opus-5-5"

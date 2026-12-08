@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rainbrand Assistant · Rainbrand</title>
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#ffffff;color:#0a0a0a;font-family:"rainbrandFont",system-ui,sans-serif;font-size:17px;line-height:1.53}
+.mono{font-family:"Geist Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.08em;font-size:12px}
+nav{height:88px;padding:0 56px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:10px;font-size:22px;font-weight:500;letter-spacing:-.01em}
+.links{display:flex;gap:36px;color:#3b3b3b;font-size:15px}
+.pill{display:inline-flex;align-items:center;gap:10px;border-radius:20px;padding:10px 20px;font-size:15px;font-weight:500;text-decoration:none}
+.dark{background:#0a0a0a;color:#ffffff}
+main{display:grid;grid-template-columns:1fr 640px;gap:56px;padding:40px 56px 0;height:780px}
+.left{padding-top:56px}
+.badge{display:inline-flex;align-items:center;gap:8px;border:1px solid #d9d9d9;border-radius:20px;padding:6px 14px;color:#3b3b3b}
+.dot{width:6px;height:6px;border-radius:50%;background:#0a0a0a}
+h1{font-weight:400;font-size:64px;line-height:1.04;letter-spacing:-.025em;margin:28px 0 24px;max-width:620px}
+.sub{color:#3b3b3b;max-width:500px;font-size:19px}
+.ctas{display:flex;align-items:center;gap:28px;margin-top:40px}
+.ctas .pill{padding:16px 28px;font-size:17px}
+.link{color:#0a0a0a;text-decoration:underline;text-underline-offset:4px;font-size:16px}
+.works{margin-top:72px;color:#3b3b3b}
+.tools{display:flex;gap:36px;margin-top:14px;font-size:18px;font-weight:500;color:#0a0a0a}
+.panel{position:relative;height:640px;border-radius:20px;background:#0a0a0a;overflow:hidden;
+ -webkit-mask:radial-gradient(circle 22px at 0 50%,transparent 21px,#000 22px) left/51% 100% no-repeat,radial-gradient(circle 22px at 100% 50%,transparent 21px,#000 22px) right/51% 100% no-repeat;
+ mask:radial-gradient(circle 22px at 0 50%,transparent 21px,#000 22px) left/51% 100% no-repeat,radial-gradient(circle 22px at 100% 50%,transparent 21px,#000 22px) right/51% 100% no-repeat}
+.glow{position:absolute;inset:0}
+.chat{position:absolute;left:48px;right:48px;top:70px;display:flex;flex-direction:column;gap:18px}
+.q{align-self:flex-end;background:#ffffff;color:#0a0a0a;border-radius:20px;padding:14px 20px;max-width:380px;font-size:16px}
+.a{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#ffffff;border-radius:20px;padding:20px 22px;max-width:470px;font-size:16px}
+.a .mono{color:rgba(255,255,255,.6);display:block;margin-bottom:10px}
+.done{display:flex;flex-direction:column;gap:8px;margin-top:14px}
+.done span{font-size:14px;color:rgba(255,255,255,.85);font-family:"Geist Mono",monospace}
+.input{position:absolute;left:48px;right:48px;bottom:44px;border:1px solid rgba(255,255,255,.28);border-radius:20px;padding:14px 20px;color:rgba(255,255,255,.55);display:flex;justify-content:space-between;font-size:15px}
+.input b{color:#ffffff;font-weight:400}
+</style>
+</head>
+<body>
+<nav>
+ <div class="logo">
+  <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#0a0a0a"/><path d="M7 16c2-5 10-5 12 0" stroke="#fff" stroke-width="1.6" fill="none"/><path d="M9.5 16c1.2-2.6 5.8-2.6 7 0" stroke="#fff" stroke-width="1.6" fill="none"/></svg>
+  Rainbrand
+ </div>
+ <div class="links"><span>Product</span><span>Assistant</span><span>Customers</span><span>Pricing</span><span>Docs</span></div>
+ <a class="pill dark" href="#">Sign in</a>
+</nav>
+<main>
+ <section class="left">
+  <span class="badge mono"><span class="dot"></span>New · Rainbrand Assistant</span>
+  <h1>Your brand, answered and done.</h1>
+  <p class="sub">Ask Rainbrand Assistant anything about your brand. It answers from your real sources, then does the work, so nobody waits on design.</p>
+  <div class="ctas">
+   <a class="pill dark" href="#">Try the Assistant →</a>
+   <a class="link" href="#">See how it works ↗</a>
+  </div>
+  <div class="works">
+   <span class="mono">Reads from the tools you already use</span>
+   <div class="tools"><span>Figma</span><span>Notion</span><span>Google Drive</span><span>Your DAM</span><span>Your codebase</span></div>
+  </div>
+ </section>
+ <section class="panel">
+  <svg class="glow" viewBox="0 0 640 640" preserveAspectRatio="none" aria-hidden="true">
+   <defs>
+    <filter id="b"><feGaussianBlur stdDeviation="38"/></filter>
+    <filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2"/><feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .07 0"/></filter>
+    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#ff2a3d"/><stop offset=".5" stop-color="#ff4fa3"/><stop offset="1" stop-color="#5b5bff"/></linearGradient>
+   </defs>
+   <g filter="url(#b)" opacity=".85">
+    <path d="M-60 560 C 160 420, 360 640, 720 380" stroke="url(#g)" stroke-width="70" fill="none"/>
+    <path d="M-40 460 C 220 360, 420 520, 700 260" stroke="url(#g)" stroke-width="26" fill="none" opacity=".7"/>
+   </g>
+   <rect width="640" height="640" filter="url(#n)"/>
+  </svg>
+  <div class="chat">
+   <div class="q">Make a launch post for LinkedIn. Use the new product colors.</div>
+   <div class="a">
+    <span class="mono">Assistant</span>
+    Found two palettes. The one in Figma is newer than the Notion page, so I used that. Here's the post, on-brand.
+    <div class="done">
+     <span>✓ Checked 3 sources</span>
+     <span>✓ Flagged 1 conflict for you</span>
+     <span>✓ Drafted post, 1200×627</span>
+    </div>
+   </div>
+  </div>
+  <div class="input"><span>Ask about your brand, or ask for work.</span><b>→</b></div>
+ </section>
+</main>
+</body>
+</html>

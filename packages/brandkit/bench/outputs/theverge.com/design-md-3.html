@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>The Verge</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&family=Fira+Mono:wght@400;500&family=Source+Serif+4:wght@400&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#fff;color:#000;font-family:'Space Grotesk',sans-serif;position:relative}
+.mono{font-family:'Fira Mono',monospace;text-transform:uppercase;letter-spacing:.08em;font-size:12px}
+.wrap{width:1200px;margin:0 auto}
+.util{display:flex;justify-content:flex-end;gap:24px;padding:14px 0 8px}
+.util a{color:#000;text-decoration:none}
+.sub{background:#5200FF;color:#fff!important;padding:6px 12px}
+nav{display:flex;align-items:center;gap:28px;border-bottom:1px solid #000;padding:12px 0 16px}
+.logo{font-weight:700;font-size:30px;letter-spacing:-.03em}
+.logo i{font-style:normal;display:inline-block;transform:skewX(-14deg)}
+.links{display:flex;gap:10px;font-size:18px;flex:1}
+.links span{color:#6B6B6B}
+.side{position:absolute;left:-150px;top:350px;transform:rotate(-90deg);font-size:150px;font-weight:700;letter-spacing:-.04em;line-height:1}
+main{display:grid;grid-template-columns:2fr 1fr;gap:40px;padding-top:40px}
+.art{height:330px;background:#FF4F1F;position:relative;overflow:hidden}
+.kick{color:#5200FF;margin:26px 0 12px}
+h1{font-size:56px;line-height:1.05;letter-spacing:-.02em;max-width:760px}
+.dek{font-family:'Source Serif 4',serif;font-size:19px;line-height:1.45;color:#6B6B6B;margin:16px 0 24px;max-width:680px}
+.cta{display:flex;gap:16px;align-items:center}
+.btn{background:#5200FF;color:#fff;padding:14px 22px;text-decoration:none}
+.ghost{color:#000;text-decoration:none;border-bottom:1px solid #000;padding-bottom:2px}
+aside{border-left:1px dotted #000;padding-left:32px}
+.pills{display:flex;gap:6px;margin-bottom:22px}
+.pill{border-radius:99px;padding:7px 14px;background:#E9E9E9}
+.pill.on{background:#5200FF;color:#fff}
+.item{padding:14px 0;border-bottom:1px solid #E9E9E9}
+.item h3{font-size:18px;line-height:1.2}
+.by{color:#5200FF;font-size:11px;letter-spacing:.06em;text-transform:uppercase;margin-top:8px}
+.by span{color:#6B6B6B;font-family:'Fira Mono',monospace}
+</style></head><body>
+<div class="side">Verge</div>
+<div class="wrap">
+<div class="util mono"><a href="#">Sign in</a><a class="sub" href="#">Subscribe</a></div>
+<nav><div class="logo">The <i>V</i>erge</div>
+<div class="links">Tech <span>/</span> Reviews <span>/</span> Science <span>/</span> Entertainment <span>/</span> AI <span>/</span> More</div>
+<svg width="22" height="22" fill="none" stroke="#000" stroke-width="1.5"><path d="M5 16V10a6 6 0 0 1 12 0v6l2 2H3zM9 20h4"/></svg>
+<svg width="22" height="22" stroke="#000" stroke-width="1.5"><path d="M3 6h16M3 11h16M3 16h16"/></svg></nav>
+<main><section>
+<div class="art">
+<svg width="100%" height="100%" viewBox="0 0 760 330" preserveAspectRatio="xMidYMid slice">
+<defs><pattern id="d" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#5200FF" opacity=".5"/></pattern></defs>
+<rect width="760" height="330" fill="url(#d)"/>
+<rect x="250" y="60" width="300" height="200" fill="#fff" stroke="#000" stroke-width="3"/>
+<rect x="275" y="90" width="170" height="30" fill="#E9E9E9"/>
+<rect x="355" y="140" width="170" height="44" fill="#5200FF"/>
+<rect x="275" y="204" width="210" height="30" fill="#E9E9E9"/>
+<circle cx="610" cy="90" r="60" fill="#5200FF"/>
+<path d="M590 80h40M590 100h25" stroke="#fff" stroke-width="5"/>
+<path d="M120 270l80-160 30 80 50-60" fill="none" stroke="#000" stroke-width="3"/>
+</svg></div>
+<div class="mono kick">New / The Verge Assistant</div>
+<h1>We built an AI assistant. Yes, we know.</h1>
+<p class="dek">The Verge Assistant answers your questions with our reporting and reviews, then actually does the work — comparisons, recaps, buying calls. It cites its sources, and it'll tell you when it doesn't know.</p>
+<div class="cta"><a class="btn mono" href="#">Try the Assistant</a><a class="ghost mono" href="#">How it works</a></div>
+</section>
+<aside>
+<div class="pills mono"><span class="pill on">Latest</span><span class="pill">Following</span></div>
+<div class="item"><h3>Ask it which phone to buy. Then ask it why.</h3><div class="by">Nilay Patel <span>· 2 hours ago</span></div></div>
+<div class="item"><h3>Our rules for an AI that doesn't make stuff up</h3><div class="by">Staff <span>· 3 hours ago</span></div></div>
+<div class="item"><h3>The Kindle is finally a great gadget</h3><div class="by">Reviews <span>· 5 hours ago</span></div></div>
+<div class="item"><h3>Welcome to the age of AI paranoia</h3><div class="by">Opinion <span>· 6 hours ago</span></div></div>
+<div class="mono" style="margin-top:18px">View all stories →</div>
+</aside></main></div>
+</body></html>

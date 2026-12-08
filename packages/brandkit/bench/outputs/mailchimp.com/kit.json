@@ -5,7 +5,7 @@
   "name": "Mailchimp",
   "url": "https://mailchimp.com/",
   "description": "Utilize real-time user behavior data and artificial intelligence to convert more customers. Easy to use, get started for free!",
-  "extractedAt": "2026-12-08T16:27:43.181Z",
+  "extractedAt": "2026-12-08T17:19:25.744Z",
   "contentHash": "49cdf319dff35ad40f997cb395e6b3de",
   "pages": [
     {
@@ -26,8 +26,8 @@
   ],
   "colors": {
     "roles": {
-      "primary": "#004e56",
-      "secondary": "#ffe01b",
+      "primary": "#ffe01b",
+      "secondary": null,
       "accent": null,
       "background": "#ffffff",
       "surface": "#f5f5f5",
@@ -36,39 +36,22 @@
     },
     "palette": [
       {
-        "hex": "#004e56",
+        "hex": "#ffe01b",
         "role": "primary",
-        "score": 65.25,
+        "name": "--cta-background-color",
+        "score": 115.5,
         "usage": [
-          "link text",
-          "heading text"
+          "button background",
+          "brand CSS variable"
         ],
-        "confidence": 0.69,
+        "confidence": 0.74,
         "evidence": [
           {
             "source": "https://mailchimp.com/",
             "method": "computed-style",
-            "selector": "ul > li > article.spotlightCard.backgroundCoconut > a",
-            "detail": "color of link \"Design with ease\""
+            "selector": "section > ul.holder.globalNavResponsivenessFlagOn > li > a.ctaPrimary.gse_signup_experiment_button",
+            "detail": "background-color of button \"Sign Up\""
           },
-          {
-            "source": "https://mailchimp.com/about/",
-            "method": "computed-style",
-            "selector": "article.recirculation__item.cell > div.recirculation__link > div.recirculation__info > h3.margin--bottom-1",
-            "detail": "color of h3"
-          }
-        ]
-      },
-      {
-        "hex": "#ffe01b",
-        "role": "secondary",
-        "name": "--cta-background-color",
-        "score": 8.5,
-        "usage": [
-          "brand CSS variable"
-        ],
-        "confidence": 0.62,
-        "evidence": [
           {
             "source": "https://mailchimp.com/",
             "method": "css-variable",
@@ -89,7 +72,7 @@
       {
         "hex": "#ffffff",
         "role": "background",
-        "score": 159.59,
+        "score": 158.09,
         "usage": [
           "section background",
           "screenshot",
@@ -194,7 +177,7 @@
         "hex": "#231e15",
         "role": "muted",
         "name": "--cta-stroke-color",
-        "score": 620.56,
+        "score": 602.51,
         "usage": [
           "button text",
           "heading text",
@@ -203,6 +186,12 @@
         ],
         "confidence": 0.97,
         "evidence": [
+          {
+            "source": "https://mailchimp.com/",
+            "method": "computed-style",
+            "selector": "div.module--content.module--content-12of12 > div.flex.flex--wrap > div.margin--bottom-3 > a.ctaPrimary",
+            "detail": "background-color of button \"Start Free Trial\""
+          },
           {
             "source": "https://mailchimp.com/",
             "method": "computed-style",
@@ -220,11 +209,30 @@
             "method": "computed-style",
             "selector": "section#\\36 eQufkjBGpuzG8PZjM1bx4 > div.module--content > div.margin--bottom-6 > h2",
             "detail": "color of h2"
-          },
+          }
+        ]
+      },
+      {
+        "hex": "#004e56",
+        "role": "other",
+        "score": 65.25,
+        "usage": [
+          "link text",
+          "heading text"
+        ],
+        "confidence": 0.69,
+        "evidence": [
           {
             "source": "https://mailchimp.com/",
-            "method": "css-variable",
-            "detail": "--cta-stroke-color: #231e15"
+            "method": "computed-style",
+            "selector": "ul > li > article.spotlightCard.backgroundCoconut > a",
+            "detail": "color of link \"Design with ease\""
+          },
+          {
+            "source": "https://mailchimp.com/about/",
+            "method": "computed-style",
+            "selector": "article.recirculation__item.cell > div.recirculation__link > div.recirculation__info > h3.margin--bottom-1",
+            "detail": "color of h3"
           }
         ]
       },
@@ -438,25 +446,33 @@
         "aaa": true
       },
       {
-        "foreground": "#004e56",
+        "foreground": "#ffe01b",
         "background": "#ffffff",
-        "ratio": 9.44,
-        "aa": true,
-        "aaLarge": true,
-        "aaa": true
+        "ratio": 1.32,
+        "aa": false,
+        "aaLarge": false,
+        "aaa": false
       },
       {
         "foreground": "#ffffff",
-        "background": "#004e56",
-        "ratio": 9.44,
+        "background": "#ffe01b",
+        "ratio": 1.32,
+        "aa": false,
+        "aaLarge": false,
+        "aaa": false
+      },
+      {
+        "foreground": "#000000",
+        "background": "#f5f5f5",
+        "ratio": 19.26,
         "aa": true,
         "aaLarge": true,
         "aaa": true
       },
       {
         "foreground": "#000000",
-        "background": "#f5f5f5",
-        "ratio": 19.26,
+        "background": "#ffe01b",
+        "ratio": 15.93,
         "aa": true,
         "aaLarge": true,
         "aaa": true
@@ -512,42 +528,40 @@
   "typography": {
     "fonts": [
       {
-        "family": "Tally",
+        "family": "Means Web",
         "role": "heading",
         "weights": [
-          400,
-          500,
-          700
+          400
         ],
         "fallbacks": [
-          "Graphik Web",
-          "Helvetica Neue",
-          "Helvetica",
-          "Arial"
+          "Georgia",
+          "Times",
+          "Times New Roman",
+          "serif"
         ],
         "source": {
           "kind": "self-hosted",
-          "url": "https://mailchimp.com/cdn/product/fonts/mailchimp/tally/1.0.2/Tally-Regular.woff2"
+          "url": "https://mailchimp.com/cdn/product/fonts/mailchimp/means/Means-Light-Web.woff2"
         },
-        "confidence": 0.83,
+        "confidence": 0.8,
         "evidence": [
           {
             "source": "https://mailchimp.com/",
             "method": "computed-style",
-            "selector": "div > div > div.spotlightCard__body > h3",
-            "detail": "font-family: Tally, \"Graphik Web\", \"Helvetica Neue\", Helvetica, Arial, Verdana, sans-serif"
+            "selector": "section#\\31 VSXvahLYDDCJCRT1Hm2JF > div > div > h1",
+            "detail": "font-family: \"Means Web\", Georgia, Times, \"Times New Roman\", serif"
           },
           {
             "source": "https://mailchimp.com/",
             "method": "computed-style",
-            "selector": "div.related_links.layout > ul.related_links__list.flex > li > h3.copy",
-            "detail": "font-family: Tally, \"Graphik Web\", \"Helvetica Neue\", Helvetica, Arial, Verdana, sans-serif"
+            "selector": "section#\\36 eQufkjBGpuzG8PZjM1bx4 > div.module--content > div.margin--bottom-6 > h2",
+            "detail": "font-family: \"Means Web\", Georgia, Times, \"Times New Roman\", serif"
           },
           {
             "source": "https://mailchimp.com/",
             "method": "computed-style",
-            "selector": "div.layout.content > div.contentBox--top > div.footerItemColumn > h3.copy.margin--bottom-c6",
-            "detail": "font-family: Tally, \"Graphik Web\", \"Helvetica Neue\", Helvetica, Arial, Verdana, sans-serif"
+            "selector": "h2#surveyModal__title",
+            "detail": "font-family: \"Means Web\", Georgia, Times, \"Times New Roman\", serif"
           }
         ]
       },
@@ -589,44 +603,6 @@
             "method": "computed-style",
             "selector": "aside.freeTrial--banner.discount__banner--global > span > p > a",
             "detail": "font-family: Tally, \"Graphik Web\", \"Helvetica Neue\", Helvetica, Arial, Verdana, sans-serif"
-          }
-        ]
-      },
-      {
-        "family": "Means Web",
-        "role": "display",
-        "weights": [
-          400
-        ],
-        "fallbacks": [
-          "Georgia",
-          "Times",
-          "Times New Roman",
-          "serif"
-        ],
-        "source": {
-          "kind": "self-hosted",
-          "url": "https://mailchimp.com/cdn/product/fonts/mailchimp/means/Means-Light-Web.woff2"
-        },
-        "confidence": 0.95,
-        "evidence": [
-          {
-            "source": "https://mailchimp.com/",
-            "method": "computed-style",
-            "selector": "section#\\31 VSXvahLYDDCJCRT1Hm2JF > div > div > h1",
-            "detail": "font-family: \"Means Web\", Georgia, Times, \"Times New Roman\", serif"
-          },
-          {
-            "source": "https://mailchimp.com/",
-            "method": "computed-style",
-            "selector": "h2#surveyModal__title",
-            "detail": "font-family: \"Means Web\", Georgia, Times, \"Times New Roman\", serif"
-          },
-          {
-            "source": "https://mailchimp.com/",
-            "method": "computed-style",
-            "selector": "section#\\39 SbDOATJ6zpaaD9zVgvgh > div.singlePlan__flex.module--content > div.flex > h2.margin--bottom-4",
-            "detail": "font-family: \"Means Web\", Georgia, Times, \"Times New Roman\", serif"
           }
         ]
       }
@@ -732,67 +708,67 @@
   },
   "voice": {
     "source": "llm",
-    "summary": "Mailchimp sounds like a friendly, plainspoken growth partner for small businesses, pairing short verb-first promises with concrete numbers and a soft spot for the underdog.",
+    "summary": "Mailchimp sounds like a friendly, plainspoken growth partner for small businesses, pairing short verb-first promises with concrete proof points and a soft spot for the underdog.",
     "traits": [
       {
-        "trait": "Verb-first and action-oriented",
-        "description": "Feature lines open with imperatives like \"Test and optimize your emails\" and \"Connect your favorite apps,\" so every line reads as something you can do."
+        "trait": "Verb-first and practical",
+        "description": "Feature lines open with action verbs like \"Create,\" \"Send,\" \"Sync,\" \"Turn,\" and \"Grow,\" so each line reads as something the reader can do right now."
       },
       {
-        "trait": "Proof by numbers",
-        "description": "Claims lean on specifics such as \"300+ templates,\" \"up to 30x ROI,\" and \"97% click rate\" rather than vague superlatives."
+        "trait": "Proof-backed",
+        "description": "Claims lean on specific numbers such as \"300+ templates,\" \"up to 30x ROI,\" and \"97% click rate\" rather than vague superlatives."
       },
       {
-        "trait": "Small-business champion",
-        "description": "The brand speaks up for the little guy with lines like \"empower the underdog\" and \"small world changers need a champion.\""
+        "trait": "Underdog champion",
+        "description": "The brand story keeps returning to small businesses, using phrases like \"empower the underdog\" and \"small world changers need a champion.\""
       },
       {
-        "trait": "Casual and conversational",
-        "description": "Copy slips into easy asides like \"Got a second to answer a couple questions?\" and \"And, we're hiring.\""
+        "trait": "Casually warm",
+        "description": "It drops in conversational asides like \"Got a second to answer a couple questions?\" and \"And, we’re hiring.\""
       },
       {
-        "trait": "Outcome over mechanics",
-        "description": "Tools are framed by what they produce, as in \"turn shoppers into buyers\" and \"Turn website visitors into loyal customers.\""
+        "trait": "Small-to-big framing",
+        "description": "It plays size against ambition, as in \"start small\" versus \"do big things\" and \"Spend less to grow more.\""
       }
     ],
     "do": [
-      "Start feature and benefit lines with a strong verb: Create, Send, Connect, Turn, Grow.",
-      "Back up claims with a specific figure such as 300+, 50%, or 24/7.",
-      "Frame benefits as transformations using a \"turn X into Y\" structure.",
-      "Use \"small\" and \"big\" together to celebrate growth, as in \"start small... do big things.\"",
-      "Use a quick, casual aside when inviting the reader to act.",
-      "Speak to \"you and your business\" directly."
+      "Lead benefit lines with a concrete verb (Create, Send, Turn, Connect, Grow)",
+      "Back claims with a specific number or stat, qualified with \"up to\" where needed",
+      "Speak to the reader as \"you\" and \"your business\"",
+      "Use small/big or less/more contrasts to frame growth",
+      "Keep headlines to short, outcome-focused phrases like \"Get more sales\"",
+      "Name real tools and partners (Shopify, Canva, QuickBooks) instead of abstract categories"
     ],
     "dont": [
-      "Don't use corporate filler like \"wide range of solutions.\"",
-      "Don't write long, clause-heavy sentences in headlines or feature copy.",
-      "Don't sound exclusive or enterprise-cold; keep small businesses at the center.",
-      "Don't make unquantified superlatives without a number or a footnote.",
-      "Don't bury the action; lead with what the reader gets.",
-      "Don't get jokey or slangy beyond a light conversational aside."
+      "Don't use enterprise jargon like \"synergy\" or \"leverage solutions\"",
+      "Don't stack adjectives without a fact behind them",
+      "Don't write long, clause-heavy headlines",
+      "Don't talk down to beginners; keep it \"easy-to-use\"",
+      "Don't sound corporate-cold; skip passive, distant phrasing",
+      "Don't overpromise without fine-print qualifiers"
     ],
     "vocabulary": {
       "prefer": [
         "grow",
         "turn ideas into",
-        "connect",
         "personalized",
         "seamlessly",
         "on-brand",
+        "with ease",
         "get more done",
-        "start small",
-        "do big things",
-        "the right message"
+        "small businesses",
+        "connect",
+        "boost results"
       ],
       "avoid": [
-        "solutions",
         "synergy",
         "leverage",
+        "holistic",
         "best-in-class",
+        "solutions suite",
         "enterprise-grade",
-        "revolutionary",
-        "utilize",
-        "holistic"
+        "paradigm",
+        "cutting-edge"
       ]
     },
     "sentenceStyle": {
@@ -800,7 +776,7 @@
       "person": "mixed",
       "readingGrade": 8.6,
       "headlineCase": "mixed",
-      "notes": "Short, punchy sentences of about ten words, with headlines and feature blurbs often written as three-to-five-word imperative fragments. The copy favors em dashes for asides (\"in one place—automatically\"), uses plus-sign numerals like 300+, and uses asterisks to flag claims backed by a footnote."
+      "notes": "Short declarative sentences and fragment-style bullets carry the copy, with an occasional em dash for a punchy add-on (\"in one place—automatically\"). Headlines are brief imperatives or outcomes, and stats are dropped in plainly with \"up to\" and asterisks."
     },
     "examples": [
       {
@@ -808,7 +784,7 @@
         "source": "https://mailchimp.com/"
       },
       {
-        "quote": "Send effective, personalized messages that turn shoppers into buyers.",
+        "quote": "Spend less to grow more with 50% off for 12 months, even if you change to our Premium or Essentials plans. Cancel or downgrade to our basic Free plan at any time.",
         "source": "https://mailchimp.com/"
       },
       {
@@ -818,13 +794,13 @@
     ],
     "rewrite": {
       "generic": "We offer a wide range of solutions to help your business grow and succeed.",
-      "onBrand": "Every business starts small, and our tools help you grow your own way."
+      "onBrand": "From emails to integrations, Mailchimp gives you the tools to start small and grow big."
     },
     "confidence": 0.7000000000000001
   },
   "visual": {
-    "source": "heuristic",
-    "imagery": null,
+    "source": "vision",
+    "imagery": "Warm natural-light lifestyle photography combined with product UI shown on a laptop, cropped into a large circle.",
     "density": "dense",
     "cornerRadius": {
       "px": 0,
@@ -832,9 +808,21 @@
     },
     "shadows": "subtle",
     "gradients": false,
-    "iconography": null,
-    "motifs": [],
-    "confidence": 0.5,
+    "iconography": "minimal line icons (close, chevron, checkbox outlines)",
+    "motifs": [
+      "circular photo crops",
+      "yellow underline highlight on headline words",
+      "pill-shaped outlined and yellow buttons",
+      "dark warm serif headlines"
+    ],
+    "layout": [
+      "Split layout: left-aligned text and form column, circular product/laptop image on the right",
+      "Large dark-brown serif headline, sentence case, key phrase underlined with a thick yellow marker stroke",
+      "Body copy in grey sans-serif with bold emphasis, followed by sharp-cornered select field and two-column checkbox grid",
+      "Buttons are rounded pills: Mailchimp yellow fill with dark text for primary, white with dark outline for secondary, right-aligned",
+      "Sections separated by full-bleed photo blocks and flat neutral backgrounds under a thin top utility bar and dark promo banner"
+    ],
+    "confidence": 0.75,
     "evidence": [
       {
         "source": "https://mailchimp.com/",
@@ -847,28 +835,28 @@
         "method": "computed-style",
         "selector": "section > ul.holder.globalNavResponsivenessFlagOn > li > a.ctaSecondary",
         "detail": "box-shadow: rgb(35, 30, 21) 0px 0px 0px 1px"
+      },
+      {
+        "source": "https://mailchimp.com/",
+        "method": "vision",
+        "detail": "homepage first viewport, 1440x900"
       }
     ]
   },
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 14070,
+    "durationMs": 11659,
     "partial": false,
-    "skipped": [
-      {
-        "section": "visual",
-        "reason": "no screenshot (fetcher does not render pages)"
-      }
-    ],
+    "skipped": [],
     "warnings": [
       "voice: dropped 2 example quote(s) the model returned that do not appear verbatim on the site"
     ],
     "cost": {
-      "usd": 0.0448,
-      "inputTokens": 5812,
-      "outputTokens": 1080,
-      "modelCalls": 1,
+      "usd": 0.0621,
+      "inputTokens": 8232,
+      "outputTokens": 1459,
+      "modelCalls": 2,
       "cached": false
     },
     "model": "claude-opus-5-5"

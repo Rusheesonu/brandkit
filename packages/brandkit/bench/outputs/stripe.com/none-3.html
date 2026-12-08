@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Stripe | Introducing Stripe Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Sohne","Inter",-apple-system,system-ui,sans-serif;background:#fff;color:#0a2540;width:1440px;height:900px;overflow:hidden;position:relative}
+.wave{position:absolute;top:-260px;left:-100px;width:1700px;height:780px;transform:skewY(-12deg);overflow:hidden;z-index:0}
+.wave div{position:absolute;inset:0;background:
+radial-gradient(circle at 15% 70%,#ffcb57 0,transparent 30%),
+radial-gradient(circle at 45% 80%,#ff5996 0,transparent 35%),
+radial-gradient(circle at 75% 60%,#a960ee 0,transparent 35%),
+radial-gradient(circle at 95% 80%,#90e0ff 0,transparent 30%),
+linear-gradient(90deg,#ffba27,#ff5996,#a960ee,#00d4ff)}
+nav{position:relative;z-index:2;display:flex;align-items:center;padding:22px 120px;color:#fff}
+.logo{font-weight:600;font-size:30px;letter-spacing:-1.5px;margin-right:48px}
+nav a{color:#fff;text-decoration:none;font-weight:500;font-size:15px;margin-right:30px}
+.right{margin-left:auto;display:flex;gap:10px;align-items:center}
+.pill{background:rgba(255,255,255,.25);padding:8px 16px;border-radius:999px}
+main{position:relative;z-index:2;padding:110px 120px 0;display:flex;gap:40px}
+.left{width:640px}
+.badge{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.35);color:#0a2540;font-size:14px;font-weight:500;padding:6px 14px;border-radius:999px;margin-bottom:28px}
+.badge b{background:#0a2540;color:#fff;border-radius:999px;padding:2px 8px;font-size:12px}
+h1{font-size:84px;line-height:1.02;letter-spacing:-3px;font-weight:600;color:#0a2540;mix-blend-mode:color-burn}
+p{font-size:20px;line-height:1.55;color:#425466;margin:120px 0 32px;max-width:520px}
+.ctas{display:flex;gap:20px;align-items:center}
+.btn{background:#635bff;color:#fff;padding:12px 20px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none}
+.link{color:#0a2540;font-weight:600;text-decoration:none}
+.card{width:520px;background:#fff;border-radius:12px;box-shadow:0 50px 100px -20px rgba(50,50,93,.25),0 30px 60px -30px rgba(0,0,0,.3);padding:22px;margin-top:20px}
+.hd{display:flex;align-items:center;gap:10px;font-weight:600;font-size:14px;border-bottom:1px solid #e3e8ee;padding-bottom:14px}
+.dot{width:24px;height:24px;border-radius:7px;background:linear-gradient(135deg,#635bff,#a960ee)}
+.q{background:#f6f9fc;border-radius:10px;padding:12px 14px;font-size:14px;margin:16px 0 12px 80px}
+.a{font-size:14px;color:#425466;line-height:1.5}
+.a strong{color:#0a2540}
+.chart{display:flex;align-items:flex-end;gap:8px;height:90px;margin:14px 0}
+.chart i{flex:1;background:#635bff;border-radius:3px 3px 0 0}
+.act{display:flex;gap:8px;margin-top:6px}
+.act span{border:1px solid #e3e8ee;border-radius:999px;padding:6px 12px;font-size:13px;color:#635bff;font-weight:500}
+.in{margin-top:16px;border:1px solid #e3e8ee;border-radius:8px;padding:11px 14px;font-size:14px;color:#8898aa}
+</style>
+</head>
+<body>
+<div class="wave"><div></div></div>
+<nav>
+<span class="logo">stripe</span>
+<a>Products</a><a>Solutions</a><a>Developers</a><a>Resources</a><a>Pricing</a>
+<div class="right"><a>Sign in</a><a class="pill">Contact sales ›</a></div>
+</nav>
+<main>
+<div class="left">
+<span class="badge"><b>New</b> Stripe Assistant is now in preview ›</span>
+<h1>Ask your business anything. Then get it done.</h1>
+<p>Stripe Assistant is AI built into your Dashboard. It answers questions about your revenue, customers, and payments—and takes action on them, from issuing refunds to drafting pricing changes.</p>
+<div class="ctas"><a class="btn">Try Stripe Assistant ›</a><a class="link">See how it works ›</a></div>
+</div>
+<div class="card">
+<div class="hd"><span class="dot"></span>Stripe Assistant</div>
+<div class="q">Why did failed payments spike last week?</div>
+<div class="a"><strong>Card declines rose 18%</strong>, mostly from expired cards on annual plans renewing in the EU. Enabling automatic card updates could recover an estimated <strong>€42,300</strong>.</div>
+<div class="chart"><i style="height:30%"></i><i style="height:35%"></i><i style="height:32%"></i><i style="height:40%"></i><i style="height:38%"></i><i style="height:85%;background:#ff5996"></i><i style="height:70%;background:#ff5996"></i></div>
+<div class="act"><span>Enable card updater</span><span>Email affected customers</span><span>View report</span></div>
+<div class="in">Ask a question or describe a task…</div>
+</div>
+</main>
+</body>
+</html>

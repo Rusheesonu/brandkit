@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Letter — Letter Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&family=Inter:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#F7F6F3;font-family:Inter,sans-serif;color:#1A1A1A;position:relative}
+header{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;position:relative;z-index:2}
+nav{display:flex;gap:28px;font-size:14px;color:#555}
+.logo{position:absolute;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:10px}
+.word{font-family:Newsreader,serif;font-size:22px;font-variant:small-caps;letter-spacing:.08em}
+.word i{font-size:26px}
+.hbtn{display:flex;gap:10px;align-items:center}
+.btn{height:44px;padding:0 20px;border-radius:8px;display:inline-flex;align-items:center;font-size:15px;font-weight:500;text-decoration:none}
+.p{background:#1A1A1A;color:#fff}.s{background:#fff;color:#1A1A1A;border:1px solid #E3E1DC}
+.sm{height:36px;font-size:14px;padding:0 14px}
+main{width:640px;margin:0 auto;text-align:center;position:relative;z-index:2;padding-top:28px}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid #E3E1DC;background:#fff;border-radius:99px;padding:6px 14px;font-size:13px;color:#555}
+.pill b{color:#1A1A1A;font-weight:500}
+.dot{width:8px;height:8px;border-radius:50%;background:#9FE3D6}
+h1{font-family:Newsreader,serif;font-weight:400;font-size:62px;line-height:1.1;letter-spacing:-.01em;margin:24px 0 18px}
+.sub{font-size:17px;color:#555;line-height:1.5}
+.chat{margin:32px 0 28px;text-align:left;background:#fff;border:1px solid #E3E1DC;border-radius:10px;padding:20px 22px;font-family:"IBM Plex Mono",monospace;font-size:14px;letter-spacing:.02em;line-height:1.65}
+.who{font-size:12px;color:#9A9A9A;margin-bottom:2px}
+.ag{color:#7d8fe0}
+.row{margin-bottom:12px}
+.ok{color:#3bb39d}
+.meta{color:#9A9A9A;font-size:12px}
+.ctas{display:flex;gap:12px;justify-content:center}
+.chip{display:inline-flex;gap:10px;margin-top:22px;border:1px solid #E3E1DC;background:#fff;border-radius:6px;padding:8px 14px;font-family:"IBM Plex Mono",monospace;font-size:14px;color:#555}
+.logos{margin-top:34px;display:flex;justify-content:center;gap:44px;font-weight:500;color:#9A9A9A;font-size:17px;-webkit-mask:linear-gradient(90deg,transparent,#000 20%,#000 80%,transparent)}
+svg.m{position:absolute;top:0;z-index:1}
+</style>
+</head>
+<body>
+<svg class="m" style="left:0" width="300" height="900">
+<g>
+<rect x="24" y="120" width="24" height="24" fill="#F0694A"/><circle cx="84" cy="132" r="12" fill="#A9B8F5"/><path d="M24 168h24v24A24 24 0 0 1 24 168z" fill="#F6D86B"/><polygon points="60,216 84,216 72,192" fill="#1A1A1A"/><rect x="96" y="168" width="24" height="24" fill="#9FE3D6"/><polygon points="36,240 48,252 36,264 24,252" fill="#F0694A"/><rect x="24" y="288" width="24" height="24" fill="#1A1A1A"/><circle cx="108" cy="276" r="12" fill="#F6D86B"/><path d="M144 216h24a24 24 0 0 1-24 24z" fill="#A9B8F5"/><rect x="60" y="336" width="24" height="24" fill="#A9B8F5"/><circle cx="36" cy="396" r="12" fill="#9FE3D6"/><polygon points="168,312 180,324 168,336 156,324" fill="#F0694A"/><rect x="96" y="432" width="24" height="24" fill="#F6D86B"/><path d="M24 480h24v24A24 24 0 0 1 24 480z" fill="#F0694A"/><circle cx="72" cy="540" r="12" fill="#1A1A1A"/><rect x="24" y="600" width="24" height="24" fill="#A9B8F5"/><polygon points="96,660 120,660 108,636" fill="#9FE3D6"/><rect x="24" y="708" width="24" height="24" fill="#F6D86B"/><circle cx="84" cy="756" r="12" fill="#F0694A"/><rect x="204" y="420" width="12" height="12" fill="#A9B8F5"/><circle cx="180" cy="580" r="6" fill="#F6D86B"/><rect x="132" y="720" width="24" height="24" fill="#9FE3D6"/><rect x="36" y="816" width="24" height="24" fill="#1A1A1A"/>
+</g></svg>
+<svg class="m" style="right:0;transform:scaleX(-1)" width="300" height="900">
+<rect x="36" y="144" width="24" height="24" fill="#9FE3D6"/><circle cx="96" cy="108" r="12" fill="#F0694A"/><polygon points="24,240 48,240 36,216" fill="#F6D86B"/><rect x="84" y="192" width="24" height="24" fill="#1A1A1A"/><path d="M132 264h24v24A24 24 0 0 1 132 264z" fill="#A9B8F5"/><circle cx="36" cy="300" r="12" fill="#F0694A"/><rect x="72" y="348" width="24" height="24" fill="#F6D86B"/><polygon points="36,408 48,420 36,432 24,420" fill="#A9B8F5"/><rect x="24" y="468" width="24" height="24" fill="#F0694A"/><circle cx="108" cy="492" r="12" fill="#9FE3D6"/><rect x="60" y="564" width="24" height="24" fill="#A9B8F5"/><path d="M24 624h24a24 24 0 0 1-24 24z" fill="#1A1A1A"/><circle cx="156" cy="620" r="6" fill="#F0694A"/><rect x="96" y="684" width="24" height="24" fill="#F6D86B"/><polygon points="36,780 60,780 48,756" fill="#9FE3D6"/><rect x="200" y="380" width="12" height="12" fill="#F6D86B"/><circle cx="84" cy="828" r="12" fill="#A9B8F5"/>
+</svg>
+<header>
+<nav><span>Product</span><span>Agents</span><span>Docs</span><span>Pricing</span></nav>
+<div class="logo"><svg width="30" height="30" viewBox="0 0 30 30"><rect width="8" height="8" fill="#F0694A"/><circle cx="15" cy="4" r="4" fill="#A9B8F5"/><path d="M22 0h8v8A8 8 0 0 1 22 0z" fill="#F6D86B"/><circle cx="4" cy="15" r="4" fill="#9FE3D6"/><rect x="11" y="11" width="8" height="8" fill="#1A1A1A"/><polygon points="22,19 30,19 26,11" fill="#F0694A"/><path d="M0 22h8v8A8 8 0 0 1 0 22z" fill="#F6D86B"/><rect x="11" y="22" width="8" height="8" fill="#A9B8F5"/><circle cx="26" cy="26" r="4" fill="#9FE3D6"/></svg><span class="word"><i>L</i>etter</span></div>
+<div class="hbtn"><a class="btn s sm" href="#">Log in</a><a class="btn p sm" href="#">Get started</a></div>
+</header>
+<main>
+<span class="pill"><span class="dot"></span><b>New</b> Letter Assistant is here — ask it anything!</span>
+<h1>Ask your website.<br>It already knows.</h1>
+<p class="sub">Letter Assistant answers from your site's own evidence, then does the work: pages, fixes, agent answers. Every change is logged.</p>
+<div class="chat">
+<div class="row"><div class="who">you</div>Why did ChatGPT stop citing our pricing page?</div>
+<div class="row"><div class="who ag">Letter Assistant</div>/pricing renders client-side. 4 of 6 agents saw an empty table since Mar 12. I drafted a static version with 3 plans and sources. Publish it?</div>
+<div><span class="ok">✓</span> Published /pricing · verified by 6 agents <span class="meta">· 1.8s</span></div>
+</div>
+<div class="ctas"><a class="btn p" href="#">Try Letter Assistant</a><a class="btn s" href="#">Read the changelog</a></div>
+<div class="chip"><span style="color:#9A9A9A">$</span>npx letter assistant <span style="color:#9A9A9A">⧉</span></div>
+<div class="logos"><span>Northwind</span><span>Halcyon</span><span>Fieldnote</span><span>Arcwell</span><span>Basalt</span><span>Quillon</span></div>
+</main>
+</body>
+</html>

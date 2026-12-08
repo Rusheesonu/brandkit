@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Vercel Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#000;color:#ededed;font-family:Geist,Inter,system-ui,sans-serif;height:900px;overflow:hidden;-webkit-font-smoothing:antialiased}
+nav{height:64px;display:flex;align-items:center;padding:0 32px;border-bottom:1px solid #1f1f1f}
+.logo{display:flex;align-items:center;gap:10px;font-weight:600;font-size:18px;letter-spacing:-.02em}
+.links{display:flex;gap:24px;margin-left:40px;font-size:14px;color:#a1a1a1}
+.right{margin-left:auto;display:flex;gap:10px;align-items:center}
+.btn{font-size:14px;font-weight:500;padding:0 14px;height:32px;display:inline-flex;align-items:center;border-radius:6px;text-decoration:none}
+.ghost{color:#ededed;border:1px solid #2e2e2e}
+.white{background:#ededed;color:#000}
+.hero{position:relative;text-align:center;padding-top:96px}
+.grid{position:absolute;inset:0;background-image:linear-gradient(#141414 1px,transparent 1px),linear-gradient(90deg,#141414 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse 60% 70% at 50% 30%,#000 30%,transparent 80%);-webkit-mask-image:radial-gradient(ellipse 60% 70% at 50% 30%,#000 30%,transparent 80%)}
+.glow{position:absolute;left:50%;top:380px;width:900px;height:400px;transform:translateX(-50%);background:conic-gradient(from 180deg,#0070f3,#7928ca,#ff0080,#f5a623,#0070f3);filter:blur(120px);opacity:.22;border-radius:50%}
+.in{position:relative}
+.pill{display:inline-flex;gap:8px;align-items:center;font-size:13px;border:1px solid #2e2e2e;border-radius:999px;padding:5px 12px 5px 6px;color:#a1a1a1;background:#0a0a0a}
+.pill b{background:#0070f3;color:#fff;font-weight:500;border-radius:999px;padding:2px 8px;font-size:12px}
+h1{font-size:76px;font-weight:600;letter-spacing:-.055em;line-height:1;margin:28px auto 22px;max-width:960px;color:#fff}
+p.sub{font-size:20px;color:#a1a1a1;max-width:620px;margin:0 auto;line-height:1.5;letter-spacing:-.01em}
+.cta{display:flex;gap:12px;justify-content:center;margin-top:36px}
+.cta .btn{height:48px;padding:0 22px;font-size:16px;border-radius:999px}
+.chat{width:760px;margin:56px auto 0;background:#0a0a0a;border:1px solid #2e2e2e;border-radius:12px;text-align:left;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.bar{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid #1f1f1f;font-size:13px;color:#a1a1a1}
+.msg{padding:16px 20px;font-size:14px;line-height:1.6}
+.u{color:#ededed}
+.a{color:#a1a1a1;border-top:1px solid #1a1a1a}
+code{font-family:'Geist Mono',monospace;font-size:13px;color:#ededed;background:#1a1a1a;padding:1px 6px;border-radius:4px}
+.ok{color:#50e3c2}
+.input{margin:0 16px 16px;border:1px solid #2e2e2e;border-radius:8px;padding:10px 14px;font-size:14px;color:#666;display:flex;justify-content:space-between}
+kbd{font-family:'Geist Mono',monospace;font-size:12px;border:1px solid #2e2e2e;border-radius:4px;padding:0 6px;color:#a1a1a1}
+</style>
+</head>
+<body>
+<nav>
+<div class="logo"><svg width="22" height="20" viewBox="0 0 76 65"><path d="M38 0l38 65H0z" fill="#fff"/></svg>Vercel</div>
+<div class="links"><span>Products</span><span>Solutions</span><span>Resources</span><span>Enterprise</span><span>Docs</span><span>Pricing</span></div>
+<div class="right"><a class="btn ghost">Log In</a><a class="btn ghost">Contact</a><a class="btn white">Sign Up</a></div>
+</nav>
+<section class="hero">
+<div class="grid"></div><div class="glow"></div>
+<div class="in">
+<span class="pill"><b>New</b>Introducing Vercel Assistant →</span>
+<h1>Ask your infrastructure.<br>It ships the answer.</h1>
+<p class="sub">Vercel Assistant knows your deployments, logs, and traffic. Ask a question, get a fix, and push it to production—without leaving your dashboard.</p>
+<div class="cta"><a class="btn white">▲ Try Assistant</a><a class="btn ghost">Read the Announcement</a></div>
+<div class="chat">
+<div class="bar"><svg width="12" height="11" viewBox="0 0 76 65"><path d="M38 0l38 65H0z" fill="#ededed"/></svg>Assistant · acme/storefront</div>
+<div class="msg u">Why did p95 latency on <code>/checkout</code> spike after the last deploy?</div>
+<div class="msg a">Deployment <code>dpl_8fK2</code> moved <code>getCart()</code> to a Node.js function in <code>iad1</code>, far from your database in <code>fra1</code>. I've opened a PR pinning the region. <span class="ok">● Preview ready — p95 down 64%.</span></div>
+<div class="input">Ask anything or describe a task…<kbd>⌘ K</kbd></div>
+</div>
+</div>
+</section>
+</body>
+</html>

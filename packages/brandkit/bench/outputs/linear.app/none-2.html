@@ -5,59 +5,62 @@
 <title>Linear – Meet Linear Assistant</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{width:1440px;height:900px;overflow:hidden;background:#08090a;color:#f7f8f8;font-family:Inter,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;position:relative}
-.glow{position:absolute;left:50%;top:-260px;width:1100px;height:700px;transform:translateX(-50%);background:radial-gradient(ellipse at center,rgba(94,106,210,.22),rgba(8,9,10,0) 65%);pointer-events:none}
-nav{height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 64px;border-bottom:1px solid rgba(255,255,255,.06);position:relative}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#08090a;color:#f7f8f8;font-family:Inter,-apple-system,"SF Pro Display",sans-serif;height:900px;overflow:hidden;-webkit-font-smoothing:antialiased}
+nav{height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;border-bottom:1px solid rgba(255,255,255,.06)}
 .logo{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px}
 .links{display:flex;gap:28px;font-size:13px;color:#8a8f98}
-.right{display:flex;gap:10px;align-items:center;font-size:13px}
-.btn{padding:7px 14px;border-radius:8px;font-size:13px;font-weight:500;text-decoration:none}
-.ghost{color:#d0d6e0}
-.light{background:#f7f8f8;color:#08090a}
-.hero{position:relative;text-align:center;padding-top:96px}
-.pill{display:inline-flex;align-items:center;gap:8px;padding:5px 12px 5px 6px;border:1px solid rgba(255,255,255,.1);border-radius:999px;font-size:13px;color:#d0d6e0;background:rgba(255,255,255,.03)}
-.pill b{background:#5e6ad2;color:#fff;font-weight:500;padding:2px 8px;border-radius:999px;font-size:12px}
-h1{font-size:72px;line-height:1.05;letter-spacing:-.035em;font-weight:600;margin:28px auto 22px;max-width:900px;background:linear-gradient(180deg,#f7f8f8 40%,#8a8f98);-webkit-background-clip:text;color:transparent}
-p.sub{font-size:19px;line-height:1.5;color:#8a8f98;max-width:560px;margin:0 auto}
-.ctas{margin-top:36px;display:flex;gap:12px;justify-content:center}
-.ctas .btn{padding:11px 20px;font-size:14px}
-.ctas .ghost{border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.03)}
-.panel{position:relative;margin:64px auto 0;width:1040px;height:340px;border:1px solid rgba(255,255,255,.08);border-radius:14px 14px 0 0;background:linear-gradient(180deg,#101113,#08090a);overflow:hidden;text-align:left;display:flex}
-.side{width:220px;border-right:1px solid rgba(255,255,255,.06);padding:18px;font-size:13px;color:#8a8f98}
-.side div{padding:6px 8px;border-radius:6px;margin-bottom:2px}
-.side .on{background:rgba(255,255,255,.05);color:#f7f8f8}
-.chat{flex:1;padding:28px 40px;font-size:14px}
-.q{margin-left:auto;width:fit-content;background:#1c1d21;padding:10px 14px;border-radius:10px;color:#d0d6e0}
-.a{margin-top:20px;display:flex;gap:12px;color:#d0d6e0;line-height:1.6}
-.av{width:26px;height:26px;border-radius:7px;background:linear-gradient(135deg,#7c86ff,#5e6ad2);flex:none}
-.iss{margin-top:10px;border:1px solid rgba(255,255,255,.07);border-radius:8px}
-.iss div{display:flex;gap:12px;padding:9px 12px;font-size:13px;border-bottom:1px solid rgba(255,255,255,.05)}
-.iss span{color:#62666d;width:64px}
-.fade{position:absolute;bottom:0;left:0;right:0;height:120px;background:linear-gradient(transparent,#08090a)}
+.right{display:flex;gap:16px;align-items:center;font-size:13px;color:#8a8f98}
+.btn-s{background:#e6e6e6;color:#08090a;padding:7px 14px;border-radius:8px;font-weight:500}
+.hero{position:relative;padding:120px 0 0 120px}
+.glow{position:absolute;right:-200px;top:-100px;width:900px;height:700px;background:radial-gradient(closest-side,rgba(94,106,210,.22),transparent);pointer-events:none}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:#d0d6e0;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.03);padding:5px 12px 5px 6px;border-radius:999px}
+.pill b{background:#5e6ad2;color:#fff;font-weight:500;font-size:11px;padding:2px 8px;border-radius:999px}
+h1{font-size:76px;line-height:1.04;letter-spacing:-.035em;font-weight:500;margin:28px 0 24px;max-width:760px;background:linear-gradient(180deg,#f7f8f8 40%,#8a8f98);-webkit-background-clip:text;color:transparent}
+p.sub{font-size:20px;line-height:1.5;color:#8a8f98;max-width:540px;letter-spacing:-.01em}
+p.sub span{color:#d0d6e0}
+.ctas{display:flex;gap:12px;margin-top:40px;align-items:center}
+.primary{background:#5e6ad2;color:#fff;padding:12px 20px;border-radius:10px;font-size:15px;font-weight:500}
+.ghost{color:#d0d6e0;font-size:15px;padding:12px 16px}
+.panel{position:absolute;right:80px;top:110px;width:520px;background:#0f1011;border:1px solid rgba(255,255,255,.08);border-radius:14px;box-shadow:0 40px 120px rgba(0,0,0,.6);font-size:13px;overflow:hidden}
+.ph{display:flex;justify-content:space-between;padding:14px 18px;border-bottom:1px solid rgba(255,255,255,.06);color:#8a8f98}
+.msg{padding:18px}
+.q{background:#1a1b1e;border-radius:10px;padding:12px 14px;color:#f7f8f8;margin-left:60px}
+.a{margin-top:18px;color:#d0d6e0;line-height:1.6}
+.issue{display:flex;align-items:center;gap:10px;padding:9px 12px;border:1px solid rgba(255,255,255,.06);border-radius:8px;margin-top:8px;background:#141516}
+.id{color:#62666d;width:58px}
+.dot{width:12px;height:12px;border-radius:50%;border:2px solid #f2c94c}
+.dot.r{border-color:#eb5757}.dot.b{border-color:#5e6ad2;background:conic-gradient(#5e6ad2 50%,transparent 0)}
+.act{display:flex;gap:8px;margin-top:16px}
+.act span{border:1px solid rgba(255,255,255,.1);padding:6px 10px;border-radius:7px;color:#d0d6e0}
+.input{margin:0 18px 18px;border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:12px 14px;color:#62666d;display:flex;justify-content:space-between}
 </style>
 </head>
 <body>
-<div class="glow"></div>
 <nav>
-<div class="logo"><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" fill="#f7f8f8"/><path d="M3 11 9 17M2.6 8 12 17.4M4 5 15 16M7 3 17 13" stroke="#08090a" stroke-width="1.3"/></svg>Linear</div>
-<div class="links"><span>Product</span><span>Resources</span><span>Pricing</span><span>Customers</span><span>Now</span><span>Contact</span></div>
-<div class="right"><a class="btn ghost">Log in</a><a class="btn light">Sign up</a></div>
+ <div class="logo"><svg width="20" height="20" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#f7f8f8"/><path d="M8 58 42 92M5 42 58 95M12 26 74 88M24 14 86 76" stroke="#08090a" stroke-width="6"/></svg>Linear</div>
+ <div class="links"><span>Product</span><span>Resources</span><span>Pricing</span><span>Customers</span><span>Now</span><span>Contact</span></div>
+ <div class="right"><span>Log in</span><span class="btn-s">Sign up</span></div>
 </nav>
 <section class="hero">
-<span class="pill"><b>New</b>Introducing Linear Assistant →</span>
-<h1>Ask anything.<br>Get work done.</h1>
-<p class="sub">Linear Assistant understands your issues, projects and team context. Ask questions, triage the backlog and ship updates — without leaving Linear.</p>
-<div class="ctas"><a class="btn light">Try Linear Assistant</a><a class="btn ghost">Read the announcement</a></div>
-<div class="panel">
-<div class="side"><div>Inbox</div><div>My issues</div><div class="on">✦ Assistant</div><div>Projects</div><div>Cycles</div></div>
-<div class="chat">
-<div class="q">What's blocking the mobile launch this cycle?</div>
-<div class="a"><div class="av"></div><div>Three issues are blocking <b style="color:#f7f8f8">Mobile v2</b>. I've assigned owners and flagged them for Friday's review.
-<div class="iss"><div><span>MOB-412</span>Offline sync drops edits on reconnect</div><div><span>MOB-398</span>Push notification permissions on iOS 18</div><div><span>API-221</span>Rate limits on attachment uploads</div></div></div></div>
-</div>
-<div class="fade"></div>
-</div>
+ <div class="glow"></div>
+ <span class="pill"><b>New</b>Introducing Linear Assistant →</span>
+ <h1>Ask anything.<br>Get work done.</h1>
+ <p class="sub">Linear Assistant understands your issues, projects and cycles. <span>Ask questions, triage work and ship updates</span> — without leaving the flow.</p>
+ <div class="ctas"><span class="primary">Try Linear Assistant</span><span class="ghost">Read the announcement ›</span></div>
+ <div class="panel">
+  <div class="ph"><span>✦ Assistant</span><span>⌘ J</span></div>
+  <div class="msg">
+   <div class="q">What's blocking the Mobile launch this cycle?</div>
+   <div class="a">Three issues are blocking <b style="color:#f7f8f8">Mobile 2.0</b>. Two are unassigned and one is overdue.
+    <div class="issue"><div class="dot r"></div><span class="id">MOB-412</span>Push notifications fail on iOS 18</div>
+    <div class="issue"><div class="dot"></div><span class="id">MOB-398</span>Finalize onboarding copy</div>
+    <div class="issue"><div class="dot b"></div><span class="id">MOB-377</span>Offline sync conflict resolution</div>
+    <div class="act"><span>Assign to owners</span><span>Move to current cycle</span><span>Post project update</span></div>
+   </div>
+  </div>
+  <div class="input"><span>Ask Linear Assistant…</span><span>↵</span></div>
+ </div>
 </section>
 </body>
 </html>

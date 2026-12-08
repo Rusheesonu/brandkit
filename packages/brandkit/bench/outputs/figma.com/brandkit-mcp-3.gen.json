@@ -1,0 +1,13 @@
+{
+  "turns": 2,
+  "toolCalls": [
+    {
+      "name": "brand_prompt",
+      "args": {
+        "domain": "figma.com"
+      }
+    }
+  ],
+  "contextChars": 3899,
+  "usd": 0.090872
+}

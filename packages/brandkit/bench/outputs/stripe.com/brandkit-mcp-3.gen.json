@@ -1,0 +1,13 @@
+{
+  "turns": 2,
+  "toolCalls": [
+    {
+      "name": "brand_prompt",
+      "args": {
+        "domain": "stripe.com"
+      }
+    }
+  ],
+  "contextChars": 4429,
+  "usd": 0.09445200000000001
+}

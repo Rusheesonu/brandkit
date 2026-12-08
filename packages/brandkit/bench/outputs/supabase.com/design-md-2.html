@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Supabase | Supabase Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Code+Pro:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:#FCFCFC;color:#171717;height:900px;overflow:hidden}
+.bar{height:36px;border-bottom:1px solid #E6E6E6;display:flex;align-items:center;justify-content:center;font-size:13px;color:#707070;gap:8px}
+.bar b{color:#171717;font-weight:500}
+.bar .tag{font-family:'Source Code Pro',monospace;font-size:11px;color:#16794A;border:1px solid #bfe8d2;background:#f0fbf5;padding:1px 6px;border-radius:4px}
+nav{height:64px;border-bottom:1px solid #E6E6E6;background:#FCFCFC}
+.wrap{width:1100px;margin:0 auto}
+nav .wrap{height:100%;display:flex;align-items:center;gap:40px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:600;font-size:19px;letter-spacing:-.02em}
+.links{display:flex;gap:28px;font-size:14px}
+.right{margin-left:auto;display:flex;gap:10px;align-items:center;font-size:14px}
+.btn{font-size:14px;padding:7px 14px;border-radius:6px;border:1px solid #E6E6E6;background:#fff;color:#171717;text-decoration:none;font-weight:500;display:inline-flex;align-items:center;gap:8px}
+.btn.p{background:#16794A;border-color:#16794A;color:#fff}
+.hero{padding-top:104px;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:end}
+.eyebrow{font-family:'Source Code Pro',monospace;font-size:13px;color:#707070;margin-bottom:20px;display:flex;align-items:center;gap:8px}
+.dot{width:6px;height:6px;border-radius:50%;background:#3ECF8E}
+h1{font-weight:400;font-size:56px;line-height:1.02;letter-spacing:-.02em}
+h1 span{color:#1F9D5C}
+.ctas{margin-top:32px;display:flex;gap:10px}
+.lead{font-size:17px;line-height:1.55;color:#707070;max-width:440px;padding-bottom:6px}
+.lead b{color:#171717;font-weight:400}
+.demo{margin-top:64px;border:1px solid #E6E6E6;border-radius:14px;background:#fff;height:420px;position:relative;overflow:hidden;display:grid;grid-template-columns:220px 1fr 380px}
+.side{border-right:1px solid #E6E6E6;padding:18px;font-size:13px;color:#707070}
+.side div{padding:7px 8px;border-radius:6px}
+.side .on{background:#f4f4f4;color:#171717}
+.mid{padding:18px;font-family:'Source Code Pro',monospace;font-size:12.5px;color:#707070;background-image:linear-gradient(#f1f1f1 1px,transparent 1px);background-size:100% 28px}
+.mid table{border-collapse:collapse;width:100%;background:#fff}
+.mid td,.mid th{border:1px solid #E6E6E6;padding:7px 10px;text-align:left;font-weight:400}
+.mid th{color:#171717;background:#fafafa}
+.chat{border-left:1px solid #E6E6E6;padding:18px;display:flex;flex-direction:column;gap:12px;font-size:13px}
+.chat h4{font-weight:500;font-size:14px;display:flex;align-items:center;gap:8px}
+.q{align-self:flex-end;background:#f4f4f4;padding:8px 12px;border-radius:10px;max-width:85%}
+.a{color:#707070;line-height:1.5}
+.a b{color:#171717;font-weight:400}
+pre{font-family:'Source Code Pro',monospace;font-size:12px;background:#fafafa;border:1px solid #E6E6E6;border-radius:8px;padding:10px;color:#171717;line-height:1.5}
+pre i{color:#16794A;font-style:normal}
+.fade{position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(transparent,#FCFCFC)}
+</style>
+</head>
+<body>
+<div class="bar"><span class="tag">NEW</span><b>Supabase Assistant</b> is now available in every project →</div>
+<nav><div class="wrap">
+<div class="logo"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M13.5 1.5 3.5 14h8l-1 8.5 10-12.5h-8z" fill="#3ECF8E"/></svg>supabase</div>
+<div class="links"><span>Product</span><span>Developers</span><span>Solutions</span><span>Pricing</span><span>Docs</span><span>Blog</span></div>
+<div class="right"><a class="btn">Sign in</a><a class="btn p">Start your project</a></div>
+</div></nav>
+
+<div class="wrap">
+<section class="hero">
+<div>
+<div class="eyebrow"><span class="dot"></span>Introducing Supabase Assistant</div>
+<h1>Ask your database.<br><span>Ship the answer.</span></h1>
+<div class="ctas"><a class="btn p">Try the Assistant</a><a class="btn">Read docs</a></div>
+</div>
+<p class="lead">An AI assistant built into the Dashboard. It knows your schema, so it can <b>write SQL, draft Row Level Security policies</b>, debug <b>Edge Functions</b> and run migrations. You review. It does the work.</p>
+</section>
+
+<div class="demo">
+<div class="side"><div>Table Editor</div><div class="on">SQL Editor</div><div>Authentication</div><div>Storage</div><div>Edge Functions</div><div>Realtime</div><div>Logs</div></div>
+<div class="mid">
+<p style="margin-bottom:12px;color:#171717">public.orders · 12,408 rows</p>
+<table><tr><th>id</th><th>user_id</th><th>total</th><th>status</th></tr>
+<tr><td>1042</td><td>a91f…</td><td>49.00</td><td>paid</td></tr>
+<tr><td>1043</td><td>c27e…</td><td>12.50</td><td>pending</td></tr>
+<tr><td>1044</td><td>a91f…</td><td>88.20</td><td>paid</td></tr>
+<tr><td>1045</td><td>7bd0…</td><td>5.00</td><td>refunded</td></tr></table>
+</div>
+<div class="chat">
+<h4><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#171717" stroke-width="1.5"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg>Assistant</h4>
+<div class="q">Only let users read their own orders.</div>
+<div class="a">Added a <b>Row Level Security</b> policy on <b>public.orders</b>:</div>
+<pre><i>alter table</i> orders <i>enable row level security</i>;
+<i>create policy</i> "own orders"
+  <i>on</i> orders <i>for select</i>
+  <i>using</i> (auth.uid() = user_id);</pre>
+<div style="display:flex;gap:8px"><a class="btn p">Run query</a><a class="btn">Edit</a></div>
+</div>
+<div class="fade"></div>
+</div>
+</div>
+</body>
+</html>

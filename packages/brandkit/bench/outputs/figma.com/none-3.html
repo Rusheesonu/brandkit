@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Figma Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Inter,system-ui,sans-serif;background:#fff;color:#000;width:1440px;height:900px;overflow:hidden}
+nav{display:flex;align-items:center;justify-content:space-between;padding:20px 40px;height:72px}
+.navl{display:flex;align-items:center;gap:32px;font-size:15px;font-weight:500}
+.navr{display:flex;gap:12px;align-items:center;font-size:15px;font-weight:500}
+.btn{padding:11px 18px;border-radius:8px;font-weight:500;font-size:15px;text-decoration:none;color:#000}
+.dark{background:#000;color:#fff}
+.out{border:1px solid #000}
+.hero{display:grid;grid-template-columns:600px 1fr;gap:40px;padding:56px 40px 0 64px}
+.tag{display:inline-flex;align-items:center;gap:8px;background:#f2e8ff;color:#6b2fd8;padding:7px 14px;border-radius:999px;font-size:14px;font-weight:600;margin-bottom:28px}
+h1{font-size:84px;line-height:1;letter-spacing:-3px;font-weight:600}
+h1 em{font-style:normal;background:#e4ff97;padding:0 10px;border-radius:10px}
+p.sub{font-size:22px;line-height:1.45;margin:28px 0 36px;color:#222;max-width:520px}
+.ctas{display:flex;gap:12px}
+.ctas .btn{padding:16px 24px;font-size:17px;border-radius:10px}
+.note{margin-top:18px;font-size:14px;color:#666}
+.canvas{position:relative;height:720px;background:#f5f5f5;border-radius:24px;overflow:hidden}
+.grid{position:absolute;inset:0;background-image:radial-gradient(#d4d4d4 1px,transparent 1px);background-size:20px 20px}
+.frame{position:absolute;left:60px;top:80px;width:420px;height:420px;background:#fff;border-radius:6px;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.flabel{position:absolute;left:60px;top:58px;font-size:12px;color:#888}
+.shape{position:absolute;border-radius:12px}
+.sel{position:absolute;border:1.5px solid #0d99ff}
+.sel i{position:absolute;width:8px;height:8px;background:#fff;border:1.5px solid #0d99ff}
+.chat{position:absolute;right:36px;top:150px;width:340px;background:#fff;border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.14);padding:18px;font-size:14px}
+.ch{display:flex;align-items:center;gap:8px;font-weight:600;margin-bottom:14px}
+.me{background:#0d99ff;color:#fff;padding:10px 14px;border-radius:14px 14px 4px 14px;margin-left:40px;margin-bottom:10px;line-height:1.4}
+.ai{background:#f2f2f2;padding:10px 14px;border-radius:14px 14px 14px 4px;margin-right:30px;line-height:1.4;margin-bottom:12px}
+.input{border:1px solid #e3e3e3;border-radius:10px;padding:10px 12px;color:#999;display:flex;justify-content:space-between}
+.cursor{position:absolute;display:flex;align-items:flex-start}
+.cursor span{font-size:12px;font-weight:600;color:#fff;padding:3px 8px;border-radius:6px;margin:14px 0 0 -2px}
+</style>
+</head>
+<body>
+<nav>
+ <div class="navl">
+  <svg width="22" height="33" viewBox="0 0 38 57"><path d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0z" fill="#1abcfe"/><path d="M0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5a9.5 9.5 0 1 1-19 0z" fill="#0acf83"/><path d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19z" fill="#ff7262"/><path d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z" fill="#f24e1e"/><path d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z" fill="#a259ff"/></svg>
+  <span>Products</span><span>Solutions</span><span>Community</span><span>Resources</span><span>Pricing</span>
+ </div>
+ <div class="navr"><a class="btn">Contact sales</a><a class="btn">Log in</a><a class="btn dark">Get started for free</a></div>
+</nav>
+<section class="hero">
+ <div>
+  <div class="tag">✦ New: Figma Assistant</div>
+  <h1>Ask anything. <em>Make</em> everything.</h1>
+  <p class="sub">Meet Figma Assistant, the AI that lives right in your file. Get answers about your designs, then hand off the busywork—rename layers, build variants, draft copy—so your team can stay on the fun part.</p>
+  <div class="ctas"><a class="btn dark">Try Figma Assistant</a><a class="btn out">See how it works</a></div>
+  <div class="note">Available now in Figma Design, FigJam and Dev Mode.</div>
+ </div>
+ <div class="canvas">
+  <div class="grid"></div>
+  <div class="flabel">Onboarding / Welcome</div>
+  <div class="frame">
+   <div class="shape" style="left:30px;top:30px;width:360px;height:180px;background:#a259ff"></div>
+   <div class="shape" style="left:30px;top:230px;width:220px;height:22px;background:#1e1e1e;border-radius:4px"></div>
+   <div class="shape" style="left:30px;top:266px;width:300px;height:12px;background:#ddd;border-radius:4px"></div>
+   <div class="shape" style="left:30px;top:288px;width:260px;height:12px;background:#ddd;border-radius:4px"></div>
+   <div class="shape" style="left:30px;top:336px;width:150px;height:48px;background:#0acf83;border-radius:24px"></div>
+   <div class="shape" style="left:196px;top:336px;width:150px;height:48px;background:#ff7262;border-radius:24px"></div>
+   <div class="sel" style="left:24px;top:330px;width:328px;height:60px"><i style="left:-5px;top:-5px"></i><i style="right:-5px;top:-5px"></i><i style="left:-5px;bottom:-5px"></i><i style="right:-5px;bottom:-5px"></i></div>
+  </div>
+  <div class="chat">
+   <div class="ch"><span style="color:#a259ff">✦</span> Figma Assistant</div>
+   <div class="me">Turn these buttons into a component with hover and disabled states.</div>
+   <div class="ai">Done! I made a <b>Button</b> component with 3 variants and linked your color styles. Want me to swap it in across the file?</div>
+   <div class="input"><span>Ask Assistant…</span><span style="color:#0d99ff">↑</span></div>
+  </div>
+  <div class="cursor" style="left:330px;top:480px"><svg width="18" height="20"><path d="M1 1l15 7-7 2-3 7z" fill="#ff7262" stroke="#fff"/></svg><span style="background:#ff7262">Maya</span></div>
+  <div class="cursor" style="left:560px;top:90px"><svg width="18" height="20"><path d="M1 1l15 7-7 2-3 7z" fill="#a259ff" stroke="#fff"/></svg><span style="background:#a259ff">Assistant</span></div>
+  <div class="shape" style="left:90px;top:560px;width:140px;height:100px;background:#ffc700;border-radius:4px;padding:12px;font-size:13px;font-weight:500">Love this flow! Ship it? 🚀</div>
+ </div>
+</section>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Linear Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#08090A;color:#F7F8F8;font-family:Inter,system-ui,sans-serif;height:900px;overflow:hidden;-webkit-font-smoothing:antialiased}
+nav{height:64px;border-bottom:1px solid #23252A;display:flex;align-items:center;padding:0 80px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:600;font-size:16px}
+.links{margin-left:auto;display:flex;gap:28px;align-items:center;font-size:14px;color:#8A8F98}
+.div{width:1px;height:18px;background:#23252A}
+.pill{background:#E6E6E6;color:#08090A;padding:8px 16px;border-radius:999px;font-weight:500;font-size:13px}
+.hero{padding:120px 80px 0;max-width:1440px}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;font-size:13px;color:#8A8F98;border:1px solid #23252A;border-radius:999px;padding:5px 12px;margin-bottom:28px}
+.eyebrow b{color:#F7F8F8;font-weight:500}
+h1{font-size:64px;font-weight:560;letter-spacing:-.022em;line-height:1.05;max-width:820px}
+.row{display:flex;justify-content:space-between;align-items:flex-end;margin-top:24px}
+.sub{font-size:18px;line-height:1.5;color:#8A8F98;max-width:560px}
+.ctas{display:flex;gap:20px;align-items:center;margin-top:36px;font-size:14px}
+.ctas .pill{padding:10px 20px;font-size:14px}
+.sec{color:#8A8F98;font-size:14px}
+.frame{margin-top:56px;border:1px solid #23252A;border-radius:12px;background:#0F1011;height:420px;display:flex;overflow:hidden;box-shadow:0 -40px 120px rgba(94,106,210,.04)}
+.side{width:230px;border-right:1px solid #23252A;padding:16px;font-size:13px;color:#8A8F98}
+.side div{padding:6px 8px;border-radius:6px}
+.list{flex:1;border-right:1px solid #23252A;font-size:13px}
+.it{display:flex;gap:14px;padding:11px 20px;border-bottom:1px solid #23252A;align-items:center}
+.id{font-family:'JetBrains Mono',monospace;color:#62666D;font-size:12px;width:76px}
+.tag{margin-left:auto;font-size:11px;color:#8A8F98;border:1px solid #23252A;border-radius:6px;padding:2px 7px}
+.chat{width:440px;padding:20px;font-size:13px;display:flex;flex-direction:column;gap:14px}
+.q{align-self:flex-end;background:#1C1D1F;padding:10px 14px;border-radius:12px;max-width:300px}
+.a{color:#8A8F98;line-height:1.55}
+.a code{font-family:'JetBrains Mono',monospace;background:#1C1D1F;color:#F7F8F8;padding:1px 5px;border-radius:4px;font-size:12px}
+.act{border:1px solid #23252A;border-radius:6px;padding:10px 12px;display:flex;gap:10px;align-items:center;color:#F7F8F8}
+.in{margin-top:auto;border:1px solid #23252A;border-radius:6px;padding:10px 12px;color:#62666D}
+</style></head><body>
+<nav><div class="logo"><svg width="22" height="22" viewBox="0 0 100 100"><defs><clipPath id="c"><circle cx="50" cy="50" r="50"/></clipPath></defs><g clip-path="url(#c)" stroke="#F7F8F8" stroke-width="9"><line x1="-20" y1="40" x2="40" y2="-20"/><line x1="-20" y1="70" x2="70" y2="-20"/><line x1="-10" y1="100" x2="100" y2="-10"/><line x1="20" y1="120" x2="120" y2="20"/><line x1="50" y1="130" x2="130" y2="50"/></g></svg>Linear</div>
+<div class="links"><span>Product</span><span>Resources</span><span>Customers</span><span>Pricing</span><span>Now</span><span>Contact</span><span class="div"></span><span style="color:#F7F8F8">Log in</span><span class="pill">Sign up</span></div></nav>
+<section class="hero">
+<div class="eyebrow"><span style="color:#5E6AD2">●</span><b>Linear Assistant</b> Now available in beta</div>
+<h1>Ask anything.<br>Get the work done.</h1>
+<div class="row"><p class="sub">Linear Assistant knows your issues, projects and codebase. It answers questions, triages requests and moves work forward, right where your team plans and builds.</p><span class="sec">Read the announcement →</span></div>
+<div class="ctas"><span class="pill">Try Linear Assistant</span><span class="sec">How it works →</span></div>
+<div class="frame">
+<div class="side"><div style="color:#F7F8F8;margin-bottom:10px">Driver Team</div><div>Inbox</div><div>My issues</div><div style="background:#1C1D1F;color:#F7F8F8">Active cycle</div><div>Projects</div><div>Views</div></div>
+<div class="list">
+<div class="it"><span class="id">DRV-8852</span><span style="color:#F2C94C">◐</span>Reduce cold start time on launch<span class="tag">Performance</span></div>
+<div class="it"><span class="id">DRV-8849</span><span style="color:#F2C94C">◐</span>Crash when opening offline maps<span class="tag">iOS</span></div>
+<div class="it"><span class="id">DRV-8841</span><span style="color:#62666D">○</span>Route surge pricing events to new queue<span class="tag">Backend</span></div>
+<div class="it"><span class="id">DRV-8837</span><span style="color:#62666D">○</span>Batch location pings in background<span class="tag">Performance</span></div>
+<div class="it"><span class="id">DRV-8830</span><span style="color:#5E6AD2">●</span>Migrate trip history to v2 API<span class="tag">Android</span></div>
+<div class="it"><span class="id">DRV-8826</span><span style="color:#62666D">○</span>Audit permission prompts copy<span class="tag">iOS</span></div>
+</div>
+<div class="chat">
+<div style="color:#62666D;font-size:12px">Assistant · 2min ago</div>
+<div class="q">What's blocking the iOS release this cycle?</div>
+<div class="a">Two issues remain open. <code>DRV-8849</code> is in progress with a linked PR awaiting review. <code>DRV-8852</code> has no assignee and regressed 18% since last build.</div>
+<div class="act"><span style="color:#5E6AD2">⑂</span>Assign DRV-8852 to Mobile Perf and set priority to Urgent</div>
+<div class="in">Ask Linear Assistant…</div>
+</div></div>
+</section></body></html>

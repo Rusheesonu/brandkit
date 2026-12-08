@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>duolingo — meet Duolingo Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#ffffff;color:#3c3c3c;font-family:"duolingo-sans","Nunito",sans-serif;font-size:17px;line-height:1.41}
+h1,.wm,.btn,.tag{font-family:"feather","Nunito",sans-serif}
+header{height:88px;display:flex;align-items:center;justify-content:space-between;padding:0 120px}
+.wm{color:#58cc02;font-size:34px;font-weight:900;letter-spacing:-1px}
+.lang{font-size:14px;font-weight:700;color:#777777;text-transform:uppercase;letter-spacing:.6px}
+main{height:690px;display:flex;align-items:center;justify-content:center;gap:110px;padding:0 120px}
+.art{width:520px;height:500px}
+.copy{width:470px;text-align:center}
+.tag{display:inline-block;background:#ddf4ff;color:#1cb0f6;font-weight:800;font-size:14px;text-transform:uppercase;letter-spacing:.8px;padding:7px 16px;border-radius:12px;margin-bottom:22px}
+h1{font-size:48px;line-height:1.15;font-weight:800;color:#3c3c3c;margin-bottom:18px}
+p{color:#777777;margin:0 auto 34px;max-width:430px}
+.btn{display:block;width:340px;margin:0 auto 14px;padding:14px;border-radius:12px;font-weight:800;font-size:15px;letter-spacing:.8px;text-transform:uppercase;text-decoration:none}
+.p{background:#58cc02;color:#3c3c3c;box-shadow:0 4px 0 #46a302}
+.s{background:#fff;color:#1cb0f6;border:2px solid #e5e5e5;box-shadow:0 4px 0 #e5e5e5}
+footer{border-top:2px solid #e5e5e5;height:122px;display:flex;align-items:center;justify-content:center;gap:54px;font-size:14px;font-weight:700;color:#777777;text-transform:uppercase;letter-spacing:.6px}
+footer span{display:flex;align-items:center;gap:10px}
+footer i{width:30px;height:22px;border-radius:6px;display:inline-block}
+</style>
+</head>
+<body>
+<header>
+  <div class="wm">duolingo</div>
+  <div class="lang">site language: english ▾</div>
+</header>
+<main>
+  <svg class="art" viewBox="0 0 520 500" aria-hidden="true">
+    <ellipse cx="260" cy="455" rx="190" ry="20" fill="#f2f2f2"/>
+    <!-- big chat bubble -->
+    <rect x="40" y="40" width="250" height="120" rx="28" fill="#ddf4ff"/>
+    <path d="M110 160 l20 34 l18 -34z" fill="#ddf4ff"/>
+    <rect x="72" y="76" width="170" height="16" rx="8" fill="#1cb0f6"/>
+    <rect x="72" y="108" width="120" height="16" rx="8" fill="#84d8ff"/>
+    <!-- answer bubble -->
+    <rect x="300" y="110" width="190" height="90" rx="26" fill="#58cc02"/>
+    <path d="M400 200 l-12 30 l-18 -30z" fill="#58cc02"/>
+    <path d="M345 155 l18 18 l36 -38" stroke="#fff" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- original mascot: round robot buddy -->
+    <rect x="245" y="200" width="22" height="40" rx="11" fill="#100f3e"/>
+    <circle cx="256" cy="196" r="16" fill="#ffc800"/>
+    <rect x="150" y="235" width="220" height="200" rx="80" fill="#58cc02"/>
+    <rect x="180" y="270" width="160" height="100" rx="44" fill="#ffffff"/>
+    <circle cx="225" cy="318" r="18" fill="#100f3e"/><circle cx="231" cy="311" r="6" fill="#fff"/>
+    <circle cx="295" cy="318" r="18" fill="#100f3e"/><circle cx="301" cy="311" r="6" fill="#fff"/>
+    <path d="M240 350 q20 16 40 0" stroke="#100f3e" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <rect x="118" y="300" width="40" height="80" rx="20" fill="#46a302" transform="rotate(-25 138 340)"/>
+    <rect x="362" y="290" width="40" height="80" rx="20" fill="#46a302" transform="rotate(30 382 330)"/>
+    <!-- coins and sparkles -->
+    <circle cx="80" cy="300" r="26" fill="#ffc800"/><circle cx="80" cy="300" r="14" fill="#ffde59"/>
+    <circle cx="455" cy="390" r="20" fill="#ffc800"/><circle cx="455" cy="390" r="10" fill="#ffde59"/>
+    <path d="M440 50 l8 20 l20 8 l-20 8 l-8 20 l-8 -20 l-20 -8 l20 -8z" fill="#1cb0f6"/>
+    <path d="M60 210 l5 13 l13 5 l-13 5 l-5 13 l-5 -13 l-13 -5 l13 -5z" fill="#ff4b4b"/>
+  </svg>
+  <div class="copy">
+    <div class="tag">new · duolingo assistant</div>
+    <h1>Got a question? Your new study buddy has answers.</h1>
+    <p>Ask anything, check your grammar, plan your next streak — Duolingo Assistant is built right in and powered by AI to help you unlock new levels faster!</p>
+    <a class="btn p" href="#">Meet your assistant</a>
+    <a class="btn s" href="#">See what it can do</a>
+  </div>
+</main>
+<footer>
+  <span>‹</span>
+  <span><i style="background:#ff4b4b"></i>spanish</span>
+  <span><i style="background:#1cb0f6"></i>french</span>
+  <span><i style="background:#ffc800"></i>german</span>
+  <span><i style="background:#58cc02"></i>italian</span>
+  <span><i style="background:#ce82ff"></i>japanese</span>
+  <span><i style="background:#100f3e"></i>math</span>
+  <span><i style="background:#ff9600"></i>music</span>
+  <span>›</span>
+</footer>
+</body>
+</html>

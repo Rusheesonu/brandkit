@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The Verge — Introducing The Verge Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#131313;color:#fff;font-family:"Space Grotesk",Helvetica,Arial,sans-serif}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 40px;border-bottom:1px solid #2d2d2d}
+.logo{font-family:Anton,Impact,sans-serif;font-size:34px;letter-spacing:-.5px;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.logo span{color:#3cffd0}
+.links{display:flex;gap:28px;font-family:"Space Mono",monospace;font-size:13px;text-transform:uppercase;letter-spacing:.5px;color:#ccc}
+.links b{color:#fff}
+.sub{background:#5200ff;color:#fff;font-weight:700;font-size:13px;padding:9px 16px;border-radius:20px;font-family:"Space Mono",monospace;text-transform:uppercase}
+.ticker{height:40px;border-bottom:1px solid #2d2d2d;display:flex;align-items:center;padding:0 40px;gap:24px;font-family:"Space Mono",monospace;font-size:12px;color:#999;text-transform:uppercase}
+.ticker .tag{background:#3cffd0;color:#131313;padding:3px 8px;font-weight:700}
+.hero{display:grid;grid-template-columns:1fr 560px;gap:56px;padding:56px 40px 0;position:relative}
+.kicker{font-family:"Space Mono",monospace;font-size:14px;text-transform:uppercase;letter-spacing:1px;color:#3cffd0;display:flex;align-items:center;gap:12px;margin-bottom:24px}
+.kicker i{width:36px;height:3px;background:#3cffd0;display:block}
+h1{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:128px;line-height:.9;text-transform:uppercase;letter-spacing:-1px}
+h1 em{font-style:normal;color:#131313;background:#3cffd0;padding:0 14px;display:inline-block;transform:rotate(-1.5deg)}
+.dek{font-size:24px;line-height:1.35;color:#d6d6d6;max-width:640px;margin-top:32px}
+.ctas{display:flex;gap:16px;margin-top:40px;align-items:center}
+.btn{font-family:"Space Mono",monospace;font-weight:700;font-size:15px;text-transform:uppercase;padding:18px 28px;letter-spacing:.5px}
+.p{background:#3cffd0;color:#131313;box-shadow:6px 6px 0 #5200ff}
+.s{border:2px solid #fff;color:#fff}
+.byline{margin-top:36px;font-family:"Space Mono",monospace;font-size:12px;color:#888;text-transform:uppercase}
+.byline b{color:#fff}
+.card{background:#1e1e1e;border:2px solid #fff;position:relative}
+.card:before{content:"";position:absolute;inset:14px -14px -14px 14px;background:#5200ff;z-index:-1}
+.ch{display:flex;justify-content:space-between;padding:14px 20px;border-bottom:2px solid #fff;font-family:"Space Mono",monospace;font-size:12px;text-transform:uppercase}
+.ch span{color:#3cffd0}
+.msgs{padding:22px;display:flex;flex-direction:column;gap:16px}
+.u{align-self:flex-end;background:#fff;color:#131313;padding:14px 18px;max-width:80%;font-size:16px;font-weight:500}
+.a{background:#2a2a2a;border-left:4px solid #3cffd0;padding:16px 18px;font-size:15px;line-height:1.5;color:#e6e6e6}
+.a strong{color:#fff}
+.a ol{margin:8px 0 0 18px}
+.src{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.src span{font-family:"Space Mono",monospace;font-size:11px;border:1px solid #555;padding:4px 8px;color:#bbb}
+.input{margin:0 22px 22px;border:2px solid #555;padding:14px 16px;display:flex;justify-content:space-between;color:#777;font-size:15px}
+.input b{background:#3cffd0;color:#131313;width:28px;height:28px;display:grid;place-items:center}
+.stripe{position:absolute;right:0;top:0;width:120px;height:100%;background:repeating-linear-gradient(45deg,transparent 0 14px,rgba(82,0,255,.25) 14px 16px);z-index:-2}
+</style>
+</head>
+<body>
+<div class="nav">
+  <div class="logo">The <span>Verge</span></div>
+  <div class="links"><b>Assistant</b><span>Tech</span><span>Reviews</span><span>Science</span><span>Entertainment</span><span>AI</span><span>Policy</span></div>
+  <div class="sub">Subscribe</div>
+</div>
+<div class="ticker"><span class="tag">New</span>The Verge Assistant is live for all readers · Built on 13+ years of our reporting · Ask it anything. Seriously.</div>
+<div class="hero">
+  <div>
+    <div class="kicker"><i></i>Introducing The Verge Assistant</div>
+    <h1>Ask us<br>anything.<br><em>We'll actually</em><br>answer.</h1>
+    <p class="dek">An AI assistant built into The Verge, trained on our reviews and reporting. It answers questions, compares gadgets, and gets the boring stuff done — with receipts linked to every source.</p>
+    <div class="ctas">
+      <span class="btn p">Try the Assistant →</span>
+      <span class="btn s">How it works</span>
+    </div>
+    <p class="byline">From <b>The Verge staff</b> · Free for everyone · Subscribers get more</p>
+  </div>
+  <div class="card">
+    <div class="ch">Verge Assistant <span>● Online</span></div>
+    <div class="msgs">
+      <div class="u">Which phone should I buy under $800? I care about the camera.</div>
+      <div class="a"><strong>Short answer: it depends on your ecosystem.</strong> Based on our recent reviews:
+        <ol><li>Best overall camera at the price — our top pick</li><li>Best if you live on Android — great zoom</li><li>Skip: last year's model, same price, worse battery</li></ol>
+        <div class="src"><span>↗ Review: 8/10</span><span>↗ Camera shootout</span><span>↗ Buying guide</span></div>
+      </div>
+      <div class="u">Cool. Make me a comparison table.</div>
+    </div>
+    <div class="input">Ask The Verge anything…<b>↑</b></div>
+  </div>
+  <div class="stripe"></div>
+</div>
+</body>
+</html>

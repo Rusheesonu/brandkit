@@ -1,10 +1,10 @@
 [
   {
-    "winner": "A",
-    "reason": "A's short, plain lines and sparse activity-feed status line match GitHub's terse, understated voice more closely than B's punchier 'ship' phrasing and decorative symbols."
+    "winner": "B",
+    "reason": "B more closely mirrors GitHub's homepage structure and terse activity-feed style, with dropdown nav, a 'Sign up for GitHub' CTA, and the 'Ask anything. Ship everything.' cadence, whereas A adds slightly more explanatory framing."
   },
   {
     "winner": "B",
-    "reason": "B's terse, plain phrasing and activity-feed-style status line ('Opened pull request #4830 · 2 files changed') sit closer to GitHub's spare, understated feed voice than A's more stylized flourishes like the ✦ symbols and 'Then let it ship.'"
+    "reason": "B's voice sits closer to GitHub's terse, developer-centric phrasing: 'opens the work for you to review' keeps the developer central, echoing 'Software still starts with you', and its concrete commit hash detail resembles the real activity-feed lines, whereas A's 'gets the work done' is more generic hype."
   }
 ]

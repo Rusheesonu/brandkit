@@ -5,7 +5,7 @@
   "name": "Discord",
   "url": "https://discord.com/",
   "description": "Discord is great for playing games and chilling with friends, or even building a worldwide community. Customize your own space to talk, play, and hang out.",
-  "extractedAt": "2026-12-08T16:31:34.714Z",
+  "extractedAt": "2026-12-08T17:24:17.774Z",
   "contentHash": "de0a6bf316691c62571919a89a2229ae",
   "pages": [
     {
@@ -21,7 +21,7 @@
   ],
   "colors": {
     "roles": {
-      "primary": "#19175c",
+      "primary": "#5865f2",
       "secondary": null,
       "accent": null,
       "background": "#1a2081",
@@ -31,37 +31,39 @@
     },
     "palette": [
       {
-        "hex": "#19175c",
+        "hex": "#5865f2",
         "role": "primary",
-        "name": "--brand-gradient-blurple-dark",
-        "score": 12.58,
+        "name": "--brand-gradient-blurple",
+        "score": 26.79,
         "usage": [
+          "button background",
           "brand CSS variable",
-          "screenshot",
-          "card background"
+          "section background"
         ],
         "confidence": 0.86,
         "evidence": [
           {
             "source": "https://discord.com/",
-            "method": "css-variable",
-            "detail": "--brand-gradient-blurple-dark: hsl(241.739 calc(1*60%) 22.549%/1)"
+            "method": "computed-style",
+            "selector": "aside#landing-cta > div.ctaContainer-3mdKC4 > button.button-f2h6uQ.buttonBrand-dbZ-jl",
+            "detail": "background-color of button \"Open Discord in your browser\""
           },
           {
             "source": "https://discord.com/",
-            "method": "screenshot",
-            "detail": "3.4% of first viewport"
+            "method": "css-variable",
+            "detail": "--brand-gradient-blurple: hsl(234.935 calc(1*85.556%) 64.706%/1)"
           },
           {
             "source": "https://discord.com/company",
             "method": "computed-style",
-            "selector": "div.container-944px.is_2026 > div.relative > div.grid-logos.is-new-company > div.number-block.is_2026",
-            "detail": "card background"
+            "selector": "div.padding-global.is_2026 > div.company-hero-wr.is-new > div.company-hero-w.is-new > div.company-hero.is-new",
+            "detail": "section background"
           },
           {
-            "source": "https://discord.com/",
-            "method": "css-variable",
-            "detail": "--checkpoint-friends-gradient-end: hsl(259.481 calc(1*79.381%) 19.02%/1)"
+            "source": "https://discord.com/company",
+            "method": "computed-style",
+            "selector": "div.container-944px.is_2026 > div.max-width-720.is-center > a.relative-anim.w-inline-block > div.new-dark-button.download-new",
+            "detail": "card background"
           }
         ]
       },
@@ -98,11 +100,11 @@
         "hex": "#000000",
         "role": "surface",
         "name": "--black",
-        "score": 39.08,
+        "score": 35.18,
         "usage": [
           "section background",
-          "button text",
-          "body text"
+          "body text",
+          "button text"
         ],
         "confidence": 0.81,
         "evidence": [
@@ -135,15 +137,21 @@
         "hex": "#ffffff",
         "role": "text",
         "name": "--white",
-        "score": 268.77,
+        "score": 252.12,
         "usage": [
-          "link text",
           "heading text",
           "button text",
-          "body text"
+          "body text",
+          "button background"
         ],
         "confidence": 0.97,
         "evidence": [
+          {
+            "source": "https://discord.com/",
+            "method": "computed-style",
+            "selector": "a#login",
+            "detail": "background-color of button \"Log In\""
+          },
           {
             "source": "https://discord.com/company",
             "method": "computed-style",
@@ -161,12 +169,6 @@
             "method": "computed-style",
             "selector": "div#w-dropdown-toggle-0",
             "detail": "color of button \"Discover 3 of 9\""
-          },
-          {
-            "source": "https://discord.com/",
-            "method": "computed-style",
-            "selector": "div.nav_menu_wr > ul.nav_menu > li > a.nav_link",
-            "detail": "color of link \"Download 1 of 9\""
           }
         ]
       },
@@ -216,6 +218,41 @@
         ]
       },
       {
+        "hex": "#19175c",
+        "role": "other",
+        "name": "--brand-gradient-blurple-dark",
+        "score": 12.58,
+        "usage": [
+          "brand CSS variable",
+          "screenshot",
+          "card background"
+        ],
+        "confidence": 0.86,
+        "evidence": [
+          {
+            "source": "https://discord.com/",
+            "method": "css-variable",
+            "detail": "--brand-gradient-blurple-dark: hsl(241.739 calc(1*60%) 22.549%/1)"
+          },
+          {
+            "source": "https://discord.com/",
+            "method": "screenshot",
+            "detail": "3.4% of first viewport"
+          },
+          {
+            "source": "https://discord.com/company",
+            "method": "computed-style",
+            "selector": "div.container-944px.is_2026 > div.relative > div.grid-logos.is-new-company > div.number-block.is_2026",
+            "detail": "card background"
+          },
+          {
+            "source": "https://discord.com/",
+            "method": "css-variable",
+            "detail": "--checkpoint-friends-gradient-end: hsl(259.481 calc(1*79.381%) 19.02%/1)"
+          }
+        ]
+      },
+      {
         "hex": "#ca9ef9",
         "role": "other",
         "name": "--checkpoint-emojis-primary",
@@ -234,41 +271,6 @@
             "source": "https://discord.com/",
             "method": "css-variable",
             "detail": "--illo-purple-30: hsl(269.011 calc(1*88.35%) 79.804%/1)"
-          }
-        ]
-      },
-      {
-        "hex": "#5865f2",
-        "role": "other",
-        "name": "--brand-gradient-blurple",
-        "score": 10.79,
-        "usage": [
-          "brand CSS variable",
-          "section background"
-        ],
-        "confidence": 0.74,
-        "evidence": [
-          {
-            "source": "https://discord.com/",
-            "method": "css-variable",
-            "detail": "--brand-gradient-blurple: hsl(234.935 calc(1*85.556%) 64.706%/1)"
-          },
-          {
-            "source": "https://discord.com/company",
-            "method": "computed-style",
-            "selector": "div.padding-global.is_2026 > div.company-hero-wr.is-new > div.company-hero-w.is-new > div.company-hero.is-new",
-            "detail": "section background"
-          },
-          {
-            "source": "https://discord.com/company",
-            "method": "computed-style",
-            "selector": "div.container-944px.is_2026 > div.max-width-720.is-center > a.relative-anim.w-inline-block > div.new-dark-button.download-new",
-            "detail": "card background"
-          },
-          {
-            "source": "https://discord.com/",
-            "method": "css-variable",
-            "detail": "--blurple: #5865f2"
           }
         ]
       },
@@ -389,31 +391,24 @@
         ]
       },
       {
-        "hex": "#23272a",
+        "hex": "#002920",
         "role": "other",
-        "name": "--not-quite-black",
-        "score": 7.05,
+        "name": "--brand-gradient-green-dark",
+        "score": 6.6,
         "usage": [
-          "button text",
-          "screenshot"
+          "brand CSS variable"
         ],
-        "confidence": 0.69,
+        "confidence": 0.52,
         "evidence": [
           {
             "source": "https://discord.com/",
-            "method": "computed-style",
-            "selector": "aside#landing-cta > div.ctaContainer-3mdKC4 > a.button-f2h6uQ.buttonWhite-2sDOrf",
-            "detail": "color of button \"Download for Mac\""
-          },
-          {
-            "source": "https://discord.com/",
-            "method": "screenshot",
-            "detail": "4.3% of first viewport"
+            "method": "css-variable",
+            "detail": "--brand-gradient-green-dark: hsl(166.829 calc(1*100%) 8.039%/1)"
           },
           {
             "source": "https://discord.com/",
             "method": "css-variable",
-            "detail": "--not-quite-black: #23272a"
+            "detail": "--bg-gradient-forest-1: hsl(124.286 calc(1*25.926%) 10.588%/1)"
           }
         ]
       }
@@ -436,17 +431,17 @@
         "aaa": false
       },
       {
-        "foreground": "#19175c",
+        "foreground": "#5865f2",
         "background": "#1a2081",
-        "ratio": 1.19,
+        "ratio": 2.91,
         "aa": false,
         "aaLarge": false,
         "aaa": false
       },
       {
         "foreground": "#1a2081",
-        "background": "#19175c",
-        "ratio": 1.19,
+        "background": "#5865f2",
+        "ratio": 2.91,
         "aa": false,
         "aaLarge": false,
         "aaa": false
@@ -461,11 +456,11 @@
       },
       {
         "foreground": "#ffffff",
-        "background": "#19175c",
-        "ratio": 15.93,
+        "background": "#5865f2",
+        "ratio": 4.61,
         "aa": true,
         "aaLarge": true,
-        "aaa": true
+        "aaa": false
       }
     ],
     "cssVariables": [
@@ -969,7 +964,7 @@
           "kind": "self-hosted",
           "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/67110b10efb84547ce5e8ef7_ABCGintoDiscordNord-Bold.woff2"
         },
-        "confidence": 0.87,
+        "confidence": 0.92,
         "evidence": [
           {
             "source": "https://discord.com/",
@@ -1202,43 +1197,43 @@
   },
   "voice": {
     "source": "llm",
-    "summary": "Discord sounds like a friend in your group chat: casual, gamer-fluent, and playful, selling hanging out rather than features, with shouty all-caps headlines and the odd self-aware joke.",
+    "summary": "Discord sounds like a friend in your group chat: casual, gamer-fluent, and playful, selling hanging out rather than features, with all-caps headlines and the occasional self-aware joke.",
     "traits": [
       {
         "trait": "Hangout-first casual",
-        "description": "Copy frames every feature as a way to chill, hop in, or hang out with friends, not as a product capability."
+        "description": "Benefits are framed as social moments like chilling, hopping in, and hanging out on the couch, not as productivity or features."
       },
       {
         "trait": "Gamer-native",
-        "description": "Assumes the reader games and drops terms like party chat, MOBA, game session, and modes or characters without explaining them."
+        "description": "It drops terms like MOBA, party chat, game session, perks, and spam memes without explaining them."
       },
       {
         "trait": "Self-aware humor",
-        "description": "Undercuts its own polish with asides like \"idk doing homework or something\" and \"intergalactic domination on the side.\""
+        "description": "It undercuts itself with asides like 'idk doing homework or something' and 'intergalactic domination on the side, who knows?'"
       },
       {
-        "trait": "Loud, punchy headlines",
-        "description": "All-caps headlines read like friendly commands or hype lines, such as \"BETTER GO CHAT.\""
+        "trait": "Punchy shouty headlines",
+        "description": "All-caps imperative headlines read like a friend yelling across the room, as in 'YOU CAN'T SCROLL ANYMORE. BETTER GO CHAT.'"
       },
       {
-        "trait": "Concrete and list-driven",
-        "description": "Body copy stacks specific actions (watch, play, listen, scroll, spam memes) instead of abstract benefits."
+        "trait": "Plainspoken you-voice",
+        "description": "Body copy speaks directly to the reader in simple action verbs like customize, set, watch, play, and switch."
       }
     ],
     "do": [
-      "Write headlines in ALL CAPS as short, imperative or hype phrases.",
-      "Describe features through what friends do together: hang out, hop in, play, stream.",
-      "Use second person and address a gamer with friends.",
-      "Stack three to five concrete verbs or devices in a list.",
-      "Drop in one casual aside or internet-speak beat per section.",
-      "Tie benefits to before, during, and after a game session."
+      "Write headlines in ALL CAPS as short commands or promises about hanging out.",
+      "Anchor benefits in friends and games, using 'before, during, and after your game session' framing.",
+      "Use lists of three activities, such as 'talk, play, and hang out.'",
+      "Drop in one casual or self-deprecating aside per section at most.",
+      "Use gamer vocabulary naturally: perks, party chat, game session, memes.",
+      "Address the reader as 'you' and keep verbs active and concrete."
     ],
     "dont": [
-      "Don't use enterprise or B2B language like solutions or stakeholders.",
-      "Don't explain gaming terms to the reader.",
-      "Don't overuse jokes; keep it to one wink per block.",
-      "Don't write abstract value claims without a concrete activity.",
-      "Don't sound formal or corporate in body copy."
+      "Don't use corporate business-growth language.",
+      "Don't over-explain gaming terms.",
+      "Don't stack jokes. Keep the humor to one quick wink.",
+      "Don't write long, formal headlines in sentence case.",
+      "Don't hype with superlatives like 'revolutionary' or 'world-class.'"
     ],
     "vocabulary": {
       "prefer": [
@@ -1248,20 +1243,20 @@
         "group chat",
         "with friends",
         "play games",
-        "before, during, and after",
+        "perks",
         "your way",
-        "spam memes",
+        "before, during, and after",
         "all in one"
       ],
       "avoid": [
         "solutions",
         "leverage",
-        "enterprise",
         "synergy",
+        "enterprise",
         "stakeholders",
         "optimize",
-        "empower",
-        "best-in-class"
+        "best-in-class",
+        "empower"
       ]
     },
     "sentenceStyle": {
@@ -1269,7 +1264,7 @@
       "person": "second",
       "readingGrade": 9.1,
       "headlineCase": "upper",
-      "notes": "Medium sentences built on comma-strung lists of three or more actions, with headlines short and capitalized. Punctuation is relaxed; ampersands, ellipses, and slangy lowercase asides like \"idk\" show up."
+      "notes": "Headlines are clipped all-caps phrases, sometimes two quick sentences. Body copy runs one or two medium sentences, often built on comma lists of three activities and ending on a loose, conversational tail."
     },
     "examples": [
       {
@@ -1281,19 +1276,19 @@
         "source": "https://discord.com/"
       },
       {
-        "quote": "Watch videos, play built-in games, listen to music, or just scroll together and spam memes. Seamlessly text, call, video chat, and play games, all in one group chat.",
+        "quote": "YOU CAN'T SCROLL ANYMORE. BETTER GO CHAT.",
         "source": "https://discord.com/"
       }
     ],
     "rewrite": {
       "generic": "We offer a wide range of solutions to help your business grow and succeed.",
-      "onBrand": "Chat, stream, play, and hang out with your crew, all in one place, so your community keeps growing before, during, and after every game."
+      "onBrand": "Whatever your crew is into, we've got tools to help you talk, play, and grow your community, all in one place."
     },
     "confidence": 0.6625000000000001
   },
   "visual": {
-    "source": "heuristic",
-    "imagery": null,
+    "source": "vision",
+    "imagery": "Glossy 3D-rendered scene of stylized characters, cute robot mascots, a gamepad and tilted monitor/phone showing product UI screenshots, set on a deep navy-to-blurple starfield with blurred floating 3D objects for depth.",
     "density": "balanced",
     "cornerRadius": {
       "px": 12,
@@ -1301,37 +1296,49 @@
     },
     "shadows": "none",
     "gradients": false,
-    "iconography": null,
-    "motifs": [],
-    "confidence": 0.5,
+    "iconography": "Minimal line icons (download glyph, chevron dropdowns)",
+    "motifs": [
+      "Starry space background with sparkles",
+      "Blurred floating 3D props (crown, trophy)",
+      "Purple/blurple neon-lit 3D characters and mascots",
+      "Tilted devices showing app UI"
+    ],
+    "layout": [
+      "Split hero: left-aligned text block, large 3D illustration with devices occupying right half",
+      "Headline in heavy extended all-caps white display type, three tight lines, with regular-weight white body paragraph below",
+      "Two centered rounded (12px) buttons below the hero: solid white with dark text and download icon, and solid blurple with white text",
+      "Top nav: white logo left, white text links with chevrons centered, white pill 'Log In' button right; transparent over the dark gradient",
+      "No hard section dividers; full-bleed navy-to-blurple gradient background with no shadows"
+    ],
+    "confidence": 0.75,
     "evidence": [
       {
         "source": "https://discord.com/",
         "method": "computed-style",
         "selector": "div#w-dropdown-toggle-0",
         "detail": "border-radius: 12px"
+      },
+      {
+        "source": "https://discord.com/",
+        "method": "vision",
+        "detail": "homepage first viewport, 1440x900"
       }
     ]
   },
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 11247,
+    "durationMs": 11495,
     "partial": false,
-    "skipped": [
-      {
-        "section": "visual",
-        "reason": "no screenshot (fetcher does not render pages)"
-      }
-    ],
+    "skipped": [],
     "warnings": [
       "voice: dropped 2 example quote(s) the model returned that do not appear verbatim on the site"
     ],
     "cost": {
-      "usd": 0.0354,
-      "inputTokens": 3760,
-      "outputTokens": 1018,
-      "modelCalls": 1,
+      "usd": 0.0527,
+      "inputTokens": 6176,
+      "outputTokens": 1401,
+      "modelCalls": 2,
       "cached": false
     },
     "model": "claude-opus-5-5"

@@ -2,44 +2,66 @@
 <html lang="en"><head><meta charset="utf-8"><title>The GTM Co-Founder Assistant</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{width:1440px;height:900px;overflow:hidden;background:#008080;font-family:"MS Sans Serif","Microsoft Sans Serif",Tahoma,Arial,sans-serif;color:#000;font-size:13px;line-height:1.5}
-.bev{background:#c0c0c0;border:2px solid;border-color:#fff #000 #000 #fff;box-shadow:inset -1px -1px #808080,inset 1px 1px #dfdfdf}
-.in{background:#fff;border:2px solid;border-color:#808080 #fff #fff #808080;box-shadow:inset 1px 1px #000}
-.title{background:linear-gradient(90deg,#000080,#1084d0);color:#fff;font-weight:700;padding:4px 6px;display:flex;justify-content:space-between;align-items:center}
-.tb{display:flex;gap:2px}.tb span{width:18px;height:16px;background:#c0c0c0;color:#000;font-size:11px;text-align:center;line-height:14px;border:1px solid;border-color:#fff #000 #000 #fff}
-.btn{display:inline-block;padding:8px 22px;font:inherit;font-size:14px;color:#000;text-decoration:none}
-.btn.def{outline:1px solid #000;font-weight:700}
-nav{position:absolute;top:0;left:0;right:0;height:40px;display:flex;align-items:center;padding:0 16px;gap:22px}
-nav b{display:flex;align-items:center;gap:8px;margin-right:auto}
-.win{position:absolute;left:140px;top:90px;width:1160px}
-code{font-family:Consolas,monospace}
-.task{position:absolute;bottom:0;left:0;right:0;height:38px;display:flex;align-items:center;padding:0 6px;gap:8px}
+body{width:1440px;height:900px;overflow:hidden;background:#ffffff;font-family:"MS Sans Serif",Tahoma,sans-serif;color:#000;position:relative;font-size:13px;line-height:1.5}
+.hills{position:absolute;left:0;right:0;bottom:36px;height:260px}
+.icons{position:absolute;left:24px;top:24px;display:flex;flex-direction:column;gap:22px}
+.ic{width:76px;text-align:center;font-size:11px}
+.ic span{display:inline-block;margin-top:4px;padding:0 3px;background:#000080;color:#fff}
+.win{background:#c0c0c0;border:2px solid;border-color:#fff #000 #000 #fff;box-shadow:1px 1px 0 #808080,3px 3px 0 rgba(0,0,0,.15)}
+.bar{background:linear-gradient(90deg,#000080,#1084d0);color:#fff;font-weight:700;font-size:12px;padding:3px 4px 3px 8px;display:flex;justify-content:space-between;align-items:center}
+.bar b{display:inline-block;width:16px;height:14px;background:#c0c0c0;border:1px solid;border-color:#fff #000 #000 #fff;color:#000;font-size:10px;line-height:11px;text-align:center;margin-left:2px}
+.main{position:absolute;left:330px;top:70px;width:780px}
+.body{background:#c0c0c0;padding:34px 56px 30px;text-align:center}
+.eyebrow{color:#000080;font-weight:700;font-size:11px;letter-spacing:2px;text-transform:uppercase}
+.pill{display:inline-block;background:#ffff00;border:1px solid #000;border-radius:10px;padding:0 9px;font-size:11px;margin-bottom:12px;font-weight:700}
+h1{font-size:40px;line-height:1.15;font-weight:700;margin:10px 0 14px}
+.sub{font-size:15px;color:#020618;max-width:600px;margin:0 auto 22px}
+.term{background:#000;color:#33ff33;font-family:Consolas,monospace;font-size:14px;text-align:left;padding:14px 16px;border:2px solid;border-color:#808080 #fff #fff #808080;margin:0 auto 22px;max-width:560px;display:flex;justify-content:space-between;align-items:center}
+.term i{font-style:normal;color:#fff;opacity:.6}
+.btns{display:flex;gap:12px;justify-content:center}
+.btn{font:inherit;font-size:14px;padding:9px 22px;border:2px solid;border-color:#fff #000 #000 #fff;background:#c0c0c0;color:#000;text-decoration:none}
+.btn.p{background:#000080;color:#fff;font-weight:700;outline:1px solid #000}
+.links{margin-top:18px;font-size:12px}
+.links a{color:#000080;margin:0 9px}
+.no{margin-top:14px;font-size:11px;color:#020618}
+.side{position:absolute;right:40px;top:110px;width:270px}
+.side .c{padding:14px;font-size:12px}
+.side h3{font-size:13px;margin:6px 0}
+.chat{background:#fff;border:2px solid;border-color:#808080 #fff #fff #808080;padding:8px;font-size:12px;margin-top:8px}
+.chat p{margin-bottom:6px}
+.task{position:absolute;left:0;right:0;bottom:0;height:36px;background:#c0c0c0;border-top:2px solid #fff;display:flex;align-items:center;padding:0 4px;gap:6px}
+.start{font-weight:700;padding:3px 10px;border:2px solid;border-color:#fff #000 #000 #fff;display:flex;gap:6px;align-items:center}
+.clock{margin-left:auto;border:1px solid;border-color:#808080 #fff #fff #808080;padding:3px 12px;font-size:12px}
 </style></head><body>
-<nav class="bev"><b><svg width="22" height="22" viewBox="0 0 22 22"><rect width="22" height="22" fill="#000080"/><path d="M5 15h4V9H5zM10 15h4V6h-4zM15 15h3V3h-3z" fill="#ff0"/></svg>The GTM Co-Founder</b><span>Skills</span><span>How it works</span><span>Hands-on help</span><span>GitHub</span></nav>
+<svg class="hills" viewBox="0 0 1440 260" preserveAspectRatio="none"><path d="M0 170 Q360 60 760 150 T1440 120 V260 H0Z" fill="#e6f2e6"/><path d="M0 220 Q500 130 980 210 T1440 190 V260 H0Z" fill="#d4ead4"/><circle cx="1260" cy="110" r="38" fill="#ffff00" opacity=".35"/></svg>
 
-<div class="win bev">
-<div class="title"><span>assistant.md — The GTM Co-Founder</span><div class="tb"><span>_</span><span>□</span><span>×</span></div></div>
-<div style="display:flex;gap:16px;padding:28px">
-<div style="flex:1.1;padding:10px 10px 0">
-<div style="display:inline-block;background:#ff0;border:1px solid #000;padding:2px 8px;font-size:11px;font-weight:700;margin-bottom:18px">NEW: THE GTM CO-FOUNDER ASSISTANT</div>
-<h1 style="font-size:44px;line-height:1.15;color:#000080;margin-bottom:18px">Ask your go-to-market question. Then let it do the work.</h1>
-<p style="font-size:17px;max-width:520px;margin-bottom:14px">The Assistant lives inside the agent you already use. Ask it who your first buyers are, or tell it to draft the outreach list, and it works from your real repo, market and roadmap.</p>
-<p style="font-size:14px;margin-bottom:26px">No account. No API key. No hosted app. MIT-licensed and free.</p>
-<a class="btn bev def" href="#">Install the Assistant</a>&nbsp;&nbsp;<a class="btn bev" href="#">Read the README</a>
+<div class="icons">
+<div class="ic"><svg width="34" height="30"><rect x="1" y="6" width="32" height="22" fill="#ffd84d" stroke="#000"/><rect x="1" y="2" width="14" height="6" fill="#ffd84d" stroke="#000"/></svg><br><span>skills</span></div>
+<div class="ic"><svg width="30" height="34"><rect x="2" y="1" width="26" height="32" fill="#fff" stroke="#000"/><path d="M7 9h16M7 15h16M7 21h12" stroke="#000080"/></svg><br><span>roadmap.md</span></div>
+<div class="ic"><svg width="34" height="34"><circle cx="17" cy="17" r="15" fill="#008080" stroke="#000"/><path d="M2 17h30M17 2v30M7 7q10 10 20 0M7 27q10-10 20 0" stroke="#fff" fill="none"/></svg><br><span>sources</span></div>
+<div class="ic"><svg width="30" height="34"><path d="M4 8h22l-3 25H7Z" fill="#c0c0c0" stroke="#000"/><rect x="2" y="4" width="26" height="4" fill="#c0c0c0" stroke="#000"/></svg><br><span>Hype</span></div>
 </div>
-<div style="flex:1" class="in"><div style="padding:16px;font-family:Consolas,monospace;font-size:13px;line-height:1.7">
-<div style="color:#808080">~/my-devtool $ agent</div>
-<div><b>you&gt;</b> who should I sell to first?</div>
-<div style="color:#000080"><b>assistant&gt;</b> Based on your start-here answers: platform teams at 50–200 person startups. 3 reasons:</div>
-<div style="color:#000080">&nbsp;1. They already star your repo<br>&nbsp;2. They own the CI budget<br>&nbsp;3. Your docs match their stack</div>
-<div><b>you&gt;</b> draft 20 founding-AE emails</div>
-<div style="color:#000080"><b>assistant&gt;</b> Done. Saved to gtm/outreach.md.<br>Run review-the-work before you send.</div>
-<div style="color:#008080">✓ 20 drafts · 1 roadmap item closed</div>
-<div>_</div>
+
+<div class="main win">
+<div class="bar"><span>assistant.exe — The GTM Co-Founder</span><span><b>_</b><b>□</b><b>×</b></span></div>
+<div class="body">
+<div class="pill">New</div>
+<div class="eyebrow">The GTM Co-Founder Assistant</div>
+<h1>Ask your co-founder.<br>Then let it do the work.</h1>
+<p class="sub">The Assistant answers your go-to-market questions with linked sources, then runs the right skill for you. It works inside the agent you already code in.</p>
+<div class="term"><span>&gt; ask "who actually pays for this?"</span><i>Copy</i></div>
+<div class="btns"><a class="btn p" href="#">Install the Assistant</a><a class="btn" href="#">Read how it works</a></div>
+<p class="no">Free and MIT-licensed. No account, no API key and no usage limit.</p>
+<div class="links"><a href="#">start-here</a><a href="#">strategy-and-roadmap</a><a href="#">GitHub</a></div>
 </div></div>
-</div>
-<div class="in" style="margin:0 28px 20px;padding:4px 8px;font-size:11px;background:#c0c0c0;box-shadow:none">For technical founders, first GTM hires and founding AEs. Need a human on it? Hands-on help is paid and separate.</div>
-</div>
 
-<div class="task bev"><span class="btn bev" style="padding:3px 10px;font-weight:700">Start</span><span class="in" style="padding:2px 10px;background:#c0c0c0">assistant.md</span><span style="margin-left:auto" class="in">&nbsp;MIT-licensed&nbsp;</span></div>
+<div class="side win">
+<div class="bar"><span>What it is not</span><span><b>×</b></span></div>
+<div class="c">
+<h3>It is not a chatbot on a dashboard.</h3>
+<p>It reads your repo scan and your five answers. Then it tells you what to do next.</p>
+<div class="chat"><p><b>You:</b> Should I launch on Product Hunt this week?</p><p><b>Assistant:</b> No. You have no first users yet. Run first-users before you launch.</p></div>
+</div></div>
+
+<div class="task"><div class="start"><svg width="16" height="14"><rect width="7" height="6" fill="#f00"/><rect x="8" width="7" height="6" fill="#0a0"/><rect y="7" width="7" height="6" fill="#00f"/><rect x="8" y="7" width="7" height="6" fill="#ff0"/></svg>Start</div><div class="start" style="font-weight:400">assistant.exe</div><div class="clock">9:41 AM</div></div>
 </body></html>

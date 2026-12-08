@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Tailwind CSS Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#fff;color:#030712;font-family:"inter","Inter",system-ui,sans-serif}
+.mono{font-family:"plexMono","IBM Plex Mono",ui-monospace,monospace}
+.hatch{background-image:repeating-linear-gradient(315deg,rgba(3,7,18,.06) 0 1px,transparent 1px 8px)}
+.wrap{display:grid;grid-template-columns:80px 1fr 80px;height:836px}
+.col{border-left:1px solid rgba(3,7,18,.08);border-right:1px solid rgba(3,7,18,.08)}
+.row{border-bottom:1px solid rgba(3,7,18,.08);padding:0 40px}
+nav{height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 32px;border-bottom:1px solid rgba(3,7,18,.08)}
+nav a{color:#030712;text-decoration:none;font-size:14px;font-weight:500;margin-left:28px}
+code.k{color:#0084d1;background:rgba(0,188,255,.1);padding:1px 6px;border-radius:4px;font-family:"IBM Plex Mono",monospace;font-size:.9em}
+.lbl{font-size:12px;color:#4a5565;padding:10px 40px}
+</style></head><body>
+<nav>
+ <div style="display:flex;align-items:center;gap:10px;font-weight:600;font-size:18px">
+  <svg width="34" height="21" viewBox="0 0 54 33"><path fill="#00bcff" fill-rule="evenodd" d="M27 0c-7.2 0-11.7 3.6-13.5 10.8 2.7-3.6 5.85-4.95 9.45-4.05 2.054.513 3.522 2.004 5.147 3.653C30.744 13.09 33.808 16.2 40.5 16.2c7.2 0 11.7-3.6 13.5-10.8-2.7 3.6-5.85 4.95-9.45 4.05-2.054-.513-3.522-2.004-5.147-3.653C36.756 3.11 33.692 0 27 0zM13.5 16.2C6.3 16.2 1.8 19.8 0 27c2.7-3.6 5.85-4.95 9.45-4.05 2.054.514 3.522 2.004 5.147 3.653C17.244 29.29 20.308 32.4 27 32.4c7.2 0 11.7-3.6 13.5-10.8-2.7 3.6-5.85 4.95-9.45 4.05-2.054-.513-3.522-2.004-5.147-3.653C23.256 19.31 20.192 16.2 13.5 16.2z"/></svg>tailwindcss</div>
+ <div><a>Docs</a><a>Blog</a><a>Showcase</a><a>Assistant</a><a>Plus</a></div>
+</nav>
+<div class="wrap">
+ <div class="hatch"></div>
+ <div class="col">
+  <div class="lbl mono row" style="padding:10px 40px">&lt;section class="assistant"&gt; · new in v4.2</div>
+  <div class="row" style="padding:28px 40px 24px">
+   <h1 style="font-size:88px;line-height:1;font-weight:600;letter-spacing:-.04em;max-width:1100px">Just ask. It already knows every utility.</h1>
+  </div>
+  <div class="row" style="padding:22px 40px">
+   <p style="font-size:18px;line-height:1.8;max-width:820px;font-weight:500">Tailwind CSS Assistant answers questions and writes the markup for you, from <code class="k">grid-cols-[1fr_auto]</code> to <code class="k">dark:hover:bg-sky-500</code>. You don't have to dig through the docs, unless you really miss them.</p>
+  </div>
+  <div class="row" style="padding:22px 40px;display:flex;gap:16px;align-items:center">
+   <a style="background:#000;color:#fff;padding:12px 22px;border-radius:999px;font-size:14px;font-weight:600;text-decoration:none">Try the Assistant</a>
+   <div style="width:420px;border:1px solid rgba(3,7,18,.15);border-radius:999px;padding:11px 18px;font-size:14px;color:#4a5565;display:flex;justify-content:space-between">
+    <span>✦ &nbsp;Center a div, but make it obvious…</span><span class="mono" style="font-size:12px">⌘K</span></div>
+  </div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;height:330px">
+   <div style="padding:24px 20px 0 40px">
+    <div style="background:#0b1120;border-radius:12px;height:100%;padding:18px 22px;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.9;color:#cbd5e1">
+     <div style="color:#f6339a;margin-bottom:6px">› make this card responsive and add a dark mode</div>
+     <div style="color:#64748b">// Done — swapped 3 classes, added 4 more.</div>
+     <div>&lt;<span style="color:#f472b6">div</span> <span style="color:#7dd3fc">class</span>=<span style="color:#cbfbf1">"flex flex-col <b style='color:#00bcff'>sm:flex-row</b> gap-6</span></div>
+     <div style="padding-left:24px;color:#cbfbf1">rounded-xl bg-white p-6 <b style="color:#00bcff">dark:bg-gray-900</b>"&gt;</div>
+     <div style="padding-left:16px">&lt;<span style="color:#f472b6">img</span> <span style="color:#7dd3fc">class</span>=<span style="color:#cbfbf1">"size-24 <b style='color:#00bcff'>sm:size-32</b> rounded-lg"</span> /&gt;</div>
+     <div style="padding-left:16px">&lt;<span style="color:#f472b6">h3</span> <span style="color:#7dd3fc">class</span>=<span style="color:#cbfbf1">"text-lg font-semibold <b style='color:#00bcff'>dark:text-white</b>"</span>&gt;</div>
+     <div>&lt;/<span style="color:#f472b6">div</span>&gt;</div>
+    </div>
+   </div>
+   <div class="hatch" style="border-left:1px solid rgba(3,7,18,.08);display:flex;align-items:center;justify-content:center">
+    <div style="background:#fff;border:1px solid rgba(3,7,18,.1);border-radius:12px;padding:22px;display:flex;gap:20px;width:440px">
+     <svg width="110" height="110" viewBox="0 0 110 110" style="border-radius:8px"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6339a"/><stop offset=".5" stop-color="#fbbf24"/><stop offset="1" stop-color="#00bcff"/></linearGradient></defs><rect width="110" height="110" fill="url(#g)"/><circle cx="55" cy="48" r="20" fill="rgba(3,7,18,.35)"/><rect x="25" y="72" width="60" height="38" rx="20" fill="rgba(3,7,18,.35)"/></svg>
+     <div><div class="mono" style="font-size:11px;color:#0084d1">sm:flex-row</div><div style="font-weight:600;font-size:18px;margin:4px 0">Class Warfare</div><div style="font-size:14px;color:#4a5565;line-height:1.6">The Anti-Patterns<br>Live in Oakland · 9 PM</div></div>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="hatch"></div>
+</div>
+</body></html>

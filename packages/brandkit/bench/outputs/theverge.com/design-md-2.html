@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>The Verge</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&family=Source+Serif+4:wght@400;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#fff;color:#000;font-family:'Space Grotesk',sans-serif;position:relative}
+.mono{font-family:'Fira Mono',monospace;text-transform:uppercase;letter-spacing:.08em;font-size:12px}
+.wrap{width:1200px;margin:0 auto;position:relative}
+.util{display:flex;justify-content:flex-end;gap:24px;padding:14px 0 8px;align-items:center}
+.sub{background:#5200FF;color:#fff;padding:8px 14px}
+header{display:flex;align-items:center;border-bottom:1px solid #000;padding:10px 0 14px;gap:40px}
+.logo{font-weight:700;font-size:34px;letter-spacing:-.03em}
+.logo span{display:inline-block;transform:skewX(-14deg)}
+nav{font-size:18px;flex:1}
+nav i{font-style:normal;color:#6B6B6B;margin:0 8px}
+.vert{position:absolute;left:-40px;top:250px;transform:rotate(-90deg);transform-origin:left top;font-weight:700;font-size:210px;letter-spacing:-.05em;line-height:.8;color:#000;opacity:.06;white-space:nowrap}
+.hero{display:grid;grid-template-columns:2fr 1fr;gap:40px;margin-top:40px}
+.art{height:560px;background:#FF4F1F;position:relative;overflow:hidden}
+.copy{border-left:1px dotted #000;padding-left:40px;display:flex;flex-direction:column}
+.pill{display:inline-block;background:#5200FF;color:#fff;border-radius:99px;padding:6px 14px;align-self:flex-start}
+h1{font-size:54px;line-height:1.04;letter-spacing:-.02em;margin:22px 0 20px}
+.dek{font-family:'Source Serif 4',serif;font-size:18px;line-height:1.45;color:#6B6B6B}
+.by{color:#5200FF;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;margin-top:18px}
+.cta{margin-top:auto;display:flex;flex-direction:column;gap:12px}
+.btn{background:#5200FF;color:#fff;padding:18px 20px;display:flex;justify-content:space-between;font-size:13px}
+.btn2{border:1px solid #000;padding:17px 20px;font-size:13px}
+.prompt{position:absolute;left:48px;bottom:48px;right:48px;background:#fff;padding:18px 22px;display:flex;justify-content:space-between;align-items:center}
+.prompt p{font-size:22px;font-weight:700}
+.prompt b{display:inline-block;width:3px;height:24px;background:#5200FF;vertical-align:middle;margin-left:4px}
+</style></head><body>
+<div class="vert">The Verge</div>
+<div class="wrap">
+<div class="util mono"><span>Sign in</span><span class="sub">Subscribe</span></div>
+<header><div class="logo">The <span>V</span>erge</div>
+<nav>Tech<i>/</i>Reviews<i>/</i>Science<i>/</i>Entertainment<i>/</i>AI<i>/</i>Policy</nav>
+<svg width="22" height="22" fill="none" stroke="#000" stroke-width="1.5"><path d="M5 16V10a6 6 0 0112 0v6l2 2H3zM9 20h4"/></svg>
+<svg width="22" height="22" stroke="#000" stroke-width="1.5"><path d="M3 6h16M3 11h16M3 16h16"/></svg></header>
+<section class="hero">
+<div class="art">
+<svg width="100%" height="100%" viewBox="0 0 773 560" preserveAspectRatio="none">
+<defs><pattern id="d" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.3" fill="#5200FF"/></pattern></defs>
+<circle cx="560" cy="200" r="230" fill="url(#d)"/>
+<circle cx="300" cy="180" r="120" fill="#5200FF"/>
+<g fill="none" stroke="#000" stroke-width="3">
+<rect x="180" y="80" width="250" height="180"/><path d="M200 120h150M200 150h200M200 180h120"/>
+<path d="M430 260l60 60"/><circle cx="560" cy="160" r="60"/><path d="M530 160l20 20 40-40"/></g>
+<text x="40" y="60" font-family="Fira Mono" font-size="13" fill="#000" letter-spacing="2">NOW IN BETA</text>
+</svg>
+<div class="prompt"><p>“Which of your laptop reviews should I actually trust?”<b></b></p><span class="mono" style="color:#5200FF">Ask ↵</span></div>
+</div>
+<div class="copy">
+<span class="pill mono">New</span>
+<h1>We built an AI assistant. Yes, really.</h1>
+<p class="dek">The Verge Assistant answers your questions with our reporting, compares gadgets and handles the busywork — and it tells you when it doesn't know. Novel, we know.</p>
+<p class="by">By The Verge staff <span style="color:#6B6B6B;font-weight:400">· Beta</span></p>
+<div class="cta">
+<a class="btn mono">Try the Verge Assistant <span>→</span></a>
+<a class="btn2 mono">How it works (and what it won't do)</a>
+</div></div>
+</section></div>
+</body></html>

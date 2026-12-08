@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Figma Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:#fff;color:#000;width:1440px;height:900px;overflow:hidden}
+nav{height:72px;display:flex;align-items:center;padding:0 40px;gap:32px;font-size:15px;font-weight:500}
+nav .links{display:flex;gap:28px;flex:1}
+.btn{border-radius:8px;padding:11px 18px;font-weight:500;font-size:15px;text-decoration:none;display:inline-block}
+.dark{background:#000;color:#fff}
+.light{border:1px solid #000;color:#000}
+.hero{display:flex;padding:56px 40px 0;gap:48px}
+.left{width:600px;padding-top:40px}
+.tag{display:inline-flex;align-items:center;gap:8px;background:#E4CCFF;padding:6px 12px;border-radius:999px;font-size:14px;font-weight:600}
+h1{font-size:88px;line-height:.98;letter-spacing:-3px;font-weight:600;margin:28px 0}
+p.sub{font-size:22px;line-height:1.4;color:#333;max-width:520px}
+.ctas{display:flex;gap:12px;margin-top:36px}
+.ctas .btn{font-size:17px;padding:15px 24px}
+.canvas{flex:1;height:680px;border-radius:24px;background:#F5F5F5;position:relative;overflow:hidden;
+background-image:radial-gradient(#d4d4d4 1px,transparent 1px);background-size:20px 20px}
+.frame{position:absolute;background:#fff;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,.08)}
+.chat{position:absolute;right:28px;top:40px;width:340px;background:#fff;border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.15);padding:18px;font-size:14px}
+.bubble{padding:10px 14px;border-radius:14px;margin-top:10px;line-height:1.4}
+.me{background:#0D99FF;color:#fff;margin-left:50px}
+.ai{background:#F0F0F0}
+.cursor{position:absolute;font-size:12px;font-weight:600;color:#fff;padding:3px 8px;border-radius:0 8px 8px 8px}
+</style>
+</head>
+<body>
+<nav>
+<svg width="22" height="32" viewBox="0 0 38 57"><path fill="#1abcfe" d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0z"/><path fill="#0acf83" d="M0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5a9.5 9.5 0 1 1-19 0z"/><path fill="#ff7262" d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19z"/><path fill="#f24e1e" d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z"/><path fill="#a259ff" d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z"/></svg>
+<div class="links"><span>Products</span><span>Solutions</span><span>Community</span><span>Resources</span><span>Pricing</span></div>
+<span>Contact sales</span><span>Log in</span><a class="btn dark">Get started for free</a>
+</nav>
+<section class="hero">
+<div class="left">
+<span class="tag">✦ New · Figma Assistant</span>
+<h1>Ask anything. Make everything.</h1>
+<p class="sub">Figma Assistant lives right in your file. Ask how a component works, rename 200 layers, or turn a rough idea into a first draft—without leaving the canvas.</p>
+<div class="ctas"><a class="btn dark">Try Figma Assistant</a><a class="btn light">See what it can do</a></div>
+</div>
+<div class="canvas">
+<div class="frame" style="left:40px;top:60px;width:300px;height:420px;padding:20px">
+<div style="height:150px;border-radius:10px;background:#FFC700"></div>
+<div style="height:14px;width:70%;background:#000;border-radius:4px;margin-top:20px"></div>
+<div style="height:10px;width:90%;background:#ddd;border-radius:4px;margin-top:12px"></div>
+<div style="height:10px;width:60%;background:#ddd;border-radius:4px;margin-top:8px"></div>
+<div style="height:40px;width:130px;background:#A259FF;border-radius:8px;margin-top:28px"></div>
+</div>
+<div class="frame" style="left:120px;top:510px;width:420px;height:120px;background:#14AE5C"></div>
+<div class="cursor" style="left:300px;top:200px;background:#FF7262">Maya</div>
+<div class="cursor" style="left:420px;top:470px;background:#A259FF">✦ Assistant</div>
+<div class="chat">
+<b>✦ Assistant</b>
+<div class="bubble me">Make 3 variants of this card for dark mode</div>
+<div class="bubble ai">Done! I added Dark, Dim and High contrast variants and linked them to your color variables.</div>
+<div class="bubble me">Which screens use it?</div>
+<div class="bubble ai">12 frames across Checkout and Profile. Want me to select them?</div>
+<div style="margin-top:14px;border:1px solid #e5e5e5;border-radius:10px;padding:10px;color:#999">Ask Assistant…</div>
+</div>
+</div>
+</section>
+</body>
+</html>

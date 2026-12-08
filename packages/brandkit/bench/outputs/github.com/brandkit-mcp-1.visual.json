@@ -1,4 +1,4 @@
 {
-  "score": 7,
-  "reason": "Image 2 nails GitHub's Mona Sans-style typography, white minimal header, pill announcement badge, green 'Open' PR label, and Primer-like small-radius components, but the blue primary CTA (instead of GitHub green), generic circle logo instead of the Octocat, left-aligned split hero, and lack of the pixel/colorful accents make it feel more like GitHub's product UI than its homepage."
+  "score": 8,
+  "reason": "Image 2 closely mirrors GitHub's current homepage: a dark announcement bar, a matching nav with a search box and a black sign-up button, a pill badge, a bold centered grotesk headline, and an email field with a green CTA. It also borrows the vertical frame lines, pixel confetti squares, the multicolor stripe divider and the light grid section. It falls short on a few details: the logo is off, the green CTA text is illegible, and the cute robot mascot plus the heavier headline weight feel slightly off-brand."
 }

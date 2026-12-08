@@ -1,10 +1,10 @@
 [
   {
     "winner": "A",
-    "reason": "A's dry, self-aware asides ('Yes, we know.', 'Why we're skeptical of our own chatbot') and its measured sentence rhythm match The Verge's wry editorial tone more closely than B's all-caps ticker hype and slangier marketing phrasing."
+    "reason": "A's dry, self-aware asides ('Yes, we know,' 'which is more than most chatbots manage') and wry headline-style lines echo The Verge's conversational snark with em-dash qualifiers, while B leans into punchier marketing-speak fragments and product-feature lists."
   },
   {
     "winner": "B",
-    "reason": "B's wry, self-aware short lines ('We built an AI assistant. Yes, we know.') and headline-style story teasers match The Verge's conversational skepticism and dek rhythm more closely than A's all-caps, salesy ticker framing."
+    "reason": "B's wry, self-aware asides (\"Yes, we know,\" \"more than most chatbots manage,\" \"yes — if you read in bed\") and its headline-style story list echo the real lines' dry humor and em-dash conditional twists, while A leans on shouty all-caps product-marketing punchiness."
   }
 ]

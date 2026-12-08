@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Coinbase Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Inter,"Helvetica Neue",Arial,sans-serif;background:#fff;color:#0a0b0d;height:900px;overflow:hidden}
+nav{height:72px;display:flex;align-items:center;padding:0 40px;border-bottom:1px solid #eef0f3}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:22px;color:#0052ff;letter-spacing:-.5px}
+.links{display:flex;gap:28px;margin-left:44px;font-weight:600;font-size:15px}
+.right{margin-left:auto;display:flex;gap:12px;align-items:center}
+.btn{border-radius:56px;padding:12px 20px;font-weight:600;font-size:15px;border:none;text-decoration:none;display:inline-block}
+.blue{background:#0052ff;color:#fff}
+.grey{background:#eef0f3;color:#0a0b0d}
+main{display:flex;align-items:center;padding:0 80px;height:828px;gap:64px}
+.left{flex:1}
+.tag{display:inline-flex;gap:8px;align-items:center;background:#eef3ff;color:#0052ff;font-weight:600;font-size:14px;padding:8px 14px;border-radius:40px;margin-bottom:28px}
+h1{font-size:76px;line-height:1.02;letter-spacing:-2.5px;font-weight:600;margin-bottom:24px}
+h1 span{color:#0052ff}
+p.sub{font-size:20px;line-height:1.5;color:#5b616e;max-width:520px;margin-bottom:36px}
+form{display:flex;gap:12px;max-width:520px}
+input{flex:1;border:1px solid #cfd3da;border-radius:12px;padding:0 18px;font-size:16px;font-family:inherit;height:56px}
+form .btn{height:56px;padding:0 28px;font-size:16px}
+.fine{font-size:13px;color:#8a919e;margin-top:16px}
+.card{width:540px;background:#0a0b0d;border-radius:28px;padding:28px;color:#fff;box-shadow:0 30px 80px rgba(0,82,255,.25)}
+.head{display:flex;align-items:center;gap:12px;margin-bottom:24px;font-weight:600}
+.orb{width:36px;height:36px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#7aa2ff,#0052ff)}
+.msg{border-radius:18px;padding:14px 18px;font-size:15px;line-height:1.45;margin-bottom:14px;max-width:85%}
+.me{background:#0052ff;margin-left:auto}
+.ai{background:#1e2025;color:#e4e7ec}
+.row{display:flex;justify-content:space-between;background:#141519;border-radius:12px;padding:12px 14px;margin-top:10px;font-size:14px}
+.up{color:#27ad75}
+.act{display:flex;gap:10px;margin-top:14px}
+.act div{background:#fff;color:#0a0b0d;border-radius:40px;padding:10px 16px;font-size:14px;font-weight:600}
+.act div.o{background:#2a2c32;color:#fff}
+.inp{margin-top:20px;background:#1e2025;border-radius:40px;padding:14px 20px;color:#8a919e;font-size:14px;display:flex;justify-content:space-between}
+</style>
+</head>
+<body>
+<nav>
+<div class="logo"><svg width="32" height="32" viewBox="0 0 32 32"><circle cx="16" cy="16" r="16" fill="#0052ff"/><circle cx="16" cy="16" r="7" fill="#fff"/></svg>coinbase</div>
+<div class="links"><span>Explore</span><span>Individuals</span><span>Businesses</span><span>Institutions</span><span>Developers</span><span>Company</span></div>
+<div class="right"><a class="btn grey" href="#">Sign in</a><a class="btn blue" href="#">Sign up</a></div>
+</nav>
+<main>
+<div class="left">
+<div class="tag">✦ New · Coinbase Assistant</div>
+<h1>Ask anything.<br><span>Get it done.</span></h1>
+<p class="sub">Meet Coinbase Assistant, the AI built right into your account. Get clear answers about crypto, your portfolio and the markets — then act on them in a tap.</p>
+<form><input placeholder="satoshi@nakamoto.com"><a class="btn blue" href="#">Try Assistant</a></form>
+<p class="fine">Available in the Coinbase app and on web. You confirm every action.</p>
+</div>
+<div class="card">
+<div class="head"><div class="orb"></div>Coinbase Assistant</div>
+<div class="msg me">How did my portfolio do this week?</div>
+<div class="msg ai">You're up 4.2% this week. Most of the gain came from ETH.
+<div class="row"><span>Ethereum · ETH</span><span class="up">+7.8%</span></div>
+<div class="row"><span>Bitcoin · BTC</span><span class="up">+2.1%</span></div>
+</div>
+<div class="msg me">Set up a $50 weekly buy of BTC.</div>
+<div class="msg ai">Ready: $50 of Bitcoin every Monday from your USD balance. Confirm?
+<div class="act"><div>Confirm</div><div class="o">Edit</div></div></div>
+<div class="inp"><span>Ask Coinbase Assistant…</span><span>↑</span></div>
+</div>
+</main>
+</body>
+</html>

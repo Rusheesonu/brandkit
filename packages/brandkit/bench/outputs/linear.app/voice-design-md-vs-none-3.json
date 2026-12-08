@@ -1,0 +1,10 @@
+[
+  {
+    "winner": "A",
+    "reason": "A mirrors Linear's style more closely, with terse, technical issue titles and a matter-of-fact agent status report (\"linked PR awaiting review\"), along with phrasing like \"where your team plans and builds\" that echoes the real lines, while B leans on more generic SaaS phrasing such as \"without leaving Linear\" and \"ship updates.\""
+  },
+  {
+    "winner": "B",
+    "reason": "B echoes Linear's real lines more closely, with phrasing like 'where your team plans and builds' and dense, technical ride-app issue titles that match the engineering-specific tone of the real samples."
+  }
+]

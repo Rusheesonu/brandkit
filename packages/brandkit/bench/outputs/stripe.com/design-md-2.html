@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Stripe | Stripe Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"Söhne","Inter",system-ui,sans-serif;background:#fff;color:#0A2540;width:1440px;height:900px;overflow:hidden;position:relative}
+.gutters{position:absolute;inset:0;pointer-events:none;z-index:3}
+.gutters span{position:absolute;top:0;bottom:0;width:1px;background:#E6EBF1}
+nav{position:relative;z-index:5;height:76px;border-bottom:1px solid #E6EBF1;background:rgba(255,255,255,.85);display:flex;align-items:center;padding:0 95px}
+.logo{font-weight:600;font-size:28px;letter-spacing:-.04em;color:#0A2540;margin-right:48px}
+.links{display:flex;gap:32px;font-size:15px;font-weight:500}
+.right{margin-left:auto;display:flex;gap:12px}
+.btn{font-size:15px;font-weight:500;padding:11px 20px;border-radius:5px;text-decoration:none;display:inline-flex;gap:8px;align-items:center}
+.pri{background:#533AFD;color:#fff}
+.sec{background:#fff;color:#533AFD;border:1px solid #E6EBF1}
+.ribbon{position:absolute;right:-160px;top:-60px;width:900px;height:640px;z-index:0}
+.hero{position:relative;z-index:4;padding:96px 0 0 200px;width:820px}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:500;color:#533AFD;border:1px solid #E6EBF1;border-radius:20px;padding:6px 14px;background:#fff;margin-bottom:28px}
+.tag b{background:#533AFD;color:#fff;border-radius:10px;padding:2px 8px;font-weight:500}
+h1{font-size:56px;font-weight:500;line-height:1.12;letter-spacing:-.025em}
+h1 .b{color:#533AFD}h1 .s{color:#425466}
+p.sub{font-size:18px;line-height:1.55;color:#425466;margin:26px 0 34px;max-width:560px}
+.ctas{display:flex;gap:14px}
+.card{position:absolute;z-index:4;right:150px;top:300px;width:430px;background:#fff;border-radius:10px;box-shadow:0 30px 60px -12px rgba(50,50,93,.25),0 18px 36px -18px rgba(0,0,0,.3);font-size:14px;overflow:hidden}
+.ch{padding:14px 18px;border-bottom:1px solid #E6EBF1;font-weight:500;display:flex;align-items:center;gap:8px}
+.dot{width:8px;height:8px;border-radius:50%;background:#533AFD}
+.cb{padding:18px;display:flex;flex-direction:column;gap:14px}
+.q{align-self:flex-end;background:#F6F9FC;padding:10px 14px;border-radius:8px;color:#0A2540}
+.a{color:#425466;line-height:1.5}
+.row{display:flex;justify-content:space-between;border-top:1px solid #E6EBF1;padding-top:10px;color:#64748D;font-size:13px}
+.row strong{color:#0A2540;font-weight:500}
+.act{display:flex;gap:8px}
+.act span{font-size:13px;font-weight:500;padding:7px 12px;border-radius:5px;border:1px solid #E6EBF1;color:#533AFD}
+.act span.p{background:#533AFD;color:#fff;border-color:#533AFD}
+.stats{position:absolute;z-index:4;left:200px;bottom:70px;display:flex;gap:64px;font-size:13px;color:#64748D}
+.stats b{display:block;font-size:22px;font-weight:500;color:#0A2540;margin-bottom:4px}
+</style>
+</head>
+<body>
+<div class="gutters"><span style="left:95px"></span><span style="left:720px"></span><span style="left:1345px"></span></div>
+<svg class="ribbon" viewBox="0 0 900 640">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#F96BEE"/><stop offset=".3" stop-color="#FF8A3D"/><stop offset=".5" stop-color="#FFB547"/><stop offset=".75" stop-color="#A8C8FF"/><stop offset="1" stop-color="#7A5CFA"/></linearGradient>
+<filter id="f"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<path filter="url(#f)" fill="url(#g)" opacity=".9" d="M120 40 C320 120 420 20 600 90 S880 260 900 200 L900 470 C760 560 600 380 430 420 S200 300 120 40Z"/>
+<path filter="url(#f)" fill="url(#g)" opacity=".6" d="M260 0 C420 80 560 0 900 60 L900 140 C700 200 520 150 260 0Z"/>
+</svg>
+<nav>
+<div class="logo">stripe</div>
+<div class="links"><span>Products</span><span>Solutions</span><span>Developers</span><span>Resources</span><span>Pricing</span></div>
+<div class="right"><a class="btn sec">Sign in ›</a><a class="btn pri">Contact sales ›</a></div>
+</nav>
+<section class="hero">
+<div class="tag"><b>New</b> Introducing Stripe Assistant ›</div>
+<h1>Ask anything about <span class="b">your revenue.</span> <span class="s">Then let Stripe get it done.</span></h1>
+<p class="sub">Stripe Assistant is built into your Dashboard. It answers questions with your live payments data, and drafts refunds, invoices, and reports for you to approve.</p>
+<div class="ctas"><a class="btn pri">Try Stripe Assistant ›</a><a class="btn sec">Read the announcement ›</a></div>
+</section>
+<div class="card">
+<div class="ch"><span class="dot"></span>Stripe Assistant</div>
+<div class="cb">
+<div class="q">Why did failed payments rise last week?</div>
+<div class="a">Declines rose 18% on Tuesday, driven by <strong style="color:#0A2540;font-weight:500">insufficient funds</strong> on annual renewals. Smart Retries is off for 214 subscriptions.</div>
+<div class="row"><span>Recoverable revenue</span><strong>US$48,210.00</strong></div>
+<div class="row"><span>Affected customers</span><strong>214</strong></div>
+<div class="act"><span class="p">Enable Smart Retries ›</span><span>View report</span></div>
+</div>
+</div>
+<div class="stats">
+<div><b>Every product</b>Payments, Billing, Radar, Connect</div>
+<div><b>Approval first</b>Nothing changes without you</div>
+<div><b>Role-aware</b>Respects your team permissions</div>
+</div>
+</body>
+</html>

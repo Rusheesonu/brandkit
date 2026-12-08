@@ -1,57 +1,123 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Discord | Meet Discord Assistant</title>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<title>Discord Assistant — Discord</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{width:1440px;height:900px;overflow:hidden;background:#1a2081;color:#fff;font-family:"Abcgintodiscord","Inter",sans-serif;position:relative}
-.bg{position:absolute;inset:0;background:radial-gradient(circle at 75% 40%,#3b3fd8 0,transparent 45%),radial-gradient(circle at 10% 100%,#19175c 0,transparent 55%),#1a2081}
-nav{position:relative;display:flex;align-items:center;justify-content:space-between;padding:28px 80px}
-.logo{display:flex;align-items:center;gap:10px;font-family:"Abcgintodiscordnord","Archivo Black",sans-serif;font-size:22px}
+body{width:1440px;height:900px;overflow:hidden;background:#1a2081;color:#fff;font-family:"Abcgintodiscord",sans-serif;font-size:18px;line-height:1.33}
+.hero{position:relative;width:1440px;height:900px;background:radial-gradient(ellipse at 75% 60%,#5865f2 0%,rgba(88,101,242,.35) 35%,#1a2081 70%);overflow:hidden}
+.stars span{position:absolute;background:#fff;border-radius:50%}
+nav{position:relative;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:28px 72px}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Abcgintodiscordnord",Arial,sans-serif;font-weight:800;font-size:22px;letter-spacing:.02em}
 .links{display:flex;gap:36px;font-weight:500;font-size:16px}
-.login{background:#fff;color:#000;padding:10px 20px;border-radius:12px;font-weight:500}
-main{position:relative;display:flex;align-items:center;padding:50px 80px 0;gap:60px}
-.copy{flex:1.05}
-.tag{display:inline-block;background:#19175c;border:1px solid #5865f2;padding:6px 14px;border-radius:12px;font-size:14px;font-weight:500;margin-bottom:24px}
-h1{font-family:"Abcgintodiscordnord","Archivo Black",sans-serif;font-weight:800;font-size:64px;line-height:1.05;text-transform:uppercase;letter-spacing:-.5px}
-p{font-size:20px;line-height:1.4;color:#e0e0f0;margin:26px 0 38px;max-width:560px}
-.ctas{display:flex;gap:18px}
-.btn{padding:18px 30px;border-radius:12px;font-size:18px;font-weight:500;text-decoration:none}
-.p{background:#fff;color:#000}.s{background:#161cbb;color:#fff;border:1px solid #5865f2}
-.chat{flex:.95;background:#000;border-radius:12px;padding:24px;border:1px solid #2b2f8f}
-.ch{color:#b3b3b3;font-size:14px;padding-bottom:14px;border-bottom:1px solid #222;margin-bottom:18px}
-.m{display:flex;gap:14px;margin-bottom:20px}
-.av{width:42px;height:42px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;font-weight:700}
-.n{font-weight:700;font-size:15px}.n span{color:#b3b3b3;font-weight:400;font-size:12px;margin-left:6px}
-.bot{background:#5865f2;font-size:10px;padding:2px 5px;border-radius:4px;margin-left:6px;vertical-align:middle}
-.t{font-size:15px;color:#ddd;margin-top:4px;line-height:1.4}
-.card{background:#111433;border-left:3px solid #5865f2;border-radius:8px;padding:12px 14px;margin-top:8px;font-size:14px;line-height:1.6;color:#ddd}
-.input{background:#1a1a1a;border-radius:12px;padding:14px;color:#777;font-size:14px}
+.links a{color:#fff;text-decoration:none;display:flex;align-items:center;gap:6px}
+.login{background:#fff;color:#000;font-weight:500;font-size:14px;padding:10px 20px;border-radius:40px;text-decoration:none}
+.copy{position:absolute;left:72px;top:190px;width:640px;z-index:3}
+.tag{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.4);border-radius:40px;padding:6px 14px;font-size:14px;font-weight:500;margin-bottom:28px}
+.tag b{background:#5865f2;border-radius:20px;padding:2px 8px;font-size:12px}
+h1{font-family:"Abcgintodiscordnord",Arial,sans-serif;font-weight:800;font-size:56px;line-height:1.1;text-transform:uppercase;margin-bottom:24px}
+p.sub{font-size:20px;max-width:560px;color:#fff;margin-bottom:40px}
+.ctas{display:flex;gap:16px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 28px;border-radius:12px;font-weight:500;font-size:18px;text-decoration:none}
+.primary{background:#5865f2;color:#fff}
+.ghost{border:2px solid #fff;color:#fff}
+.note{margin-top:22px;color:#b3b3b3;font-size:14px}
+.art{position:absolute;right:40px;top:150px;width:720px;height:680px;z-index:2}
 </style>
 </head>
 <body>
-<div class="bg"></div>
-<nav>
- <div class="logo"><svg width="34" height="26" viewBox="0 0 127 96"><path fill="#fff" d="M107 8A105 105 0 0 0 81 0l-3 7a97 97 0 0 0-29 0l-4-7a105 105 0 0 0-26 8C2 33-3 57 0 81a106 106 0 0 0 32 15l7-11a68 68 0 0 1-11-5l3-2a75 75 0 0 0 64 0l3 2-11 5 7 11a105 105 0 0 0 32-15c3-28-5-52-19-73ZM42 66c-6 0-11-6-11-13s5-12 11-12 12 5 11 12-5 13-11 13Zm42 0c-6 0-11-6-11-13s5-12 11-12 12 5 11 12-5 13-11 13Z"/></svg>Discord</div>
- <div class="links"><span>Download</span><span>Nitro</span><span>Discover</span><span>Safety</span><span>Support</span><span>Blog</span></div>
- <div class="login">Log In</div>
-</nav>
-<main>
- <div class="copy">
-  <div class="tag">✨ NEW · Discord Assistant</div>
-  <h1>Your group chat just got a big brain</h1>
-  <p>Meet Discord Assistant. Ask it anything, sum up the 400 messages you missed, plan raid night, settle the debate, or idk finish your homework. Built right into the chat you already hang out in.</p>
-  <div class="ctas"><a class="btn p" href="#">Try Discord Assistant</a><a class="btn s" href="#">See what it can do</a></div>
- </div>
- <div class="chat">
-  <div class="ch"># squad-chat</div>
-  <div class="m"><div class="av" style="background:#eb459e">M</div><div><div class="n">mika <span>Today at 9:41 PM</span></div><div class="t">ok i was gone for 2 hrs what did i miss 💀</div></div></div>
-  <div class="m"><div class="av" style="background:#5865f2">✦</div><div><div class="n">Discord Assistant<span class="bot">AI</span></div><div class="t">You missed a lot, here's the quick version:</div><div class="card">• Raid night moved to <b>Friday 8 PM</b><br>• Jordan finally hit Diamond (congrats spam ensued)<br>• 37 memes, 2 were actually good</div></div></div>
-  <div class="m"><div class="av" style="background:#23a55a">J</div><div><div class="n">jordan <span>Today at 9:42 PM</span></div><div class="t">@Assistant find a time all 5 of us are free this weekend</div></div></div>
-  <div class="input">Message #squad-chat, or ask Assistant anything…</div>
- </div>
-</main>
+<div class="hero">
+  <div class="stars">
+    <span style="left:120px;top:140px;width:3px;height:3px"></span>
+    <span style="left:640px;top:110px;width:2px;height:2px"></span>
+    <span style="left:820px;top:200px;width:4px;height:4px;opacity:.7"></span>
+    <span style="left:1300px;top:130px;width:3px;height:3px"></span>
+    <span style="left:300px;top:760px;width:2px;height:2px"></span>
+    <span style="left:700px;top:820px;width:3px;height:3px;opacity:.6"></span>
+    <span style="left:1380px;top:520px;width:2px;height:2px"></span>
+    <span style="left:60px;top:600px;width:3px;height:3px;opacity:.6"></span>
+  </div>
+
+  <nav>
+    <div class="logo">
+      <svg width="34" height="26" viewBox="0 0 34 26"><path fill="#fff" d="M28.6 2.2A27 27 0 0 0 21.9 0l-.9 1.8a25 25 0 0 0-7.6 0L12.4 0a27 27 0 0 0-6.7 2.2C1.4 8.6.3 14.9.8 21a27 27 0 0 0 8.2 4.2l1.7-2.8a17 17 0 0 1-2.7-1.3l.7-.5a19 19 0 0 0 16.9 0l.7.5c-.9.5-1.8 1-2.7 1.3l1.7 2.8A27 27 0 0 0 33.5 21c.6-7.1-1.1-13.3-4.9-18.8ZM11.4 17.3c-1.6 0-3-1.5-3-3.3s1.3-3.3 3-3.3 3 1.5 3 3.3-1.3 3.3-3 3.3Zm11.2 0c-1.6 0-3-1.5-3-3.3s1.3-3.3 3-3.3 3 1.5 3 3.3-1.3 3.3-3 3.3Z"/></svg>
+      Discord
+    </div>
+    <div class="links">
+      <a href="#">Download</a><a href="#">Nitro</a><a href="#">Discover</a>
+      <a href="#">Safety <svg width="10" height="6" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="#fff" stroke-width="1.6" fill="none"/></svg></a>
+      <a href="#">Support</a><a href="#">Blog</a>
+    </div>
+    <a class="login" href="#">Log In</a>
+  </nav>
+
+  <div class="copy">
+    <div class="tag"><b>NEW</b> Discord Assistant is here</div>
+    <h1>Got a question?<br>Just @ the<br>Assistant.</h1>
+    <p class="sub">Discord Assistant lives right in your server. It answers questions, sums up the 400 messages you missed, and plans raid night, so you can get back to hanging out. Homework help too, no judgment.</p>
+    <div class="ctas">
+      <a class="btn primary" href="#">
+        <svg width="20" height="20" viewBox="0 0 24 24"><path fill="#fff" d="M12 2l2.2 6.3L20.5 10l-6.3 2.2L12 18.5l-2.2-6.3L3.5 10l6.3-1.7z"/></svg>
+        Try Discord Assistant
+      </a>
+      <a class="btn ghost" href="#">See what it can do</a>
+    </div>
+    <div class="note">Free to try in any server. Your group chat, your way.</div>
+  </div>
+
+  <svg class="art" viewBox="0 0 720 680">
+    <defs>
+      <linearGradient id="bot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8b95ff"/><stop offset="1" stop-color="#4752c4"/></linearGradient>
+      <linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b2d31"/><stop offset="1" stop-color="#1e1f22"/></linearGradient>
+      <filter id="bl"><feGaussianBlur stdDeviation="6"/></filter>
+    </defs>
+    <!-- blurred props -->
+    <g filter="url(#bl)" opacity=".8">
+      <path d="M40 120l20-30 20 22 20-22 20 30v24H40z" fill="#fbd34d"/>
+      <circle cx="660" cy="80" r="26" fill="#eb459e"/>
+      <rect x="610" y="580" width="60" height="40" rx="12" fill="#57f287"/>
+    </g>
+    <!-- tilted monitor -->
+    <g transform="rotate(-6 360 300)">
+      <rect x="130" y="90" width="500" height="340" rx="18" fill="#000"/>
+      <rect x="144" y="104" width="472" height="312" rx="10" fill="url(#scr)"/>
+      <rect x="144" y="104" width="60" height="312" fill="#1e1f22"/>
+      <circle cx="174" cy="136" r="16" fill="#5865f2"/>
+      <circle cx="174" cy="178" r="16" fill="#3ba55c"/>
+      <circle cx="174" cy="220" r="16" fill="#eb459e"/>
+      <text x="224" y="134" fill="#b3b3b3" font-family="sans-serif" font-size="13"># raid-night</text>
+      <circle cx="240" cy="168" r="12" fill="#eb459e"/>
+      <rect x="260" y="160" width="250" height="18" rx="9" fill="#fff" opacity=".9"/>
+      <text x="268" y="173" fill="#000" font-family="sans-serif" font-size="11">@Assistant who's free saturday?</text>
+      <circle cx="240" cy="214" r="12" fill="#5865f2"/>
+      <rect x="260" y="200" width="330" height="96" rx="12" fill="#5865f2"/>
+      <text x="274" y="222" fill="#fff" font-family="sans-serif" font-size="12" font-weight="bold">Assistant ✦</text>
+      <text x="274" y="244" fill="#fff" font-family="sans-serif" font-size="11">5 of you are free Sat 8pm.</text>
+      <text x="274" y="262" fill="#fff" font-family="sans-serif" font-size="11">Made an event + pinged the squad.</text>
+      <text x="274" y="280" fill="#fff" font-family="sans-serif" font-size="11">Bring snacks. That part's on you.</text>
+      <rect x="224" y="370" width="370" height="30" rx="8" fill="#383a40"/>
+      <text x="238" y="390" fill="#b3b3b3" font-family="sans-serif" font-size="11">Message #raid-night</text>
+      <rect x="330" y="430" width="100" height="40" fill="#000"/>
+    </g>
+    <!-- original robot mascot -->
+    <g transform="translate(470 360)">
+      <ellipse cx="90" cy="290" rx="90" ry="14" fill="#000" opacity=".25"/>
+      <rect x="20" y="120" width="140" height="140" rx="40" fill="url(#bot)"/>
+      <rect x="0" y="0" width="180" height="130" rx="50" fill="url(#bot)"/>
+      <rect x="22" y="26" width="136" height="76" rx="34" fill="#11124a"/>
+      <circle cx="64" cy="62" r="12" fill="#57f287"/>
+      <circle cx="116" cy="62" r="12" fill="#57f287"/>
+      <path d="M74 84q16 10 32 0" stroke="#57f287" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <line x1="90" y1="0" x2="90" y2="-30" stroke="#8b95ff" stroke-width="6"/>
+      <path d="M90 -58l6 16 16 6-16 6-6 16-6-16-16-6 16-6z" fill="#fff"/>
+      <rect x="-14" y="150" width="34" height="70" rx="17" fill="#4752c4" transform="rotate(20 3 150)"/>
+      <rect x="160" y="140" width="34" height="70" rx="17" fill="#4752c4" transform="rotate(-35 177 140)"/>
+    </g>
+    <!-- sparkles -->
+    <path d="M90 420l5 14 14 5-14 5-5 14-5-14-14-5 14-5z" fill="#fff"/>
+    <path d="M690 300l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#fff"/>
+  </svg>
+</div>
 </body>
 </html>

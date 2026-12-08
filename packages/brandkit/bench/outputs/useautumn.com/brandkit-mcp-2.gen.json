@@ -1,0 +1,13 @@
+{
+  "turns": 2,
+  "toolCalls": [
+    {
+      "name": "brand_prompt",
+      "args": {
+        "domain": "useautumn.com"
+      }
+    }
+  ],
+  "contextChars": 3815,
+  "usd": 0.08615600000000001
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Supabase | Supabase Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Code+Pro:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:#FCFCFC;color:#171717;height:900px;overflow:hidden}
+.ann{height:36px;border-bottom:1px solid #E6E6E6;display:flex;align-items:center;justify-content:center;font-size:13px;color:#707070;gap:8px}
+.ann b{color:#171717;font-weight:500}
+.pill{font-size:11px;border:1px solid #3ECF8E;color:#16794A;border-radius:99px;padding:1px 8px;background:#F0FBF5}
+nav{height:64px;border-bottom:1px solid #E6E6E6;background:#FCFCFC}
+.wrap{width:1100px;margin:0 auto}
+nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:8px;font-weight:600;font-size:19px;letter-spacing:-.02em}
+.links{display:flex;gap:28px;font-size:14px;margin-left:48px;flex:1}
+.btn{font-size:14px;padding:7px 14px;border-radius:6px;border:1px solid #E6E6E6;background:#fff;color:#171717;text-decoration:none;display:inline-block}
+.pri{background:#16794A;border-color:#16794A;color:#fff}
+.hero{padding-top:96px;display:grid;grid-template-columns:1.15fr 1fr;gap:64px;align-items:end}
+h1{font-size:56px;font-weight:400;line-height:1.04;letter-spacing:-.02em}
+h1 span{color:#1F9D5C}
+.lead{font-size:17px;line-height:1.55;color:#707070}
+.lead b{color:#171717;font-weight:400}
+.ctas{display:flex;gap:10px;margin-top:32px}
+.code{font-family:'Source Code Pro',monospace;font-size:13px;color:#707070;margin-top:20px}
+.code i{color:#3ECF8E;font-style:normal}
+.stage{position:relative;margin-top:64px;height:420px}
+.grid{position:absolute;inset:0;background-image:linear-gradient(#ECECEC 1px,transparent 1px),linear-gradient(90deg,#ECECEC 1px,transparent 1px);background-size:32px 32px;-webkit-mask:radial-gradient(ellipse at center,#000 30%,transparent 75%);mask:radial-gradient(ellipse at center,#000 30%,transparent 75%)}
+.card{position:absolute;left:50%;transform:translateX(-50%);width:760px;top:20px;background:#fff;border:1px solid #E6E6E6;border-radius:14px;overflow:hidden}
+.bar{height:40px;border-bottom:1px solid #E6E6E6;display:flex;align-items:center;padding:0 16px;gap:8px;font-size:13px}
+.body{padding:20px;display:flex;flex-direction:column;gap:14px;font-size:14px}
+.u{align-self:flex-end;background:#F5F5F5;border-radius:10px;padding:9px 14px}
+.a{color:#707070;line-height:1.55;max-width:600px}
+.a b{color:#171717;font-weight:400}
+pre{font-family:'Source Code Pro',monospace;font-size:12.5px;background:#FAFAFA;border:1px solid #E6E6E6;border-radius:8px;padding:12px 14px;color:#525252;line-height:1.6}
+pre em{color:#16794A;font-style:normal}
+.ok{font-size:12px;color:#16794A;display:flex;gap:6px;align-items:center}
+.inp{margin:0 20px 20px;border:1px solid #E6E6E6;border-radius:8px;padding:10px 14px;font-size:13px;color:#A3A3A3;display:flex;justify-content:space-between}
+</style>
+</head>
+<body>
+<div class="ann"><span class="pill">New</span><b>Supabase Assistant</b> is now available in every project →</div>
+<nav><div class="wrap">
+<div class="logo"><svg width="20" height="21" viewBox="0 0 20 21"><path d="M11.7 20.3c-.5.7-1.6.3-1.6-.5V12H2.3c-.9 0-1.4-1-.8-1.7L8.3.7c.5-.7 1.6-.3 1.6.5V9h7.8c.9 0 1.4 1 .8 1.7z" fill="#3ECF8E"/></svg>supabase</div>
+<div class="links"><span>Product</span><span>Developers</span><span>Solutions</span><span>Pricing</span><span>Docs</span><span>Blog</span></div>
+<div style="display:flex;gap:8px"><a class="btn">Sign in</a><a class="btn pri">Start your project</a></div>
+</div></nav>
+<div class="wrap">
+<div class="hero">
+<div><h1>Ask your database.<br><span>Ship the answer.</span></h1>
+<div class="ctas"><a class="btn pri">Try Supabase Assistant</a><a class="btn">Read docs</a></div></div>
+<div><p class="lead"><b>Supabase Assistant is built into the Dashboard.</b> It knows your schema, writes SQL, sets up Row Level Security policies and drafts Edge Functions. You review every change before it runs.</p>
+<p class="code"><i>$</i> open project → ⌘ + I</p></div>
+</div>
+<div class="stage"><div class="grid"></div>
+<div class="card">
+<div class="bar"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#171717" stroke-width="1.5"><path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></svg>Assistant<span style="color:#A3A3A3;margin-left:auto;font-family:'Source Code Pro',monospace;font-size:12px">public.orders</span></div>
+<div class="body">
+<div class="u">Only let users read their own orders.</div>
+<div class="a"><b>Enable RLS on orders and add a select policy</b> scoped to the signed-in user.</div>
+<pre><em>alter table</em> orders <em>enable row level security</em>;
+<em>create policy</em> "Users read own orders" <em>on</em> orders
+  <em>for select using</em> (auth.uid() = user_id);</pre>
+<div class="ok"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#16794A" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Ready to run · 1 policy, 1 table</div>
+</div>
+<div class="inp"><span>Ask about your project…</span><span style="font-family:'Source Code Pro',monospace">↵</span></div>
+</div></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,10 @@
+[
+  {
+    "winner": "B",
+    "reason": "B's headline and subhead ('Ask your CSS framework for help. An AI assistant built right into Tailwind CSS.') echo the brand's clean declarative product-description rhythm, while A's jokier lines ('it knows @container better than you do', 'We'll let it slide') stray further from the confident, polished tone of the real lines."
+  },
+  {
+    "winner": "A",
+    "reason": "A's headline and subhead ('Ask your CSS framework for help. An AI assistant built right into Tailwind CSS.') match Tailwind's clean, declarative, confident cadence, while B leans into snarkier, more jokey asides ('knows @container better than you do', 'We'll let it slide') that stray further from the brand's earnest, polished tone."
+  }
+]

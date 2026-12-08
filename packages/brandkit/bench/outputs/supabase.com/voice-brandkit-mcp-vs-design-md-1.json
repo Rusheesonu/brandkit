@@ -1,10 +1,10 @@
 [
   {
     "winner": "A",
-    "reason": "A stays terse and feature-list driven, with short declarative fragments like Supabase's own lines, while B adds more explanatory marketing prose and taglines that drift from the brand's clipped style."
+    "reason": "A's short, punchy fragments like 'Context in, not copy-paste' and its feature-list rhythm sit closer to Supabase's terse headline style, while B reads more like a detailed product demo."
   },
   {
-    "winner": "B",
-    "reason": "B is terser and closer to Supabase's clipped, feature-list cadence (\"Ask questions, write SQL, add RLS policies, deploy Edge Functions\"), while A adds wordier explanatory phrasing."
+    "winner": "A",
+    "reason": "A stays closer to Supabase's plain, declarative feature-list voice with clean product nouns, while B adds slangier flourishes like 'Context in, not copy-paste' and stat counters that drift from the real lines' terse style."
   }
 ]

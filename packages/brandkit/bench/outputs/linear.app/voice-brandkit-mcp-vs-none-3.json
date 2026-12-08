@@ -1,0 +1,10 @@
+[
+  {
+    "winner": "A",
+    "reason": "A's terse, technical, agent-style lines (e.g., 'Two issues are blocked by ENG-2141... 2 issues updated.') and clipped declaratives mirror Linear's real changelog/agent voice more closely than B's slightly more conversational first-person phrasing."
+  },
+  {
+    "winner": "B",
+    "reason": "B's terse, technical agent-action lines (\"Two issues are blocked by ENG-2141. 2 issues updated.\") and specific engineering details closely mirror the real lines' clipped agent-log style, while A is more generic marketing."
+  }
+]

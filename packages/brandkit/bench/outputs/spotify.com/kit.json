@@ -5,7 +5,7 @@
   "name": "Spotify",
   "url": "https://open.spotify.com/",
   "description": null,
-  "extractedAt": "2026-12-08T16:21:33.993Z",
+  "extractedAt": "2026-12-08T17:08:39.176Z",
   "contentHash": "ac703b3ceb450609143b5185805af775",
   "pages": [
     {
@@ -16,8 +16,8 @@
   ],
   "colors": {
     "roles": {
-      "primary": "#9e9eff",
-      "secondary": null,
+      "primary": "#1f1f1f",
+      "secondary": "#9e9eff",
       "accent": null,
       "background": "#121212",
       "surface": "#000000",
@@ -26,8 +26,38 @@
     },
     "palette": [
       {
-        "hex": "#9e9eff",
+        "hex": "#1f1f1f",
         "role": "primary",
+        "score": 34.46,
+        "usage": [
+          "button background",
+          "screenshot",
+          "section background"
+        ],
+        "confidence": 0.59,
+        "evidence": [
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "div#global-nav-bar > div > div > button.P_7PGd3ZjgKMrNC2UMrv.qxmESh112XlM9plvFzlP",
+            "detail": "background-color of button \"\""
+          },
+          {
+            "source": "https://open.spotify.com/",
+            "method": "screenshot",
+            "detail": "3.4% of first viewport"
+          },
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "div.vLMuzMWTawpLFrIvDa9A > div > div > section.EbBfzmYEum9xEhH6q866.jlbuNXVJRJWomniYWlgw",
+            "detail": "section background"
+          }
+        ]
+      },
+      {
+        "hex": "#9e9eff",
+        "role": "secondary",
         "score": 4.8,
         "usage": [
           "button text"
@@ -119,7 +149,7 @@
       {
         "hex": "#ffffff",
         "role": "text",
-        "score": 300.31,
+        "score": 293.41,
         "usage": [
           "button text",
           "link text",
@@ -137,8 +167,8 @@
           {
             "source": "https://open.spotify.com/",
             "method": "computed-style",
-            "selector": "div#global-nav-bar > div > div > button.P_7PGd3ZjgKMrNC2UMrv.qxmESh112XlM9plvFzlP",
-            "detail": "color of button \"\""
+            "selector": "div.yAneh8mS1FolwrgwEr9D > div.RHOh69QjN5IlX80Wm2yx > div.hIHJZaolJfnthomZgD4O > button.encore-text-body-small-bold.encore-internal-color-text-base",
+            "detail": "color of button \"English\""
           },
           {
             "source": "https://open.spotify.com/",
@@ -157,7 +187,7 @@
       {
         "hex": "#b3b3b3",
         "role": "muted",
-        "score": 377.41,
+        "score": 346.51,
         "usage": [
           "button text",
           "link text",
@@ -186,15 +216,21 @@
         ]
       },
       {
-        "hex": "#2a2a2a",
+        "hex": "#292929",
         "role": "other",
-        "score": 6.62,
+        "score": 34.99,
         "usage": [
-          "gradient",
-          "screenshot"
+          "button background",
+          "gradient"
         ],
         "confidence": 0.59,
         "evidence": [
+          {
+            "source": "https://open.spotify.com/",
+            "method": "computed-style",
+            "selector": "div.top-section > div.social-container > div.social-link > a.encore-internal-color-text-base.social-link-button",
+            "detail": "background-color of button \"\""
+          },
           {
             "source": "https://open.spotify.com/",
             "method": "computed-style",
@@ -204,7 +240,7 @@
           {
             "source": "https://open.spotify.com/",
             "method": "screenshot",
-            "detail": "3.4% of first viewport"
+            "detail": "0.5% of first viewport"
           }
         ]
       },
@@ -337,28 +373,6 @@
             "detail": "0.5% of first viewport"
           }
         ]
-      },
-      {
-        "hex": "#777777",
-        "role": "other",
-        "score": 1.43,
-        "usage": [
-          "card background"
-        ],
-        "confidence": 0.47,
-        "evidence": [
-          {
-            "source": "https://open.spotify.com/",
-            "method": "computed-style",
-            "selector": "div.bqrd0cICXSoGyGkKQaJS > div.BkbPmoBnlSxePcoqz0m_.Card > div.tUMQUAjcqP9HiKrGGsPD > div.Xiae2jn2eol8jyVewKUD.tkaaEBl7rCDlFdPtFbTg",
-            "detail": "card background"
-          },
-          {
-            "source": "https://open.spotify.com/",
-            "method": "screenshot",
-            "detail": "0.5% of first viewport"
-          }
-        ]
       }
     ],
     "contrast": [
@@ -379,20 +393,20 @@
         "aaa": true
       },
       {
-        "foreground": "#9e9eff",
+        "foreground": "#1f1f1f",
         "background": "#121212",
-        "ratio": 7.84,
-        "aa": true,
-        "aaLarge": true,
-        "aaa": true
+        "ratio": 1.14,
+        "aa": false,
+        "aaLarge": false,
+        "aaa": false
       },
       {
         "foreground": "#121212",
-        "background": "#9e9eff",
-        "ratio": 7.84,
-        "aa": true,
-        "aaLarge": true,
-        "aaa": true
+        "background": "#1f1f1f",
+        "ratio": 1.14,
+        "aa": false,
+        "aaLarge": false,
+        "aaa": false
       },
       {
         "foreground": "#ffffff",
@@ -404,11 +418,11 @@
       },
       {
         "foreground": "#ffffff",
-        "background": "#9e9eff",
-        "ratio": 2.39,
-        "aa": false,
-        "aaLarge": false,
-        "aaa": false
+        "background": "#1f1f1f",
+        "ratio": 16.48,
+        "aa": true,
+        "aaLarge": true,
+        "aaa": true
       }
     ],
     "cssVariables": []
@@ -431,7 +445,7 @@
           "kind": "self-hosted",
           "url": "https://encore.scdn.co/fonts/SpotifyMixUITitle-Extrabold-0c5c3edc175e50c855f03b34606885ef.woff2"
         },
-        "confidence": 0.8,
+        "confidence": 0.83,
         "evidence": [
           {
             "source": "https://open.spotify.com/",
@@ -614,44 +628,44 @@
   },
   "voice": {
     "source": "llm",
-    "summary": "Spotify's web player speaks in short, plain, friendly prompts that get out of the way so the music catalog does the talking.",
+    "summary": "Spotify's web player speaks in short, plain, low-friction prompts that step aside so the music catalog does the talking.",
     "traits": [
       {
-        "trait": "Minimal",
-        "description": "Copy is mostly two-word buttons like \"Sign up free\" and \"Show all\" and leaves the screen to song and artist names."
+        "trait": "Frictionless",
+        "description": "Copy removes barriers up front, as in \"No credit card needed.\" and \"Sign up free\"."
       },
       {
-        "trait": "Reassuring",
-        "description": "It answers worries upfront with lines like \"No credit card needed.\""
+        "trait": "Terse",
+        "description": "Labels are one or two words (\"Premium\", \"Show all\", \"Log in\"), with no adjectives or flourish."
       },
       {
-        "trait": "Plainspoken",
-        "description": "Everyday verbs (get, sign up, log in, download) at a fifth-grade reading level, with no jargon."
+        "trait": "Catalog-first",
+        "description": "Most of the page is song titles and artist names, so brand voice stays minimal and lets the content lead."
       },
       {
-        "trait": "Honest about trade-offs",
-        "description": "It names the catch directly: \"unlimited songs and podcasts with occasional ads.\""
+        "trait": "Plainly honest",
+        "description": "It names the tradeoff directly, \"with occasional ads\", instead of hiding it."
       },
       {
-        "trait": "Content-first",
-        "description": "Artists, tracks and soundtracks carry the personality, and brand copy stays neutral and functional."
+        "trait": "Inclusive and local",
+        "description": "It surfaces Hindi, Punjabi, Tamil and global artists side by side without commentary, so breadth is shown rather than claimed."
       }
     ],
     "do": [
-      "Lead with a verb in buttons and CTAs (Sign up, Download, Show all)",
-      "Keep sentences under eight words when possible",
-      "Name the concrete benefit: songs, podcasts, free",
-      "Remove friction with a short reassurance line after the offer",
-      "Use sentence case for every heading and button",
-      "Let artist and track names speak without added adjectives"
+      "Lead with the action verb: Sign up, Log in, Download, Show all",
+      "State the benefit in concrete nouns like songs and podcasts",
+      "Name the catch plainly and briefly, then remove a barrier",
+      "Keep sentences under about ten words",
+      "Use sentence case for buttons and headlines",
+      "Let titles and artists carry the emotion"
     ],
     "dont": [
-      "Don't use corporate words like solutions or leverage",
-      "Don't stack clauses or write long paragraphs",
-      "Don't hide limitations such as ads",
-      "Don't use exclamation points or hype",
-      "Don't use title case on buttons",
-      "Don't describe music with flowery marketing language"
+      "Don't use superlatives or hype adjectives",
+      "Don't write multi-clause marketing sentences",
+      "Don't talk about the company as \"we\"",
+      "Don't hide limits in fine print",
+      "Don't add exclamation marks",
+      "Don't explain what the reader can already see"
     ],
     "vocabulary": {
       "prefer": [
@@ -659,10 +673,9 @@
         "unlimited",
         "songs and podcasts",
         "No credit card needed",
+        "occasional ads",
         "Show all",
-        "Get",
         "Preview",
-        "occasional",
         "Install App",
         "Premium"
       ],
@@ -670,11 +683,11 @@
         "solutions",
         "leverage",
         "empower",
-        "synergy",
         "world-class",
+        "synergy",
         "seamless",
         "revolutionary",
-        "utilize"
+        "we offer"
       ]
     },
     "sentenceStyle": {
@@ -682,7 +695,7 @@
       "person": "third",
       "readingGrade": 5.2,
       "headlineCase": "sentence",
-      "notes": "Short declarative sentences and verb-first fragments, often two to six words. Full stops end the sentences, and short follow-up fragments like \"No credit card needed.\" deliver reassurance quickly."
+      "notes": "Short declaratives and fragments, often a full sentence followed by a clipped reassurance fragment. Periods only, sentence case throughout, and no exclamation points."
     },
     "examples": [
       {
@@ -694,19 +707,19 @@
         "source": "https://open.spotify.com/"
       },
       {
-        "quote": "Show all",
+        "quote": "Preview of Spotify",
         "source": "https://open.spotify.com/"
       }
     ],
     "rewrite": {
       "generic": "We offer a wide range of solutions to help your business grow and succeed.",
-      "onBrand": "Get the tools your business needs to grow. Start free."
+      "onBrand": "Get the tools your business needs to grow. All in one place."
     },
     "confidence": 0.7000000000000001
   },
   "visual": {
-    "source": "heuristic",
-    "imagery": null,
+    "source": "vision",
+    "imagery": "Full-color album cover art and artist portrait photography shown as square tiles and circular crops against a near-black UI.",
     "density": "dense",
     "cornerRadius": {
       "px": 9999,
@@ -714,9 +727,21 @@
     },
     "shadows": "subtle",
     "gradients": true,
-    "iconography": null,
-    "motifs": [],
-    "confidence": 0.5,
+    "iconography": "Simple monochrome line and filled glyphs, white on dark.",
+    "motifs": [
+      "square album art grid",
+      "circular artist portraits",
+      "pill-shaped white buttons",
+      "rounded dark panels"
+    ],
+    "layout": [
+      "App-shell layout: black top bar with logo, home button, pill search field, nav links and white pill Log in; left rounded library sidebar beside main content panel",
+      "Main panel holds horizontal carousel rows with bold white left-aligned section titles and muted 'Show all' links on the right",
+      "Rows of equal tiles: square covers or circular portraits with white title and gray subtitle text beneath",
+      "Buttons are solid white pills with black bold text; secondary outlined pill for language selector",
+      "Sections separated by spacing inside dark gray rounded cards; full-width pink-to-blue gradient banner pinned at bottom with white pill CTA"
+    ],
+    "confidence": 0.75,
     "evidence": [
       {
         "source": "https://open.spotify.com/",
@@ -729,28 +754,28 @@
         "method": "computed-style",
         "selector": "div.bqrd0cICXSoGyGkKQaJS > div.BkbPmoBnlSxePcoqz0m_.Card > div.tUMQUAjcqP9HiKrGGsPD > div.Xiae2jn2eol8jyVewKUD",
         "detail": "box-shadow: rgba(0, 0, 0, 0.5) 0px 8px 24px 0px"
+      },
+      {
+        "source": "https://open.spotify.com/",
+        "method": "vision",
+        "detail": "homepage first viewport, 1440x900"
       }
     ]
   },
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 9251,
+    "durationMs": 8644,
     "partial": false,
-    "skipped": [
-      {
-        "section": "visual",
-        "reason": "no screenshot (fetcher does not render pages)"
-      }
-    ],
+    "skipped": [],
     "warnings": [
       "voice: dropped 2 example quote(s) the model returned that do not appear verbatim on the site"
     ],
     "cost": {
-      "usd": 0.0253,
-      "inputTokens": 2457,
-      "outputTokens": 772,
-      "modelCalls": 1,
+      "usd": 0.0415,
+      "inputTokens": 4877,
+      "outputTokens": 1099,
+      "modelCalls": 2,
       "cached": false
     },
     "model": "claude-opus-5-5"

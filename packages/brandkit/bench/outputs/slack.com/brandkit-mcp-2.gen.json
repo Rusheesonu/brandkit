@@ -1,0 +1,13 @@
+{
+  "turns": 2,
+  "toolCalls": [
+    {
+      "name": "brand_prompt",
+      "args": {
+        "domain": "slack.com"
+      }
+    }
+  ],
+  "contextChars": 4411,
+  "usd": 0.074908
+}

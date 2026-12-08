@@ -1,10 +1,10 @@
 [
   {
     "winner": "A",
-    "reason": "A's clipped, declarative fragments ('Ask your billing. It answers.', 'Nothing ships without your approval.') match the brand's terse, functional rhythm, while B's playful 'now on speaking terms' and longer em-dash sentences drift away from it."
+    "reason": "A's short, declarative, technical sentences (\"It answers in seconds.\" \"Agents do the work. Your team signs off.\") and its precise metrics match Autumn's terse, engineered voice, while B's casual flourishes like \"Stripe dashboard spelunking\" stray from it."
   },
   {
     "winner": "B",
-    "reason": "B matches Autumn's clipped, declarative fragments and technical nouns (credits, quotas, usage, real time), while A leans on a playful pun and longer, more conversational sentences."
+    "reason": "B echoes Autumn's terse, declarative fragments and vocabulary (credits, quotas and entitlements, milliseconds-style metrics), while A is chattier with playful asides like 'dashboard spelunking'."
   }
 ]

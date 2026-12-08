@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Autumn Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,sans-serif;background:#fff;color:#111;width:1440px;height:900px;overflow:hidden}
+.frame{position:relative;width:1310px;margin:0 auto;height:900px;border-left:1px solid #E5E5E5;border-right:1px solid #E5E5E5}
+.plus{position:absolute;width:11px;height:11px;color:#BDBDBD;font-size:15px;line-height:11px;text-align:center}
+nav{height:56px;display:flex;align-items:center;padding:0 32px;border-bottom:1px solid #E5E5E5;gap:36px}
+.logo{display:flex;align-items:center;gap:8px;font-family:Satoshi,Inter;font-weight:500;font-size:18px}
+.links{display:flex;gap:28px;font-size:14px;color:#4A4A4A}
+.right{margin-left:auto;display:flex;gap:20px;align-items:center;font-size:14px;color:#4A4A4A}
+.btn{height:40px;border-radius:6px;background:#7C3AED;color:#fff;display:inline-flex;align-items:center;font-size:15px;font-weight:500}
+.btn span{padding:0 16px}.btn i{font-style:normal;border-left:1px solid rgba(255,255,255,.35);padding:0 14px;height:100%;display:flex;align-items:center}
+.nb{height:34px;border:1px solid #E5E5E5;border-radius:6px;padding:0 14px;display:flex;align-items:center;color:#111}
+.hero{display:flex;height:560px;border-bottom:1px solid #E5E5E5}
+.copy{width:600px;padding:100px 0 0 56px}
+.tag{display:inline-flex;gap:8px;align-items:center;font-size:13px;color:#4A4A4A;border:1px solid #E5E5E5;border-radius:20px;padding:5px 12px 5px 6px;margin-bottom:28px}
+.tag b{background:#F1E9FE;color:#7C3AED;font-weight:500;border-radius:12px;padding:2px 8px;font-size:12px}
+h1{font-family:Satoshi,Inter,sans-serif;font-weight:400;font-size:78px;line-height:1.0;letter-spacing:-.02em}
+h1 em{font-style:normal;color:#8A8A8A;display:block}
+p.sub{font-size:18px;line-height:28px;color:#4A4A4A;margin:28px 0 36px;max-width:470px}
+.ctas{display:flex;gap:28px;align-items:center}.ctas a{font-size:15px;color:#111;text-decoration:none}
+.visual{flex:1;border-left:1px solid #E5E5E5;position:relative;background-image:radial-gradient(#E5E5E5 1px,transparent 1px);background-size:16px 16px}
+.card{position:absolute;left:64px;top:72px;width:560px;background:#fff;border:1px solid #E5E5E5;border-radius:10px;box-shadow:0 8px 30px rgba(0,0,0,.04)}
+.ch{height:44px;border-bottom:1px solid #E5E5E5;display:flex;align-items:center;padding:0 16px;font-size:13px;color:#8A8A8A;gap:8px}
+.msg{padding:16px;font-size:14px;line-height:22px}
+.u{background:#F6F6F6;border-radius:8px;padding:10px 14px;margin-left:120px;color:#111}
+.a{margin-top:14px;color:#4A4A4A}
+.diff{margin-top:12px;border:1px solid #E5E5E5;border-radius:8px;font-family:ui-monospace,monospace;font-size:12.5px}
+.diff div{padding:7px 12px;border-bottom:1px solid #E5E5E5}.diff div:last-child{border:0}
+.ap{display:flex;justify-content:flex-end;gap:10px;margin-top:14px}
+.sb{height:32px;padding:0 14px;border-radius:6px;border:1px solid #E5E5E5;display:flex;align-items:center;font-size:13px}
+.sb.d{background:#111;color:#fff;border-color:#111}
+.foot{padding:28px 56px;display:flex;gap:0}
+.f{flex:1;border-left:1px solid #E5E5E5;padding:0 24px;font-size:15px;color:#8A8A8A}.f b{display:block;color:#111;font-weight:500;margin-bottom:6px}
+.f:first-child{border:0;padding-left:0}
+</style></head><body>
+<div class="frame">
+<div class="plus" style="left:-6px;top:50px">+</div><div class="plus" style="right:-6px;top:50px">+</div>
+<div class="plus" style="left:-6px;top:611px">+</div><div class="plus" style="right:-6px;top:611px">+</div>
+<nav><div class="logo"><svg width="20" height="20" viewBox="0 0 20 20"><rect width="20" height="20" rx="3" fill="#111"/><path d="M6 14 L14 6 M9 14 Q14 13 14 8" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>Autumn</div>
+<div class="links"><span>Product</span><span>Pricing</span><span>Docs</span><span>Customers</span><span>Changelog</span></div>
+<div class="right"><span>Sign in</span><span class="nb">Get a demo</span></div></nav>
+<section class="hero">
+<div class="copy">
+<div class="tag"><b>New</b>Autumn Assistant is live →</div>
+<h1>Ask your billing.<em>It does the work.</em></h1>
+<p class="sub">Autumn Assistant answers questions about plans, usage and revenue, then drafts the change. Nothing ships until you approve.</p>
+<div class="ctas"><a class="btn" href="#" style="color:#fff"><span>Try Assistant free</span><i>→</i></a><a href="#">Read the docs →</a></div>
+</div>
+<div class="visual"><div class="card">
+<div class="ch"><svg width="16" height="16" fill="none" stroke="#111" stroke-width="1.5"><path d="M8 2v3M8 11v3M2 8h3M11 8h3"/></svg><span style="color:#111">Assistant</span> · workspace: acme-prod</div>
+<div class="msg">
+<div class="u">Which customers hit their API quota this week? Give them 20% more on Pro.</div>
+<div class="a">14 Pro customers exceeded 1M requests. 9 hit the limit twice. Drafted a plan change:</div>
+<div class="diff"><div style="color:#8A8A8A">plan: pro · feature: api_requests</div><div style="background:#FAFAFA;color:#8A8A8A">− included: 1,000,000 / month</div><div style="background:#F1E9FE;color:#111">+ included: 1,200,000 / month</div><div style="color:#4A4A4A">migrate: 14 customers · effective next cycle</div></div>
+<div class="ap"><span class="sb">Edit</span><span class="sb d">Approve</span></div>
+</div></div></div>
+</section>
+<div class="foot">
+<div class="f"><b>Answers from live data</b>Usage, balances and invoices in one query.</div>
+<div class="f"><b>Drafts real changes</b>Plans, credits and migrations.</div>
+<div class="f"><b>You sign off</b>Every action waits for Approve.</div>
+<div class="f"><b>Fully logged</b>Who asked, what changed, when.</div>
+</div>
+</div></body></html>

@@ -5,7 +5,7 @@
   "name": "The Verge",
   "url": "https://www.theverge.com/",
   "description": "The Verge is about technology and how it makes us feel. Founded in 2011, we offer our audience everything from breaking news to reviews to award-winning features and investigations, on our site, in video, and in podcasts.",
-  "extractedAt": "2026-12-08T16:28:21.924Z",
+  "extractedAt": "2026-12-08T17:19:24.143Z",
   "contentHash": "c83f1871f095cd73a38f0bc5040b0ba8",
   "pages": [
     {
@@ -23,7 +23,7 @@
     "roles": {
       "primary": "#5200ff",
       "secondary": "#3cffd0",
-      "accent": "#d6f31f",
+      "accent": null,
       "background": "#ffffff",
       "surface": "#f6f6f6",
       "text": "#131313",
@@ -34,15 +34,21 @@
         "hex": "#5200ff",
         "role": "primary",
         "name": "--coral-comp-coral-primary-color",
-        "score": 240.9,
+        "score": 256.9,
         "usage": [
           "body text",
+          "button background",
           "brand CSS variable",
-          "button text",
-          "button outline"
+          "button text"
         ],
         "confidence": 0.97,
         "evidence": [
+          {
+            "source": "https://www.theverge.com/",
+            "method": "computed-style",
+            "selector": "button#storyStream-tab",
+            "detail": "background-color of button \"LATEST\""
+          },
           {
             "source": "https://www.theverge.com/features",
             "method": "computed-style",
@@ -60,52 +66,37 @@
             "method": "computed-style",
             "selector": "div > div.duet--app._1044qiz1 > a.duet--cta--button._11kb06m2",
             "detail": "border-color of outline button"
-          },
-          {
-            "source": "https://www.theverge.com/",
-            "method": "css-variable",
-            "detail": "--coral-comp-coral-primary-color: #5200ff"
           }
         ]
       },
       {
         "hex": "#3cffd0",
         "role": "secondary",
-        "score": 16.62,
+        "score": 13.37,
         "usage": [
+          "button background",
           "link text",
           "card background"
         ],
-        "confidence": 0.69,
+        "confidence": 0.81,
         "evidence": [
           {
-            "source": "https://www.theverge.com/",
+            "source": "https://www.theverge.com/features",
             "method": "computed-style",
-            "selector": "div._1fwf6sa8 > ul > li > a",
-            "detail": "color of link \"Facebook\""
+            "selector": "div > div > div > button.duet--cta--button._11kb06m1",
+            "detail": "background-color of button \"Follow\""
           },
           {
             "source": "https://www.theverge.com/",
             "method": "computed-style",
             "selector": "div > div._7uluu53 > div._1cnxcye3 > div._1j7g5t30.xhcq400",
             "detail": "card background"
-          }
-        ]
-      },
-      {
-        "hex": "#d6f31f",
-        "role": "accent",
-        "score": 3,
-        "usage": [
-          "button text"
-        ],
-        "confidence": 0.47,
-        "evidence": [
+          },
           {
             "source": "https://www.theverge.com/",
             "method": "computed-style",
-            "selector": "div._81r1jut._81r1ju4 > div._81r1juc > div._81r1juk > button._81r1juo",
-            "detail": "color of button \"PLAY VIDEO\""
+            "selector": "div._1fwf6sa8 > ul > li > a",
+            "detail": "color of link \"Facebook\""
           }
         ]
       },
@@ -113,12 +104,12 @@
         "hex": "#ffffff",
         "role": "background",
         "name": "--coral-sys-color-background",
-        "score": 277.59,
+        "score": 224.19,
         "usage": [
           "section background",
           "link text",
-          "button text",
-          "body text"
+          "body text",
+          "button text"
         ],
         "confidence": 0.97,
         "evidence": [
@@ -136,8 +127,8 @@
           {
             "source": "https://www.theverge.com/",
             "method": "computed-style",
-            "selector": "button#storyStream-tab",
-            "detail": "color of button \"LATEST\""
+            "selector": "div.duet--app._1044qiz1 > aside._1bjmjup0 > div._1bjmjup1 > button._1bjmjup7",
+            "detail": "color of button \"Close\""
           },
           {
             "source": "https://www.theverge.com/",
@@ -174,7 +165,7 @@
         "hex": "#131313",
         "role": "text",
         "name": "--coral-comp-coral-username-color",
-        "score": 644.42,
+        "score": 665.97,
         "usage": [
           "link text",
           "body text",
@@ -183,6 +174,12 @@
         ],
         "confidence": 0.97,
         "evidence": [
+          {
+            "source": "https://www.theverge.com/",
+            "method": "computed-style",
+            "selector": "div > nav > h4 > button",
+            "detail": "background-color of button \"OUR SITES\""
+          },
           {
             "source": "https://www.theverge.com/",
             "method": "computed-style",
@@ -200,12 +197,6 @@
             "method": "computed-style",
             "selector": "section._1ks5mod0 > header._1e7ii3f0 > div._1e7ii3f1 > h2._1e7ii3f2",
             "detail": "color of h2"
-          },
-          {
-            "source": "https://www.theverge.com/",
-            "method": "html",
-            "selector": "ul > div._1c6ljn7t > a._1c6ljn7u > svg",
-            "detail": "logo fill"
           }
         ]
       },
@@ -213,25 +204,25 @@
         "hex": "#4a4a4a",
         "role": "muted",
         "name": "--coral-sys-color-muted",
-        "score": 140.24,
+        "score": 137.84,
         "usage": [
           "body text",
-          "button text",
-          "link text"
+          "link text",
+          "button text"
         ],
         "confidence": 0.81,
         "evidence": [
           {
             "source": "https://www.theverge.com/",
             "method": "computed-style",
-            "selector": "button#follows-tab",
-            "detail": "color of button \"FOLLOWING\""
+            "selector": "div._1bzhflw4 > div._1c6ljn7x > div._152op7n0 > a._152op7n2._971sicd",
+            "detail": "color of link \"SIGN IN\""
           },
           {
             "source": "https://www.theverge.com/",
             "method": "computed-style",
-            "selector": "div._1bzhflw4 > div._1c6ljn7x > div._152op7n0 > a._152op7n2._971sicd",
-            "detail": "color of link \"SIGN IN\""
+            "selector": "button#follows-tab",
+            "detail": "color of button \"FOLLOWING\""
           },
           {
             "source": "https://www.theverge.com/",
@@ -282,15 +273,61 @@
         ]
       },
       {
+        "hex": "#000000",
+        "role": "other",
+        "name": "--coral-sys-global-link-standard-color",
+        "score": 45.45,
+        "usage": [
+          "button background",
+          "body text",
+          "link text",
+          "logo"
+        ],
+        "confidence": 0.97,
+        "evidence": [
+          {
+            "source": "https://www.theverge.com/",
+            "method": "computed-style",
+            "selector": "div._1y5ugvb1 > div._1ywoyhx1._1ywoyhx0 > div._1ywoyhx4 > button._1ywoyhx5",
+            "detail": "background-color of button \"Allow\""
+          },
+          {
+            "source": "https://www.theverge.com/features",
+            "method": "computed-style",
+            "selector": "div._1bzhflw1._1bzhflw0 > div._1bzhflw4 > div._1bzhflw6._1bzhflw5 > a",
+            "detail": "color of link \"The homepage\""
+          },
+          {
+            "source": "https://www.theverge.com/features",
+            "method": "html",
+            "selector": "div._1bzhflw4 > div._1bzhflw6._1bzhflw5 > a > svg._1bzhflw8",
+            "detail": "logo fill"
+          },
+          {
+            "source": "https://www.theverge.com/",
+            "method": "computed-style",
+            "selector": "div._7uluu53 > div._1cnxcye3 > div._1j7g5t30.xhcq400 > p._1j7g5t32.xhcq402",
+            "detail": "text color"
+          }
+        ]
+      },
+      {
         "hex": "#e9e9e9",
         "role": "other",
         "name": "--coral-sys-color-light",
-        "score": 12.42,
+        "score": 28.42,
         "usage": [
+          "button background",
           "card background"
         ],
-        "confidence": 0.57,
+        "confidence": 0.69,
         "evidence": [
+          {
+            "source": "https://www.theverge.com/",
+            "method": "computed-style",
+            "selector": "button#follows-tab",
+            "detail": "background-color of button \"FOLLOWING\""
+          },
           {
             "source": "https://www.theverge.com/",
             "method": "computed-style",
@@ -328,43 +365,6 @@
         ]
       },
       {
-        "hex": "#000000",
-        "role": "other",
-        "name": "--coral-sys-global-link-standard-color",
-        "score": 5.45,
-        "usage": [
-          "body text",
-          "link text",
-          "logo"
-        ],
-        "confidence": 0.86,
-        "evidence": [
-          {
-            "source": "https://www.theverge.com/features",
-            "method": "computed-style",
-            "selector": "div._1bzhflw1._1bzhflw0 > div._1bzhflw4 > div._1bzhflw6._1bzhflw5 > a",
-            "detail": "color of link \"The homepage\""
-          },
-          {
-            "source": "https://www.theverge.com/features",
-            "method": "html",
-            "selector": "div._1bzhflw4 > div._1bzhflw6._1bzhflw5 > a > svg._1bzhflw8",
-            "detail": "logo fill"
-          },
-          {
-            "source": "https://www.theverge.com/",
-            "method": "computed-style",
-            "selector": "div._7uluu53 > div._1cnxcye3 > div._1j7g5t30.xhcq400 > p._1j7g5t32.xhcq402",
-            "detail": "text color"
-          },
-          {
-            "source": "https://www.theverge.com/",
-            "method": "screenshot",
-            "detail": "0.9% of first viewport"
-          }
-        ]
-      },
-      {
         "hex": "#949494",
         "role": "other",
         "score": 3.1,
@@ -378,6 +378,23 @@
             "method": "computed-style",
             "selector": "div > div > div > p",
             "detail": "text color"
+          }
+        ]
+      },
+      {
+        "hex": "#d6f31f",
+        "role": "other",
+        "score": 1.5,
+        "usage": [
+          "button text"
+        ],
+        "confidence": 0.47,
+        "evidence": [
+          {
+            "source": "https://www.theverge.com/",
+            "method": "computed-style",
+            "selector": "div._81r1jut._81r1ju4 > div._81r1juc > div._81r1juk > button._81r1juo",
+            "detail": "color of button \"PLAY VIDEO\""
           }
         ]
       }
@@ -422,14 +439,6 @@
         "aa": true,
         "aaLarge": true,
         "aaa": true
-      },
-      {
-        "foreground": "#d6f31f",
-        "background": "#ffffff",
-        "ratio": 1.26,
-        "aa": false,
-        "aaLarge": false,
-        "aaa": false
       }
     ],
     "cssVariables": [
@@ -518,7 +527,7 @@
           "kind": "self-hosted",
           "url": "https://www.theverge.com/_next/static/media/PolySans_Slim-s.p.2dp7r4etvx_w1.woff2"
         },
-        "confidence": 0.9,
+        "confidence": 0.93,
         "evidence": [
           {
             "source": "https://www.theverge.com/",
@@ -560,7 +569,7 @@
           "kind": "self-hosted",
           "url": "https://www.theverge.com/_next/static/media/PolySans_Slim-s.p.2dp7r4etvx_w1.woff2"
         },
-        "confidence": 0.77,
+        "confidence": 0.81,
         "evidence": [
           {
             "source": "https://www.theverge.com/",
@@ -752,67 +761,66 @@
   },
   "voice": {
     "source": "llm",
-    "summary": "The Verge sounds like a sharp, well-informed friend who covers tech news with plainspoken clarity, dry skepticism, and a willingness to say what's good, what's broken, and who's rich enough to care.",
+    "summary": "The Verge sounds like a sharp, plugged-in tech friend who reports the news straight but can't resist a wry aside, a blunt verdict, or a jab at the powerful.",
     "traits": [
       {
         "trait": "Opinionated verdicts",
-        "description": "Reviews land on a clear call in plain words, like \"it rules\" or \"it has one big flaw,\" instead of hedging."
+        "description": "Reviews and headlines land on clear judgments like \"it rules\" or \"still flawed\" instead of hedging."
       },
       {
-        "trait": "Dry, skeptical wit",
-        "description": "Punchlines arrive as asides after a dash or ellipsis, such as \"— if you're rich\" or \"is… optimistic…\"."
+        "trait": "Wry, deadpan humor",
+        "description": "Dry asides puncture hype, as in \"— if you're rich\" or \"is… optimistic…\"."
       },
       {
-        "trait": "Spec-dense but readable",
-        "description": "Prices, ports, and model numbers get packed into brisk lists without slowing the sentence down."
+        "trait": "Spec-dense reporting",
+        "description": "News posts pack prices, ports, and numbers into tight, factual sentences."
       },
       {
-        "trait": "Culturally fluent",
-        "description": "Tech gets framed through people, power, and internet culture, with references like NPCs, the techlash, and office cops."
+        "trait": "Skeptical of power",
+        "description": "Coverage of Musk, Big Tech, and surveillance carries an edge without shouting."
       },
       {
-        "trait": "Reporter's transparency",
-        "description": "Writers cite their sources by name and step in with a first-person note, as in \"I've pinged eBay for comment.\""
+        "trait": "Conversational first person",
+        "description": "Writers drop in \"I've pinged eBay for comment\" and talk to readers directly."
       }
     ],
     "do": [
-      "Lead with a declarative claim that takes a side",
-      "Use an em dash to add a twist or caveat at the end",
-      "Name the exact price, spec, or company",
-      "Attribute news to the source, like \"told Bloomberg\" or \"as Variety reports\"",
-      "Give the deck a short, punchy second line that sharpens the headline",
-      "Write headlines in sentence case"
+      "Lead headlines with a clear take or tension, in sentence case",
+      "Use an em dash to add a twist or caveat at the end of a line",
+      "Name exact prices, specs, and sources",
+      "Give a blunt verdict when something is good or bad",
+      "Let a writer's voice show with short first-person asides",
+      "Undercut hype with one dry phrase"
     ],
     "dont": [
-      "Don't use marketing superlatives without a verdict attached",
+      "Don't use marketing superlatives without evidence",
       "Don't hedge a review into mush",
-      "Don't hide flaws, and name the one big one",
-      "Don't write corporate passive voice about what \"solutions\" do",
-      "Don't over-explain jokes",
-      "Don't use title case or exclamation points"
+      "Don't use title case or exclamation points in headlines",
+      "Don't bury the price or the flaw",
+      "Don't sound corporate or reverential toward tech giants"
     ],
     "vocabulary": {
       "prefer": [
         "it rules",
         "finally",
         "one big flaw",
-        "worth the price hike",
+        "price hike",
         "is having a moment",
+        "worth the price",
         "too good to be true",
         "stacked",
-        "dead before it even really started",
-        "the haves and the have-nots",
-        "backlash"
+        "Welcome to the age of",
+        "is back"
       ],
       "avoid": [
         "solutions",
         "leverage",
         "synergy",
         "empower",
-        "best-in-class",
+        "cutting-edge",
+        "world-class",
         "seamless",
-        "game-changing",
-        "delighted to announce"
+        "delight"
       ]
     },
     "sentenceStyle": {
@@ -820,7 +828,7 @@
       "person": "second",
       "readingGrade": 8.3,
       "headlineCase": "sentence",
-      "notes": "The copy uses short declarative headlines followed by one-sentence decks that add a caveat or punchline, usually set off with an em dash. Sentences run mid-length with semicolon spec lists, curly quotes for sourced phrases, and the occasional wry ellipsis."
+      "notes": "Short punchy headlines paired with one-sentence deks that add a twist, often via an em dash; body copy runs medium-length sentences heavy with concrete numbers, with occasional ellipses or fragments for comic timing."
     },
     "examples": [
       {
@@ -832,19 +840,19 @@
         "source": "https://www.theverge.com/"
       },
       {
-        "quote": "Amazon never cared about its e-reader hardware before. The new models finally get it right — and they’re worth the price hike.",
+        "quote": "The Kindle is finally a great gadget",
         "source": "https://www.theverge.com/"
       }
     ],
     "rewrite": {
       "generic": "We offer a wide range of solutions to help your business grow and succeed.",
-      "onBrand": "There are a lot of tools here to help your business grow — and some of them actually work."
+      "onBrand": "We've got a lot of tools to help your business grow — and some of them actually work."
     },
     "confidence": 0.7000000000000001
   },
   "visual": {
-    "source": "heuristic",
-    "imagery": null,
+    "source": "vision",
+    "imagery": "Bold editorial illustration with grainy, risograph-like texture in saturated orange-red, rendering tech objects (keyboard keys) as flat duotone line art.",
     "density": "balanced",
     "cornerRadius": {
       "px": 0,
@@ -852,9 +860,21 @@
     },
     "shadows": "none",
     "gradients": true,
-    "iconography": null,
-    "motifs": [],
-    "confidence": 0.5,
+    "iconography": "thin line icons (bell, user, hamburger)",
+    "motifs": [
+      "oversized vertical rotated wordmark",
+      "slash separators between nav items",
+      "electric purple accent pills",
+      "grainy duotone tech illustrations"
+    ],
+    "layout": [
+      "Left edge holds a giant black rotated logotype running vertically beside a large feature image filling the left two-thirds",
+      "Top-right nav: logo plus sentence-case category links separated by slashes, underlined by a thin black rule, small purple SUBSCRIBE tag and monospace SIGN IN above",
+      "Right column river: segmented pill toggle (filled purple active, gray inactive, monospace caps) above stacked posts with avatar, purple caps byline, monospace timestamp",
+      "Post headlines in bold sans, body in gray serif; columns divided by a thin dashed vertical line",
+      "White background, sharp-cornered images, no shadows"
+    ],
+    "confidence": 0.75,
     "evidence": [
       {
         "source": "https://www.theverge.com/",
@@ -867,28 +887,28 @@
         "method": "computed-style",
         "selector": "div._1e7jslxa.duet--homepage--hero > div._7uluu53._1e7jslxv > div > div._1e7jslxu",
         "detail": "box-shadow: rgb(255, 255, 255) 0px 3px 0px 20px, rgba(0, 0, 0, 0.3) 0px -25px 40px 0px"
+      },
+      {
+        "source": "https://www.theverge.com/",
+        "method": "vision",
+        "detail": "homepage first viewport, 1440x900"
       }
     ]
   },
   "meta": {
     "generator": "brandkit@0.1.0",
     "fetcher": "playwright",
-    "durationMs": 11758,
+    "durationMs": 9970,
     "partial": false,
-    "skipped": [
-      {
-        "section": "visual",
-        "reason": "no screenshot (fetcher does not render pages)"
-      }
-    ],
+    "skipped": [],
     "warnings": [
       "voice: dropped 2 example quote(s) the model returned that do not appear verbatim on the site"
     ],
     "cost": {
-      "usd": 0.0466,
-      "inputTokens": 6649,
-      "outputTokens": 1000,
-      "modelCalls": 1,
+      "usd": 0.0608,
+      "inputTokens": 9066,
+      "outputTokens": 1226,
+      "modelCalls": 2,
       "cached": false
     },
     "model": "claude-opus-5-5"

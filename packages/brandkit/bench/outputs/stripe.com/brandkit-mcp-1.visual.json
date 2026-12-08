@@ -1,4 +1,4 @@
 {
-  "score": 7,
-  "reason": "Image 2 closely echoes Stripe's well-known earlier design language (slanted multicolor gradient hero, blurple CTAs, white nav over gradient, dashboard UI card, pill buttons), but it departs from the current homepage's white canvas, ribbon artwork, square-cornered buttons, thin grid lines and softer Söhne-style headline weight."
+  "score": 8,
+  "reason": "Image 2 closely mirrors Stripe's palette (blurple CTAs, navy and slate two-tone headline, gradient blob), its nav structure, vertical guide lines, small-radius buttons and logo strip, though the gradient is a weaker blurry blob, the logo is purple rather than navy, and the typeface is generic rather than Söhne."
 }
